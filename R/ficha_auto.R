@@ -66,6 +66,7 @@ ficha_auto <- function(TAREA) {
       if (ct$clase == "B") "Tiene datos suficientes para describirla, pero le falta alguna garantía de la clase A (estabilidad entre momentos, fiabilidad ítem a ítem o validez). Úsese con cautela y no para decisiones individuales."
       else "Se aplicó a pocos niños, en pocos momentos o con versiones distintas. La ficha documenta la tarea y sus primeros datos; las cifras son descriptivas y no sirven todavía como baremo.",
       ' [Qué significa cada clase](../../limites.qmd#sec-clases).\n:::')
+  au <- auditoria_tarea(TAREA, "es"); if (nzchar(au)) out(au)
   # ---- en una frase ----
   est <- if (nrow(ES)) median(ES$rho) else NA
   auc_txt <- if (nrow(VE)) paste0("AUC ", rango(VE$AUC), if (circ) " frente a la dificultad persistente (circular: la etiqueta usa esta tarea)" else " frente a la dificultad lectora persistente") else NULL

@@ -41,6 +41,21 @@ También los análisis de este libro tienen límites, y conviene decirlos antes 
 - **La estructura por edad combina cohortes distintas por pares** de tareas. Es exploratoria; el análisis confirmatorio debe hacerse por cohorte, con los mismos niños.
 - **Los textos para publicaciones del catálogo son automáticos.** Sirven de borrador, no de texto final.
 
+## Auditoría de los ítems frente a la plataforma (diciembre de 2026) {#sec-auditoria-items}
+
+El 04/12/2026 se compararon las tareas de conciencia fonológica y de vocabulario del catálogo con su ficha en la plataforma (consigna, lista de ítems y respuestas guardadas), que es la fuente de verdad de lo que se aplicó. De 22 códigos, 9 coinciden y 13 tienen alguna discrepancia o duda. El hallazgo principal es sistemático: **en varias tareas, los ítems de práctica o de entrenamiento se guardan como respuestas y entran en la puntuación de aciertos.** Lo delata la puntuación máxima observada, que supera el número de ítems de prueba justo en el número de ítems de práctica (por ejemplo, 11 sobre 10 en la supresión de la sílaba final y 24 sobre 20 en la identificación del fonema inicial). Además, algunas tareas cambiaron de ítems con el mismo código, y dos códigos agrupados como formas de una tarea son en realidad tareas distintas o un ítem de ensayo suelto.
+
+Consecuencias para este manual: las α de 2021, los descriptivos y los baremos de esas tareas son **provisionales** hasta recalcularlos sin los ítems de práctica y por versión. Cada ficha afectada lo avisa al principio.
+
+```{r}
+#| echo: false
+#| label: tbl-auditoria-items
+#| tbl-cap: "Tareas con discrepancias entre el catálogo y la ficha de la plataforma (auditoría del 04/12/2026)."
+A <- utils::read.csv(file.path(raiz_libro(), "datos", "auditoria", "auditoria_plataforma.csv"), encoding = "UTF-8", stringsAsFactors = FALSE)
+tn <- setNames(C$tarea, C$tarea_canonica)
+knitr::kable(data.frame(Tarea = ifelse(is.na(tn[A$tarea_canonica]), A$tarea_canonica, tn[A$tarea_canonica]), "Códigos" = A$codigos, "Qué pasa y qué hay que hacer" = A$texto_es, check.names = FALSE), row.names = FALSE)
+```
+
 ## Clases de calidad de cada tarea {#sec-clases}
 
 Para que el manual sea honesto sin descartar datos valiosos, cada tarea recibe una **clase de calidad** con reglas fijas y públicas, calculadas automáticamente en el catálogo:
