@@ -931,6 +931,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#starting-point" id="toc-starting-point" class="nav-link active" data-scroll-target="#starting-point">Starting point</a></li>
   <li><a href="#what-limits-the-data-and-what-has-been-done" id="toc-what-limits-the-data-and-what-has-been-done" class="nav-link" data-scroll-target="#what-limits-the-data-and-what-has-been-done">What limits the data and what has been done</a></li>
   <li><a href="#critique-of-our-own-analyses" id="toc-critique-of-our-own-analyses" class="nav-link" data-scroll-target="#critique-of-our-own-analyses">Critique of our own analyses</a></li>
+  <li><a href="#sec-auditoria-items" id="toc-sec-auditoria-items" class="nav-link" data-scroll-target="#sec-auditoria-items">Item audit against the platform (December 2026)</a></li>
   <li><a href="#sec-clases" id="toc-sec-clases" class="nav-link" data-scroll-target="#sec-clases">Quality classes of each task</a></li>
   <li><a href="#recommendations-for-what-is-measured-from-now-on" id="toc-recommendations-for-what-is-measured-from-now-on" class="nav-link" data-scroll-target="#recommendations-for-what-is-measured-from-now-on">Recommendations for what is measured from now on</a></li>
   </ul>
@@ -1064,6 +1065,100 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>The publication texts in the catalog are generated automatically.</strong> They serve as drafts, not as final text.</li>
 </ul>
 </section>
+<section id="sec-auditoria-items" class="level2">
+<h2 class="anchored" data-anchor-id="sec-auditoria-items">Item audit against the platform (December 2026)</h2>
+<p>On 04/12/2026 the phonological awareness and vocabulary tasks in the catalogue were checked against their platform record (instructions, item list and stored responses), which is the source of truth for what was administered. Of 22 codes, 9 match and 13 show some discrepancy or doubt. The main finding is systematic: <strong>in several tasks, practice or training items are stored as responses and enter the accuracy score.</strong> The maximum observed score gives it away: it exceeds the number of test items by exactly the number of practice items (for example, 11 out of 10 in final syllable deletion and 24 out of 20 in initial phoneme identification). In addition, some tasks changed their items under the same code, and two codes grouped as forms of one task are in fact different tasks or a stand-alone practice item.</p>
+<p>Consequences for this manual: the 2021 α values, descriptives and norms of those tasks are <strong>provisional</strong> until they are recomputed without practice items and by version. Each affected task card flags this at the top.</p>
+<div class="cell">
+<div id="tbl-auditoria-items" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-auditoria-items-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;16.1: Tasks with discrepancies between the catalogue and the platform record (audit of 04/12/2026).
+</figcaption>
+<div aria-describedby="tbl-auditoria-items-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="cell-output-display">
+<table class="do-not-create-environment cell caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 7%">
+<col style="width: 2%">
+<col style="width: 89%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Task</th>
+<th style="text-align: left;">Codes</th>
+<th style="text-align: left;">What is wrong and what to do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Initial syllable matching</td>
+<td style="text-align: left;">525</td>
+<td style="text-align: left;">The platform instructions announce 5 items, but the activity stores 6 responses with none marked as an example, and the maximum observed score is 6: the score includes the first item. Item-level responses must confirm whether it is an example; if so, score out of 5 and recompute α, descriptives and norms.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Final syllable matching</td>
+<td style="text-align: left;">2014</td>
+<td style="text-align: left;">Code 2014 is not a form of this task: it is the practice item of 526, stored as a separate activity (one item, maximum score 1). It must be removed from the task; the real form is 526 (5 items). On the new platform (cohorts 2014–2015) the maximum observed score for 526 is 4: still to be checked.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Initial phoneme isolation</td>
+<td style="text-align: left;">1675 1896</td>
+<td style="text-align: left;">1675 (age 5) has 20 test items with words and 4 examples; the maximum observed score (24) shows the examples are scored. 1896 (age 6) uses 11 made-up syllables (CVC and CCVC): it is a different task, not a parallel form of 1675. They must be separated and 1675 scored out of 20.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Phoneme segmentation</td>
+<td style="text-align: left;">1890 2017</td>
+<td style="text-align: left;">1890 has 4 training and 10 test items; the maximum observed score (14) shows the training items are scored. Score out of 10 and recompute α. Code 2017 is empty on the platform.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Phoneme deletion (all positions)</td>
+<td style="text-align: left;">1940 2009</td>
+<td style="text-align: left;">The two forms differ in length and format: 2009 (age 6) has 12 items read by the examiner and 1940 (age 7) has 16 recorded items. They cannot be pooled without equating.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Final syllable deletion</td>
+<td style="text-align: left;">1834</td>
+<td style="text-align: left;">It has 1 training and 10 test items; the maximum observed score (11) shows the training item is scored. Score out of 10 and recompute α.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Initial syllable deletion</td>
+<td style="text-align: left;">1551</td>
+<td style="text-align: left;">The current version has 1 practice and 9 test items (the instructions announce 10: one item is missing and another was renamed). The maximum observed score (11) points to an earlier 10-item version with the practice item scored. Versions must be separated by date, scored without practice, and α recomputed. Draft 8 of the Word manual mislabels this task as final phoneme deletion.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Initial and final syllable deletion</td>
+<td style="text-align: left;">1746</td>
+<td style="text-align: left;">It has 2 training items (one per block) and 10 test items; the maximum observed score (12) shows they are scored. Score out of 10.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Deletion of the syllable /xa/</td>
+<td style="text-align: left;">1886</td>
+<td style="text-align: left;">It has 3 practice and 9 test items; the catalogue counts 12 and the maximum observed score is 12. Score out of 9 and recompute α.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Final phoneme deletion</td>
+<td style="text-align: left;">1839</td>
+<td style="text-align: left;">The instructions use the first item of the list as the example. Item-level responses must confirm whether that item is scored.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Initial phoneme deletion</td>
+<td style="text-align: left;">1552</td>
+<td style="text-align: left;">The activity has 11 items (the first is the example in the instructions), the instructions announce 10 and the maximum observed score is 12, pointing to another version. Versions must be separated, scored out of 10, and α recomputed.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Vocabulary: multiple choice</td>
+<td style="text-align: left;">124</td>
+<td style="text-align: left;">The current version has 1 example and 25 test items (the catalogue says 17) and mixes pictures from two versions in 4 items; in 3 of them the correct answer is an old-version picture. The 2013–2015 data use the old version. The key of each version must be rebuilt and α recomputed by version before the task is used. The platform labels it «Definitions», but it is receptive vocabulary (choice among 4 pictures).</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+</div>
+</section>
 <section id="sec-clases" class="level2">
 <h2 class="anchored" data-anchor-id="sec-clases">Quality classes of each task</h2>
 <p>So that the manual is honest without discarding valuable data, each task is assigned a <strong>quality class</strong> with fixed, public rules, computed automatically in the catalog:</p>
@@ -1079,7 +1174,7 @@ ul.task-list li input[type="checkbox"] {
 <div id="tbl-clases" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-clases-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;16.1: Tasks by quality class and family (all catalog tasks).
+Table&nbsp;16.2: Tasks by quality class and family (all catalog tasks).
 </figcaption>
 <div aria-describedby="tbl-clases-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">

@@ -1004,7 +1004,10 @@ div.csl-indent {
   <li><a href="#muestra-y-descriptivos" id="toc-muestra-y-descriptivos" class="nav-link" data-scroll-target="#muestra-y-descriptivos">Muestra y descriptivos</a></li>
   <li><a href="#fiabilidad" id="toc-fiabilidad" class="nav-link" data-scroll-target="#fiabilidad">Fiabilidad</a></li>
   <li><a href="#validez" id="toc-validez" class="nav-link" data-scroll-target="#validez">Validez</a></li>
-  <li><a href="#baremo-provisional" id="toc-baremo-provisional" class="nav-link" data-scroll-target="#baremo-provisional">Baremo provisional</a></li>
+  <li><a href="#baremo-provisional" id="toc-baremo-provisional" class="nav-link" data-scroll-target="#baremo-provisional">Baremo provisional</a>
+  <ul class="collapse">
+  <li><a href="#formas-se-pueden-unir" id="toc-formas-se-pueden-unir" class="nav-link" data-scroll-target="#formas-se-pueden-unir">Formas: ¿se pueden unir?</a></li>
+  </ul></li>
   <li><a href="#variables-que-la-afectan" id="toc-variables-que-la-afectan" class="nav-link" data-scroll-target="#variables-que-la-afectan">Variables que la afectan</a></li>
   <li><a href="#para-publicaciones" id="toc-para-publicaciones" class="nav-link" data-scroll-target="#para-publicaciones">Para publicaciones</a></li>
   <li><a href="#pendientes-e-incidencias" id="toc-pendientes-e-incidencias" class="nav-link" data-scroll-target="#pendientes-e-incidencias">Pendientes e incidencias</a></li>
@@ -1040,7 +1043,7 @@ div.csl-indent {
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<p><strong>Ficha automática</strong> (A · Precisión; clase de calidad C). Generada el 28/10/2026 con <code>scripts/R/ficha_generica.R --tarea CF_EMPAREJA_SILABA_FINAL</code>. Las cifras salen de los datos; el marco teórico es común a las tareas del mismo constructo. <strong>Falta la interpretación y la revisión del equipo.</strong></p>
+<p><strong>Ficha automática</strong> (A · Precisión; clase de calidad C). Generada el 04/12/2026 con <code>scripts/R/ficha_generica_v3.R --tarea CF_EMPAREJA_SILABA_FINAL</code>. Las cifras salen de los datos; el marco teórico es común a las tareas del mismo constructo. <strong>Falta la interpretación y la revisión del equipo.</strong></p>
 </div>
 </div>
 </div>
@@ -1054,7 +1057,20 @@ div.csl-indent {
 </div>
 </div>
 </div>
-<p><strong>En una frase.</strong> Mide conciencia silábica (identificación de la sílaba final) de 4 a 5 años (3.927 aplicaciones en 6 cohortes). Estabilidad entre momentos ρ = .38. AUC .60–.66 frente a la dificultad lectora persistente.</p>
+<div class="callout callout-style-simple callout-important">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Auditoría frente a la plataforma (04/12/2026).</strong> Hasta que se recalculen, las cifras de esta ficha que dependen del número de ítems (α, descriptivos, baremo) son provisionales:</p>
+<ul>
+<li>El código 2014 no es una forma de la tarea: es el ítem de ensayo de la 526, guardado como actividad aparte (un solo ítem, puntuación máxima 1). Debe salir de la tarea; la forma real es la 526 (5 ítems). En la plataforma nueva (cohortes 2014–2015) la puntuación máxima observada en la 526 es 4: falta comprobar por qué.</li>
+</ul>
+</div>
+</div>
+</div>
+<p><strong>En una frase.</strong> Mide conciencia silábica (identificación de la sílaba final) de 4 a 5 años (4.315 aplicaciones en 6 cohortes; 2 formas). Estabilidad entre momentos ρ = .38. AUC .58–.66 frente a la dificultad lectora persistente.</p>
 <section id="descripción" class="level2">
 <h2 class="anchored" data-anchor-id="descripción">Descripción</h2>
 <table class="caption-top table">
@@ -1189,18 +1205,20 @@ div.csl-indent {
 <h2 class="anchored" data-anchor-id="muestra-y-descriptivos">Muestra y descriptivos</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 9%">
-<col style="width: 19%">
+<col style="width: 10%">
+<col style="width: 7%">
+<col style="width: 10%">
+<col style="width: 8%">
+<col style="width: 17%">
 <col style="width: 5%">
-<col style="width: 15%">
-<col style="width: 15%">
-<col style="width: 12%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 11%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: right;">Momento</th>
+<th style="text-align: right;">Forma</th>
 <th style="text-align: right;">Cohorte</th>
 <th style="text-align: right;">Sesión</th>
 <th style="text-align: left;">Curso escolar</th>
@@ -1213,26 +1231,40 @@ div.csl-indent {
 <tbody>
 <tr class="odd">
 <td style="text-align: right;">4.2</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">2011</td>
 <td style="text-align: right;">131</td>
 <td style="text-align: left;">2015/16</td>
 <td style="text-align: right;">813</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">808</td>
+<td style="text-align: right;">813</td>
 <td style="text-align: right;">33</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">4.2</td>
+<td style="text-align: right;">2014</td>
 <td style="text-align: right;">2012</td>
 <td style="text-align: right;">157</td>
 <td style="text-align: left;">2016/17</td>
-<td style="text-align: right;">391</td>
-<td style="text-align: right;">387</td>
+<td style="text-align: right;">390</td>
+<td style="text-align: right;">386</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">17</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">4.2</td>
+<td style="text-align: right;">526</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: right;">157</td>
+<td style="text-align: left;">2016/17</td>
+<td style="text-align: right;">389</td>
+<td style="text-align: right;">385</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">17</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">2013</td>
 <td style="text-align: right;">186</td>
 <td style="text-align: left;">2017/18</td>
@@ -1241,8 +1273,9 @@ div.csl-indent {
 <td style="text-align: right;">8</td>
 <td style="text-align: right;">23</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: right;">4.2</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">2014</td>
 <td style="text-align: right;">626</td>
 <td style="text-align: left;">2018/19</td>
@@ -1251,8 +1284,9 @@ div.csl-indent {
 <td style="text-align: right;">382</td>
 <td style="text-align: right;">20</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: right;">4.2</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">2015</td>
 <td style="text-align: right;">906</td>
 <td style="text-align: left;">2019/20</td>
@@ -1261,8 +1295,9 @@ div.csl-indent {
 <td style="text-align: right;">428</td>
 <td style="text-align: right;">21</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: right;">4.3</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">2014</td>
 <td style="text-align: right;">627</td>
 <td style="text-align: left;">2018/19</td>
@@ -1271,8 +1306,9 @@ div.csl-indent {
 <td style="text-align: right;">385</td>
 <td style="text-align: right;">20</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: right;">5.1</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">66</td>
 <td style="text-align: left;">2015/16</td>
@@ -1285,18 +1321,20 @@ div.csl-indent {
 </table>
 <table class="caption-top table">
 <colgroup>
+<col style="width: 7%">
 <col style="width: 10%">
 <col style="width: 5%">
-<col style="width: 22%">
-<col style="width: 8%">
+<col style="width: 21%">
+<col style="width: 7%">
 <col style="width: 6%">
 <col style="width: 10%">
-<col style="width: 13%">
+<col style="width: 12%">
 <col style="width: 10%">
 <col style="width: 10%">
 </colgroup>
 <thead>
 <tr class="header">
+<th style="text-align: right;">Forma</th>
 <th style="text-align: right;">Momento</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: right;">Cohortes</th>
@@ -1310,23 +1348,37 @@ div.csl-indent {
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">2014</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">951</td>
-<td style="text-align: right;">2012, 2013, 2014</td>
-<td style="text-align: right;">1,77</td>
-<td style="text-align: right;">1,11</td>
-<td style="text-align: right;">1,50</td>
-<td style="text-align: right;">0,48</td>
-<td style="text-align: right;">8,31</td>
+<td style="text-align: right;">386</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: right;">0,74</td>
+<td style="text-align: right;">0,44</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">-1,12</td>
+<td style="text-align: right;">25,65</td>
 <td style="text-align: right;">0,00</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">526</td>
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">949</td>
+<td style="text-align: right;">2012, 2013, 2014</td>
+<td style="text-align: right;">1,99</td>
+<td style="text-align: right;">1,17</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0,12</td>
+<td style="text-align: right;">10,22</td>
+<td style="text-align: right;">0,00</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">261</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">2,85</td>
 <td style="text-align: right;">1,42</td>
-<td style="text-align: right;">3,00</td>
+<td style="text-align: right;">3</td>
 <td style="text-align: right;">0,09</td>
 <td style="text-align: right;">2,30</td>
 <td style="text-align: right;">18,01</td>
@@ -1336,15 +1388,17 @@ div.csl-indent {
 <p><strong>Rango de puntuaciones</strong> (grupo SIN, en aciertos). El rango habitual va del P1 al P99 (el 98 % de los niños). El mínimo–máximo es el observado tras la limpieza; el rango posible es 0–5 aciertos.</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 12%">
-<col style="width: 6%">
-<col style="width: 36%">
-<col style="width: 15%">
-<col style="width: 21%">
-<col style="width: 9%">
+<col style="width: 8%">
+<col style="width: 11%">
+<col style="width: 5%">
+<col style="width: 33%">
+<col style="width: 13%">
+<col style="width: 19%">
+<col style="width: 8%">
 </colgroup>
 <thead>
 <tr class="header">
+<th style="text-align: right;">Forma</th>
 <th style="text-align: right;">Momento</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: left;">Rango habitual (P1–P99)</th>
@@ -1355,14 +1409,25 @@ div.csl-indent {
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">2014</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">951</td>
+<td style="text-align: right;">386</td>
+<td style="text-align: left;">0–1</td>
+<td style="text-align: left;">0–1</td>
+<td style="text-align: left;">0–5</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">526</td>
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">949</td>
 <td style="text-align: left;">0–4</td>
 <td style="text-align: left;">0–4</td>
 <td style="text-align: left;">0–5</td>
 <td style="text-align: right;"></td>
 </tr>
-<tr class="even">
+<tr class="odd">
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">261</td>
 <td style="text-align: left;">0–5</td>
@@ -1401,8 +1466,8 @@ div.csl-indent {
 </section>
 <section id="validez" class="level2">
 <h2 class="anchored" data-anchor-id="validez">Validez</h2>
-<p><strong>Concurrente.</strong> Con otras tareas de su mismo dominio (Conciencia fonológica), r = .38–.55. Fuera de su dominio, la relación más alta es con: Morfosintaxis oral (4.2, r = .33); Conocimiento de letras (4.3, r = .27); Memoria verbal (5.1, r = .29).</p>
-<p><strong>Frente a la dificultad lectora y la comprensión.</strong> Frente a la dificultad persistente, AUC .60–.66. Frente a la baja comprensión uno o dos cursos después (criterio no circular), AUC .58–.61.</p>
+<p><strong>Concurrente.</strong> Con otras tareas de su mismo dominio (Conciencia fonológica), r = .36–.55. Fuera de su dominio, la relación más alta es con: Morfosintaxis oral (4.2, r = .33); Conocimiento de letras (4.3, r = .27); Memoria verbal (5.1, r = .29).</p>
+<p><strong>Frente a la dificultad lectora y la comprensión.</strong> Frente a la dificultad persistente, AUC .58–.66. Frente a la baja comprensión uno o dos cursos después (criterio no circular), AUC .58–.61.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><a href="../../figuras/Ficha_auto_CF_EMPAREJA_SILABA_FINAL_F2_validez.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Validez: AUC con intervalo de confianza del 95 %."><img src="../../figuras/Ficha_auto_CF_EMPAREJA_SILABA_FINAL_F2_validez.png" class="img-fluid figure-img" style="width:85.0%" alt="Validez: AUC con intervalo de confianza del 95 %."></a></p>
@@ -1414,8 +1479,22 @@ div.csl-indent {
 <section id="baremo-provisional" class="level2">
 <h2 class="anchored" data-anchor-id="baremo-provisional">Baremo provisional</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 12%">
+<col style="width: 6%">
+<col style="width: 27%">
+<col style="width: 4%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+</colgroup>
 <thead>
 <tr class="header">
+<th style="text-align: right;">Forma</th>
 <th style="text-align: right;">Momento</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: right;">Cohortes</th>
@@ -1430,49 +1509,111 @@ div.csl-indent {
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">2014</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">951</td>
-<td style="text-align: right;">2012, 2013, 2014</td>
+<td style="text-align: right;">386</td>
+<td style="text-align: right;">2012</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">0,5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">1</td>
-<td style="text-align: right;">1,5</td>
-<td style="text-align: right;">2,5</td>
-<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">526</td>
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">949</td>
+<td style="text-align: right;">2012, 2013, 2014</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">4.3</td>
 <td style="text-align: right;">385</td>
 <td style="text-align: right;">2014</td>
 <td style="text-align: right;">1</td>
-<td style="text-align: right;">1,0</td>
+<td style="text-align: right;">1</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">2</td>
-<td style="text-align: right;">3,0</td>
-<td style="text-align: right;">4,0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
 <td style="text-align: right;">4</td>
 </tr>
-<tr class="odd">
+<tr class="even">
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">261</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">1</td>
-<td style="text-align: right;">1,0</td>
+<td style="text-align: right;">1</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">2</td>
-<td style="text-align: right;">3,0</td>
-<td style="text-align: right;">4,0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
 <td style="text-align: right;">5</td>
 </tr>
 </tbody>
 </table>
+<p>Cada forma (código de la plataforma) tiene su propio baremo, porque las formas no tienen por qué medir en la misma escala.</p>
+<p><strong>Efecto suelo.</strong> En 4.2 (forma 2014) y 4.2 (forma 526) el P10 coincide con la peor puntuación posible (en 4.2 (forma 2014), también el P25): muchos niños empatan en el mínimo y el baremo no distingue entre ellos. En esos momentos esta tarea no sirve para graduar la dificultad.</p>
+<p>Es un baremo por momento (curso × trimestre). Para fechas entre evaluaciones y momentos sin muestra normativa, el estudio M3 propone un baremo continuo sobre los <strong>meses de enseñanza</strong>, no sobre la edad, con la edad relativa dentro del curso como ajuste.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><a href="../../figuras/Ficha_auto_CF_EMPAREJA_SILABA_FINAL_F1_baremo.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Baremo provisional (centros sin Preleo)."><img src="../../figuras/Ficha_auto_CF_EMPAREJA_SILABA_FINAL_F1_baremo.png" class="img-fluid figure-img" style="width:85.0%" alt="Baremo provisional (centros sin Preleo)."></a></p>
 <figcaption>Baremo provisional (centros sin Preleo).</figcaption>
 </figure>
 </div>
+<section id="formas-se-pueden-unir" class="level3">
+<h3 class="anchored" data-anchor-id="formas-se-pueden-unir">Formas: ¿se pueden unir?</h3>
+<p>Se comparan las formas que se aplicaron en un mismo momento. Se consideran <strong>equivalentes</strong> si la diferencia de medias es menor de 0,20 DT y la razón de DT está entre 0,80 y 1,25. Si las hicieron los mismos niños, se calcula además la <strong>igualación lineal</strong>, que pasa la segunda forma a la escala de la primera, y la correlación entre formas (fiabilidad de formas paralelas). Si son grupos distintos, la diferencia mezcla forma y cohorte.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 11%">
+<col style="width: 8%">
+<col style="width: 10%">
+<col style="width: 15%">
+<col style="width: 12%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Momento</th>
+<th style="text-align: right;">Forma 1</th>
+<th style="text-align: right;">Forma 2</th>
+<th style="text-align: left;">Comparación</th>
+<th style="text-align: right;">d (2 − 1)</th>
+<th style="text-align: right;">Razón de DT</th>
+<th style="text-align: left;">Veredicto</th>
+<th style="text-align: right;">r entre formas</th>
+<th style="text-align: left;">Igualación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">2014</td>
+<td style="text-align: right;">526</td>
+<td style="text-align: left;">mismos niños</td>
+<td style="text-align: right;">1,23</td>
+<td style="text-align: right;">2,67</td>
+<td style="text-align: left;">escalas distintas</td>
+<td style="text-align: right;">.26</td>
+<td style="text-align: left;">2014 = 0,41 × 526 + 0,0</td>
+</tr>
+</tbody>
+</table>
+</section>
 </section>
 <section id="variables-que-la-afectan" class="level2">
 <h2 class="anchored" data-anchor-id="variables-que-la-afectan">Variables que la afectan</h2>
@@ -1497,29 +1638,29 @@ div.csl-indent {
 <tr class="odd">
 <td style="text-align: left;">ISE del centro (ρ)</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">2.355</td>
-<td style="text-align: right;">0,090</td>
+<td style="text-align: right;">2.627</td>
+<td style="text-align: right;">0,100</td>
 <td style="text-align: right;">0,000</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Sexo (d niña − niño; codificación en revisión)</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">2.505</td>
-<td style="text-align: right;">-0,016</td>
-<td style="text-align: right;">0,689</td>
+<td style="text-align: right;">2.893</td>
+<td style="text-align: right;">-0,015</td>
+<td style="text-align: right;">0,695</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Edad relativa (ρ con la edad en meses)</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">2.523</td>
-<td style="text-align: right;">0,104</td>
+<td style="text-align: right;">2.907</td>
+<td style="text-align: right;">0,109</td>
 <td style="text-align: right;">0,000</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Colegio (CCI)</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">2.586</td>
-<td style="text-align: right;">0,148</td>
+<td style="text-align: right;">2.974</td>
+<td style="text-align: right;">0,178</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="odd">
@@ -1589,8 +1730,10 @@ div.csl-indent {
 <section id="pendientes-e-incidencias" class="level2">
 <h2 class="anchored" data-anchor-id="pendientes-e-incidencias">Pendientes e incidencias</h2>
 <ul>
-<li>Efecto techo en 5.1 (más del 15 % de los niños con la puntuación máxima).</li>
-<li>La tarea tiene varios códigos (versiones o formas): comprobar que los momentos son comparables antes de unir baremos.</li>
+<li>Efecto techo en 5.1 (forma 526) (más del 15 % de los niños con la puntuación máxima).</li>
+<li>Efecto suelo en 4.2 (forma 2014) (más del 15 % con cero aciertos).</li>
+<li>Efecto suelo en el baremo en 4.2 (forma 2014) y 4.2 (forma 526): al menos el 10 % de los niños tiene la peor puntuación posible, así que el P10 no existe. En esos momentos no deben asignarse los niveles «severa» ni «muy severa» con esta tarea (estudio M3).</li>
+<li>La tarea tiene 2 formas; en 1 de 1 comparaciones tienen escalas distintas. El baremo va por forma (ver «Formas»).</li>
 <li>Escribir el marco teórico y la interpretación; revisar con el equipo.</li>
 </ul>
 <details>
@@ -1647,6 +1790,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <tr class="header">
 <th style="text-align: right;">cohorte</th>
 <th style="text-align: right;">mom</th>
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">n</th>
 <th style="text-align: left;">motivo</th>
 </tr>
@@ -1655,13 +1799,22 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <tr class="odd">
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">5.1</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: left;">sin aciertos válidos</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">2012</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">1</td>
+<td style="text-align: right;">2014</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">sin aciertos válidos</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2012</td>
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">526</td>
+<td style="text-align: right;">3</td>
 <td style="text-align: left;">sin aciertos válidos</td>
 </tr>
 </tbody>
@@ -1673,16 +1826,17 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 </summary>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 5%">
-<col style="width: 10%">
+<col style="width: 4%">
 <col style="width: 9%">
-<col style="width: 18%">
+<col style="width: 8%">
+<col style="width: 16%">
+<col style="width: 13%">
+<col style="width: 7%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 10%">
 <col style="width: 14%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 11%">
-<col style="width: 15%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1691,6 +1845,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <th style="text-align: right;">sesion</th>
 <th style="text-align: left;">curso_escolar</th>
 <th style="text-align: left;">plataforma</th>
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: right;">SIN</th>
 <th style="text-align: right;">CON</th>
@@ -1705,9 +1860,10 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <td style="text-align: right;">131</td>
 <td style="text-align: left;">2015/16</td>
 <td style="text-align: left;">antigua</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">813</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">808</td>
+<td style="text-align: right;">813</td>
 <td style="text-align: right;">33</td>
 <td style="text-align: right;">100</td>
 </tr>
@@ -1717,66 +1873,85 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <td style="text-align: right;">157</td>
 <td style="text-align: left;">2016/17</td>
 <td style="text-align: left;">antigua</td>
-<td style="text-align: right;">391</td>
-<td style="text-align: right;">387</td>
+<td style="text-align: right;">2014</td>
+<td style="text-align: right;">390</td>
+<td style="text-align: right;">386</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">17</td>
 <td style="text-align: right;">70</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">4.2</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: right;">157</td>
+<td style="text-align: left;">2016/17</td>
+<td style="text-align: left;">antigua</td>
+<td style="text-align: right;">526</td>
+<td style="text-align: right;">389</td>
+<td style="text-align: right;">385</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">70</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4.2</td>
 <td style="text-align: right;">2013</td>
 <td style="text-align: right;">186</td>
 <td style="text-align: left;">2017/18</td>
 <td style="text-align: left;">antigua</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">566</td>
 <td style="text-align: right;">558</td>
 <td style="text-align: right;">8</td>
 <td style="text-align: right;">23</td>
 <td style="text-align: right;">100</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: right;">4.2</td>
 <td style="text-align: right;">2014</td>
 <td style="text-align: right;">626</td>
 <td style="text-align: left;">2018/19</td>
 <td style="text-align: left;">nueva</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">388</td>
 <td style="text-align: right;">6</td>
 <td style="text-align: right;">382</td>
 <td style="text-align: right;">20</td>
 <td style="text-align: right;">91</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: right;">4.2</td>
 <td style="text-align: right;">2015</td>
 <td style="text-align: right;">906</td>
 <td style="text-align: left;">2019/20</td>
 <td style="text-align: left;">nueva</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">428</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">428</td>
 <td style="text-align: right;">21</td>
 <td style="text-align: right;">82</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: right;">4.3</td>
 <td style="text-align: right;">2014</td>
 <td style="text-align: right;">627</td>
 <td style="text-align: left;">2018/19</td>
 <td style="text-align: left;">nueva</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">385</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">385</td>
 <td style="text-align: right;">20</td>
 <td style="text-align: right;">92</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">66</td>
 <td style="text-align: left;">2015/16</td>
 <td style="text-align: left;">antigua</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">956</td>
 <td style="text-align: right;">261</td>
 <td style="text-align: right;">693</td>
@@ -1792,12 +1967,13 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 </summary>
 <table class="caption-top table">
 <colgroup>
+<col style="width: 6%">
 <col style="width: 4%">
 <col style="width: 4%">
-<col style="width: 18%">
+<col style="width: 17%">
 <col style="width: 5%">
 <col style="width: 5%">
-<col style="width: 5%">
+<col style="width: 3%">
 <col style="width: 10%">
 <col style="width: 7%">
 <col style="width: 3%">
@@ -1808,6 +1984,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 </colgroup>
 <thead>
 <tr class="header">
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">mom</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: right;">cohortes</th>
@@ -1825,27 +2002,45 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">2014</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">951</td>
-<td style="text-align: right;">2012, 2013, 2014</td>
-<td style="text-align: right;">1,77</td>
-<td style="text-align: right;">1,11</td>
-<td style="text-align: right;">1,50</td>
-<td style="text-align: right;">0,48</td>
+<td style="text-align: right;">386</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: right;">0,74</td>
+<td style="text-align: right;">0,44</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">-1,12</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">8,31</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">25,65</td>
 <td style="text-align: right;">0,00</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">526</td>
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">949</td>
+<td style="text-align: right;">2012, 2013, 2014</td>
+<td style="text-align: right;">1,99</td>
+<td style="text-align: right;">1,17</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0,12</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">10,22</td>
+<td style="text-align: right;">0,00</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">261</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">2,85</td>
 <td style="text-align: right;">1,42</td>
-<td style="text-align: right;">3,00</td>
+<td style="text-align: right;">3</td>
 <td style="text-align: right;">0,09</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
@@ -1864,17 +2059,18 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 3%">
+<col style="width: 5%">
 <col style="width: 7%">
 <col style="width: 10%">
 <col style="width: 3%">
 <col style="width: 8%">
 <col style="width: 4%">
 <col style="width: 4%">
-<col style="width: 4%">
+<col style="width: 2%">
 <col style="width: 9%">
 <col style="width: 6%">
 <col style="width: 2%">
-<col style="width: 4%">
+<col style="width: 3%">
 <col style="width: 6%">
 <col style="width: 9%">
 <col style="width: 9%">
@@ -1882,6 +2078,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <thead>
 <tr class="header">
 <th style="text-align: right;">mom</th>
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">cohorte</th>
 <th style="text-align: left;">plataforma</th>
 <th style="text-align: right;">N</th>
@@ -1901,119 +2098,144 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <tbody>
 <tr class="odd">
 <td style="text-align: right;">4.2</td>
+<td style="text-align: right;">2014</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: left;">antigua</td>
+<td style="text-align: right;">390</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: right;">0,75</td>
+<td style="text-align: right;">0,44</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">-1,13</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">25,38</td>
+<td style="text-align: right;">0,00</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">2011</td>
 <td style="text-align: left;">antigua</td>
 <td style="text-align: right;">813</td>
 <td style="text-align: right;">2011</td>
 <td style="text-align: right;">3,05</td>
 <td style="text-align: right;">1,40</td>
-<td style="text-align: right;">3,00</td>
+<td style="text-align: right;">3</td>
 <td style="text-align: right;">-0,19</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">5,00</td>
+<td style="text-align: right;">5</td>
 <td style="text-align: right;">5</td>
 <td style="text-align: right;">3,08</td>
 <td style="text-align: right;">19,80</td>
 </tr>
-<tr class="even">
-<td style="text-align: right;">4.2</td>
-<td style="text-align: right;">2012</td>
-<td style="text-align: left;">antigua</td>
-<td style="text-align: right;">391</td>
-<td style="text-align: right;">2012</td>
-<td style="text-align: right;">1,26</td>
-<td style="text-align: right;">0,63</td>
-<td style="text-align: right;">1,50</td>
-<td style="text-align: right;">0,01</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">2,50</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">6,14</td>
-<td style="text-align: right;">0,00</td>
-</tr>
 <tr class="odd">
 <td style="text-align: right;">4.2</td>
+<td style="text-align: right;">526</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: left;">antigua</td>
+<td style="text-align: right;">389</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: right;">1,78</td>
+<td style="text-align: right;">1,05</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0,22</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">10,80</td>
+<td style="text-align: right;">0,00</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">2013</td>
 <td style="text-align: left;">antigua</td>
 <td style="text-align: right;">566</td>
 <td style="text-align: right;">2013</td>
 <td style="text-align: right;">2,13</td>
 <td style="text-align: right;">1,23</td>
-<td style="text-align: right;">2,00</td>
+<td style="text-align: right;">2</td>
 <td style="text-align: right;">-0,01</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">4,00</td>
+<td style="text-align: right;">4</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">9,72</td>
 <td style="text-align: right;">0,00</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: right;">4.2</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">2014</td>
 <td style="text-align: left;">nueva</td>
 <td style="text-align: right;">388</td>
 <td style="text-align: right;">2014</td>
 <td style="text-align: right;">2,39</td>
 <td style="text-align: right;">1,16</td>
-<td style="text-align: right;">2,00</td>
+<td style="text-align: right;">2</td>
 <td style="text-align: right;">-0,12</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">4,00</td>
+<td style="text-align: right;">4</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">4,90</td>
 <td style="text-align: right;">0,00</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: right;">4.2</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">2015</td>
 <td style="text-align: left;">nueva</td>
 <td style="text-align: right;">428</td>
 <td style="text-align: right;">2015</td>
 <td style="text-align: right;">2,27</td>
 <td style="text-align: right;">1,25</td>
-<td style="text-align: right;">2,00</td>
+<td style="text-align: right;">2</td>
 <td style="text-align: right;">-0,06</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">4,00</td>
+<td style="text-align: right;">4</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">7,71</td>
 <td style="text-align: right;">0,00</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: right;">4.3</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">2014</td>
 <td style="text-align: left;">nueva</td>
 <td style="text-align: right;">385</td>
 <td style="text-align: right;">2014</td>
 <td style="text-align: right;">2,63</td>
 <td style="text-align: right;">1,12</td>
-<td style="text-align: right;">3,00</td>
+<td style="text-align: right;">3</td>
 <td style="text-align: right;">-0,42</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">4,00</td>
+<td style="text-align: right;">4</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">3,38</td>
 <td style="text-align: right;">0,00</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: right;">5.1</td>
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: left;">antigua</td>
 <td style="text-align: right;">956</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">3,28</td>
 <td style="text-align: right;">1,38</td>
-<td style="text-align: right;">3,00</td>
+<td style="text-align: right;">3</td>
 <td style="text-align: right;">-0,24</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">5,00</td>
+<td style="text-align: right;">5</td>
 <td style="text-align: right;">5</td>
 <td style="text-align: right;">1,46</td>
 <td style="text-align: right;">26,99</td>
@@ -2066,9 +2288,9 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <tr class="odd">
 <td style="text-align: right;">4.2</td>
 <td style="text-align: left;">Conciencia fonológica</td>
-<td style="text-align: right;">2.575</td>
-<td style="text-align: right;">0,38</td>
-<td style="text-align: right;">0,38</td>
+<td style="text-align: right;">2.962</td>
+<td style="text-align: right;">0,36</td>
+<td style="text-align: right;">0,36</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">4.2</td>
@@ -2080,9 +2302,9 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <tr class="odd">
 <td style="text-align: right;">4.2</td>
 <td style="text-align: left;">Vocabulario y comprensión oral</td>
-<td style="text-align: right;">1.190</td>
-<td style="text-align: right;">0,24</td>
-<td style="text-align: right;">0,22</td>
+<td style="text-align: right;">1.578</td>
+<td style="text-align: right;">0,20</td>
+<td style="text-align: right;">0,19</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">4.2</td>
@@ -2094,7 +2316,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <tr class="odd">
 <td style="text-align: right;">4.2</td>
 <td style="text-align: left;">Denominación rápida (RAN)</td>
-<td style="text-align: right;">1.380</td>
+<td style="text-align: right;">1.766</td>
 <td style="text-align: right;">0,11</td>
 <td style="text-align: right;">0,12</td>
 </tr>
@@ -2143,14 +2365,14 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 3%">
-<col style="width: 3%">
+<col style="width: 5%">
 <col style="width: 5%">
 <col style="width: 4%">
 <col style="width: 6%">
 <col style="width: 6%">
 <col style="width: 8%">
 <col style="width: 7%">
-<col style="width: 53%">
+<col style="width: 52%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -2168,13 +2390,13 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <tbody>
 <tr class="odd">
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">889</td>
-<td style="text-align: right;">148</td>
-<td style="text-align: right;">0,60</td>
+<td style="text-align: right;">1.111</td>
+<td style="text-align: right;">186</td>
+<td style="text-align: right;">0,58</td>
 <td style="text-align: right;">0,55</td>
-<td style="text-align: right;">0,64</td>
-<td style="text-align: right;">0,09</td>
-<td style="text-align: right;">0,92</td>
+<td style="text-align: right;">0,63</td>
+<td style="text-align: right;">0,05</td>
+<td style="text-align: right;">0,95</td>
 <td style="text-align: left;">Predictiva o concurrente (la etiqueta no usa esta tarea)</td>
 </tr>
 <tr class="even">
@@ -2183,7 +2405,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <td style="text-align: right;">90</td>
 <td style="text-align: right;">0,66</td>
 <td style="text-align: right;">0,60</td>
-<td style="text-align: right;">0,71</td>
+<td style="text-align: right;">0,72</td>
 <td style="text-align: right;">0,19</td>
 <td style="text-align: right;">0,90</td>
 <td style="text-align: left;">Predictiva o concurrente (la etiqueta no usa esta tarea)</td>
@@ -2241,7 +2463,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <td style="text-align: right;">698</td>
 <td style="text-align: right;">162</td>
 <td style="text-align: right;">0,59</td>
-<td style="text-align: right;">0,55</td>
+<td style="text-align: right;">0,54</td>
 <td style="text-align: right;">0,64</td>
 </tr>
 </tbody>
@@ -2253,21 +2475,23 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 </summary>
 <table class="caption-top table">
 <colgroup>
+<col style="width: 6%">
 <col style="width: 4%">
-<col style="width: 31%">
+<col style="width: 30%">
 <col style="width: 4%">
 <col style="width: 19%">
 <col style="width: 3%">
-<col style="width: 5%">
 <col style="width: 4%">
 <col style="width: 4%">
-<col style="width: 5%">
-<col style="width: 5%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 4%">
 <col style="width: 4%">
 <col style="width: 4%">
 </colgroup>
 <thead>
 <tr class="header">
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">mom</th>
 <th style="text-align: left;">referencia</th>
 <th style="text-align: right;">N</th>
@@ -2284,46 +2508,141 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">2014</td>
 <td style="text-align: right;">4.2</td>
 <td style="text-align: left;">SIN Preleo</td>
-<td style="text-align: right;">951</td>
-<td style="text-align: right;">2012, 2013, 2014</td>
+<td style="text-align: right;">386</td>
+<td style="text-align: right;">2012</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">0,50</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">1</td>
-<td style="text-align: right;">1,50</td>
-<td style="text-align: right;">2,50</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">4</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">526</td>
+<td style="text-align: right;">4.2</td>
+<td style="text-align: left;">SIN Preleo</td>
+<td style="text-align: right;">949</td>
+<td style="text-align: right;">2012, 2013, 2014</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">4.3</td>
 <td style="text-align: left;">todos (sin SIN suficiente)</td>
 <td style="text-align: right;">385</td>
 <td style="text-align: right;">2014</td>
 <td style="text-align: right;">1</td>
-<td style="text-align: right;">1,00</td>
+<td style="text-align: right;">1</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">2</td>
-<td style="text-align: right;">3,00</td>
-<td style="text-align: right;">4,00</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">4</td>
 </tr>
-<tr class="odd">
+<tr class="even">
+<td style="text-align: right;">526</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: left;">SIN Preleo</td>
 <td style="text-align: right;">261</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">1</td>
-<td style="text-align: right;">1,00</td>
+<td style="text-align: right;">1</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">2</td>
-<td style="text-align: right;">3,00</td>
-<td style="text-align: right;">4,00</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
 <td style="text-align: right;">5</td>
 <td style="text-align: right;">5</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details>
+<summary>
+5b Equivalencia formas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/5b_Equivalencia_formas.csv</code>
+</summary>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 2%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 5%">
+<col style="width: 2%">
+<col style="width: 2%">
+<col style="width: 5%">
+<col style="width: 9%">
+<col style="width: 2%">
+<col style="width: 2%">
+<col style="width: 2%">
+<col style="width: 2%">
+<col style="width: 6%">
+<col style="width: 4%">
+<col style="width: 6%">
+<col style="width: 9%">
+<col style="width: 6%">
+<col style="width: 7%">
+<col style="width: 5%">
+<col style="width: 5%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">mom</th>
+<th style="text-align: right;">forma_1</th>
+<th style="text-align: right;">forma_2</th>
+<th style="text-align: left;">referencia</th>
+<th style="text-align: right;">n_1</th>
+<th style="text-align: right;">n_2</th>
+<th style="text-align: right;">cohortes_1</th>
+<th style="text-align: right;">cohortes_2</th>
+<th style="text-align: right;">M_1</th>
+<th style="text-align: right;">M_2</th>
+<th style="text-align: right;">DT_1</th>
+<th style="text-align: right;">DT_2</th>
+<th style="text-align: right;">d_2_menos_1</th>
+<th style="text-align: right;">razon_DT</th>
+<th style="text-align: right;">mismos_ninos</th>
+<th style="text-align: left;">veredicto</th>
+<th style="text-align: right;">n_igualacion</th>
+<th style="text-align: right;">r_entre_formas</th>
+<th style="text-align: right;">pendiente</th>
+<th style="text-align: right;">intercepto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">2.014</td>
+<td style="text-align: right;">526</td>
+<td style="text-align: left;">SIN Preleo</td>
+<td style="text-align: right;">386</td>
+<td style="text-align: right;">949</td>
+<td style="text-align: right;">2.012</td>
+<td style="text-align: right;">2012, 2013, 2014</td>
+<td style="text-align: right;">0,74</td>
+<td style="text-align: right;">1,99</td>
+<td style="text-align: right;">0,44</td>
+<td style="text-align: right;">1,17</td>
+<td style="text-align: right;">1,23</td>
+<td style="text-align: right;">2,67</td>
+<td style="text-align: right;">384</td>
+<td style="text-align: left;">escalas distintas</td>
+<td style="text-align: right;">388</td>
+<td style="text-align: right;">0,26</td>
+<td style="text-align: right;">0,41</td>
+<td style="text-align: right;">0,01</td>
 </tr>
 </tbody>
 </table>
@@ -2353,29 +2672,29 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 <tr class="odd">
 <td style="text-align: left;">ISE del centro (ρ)</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">2.355</td>
-<td style="text-align: right;">0,09</td>
+<td style="text-align: right;">2.627</td>
+<td style="text-align: right;">0,10</td>
 <td style="text-align: right;">0,00</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Sexo (d niña − niño; codificación en revisión)</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">2.505</td>
-<td style="text-align: right;">-0,02</td>
+<td style="text-align: right;">2.893</td>
+<td style="text-align: right;">-0,01</td>
 <td style="text-align: right;">0,69</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Edad relativa (ρ con la edad en meses)</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">2.523</td>
-<td style="text-align: right;">0,10</td>
+<td style="text-align: right;">2.907</td>
+<td style="text-align: right;">0,11</td>
 <td style="text-align: right;">0,00</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Colegio (CCI)</td>
 <td style="text-align: right;">4.2</td>
-<td style="text-align: right;">2.586</td>
-<td style="text-align: right;">0,15</td>
+<td style="text-align: right;">2.974</td>
+<td style="text-align: right;">0,18</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="odd">
@@ -2438,6 +2757,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_EMPAREJA_SILABA_FINAL/</code>
 </table>
 </details>
 </details>
+<!-- Auditoría frente a la plataforma del 04/12/2026: el aviso sale de datos/auditoria/auditoria_plataforma.csv -->
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">

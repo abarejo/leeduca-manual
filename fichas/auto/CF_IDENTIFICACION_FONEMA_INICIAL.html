@@ -1004,7 +1004,10 @@ div.csl-indent {
   <li><a href="#muestra-y-descriptivos" id="toc-muestra-y-descriptivos" class="nav-link" data-scroll-target="#muestra-y-descriptivos">Muestra y descriptivos</a></li>
   <li><a href="#fiabilidad" id="toc-fiabilidad" class="nav-link" data-scroll-target="#fiabilidad">Fiabilidad</a></li>
   <li><a href="#validez" id="toc-validez" class="nav-link" data-scroll-target="#validez">Validez</a></li>
-  <li><a href="#baremo-provisional" id="toc-baremo-provisional" class="nav-link" data-scroll-target="#baremo-provisional">Baremo provisional</a></li>
+  <li><a href="#baremo-provisional" id="toc-baremo-provisional" class="nav-link" data-scroll-target="#baremo-provisional">Baremo provisional</a>
+  <ul class="collapse">
+  <li><a href="#formas-se-pueden-unir" id="toc-formas-se-pueden-unir" class="nav-link" data-scroll-target="#formas-se-pueden-unir">Formas: ¿se pueden unir?</a></li>
+  </ul></li>
   <li><a href="#variables-que-la-afectan" id="toc-variables-que-la-afectan" class="nav-link" data-scroll-target="#variables-que-la-afectan">Variables que la afectan</a></li>
   <li><a href="#para-publicaciones" id="toc-para-publicaciones" class="nav-link" data-scroll-target="#para-publicaciones">Para publicaciones</a></li>
   <li><a href="#pendientes-e-incidencias" id="toc-pendientes-e-incidencias" class="nav-link" data-scroll-target="#pendientes-e-incidencias">Pendientes e incidencias</a></li>
@@ -1040,11 +1043,24 @@ div.csl-indent {
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<p><strong>Ficha automática</strong> (A · Precisión; clase de calidad A). Generada el 28/10/2026 con <code>scripts/R/ficha_generica.R --tarea CF_IDENTIFICACION_FONEMA_INICIAL</code>. Las cifras salen de los datos; el marco teórico es común a las tareas del mismo constructo. <strong>Falta la interpretación y la revisión del equipo.</strong></p>
+<p><strong>Ficha automática</strong> (A · Precisión; clase de calidad A). Generada el 04/12/2026 con <code>scripts/R/ficha_generica_v3.R --tarea CF_IDENTIFICACION_FONEMA_INICIAL</code>. Las cifras salen de los datos; el marco teórico es común a las tareas del mismo constructo. <strong>Falta la interpretación y la revisión del equipo.</strong></p>
 </div>
 </div>
 </div>
-<p><strong>En una frase.</strong> Mide conciencia fonémica (aislamiento del fonema inicial) de 5 a 6 años (1.981 aplicaciones en 4 cohortes). Estabilidad entre momentos ρ = .27. AUC .57–.78 frente a la dificultad lectora persistente.</p>
+<div class="callout callout-style-simple callout-important">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Auditoría frente a la plataforma (04/12/2026).</strong> Hasta que se recalculen, las cifras de esta ficha que dependen del número de ítems (α, descriptivos, baremo) son provisionales:</p>
+<ul>
+<li>La 1675 (5 años) tiene 20 ítems de prueba con palabras y 4 de ejemplo; la puntuación máxima observada (24) indica que se puntúan los ejemplos. La 1896 (6 años) usa 11 sílabas inventadas (CVC y CCVC): es otra tarea, no una forma paralela de la 1675. Hay que separarlas y puntuar la 1675 sobre 20.</li>
+</ul>
+</div>
+</div>
+</div>
+<p><strong>En una frase.</strong> Mide conciencia fonémica (aislamiento del fonema inicial) de 5 a 6 años (1.981 aplicaciones en 4 cohortes; 2 formas). Estabilidad entre momentos ρ = .27. AUC .56–.78 frente a la dificultad lectora persistente.</p>
 <section id="descripción" class="level2">
 <h2 class="anchored" data-anchor-id="descripción">Descripción</h2>
 <table class="caption-top table">
@@ -1200,18 +1216,20 @@ div.csl-indent {
 <h2 class="anchored" data-anchor-id="muestra-y-descriptivos">Muestra y descriptivos</h2>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 9%">
-<col style="width: 19%">
+<col style="width: 10%">
+<col style="width: 7%">
+<col style="width: 10%">
+<col style="width: 8%">
+<col style="width: 17%">
 <col style="width: 5%">
-<col style="width: 15%">
-<col style="width: 15%">
-<col style="width: 12%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 11%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: right;">Momento</th>
+<th style="text-align: right;">Forma</th>
 <th style="text-align: right;">Cohorte</th>
 <th style="text-align: right;">Sesión</th>
 <th style="text-align: left;">Curso escolar</th>
@@ -1224,6 +1242,7 @@ div.csl-indent {
 <tbody>
 <tr class="odd">
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">130</td>
 <td style="text-align: left;">2015/16</td>
@@ -1234,16 +1253,18 @@ div.csl-indent {
 </tr>
 <tr class="even">
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">2012</td>
 <td style="text-align: right;">2011</td>
 <td style="text-align: right;">156</td>
 <td style="text-align: left;">2016/17</td>
 <td style="text-align: right;">192</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">190</td>
+<td style="text-align: right;">192</td>
 <td style="text-align: right;">32</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">2013</td>
 <td style="text-align: right;">629</td>
 <td style="text-align: left;">2018/19</td>
@@ -1254,6 +1275,7 @@ div.csl-indent {
 </tr>
 <tr class="even">
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">2014</td>
 <td style="text-align: right;">907</td>
 <td style="text-align: left;">2019/20</td>
@@ -1264,6 +1286,7 @@ div.csl-indent {
 </tr>
 <tr class="odd">
 <td style="text-align: right;">6.1</td>
+<td style="text-align: right;">1896</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">152</td>
 <td style="text-align: left;">2016/17</td>
@@ -1274,6 +1297,7 @@ div.csl-indent {
 </tr>
 <tr class="even">
 <td style="text-align: right;">6.1</td>
+<td style="text-align: right;">1896</td>
 <td style="text-align: right;">2013</td>
 <td style="text-align: right;">898</td>
 <td style="text-align: left;">2019/20</td>
@@ -1286,18 +1310,20 @@ div.csl-indent {
 </table>
 <table class="caption-top table">
 <colgroup>
+<col style="width: 7%">
 <col style="width: 10%">
 <col style="width: 5%">
-<col style="width: 22%">
-<col style="width: 8%">
+<col style="width: 21%">
+<col style="width: 7%">
 <col style="width: 6%">
 <col style="width: 10%">
-<col style="width: 13%">
+<col style="width: 12%">
 <col style="width: 10%">
 <col style="width: 10%">
 </colgroup>
 <thead>
 <tr class="header">
+<th style="text-align: right;">Forma</th>
 <th style="text-align: right;">Momento</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: right;">Cohortes</th>
@@ -1311,6 +1337,7 @@ div.csl-indent {
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">5.2</td>
 <td style="text-align: right;">116</td>
 <td style="text-align: right;">2010, 2013, 2014</td>
@@ -1322,6 +1349,7 @@ div.csl-indent {
 <td style="text-align: right;">4,31</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">1896</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: right;">661</td>
 <td style="text-align: right;">2010, 2013</td>
@@ -1337,15 +1365,17 @@ div.csl-indent {
 <p><strong>Rango de puntuaciones</strong> (grupo SIN, en aciertos). El rango habitual va del P1 al P99 (el 98 % de los niños). El mínimo–máximo es el observado tras la limpieza; el rango posible es 0–11 aciertos.</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 12%">
-<col style="width: 6%">
-<col style="width: 36%">
-<col style="width: 15%">
-<col style="width: 21%">
-<col style="width: 9%">
+<col style="width: 8%">
+<col style="width: 11%">
+<col style="width: 5%">
+<col style="width: 33%">
+<col style="width: 13%">
+<col style="width: 19%">
+<col style="width: 8%">
 </colgroup>
 <thead>
 <tr class="header">
+<th style="text-align: right;">Forma</th>
 <th style="text-align: right;">Momento</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: left;">Rango habitual (P1–P99)</th>
@@ -1356,6 +1386,7 @@ div.csl-indent {
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">5.2</td>
 <td style="text-align: right;">116</td>
 <td style="text-align: left;">0–11</td>
@@ -1364,6 +1395,7 @@ div.csl-indent {
 <td style="text-align: right;"></td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">1896</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: right;">661</td>
 <td style="text-align: left;">0–11</td>
@@ -1402,8 +1434,8 @@ div.csl-indent {
 </section>
 <section id="validez" class="level2">
 <h2 class="anchored" data-anchor-id="validez">Validez</h2>
-<p><strong>Concurrente.</strong> Con otras tareas de su mismo dominio (Conciencia fonológica), r = .23–.70. Fuera de su dominio, la relación más alta es con: Vocabulario y comprensión oral (5.2, r = .27); Lectura de palabras y texto (6.1, r = .56).</p>
-<p><strong>Frente a la dificultad lectora y la comprensión.</strong> Frente a la dificultad persistente, AUC .57–.78. Frente a la baja comprensión uno o dos cursos después (criterio no circular), AUC .56–.61.</p>
+<p><strong>Concurrente.</strong> Con otras tareas de su mismo dominio (Conciencia fonológica), r = .23–.70. Fuera de su dominio, la relación más alta es con: Morfosintaxis oral (5.2, r = .26); Lectura de palabras y texto (6.1, r = .56).</p>
+<p><strong>Frente a la dificultad lectora y la comprensión.</strong> Frente a la dificultad persistente, AUC .56–.78. Frente a la baja comprensión uno o dos cursos después (criterio no circular), AUC .56–.61.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><a href="../../figuras/Ficha_auto_CF_IDENTIFICACION_FONEMA_INICIAL_F2_validez.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Validez: AUC con intervalo de confianza del 95 %."><img src="../../figuras/Ficha_auto_CF_IDENTIFICACION_FONEMA_INICIAL_F2_validez.png" class="img-fluid figure-img" style="width:85.0%" alt="Validez: AUC con intervalo de confianza del 95 %."></a></p>
@@ -1415,8 +1447,22 @@ div.csl-indent {
 <section id="baremo-provisional" class="level2">
 <h2 class="anchored" data-anchor-id="baremo-provisional">Baremo provisional</h2>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 9%">
+<col style="width: 12%">
+<col style="width: 6%">
+<col style="width: 26%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+<col style="width: 6%">
+</colgroup>
 <thead>
 <tr class="header">
+<th style="text-align: right;">Forma</th>
 <th style="text-align: right;">Momento</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: right;">Cohortes</th>
@@ -1431,6 +1477,7 @@ div.csl-indent {
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">5.2</td>
 <td style="text-align: right;">116</td>
 <td style="text-align: right;">2010, 2013, 2014</td>
@@ -1443,6 +1490,20 @@ div.csl-indent {
 <td style="text-align: right;">10</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">2012</td>
+<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">192</td>
+<td style="text-align: right;">2011</td>
+<td style="text-align: right;">0,6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4,8</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1896</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: right;">661</td>
 <td style="text-align: right;">2010, 2013</td>
@@ -1456,12 +1517,57 @@ div.csl-indent {
 </tr>
 </tbody>
 </table>
+<p>Cada forma (código de la plataforma) tiene su propio baremo, porque las formas no tienen por qué medir en la misma escala.</p>
+<p>Es un baremo por momento (curso × trimestre). Para fechas entre evaluaciones y momentos sin muestra normativa, el estudio M3 propone un baremo continuo sobre los <strong>meses de enseñanza</strong>, no sobre la edad, con la edad relativa dentro del curso como ajuste.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><a href="../../figuras/Ficha_auto_CF_IDENTIFICACION_FONEMA_INICIAL_F1_baremo.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="Baremo provisional (centros sin Preleo)."><img src="../../figuras/Ficha_auto_CF_IDENTIFICACION_FONEMA_INICIAL_F1_baremo.png" class="img-fluid figure-img" style="width:85.0%" alt="Baremo provisional (centros sin Preleo)."></a></p>
 <figcaption>Baremo provisional (centros sin Preleo).</figcaption>
 </figure>
 </div>
+<section id="formas-se-pueden-unir" class="level3">
+<h3 class="anchored" data-anchor-id="formas-se-pueden-unir">Formas: ¿se pueden unir?</h3>
+<p>Se comparan las formas que se aplicaron en un mismo momento. Se consideran <strong>equivalentes</strong> si la diferencia de medias es menor de 0,20 DT y la razón de DT está entre 0,80 y 1,25. Si las hicieron los mismos niños, se calcula además la <strong>igualación lineal</strong>, que pasa la segunda forma a la escala de la primera, y la correlación entre formas (fiabilidad de formas paralelas). Si son grupos distintos, la diferencia mezcla forma y cohorte.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 16%">
+<col style="width: 9%">
+<col style="width: 11%">
+<col style="width: 12%">
+<col style="width: 14%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Momento</th>
+<th style="text-align: right;">Forma 1</th>
+<th style="text-align: right;">Forma 2</th>
+<th style="text-align: left;">Comparación</th>
+<th style="text-align: right;">d (2 − 1)</th>
+<th style="text-align: right;">Razón de DT</th>
+<th style="text-align: left;">Veredicto</th>
+<th style="text-align: left;">r entre formas</th>
+<th style="text-align: left;">Igualación</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1675</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: left;">grupos distintos</td>
+<td style="text-align: right;">-0,09</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">equivalentes</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">—</td>
+</tr>
+</tbody>
+</table>
+</section>
 </section>
 <section id="variables-que-la-afectan" class="level2">
 <h2 class="anchored" data-anchor-id="variables-que-la-afectan">Variables que la afectan</h2>
@@ -1487,22 +1593,22 @@ div.csl-indent {
 <td style="text-align: left;">ISE del centro (ρ)</td>
 <td style="text-align: right;">5.2</td>
 <td style="text-align: right;">491</td>
-<td style="text-align: right;">0,017</td>
-<td style="text-align: right;">0,704</td>
+<td style="text-align: right;">0,018</td>
+<td style="text-align: right;">0,683</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Sexo (d niña − niño; codificación en revisión)</td>
 <td style="text-align: right;">5.2</td>
 <td style="text-align: right;">485</td>
-<td style="text-align: right;">0,070</td>
-<td style="text-align: right;">0,440</td>
+<td style="text-align: right;">0,066</td>
+<td style="text-align: right;">0,467</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Edad relativa (ρ con la edad en meses)</td>
 <td style="text-align: right;">5.2</td>
 <td style="text-align: right;">486</td>
 <td style="text-align: right;">0,040</td>
-<td style="text-align: right;">0,380</td>
+<td style="text-align: right;">0,384</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Colegio (CCI)</td>
@@ -1550,8 +1656,8 @@ div.csl-indent {
 <section id="pendientes-e-incidencias" class="level2">
 <h2 class="anchored" data-anchor-id="pendientes-e-incidencias">Pendientes e incidencias</h2>
 <ul>
-<li>Efecto techo en 6.1 (más del 15 % de los niños con la puntuación máxima).</li>
-<li>La tarea tiene varios códigos (versiones o formas): comprobar que los momentos son comparables antes de unir baremos.</li>
+<li>Efecto techo en 6.1 (forma 1896) (más del 15 % de los niños con la puntuación máxima).</li>
+<li>La tarea tiene 2 formas; en 0 de 1 comparaciones tienen escalas distintas. El baremo va por forma (ver «Formas»).</li>
 <li>La puntuación máxima observada (24) supera el número de ítems (11): puede que se puntúen los ítems de ejemplo, que haya una versión con más ítems o un error de datos. Comprobar antes de describir la tarea y distinguir ítems de prueba y de ejemplo.</li>
 <li>Escribir el marco teórico y la interpretación; revisar con el equipo.</li>
 </ul>
@@ -1609,6 +1715,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <tr class="header">
 <th style="text-align: right;">cohorte</th>
 <th style="text-align: right;">mom</th>
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">n</th>
 <th style="text-align: left;">motivo</th>
 </tr>
@@ -1617,42 +1724,49 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <tr class="odd">
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">5</td>
 <td style="text-align: left;">sin aciertos válidos</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">6.1</td>
+<td style="text-align: right;">1896</td>
 <td style="text-align: right;">3</td>
 <td style="text-align: left;">sin aciertos válidos</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">2011</td>
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">2012</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: left;">sin aciertos válidos</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">638</td>
 <td style="text-align: left;">más aciertos que ítems (11)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">2011</td>
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">2012</td>
 <td style="text-align: right;">701</td>
 <td style="text-align: left;">más aciertos que ítems (11)</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">2013</td>
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">580</td>
 <td style="text-align: left;">más aciertos que ítems (11)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">2014</td>
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">307</td>
 <td style="text-align: left;">más aciertos que ítems (11)</td>
 </tr>
@@ -1665,16 +1779,17 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 </summary>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 5%">
-<col style="width: 10%">
+<col style="width: 4%">
 <col style="width: 9%">
-<col style="width: 18%">
+<col style="width: 8%">
+<col style="width: 16%">
+<col style="width: 13%">
+<col style="width: 7%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 10%">
 <col style="width: 14%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 11%">
-<col style="width: 15%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1683,6 +1798,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <th style="text-align: right;">sesion</th>
 <th style="text-align: left;">curso_escolar</th>
 <th style="text-align: left;">plataforma</th>
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: right;">SIN</th>
 <th style="text-align: right;">CON</th>
@@ -1697,6 +1813,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">130</td>
 <td style="text-align: left;">2015/16</td>
 <td style="text-align: left;">antigua</td>
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">151</td>
 <td style="text-align: right;">61</td>
 <td style="text-align: right;">89</td>
@@ -1709,9 +1826,10 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">156</td>
 <td style="text-align: left;">2016/17</td>
 <td style="text-align: left;">antigua</td>
+<td style="text-align: right;">2012</td>
 <td style="text-align: right;">192</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">190</td>
+<td style="text-align: right;">192</td>
 <td style="text-align: right;">32</td>
 <td style="text-align: right;">99</td>
 </tr>
@@ -1721,6 +1839,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">629</td>
 <td style="text-align: left;">2018/19</td>
 <td style="text-align: left;">nueva</td>
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">89</td>
 <td style="text-align: right;">51</td>
 <td style="text-align: right;">38</td>
@@ -1733,6 +1852,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">907</td>
 <td style="text-align: left;">2019/20</td>
 <td style="text-align: left;">nueva</td>
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">72</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">68</td>
@@ -1745,6 +1865,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">152</td>
 <td style="text-align: left;">2016/17</td>
 <td style="text-align: left;">antigua</td>
+<td style="text-align: right;">1896</td>
 <td style="text-align: right;">919</td>
 <td style="text-align: right;">263</td>
 <td style="text-align: right;">655</td>
@@ -1757,6 +1878,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">898</td>
 <td style="text-align: left;">2019/20</td>
 <td style="text-align: left;">nueva</td>
+<td style="text-align: right;">1896</td>
 <td style="text-align: right;">558</td>
 <td style="text-align: right;">398</td>
 <td style="text-align: right;">160</td>
@@ -1772,22 +1894,24 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 </summary>
 <table class="caption-top table">
 <colgroup>
+<col style="width: 6%">
 <col style="width: 4%">
 <col style="width: 4%">
-<col style="width: 19%">
+<col style="width: 17%">
 <col style="width: 5%">
 <col style="width: 5%">
 <col style="width: 3%">
-<col style="width: 11%">
+<col style="width: 10%">
 <col style="width: 7%">
 <col style="width: 3%">
 <col style="width: 4%">
 <col style="width: 7%">
-<col style="width: 11%">
-<col style="width: 11%">
+<col style="width: 10%">
+<col style="width: 10%">
 </colgroup>
 <thead>
 <tr class="header">
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">mom</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: right;">cohortes</th>
@@ -1805,6 +1929,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">5.2</td>
 <td style="text-align: right;">116</td>
 <td style="text-align: right;">2010, 2013, 2014</td>
@@ -1820,6 +1945,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">4,31</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">1896</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: right;">661</td>
 <td style="text-align: right;">2010, 2013</td>
@@ -1844,6 +1970,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <table class="caption-top table">
 <colgroup>
 <col style="width: 3%">
+<col style="width: 5%">
 <col style="width: 7%">
 <col style="width: 10%">
 <col style="width: 3%">
@@ -1862,6 +1989,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <thead>
 <tr class="header">
 <th style="text-align: right;">mom</th>
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">cohorte</th>
 <th style="text-align: left;">plataforma</th>
 <th style="text-align: right;">N</th>
@@ -1881,6 +2009,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <tbody>
 <tr class="odd">
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: left;">antigua</td>
 <td style="text-align: right;">151</td>
@@ -1898,6 +2027,43 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 </tr>
 <tr class="even">
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1675</td>
+<td style="text-align: right;">2013</td>
+<td style="text-align: left;">nueva</td>
+<td style="text-align: right;">89</td>
+<td style="text-align: right;">2013</td>
+<td style="text-align: right;">6,82</td>
+<td style="text-align: right;">3,21</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">-0,53</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0,88</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">1,12</td>
+<td style="text-align: right;">11,24</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1675</td>
+<td style="text-align: right;">2014</td>
+<td style="text-align: left;">nueva</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">2014</td>
+<td style="text-align: right;">8,06</td>
+<td style="text-align: right;">2,71</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">-1,03</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0,71</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">1,39</td>
+<td style="text-align: right;">20,83</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">2012</td>
 <td style="text-align: right;">2011</td>
 <td style="text-align: left;">antigua</td>
 <td style="text-align: right;">192</td>
@@ -1914,41 +2080,8 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">11,46</td>
 </tr>
 <tr class="odd">
-<td style="text-align: right;">5.2</td>
-<td style="text-align: right;">2013</td>
-<td style="text-align: left;">nueva</td>
-<td style="text-align: right;">89</td>
-<td style="text-align: right;">2013</td>
-<td style="text-align: right;">6,82</td>
-<td style="text-align: right;">3,21</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">-0,53</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0,88</td>
-<td style="text-align: right;">11</td>
-<td style="text-align: right;">11</td>
-<td style="text-align: right;">1,12</td>
-<td style="text-align: right;">11,24</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">5.2</td>
-<td style="text-align: right;">2014</td>
-<td style="text-align: left;">nueva</td>
-<td style="text-align: right;">72</td>
-<td style="text-align: right;">2014</td>
-<td style="text-align: right;">8,06</td>
-<td style="text-align: right;">2,71</td>
-<td style="text-align: right;">9</td>
-<td style="text-align: right;">-1,03</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0,71</td>
-<td style="text-align: right;">11</td>
-<td style="text-align: right;">11</td>
-<td style="text-align: right;">1,39</td>
-<td style="text-align: right;">20,83</td>
-</tr>
-<tr class="odd">
 <td style="text-align: right;">6.1</td>
+<td style="text-align: right;">1896</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: left;">antigua</td>
 <td style="text-align: right;">919</td>
@@ -1966,6 +2099,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 </tr>
 <tr class="even">
 <td style="text-align: right;">6.1</td>
+<td style="text-align: right;">1896</td>
 <td style="text-align: right;">2013</td>
 <td style="text-align: left;">nueva</td>
 <td style="text-align: right;">558</td>
@@ -2028,17 +2162,17 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <tbody>
 <tr class="odd">
 <td style="text-align: right;">5.2</td>
-<td style="text-align: left;">Vocabulario y comprensión oral</td>
-<td style="text-align: right;">342</td>
-<td style="text-align: right;">0,27</td>
-<td style="text-align: right;">0,20</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">5.2</td>
 <td style="text-align: left;">Morfosintaxis oral</td>
 <td style="text-align: right;">415</td>
 <td style="text-align: right;">0,26</td>
-<td style="text-align: right;">0,22</td>
+<td style="text-align: right;">0,23</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5.2</td>
+<td style="text-align: left;">Vocabulario y comprensión oral</td>
+<td style="text-align: right;">342</td>
+<td style="text-align: right;">0,26</td>
+<td style="text-align: right;">0,19</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">5.2</td>
@@ -2154,11 +2288,11 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">5.2</td>
 <td style="text-align: right;">278</td>
 <td style="text-align: right;">91</td>
-<td style="text-align: right;">0,57</td>
+<td style="text-align: right;">0,56</td>
 <td style="text-align: right;">0,49</td>
 <td style="text-align: right;">0,64</td>
-<td style="text-align: right;">0,21</td>
-<td style="text-align: right;">0,87</td>
+<td style="text-align: right;">0,26</td>
+<td style="text-align: right;">0,85</td>
 <td style="text-align: left;">Predictiva o concurrente (la etiqueta no usa esta tarea)</td>
 </tr>
 <tr class="even">
@@ -2166,7 +2300,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">1.123</td>
 <td style="text-align: right;">168</td>
 <td style="text-align: right;">0,78</td>
-<td style="text-align: right;">0,74</td>
+<td style="text-align: right;">0,75</td>
 <td style="text-align: right;">0,82</td>
 <td style="text-align: right;">0,57</td>
 <td style="text-align: right;">0,88</td>
@@ -2206,7 +2340,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: left;">Baja comprensión (≤ p25) a los 6 años</td>
 <td style="text-align: right;">272</td>
 <td style="text-align: right;">113</td>
-<td style="text-align: right;">0,59</td>
+<td style="text-align: right;">0,58</td>
 <td style="text-align: right;">0,51</td>
 <td style="text-align: right;">0,65</td>
 </tr>
@@ -2216,8 +2350,8 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">232</td>
 <td style="text-align: right;">84</td>
 <td style="text-align: right;">0,56</td>
-<td style="text-align: right;">0,48</td>
-<td style="text-align: right;">0,64</td>
+<td style="text-align: right;">0,47</td>
+<td style="text-align: right;">0,63</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">6.1</td>
@@ -2226,7 +2360,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">194</td>
 <td style="text-align: right;">0,61</td>
 <td style="text-align: right;">0,57</td>
-<td style="text-align: right;">0,65</td>
+<td style="text-align: right;">0,66</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">6.1</td>
@@ -2234,8 +2368,8 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">661</td>
 <td style="text-align: right;">163</td>
 <td style="text-align: right;">0,56</td>
-<td style="text-align: right;">0,52</td>
-<td style="text-align: right;">0,61</td>
+<td style="text-align: right;">0,51</td>
+<td style="text-align: right;">0,62</td>
 </tr>
 </tbody>
 </table>
@@ -2246,21 +2380,23 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 </summary>
 <table class="caption-top table">
 <colgroup>
+<col style="width: 6%">
+<col style="width: 4%">
+<col style="width: 29%">
+<col style="width: 4%">
+<col style="width: 18%">
 <col style="width: 5%">
-<col style="width: 15%">
+<col style="width: 4%">
+<col style="width: 4%">
 <col style="width: 5%">
-<col style="width: 24%">
-<col style="width: 7%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 7%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 5%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 4%">
 </colgroup>
 <thead>
 <tr class="header">
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">mom</th>
 <th style="text-align: left;">referencia</th>
 <th style="text-align: right;">N</th>
@@ -2277,6 +2413,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">1675</td>
 <td style="text-align: right;">5.2</td>
 <td style="text-align: left;">SIN Preleo</td>
 <td style="text-align: right;">116</td>
@@ -2291,6 +2428,22 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">10</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">2012</td>
+<td style="text-align: right;">5.2</td>
+<td style="text-align: left;">todos (sin SIN suficiente)</td>
+<td style="text-align: right;">192</td>
+<td style="text-align: right;">2011</td>
+<td style="text-align: right;">0,60</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4,80</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">11</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">1896</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: left;">SIN Preleo</td>
 <td style="text-align: right;">661</td>
@@ -2303,6 +2456,83 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">11</td>
 <td style="text-align: right;">11</td>
 <td style="text-align: right;">11</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details>
+<summary>
+5b Equivalencia formas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/5b_Equivalencia_formas.csv</code>
+</summary>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 2%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 6%">
+<col style="width: 2%">
+<col style="width: 2%">
+<col style="width: 9%">
+<col style="width: 6%">
+<col style="width: 2%">
+<col style="width: 2%">
+<col style="width: 2%">
+<col style="width: 2%">
+<col style="width: 6%">
+<col style="width: 4%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 7%">
+<col style="width: 8%">
+<col style="width: 5%">
+<col style="width: 6%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">mom</th>
+<th style="text-align: right;">forma_1</th>
+<th style="text-align: right;">forma_2</th>
+<th style="text-align: left;">referencia</th>
+<th style="text-align: right;">n_1</th>
+<th style="text-align: right;">n_2</th>
+<th style="text-align: right;">cohortes_1</th>
+<th style="text-align: right;">cohortes_2</th>
+<th style="text-align: right;">M_1</th>
+<th style="text-align: right;">M_2</th>
+<th style="text-align: right;">DT_1</th>
+<th style="text-align: right;">DT_2</th>
+<th style="text-align: right;">d_2_menos_1</th>
+<th style="text-align: right;">razon_DT</th>
+<th style="text-align: right;">mismos_ninos</th>
+<th style="text-align: left;">veredicto</th>
+<th style="text-align: right;">n_igualacion</th>
+<th style="text-align: left;">r_entre_formas</th>
+<th style="text-align: left;">pendiente</th>
+<th style="text-align: left;">intercepto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1.675</td>
+<td style="text-align: right;">2.012</td>
+<td style="text-align: left;">todos</td>
+<td style="text-align: right;">312</td>
+<td style="text-align: right;">192</td>
+<td style="text-align: right;">2010, 2013, 2014</td>
+<td style="text-align: right;">2.011</td>
+<td style="text-align: right;">6,89</td>
+<td style="text-align: right;">6,59</td>
+<td style="text-align: right;">3,14</td>
+<td style="text-align: right;">3,14</td>
+<td style="text-align: right;">-0,09</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: left;">equivalentes</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: left;">NA</td>
+<td style="text-align: left;">NA</td>
 </tr>
 </tbody>
 </table>
@@ -2334,14 +2564,14 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 <td style="text-align: right;">5.2</td>
 <td style="text-align: right;">491</td>
 <td style="text-align: right;">0,02</td>
-<td style="text-align: right;">0,70</td>
+<td style="text-align: right;">0,68</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Sexo (d niña − niño; codificación en revisión)</td>
 <td style="text-align: right;">5.2</td>
 <td style="text-align: right;">485</td>
 <td style="text-align: right;">0,07</td>
-<td style="text-align: right;">0,44</td>
+<td style="text-align: right;">0,47</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Edad relativa (ρ con la edad en meses)</td>
@@ -2389,6 +2619,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_IDENTIFICACION_FONEMA_INICIAL/</c
 </table>
 </details>
 </details>
+<!-- Auditoría frente a la plataforma del 04/12/2026: el aviso sale de datos/auditoria/auditoria_plataforma.csv -->
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">

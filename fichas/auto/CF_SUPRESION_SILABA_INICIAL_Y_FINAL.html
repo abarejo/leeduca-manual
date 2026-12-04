@@ -1040,7 +1040,7 @@ div.csl-indent {
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<p><strong>Ficha automática</strong> (A · Precisión; clase de calidad C). Generada el 28/10/2026 con <code>scripts/R/ficha_generica.R --tarea CF_SUPRESION_SILABA_INICIAL_Y_FINAL</code>. Las cifras salen de los datos; el marco teórico es común a las tareas del mismo constructo. <strong>Falta la interpretación y la revisión del equipo.</strong></p>
+<p><strong>Ficha automática</strong> (A · Precisión; clase de calidad C). Generada el 04/12/2026 con <code>scripts/R/ficha_generica_v3.R --tarea CF_SUPRESION_SILABA_INICIAL_Y_FINAL</code>. Las cifras salen de los datos; el marco teórico es común a las tareas del mismo constructo. <strong>Falta la interpretación y la revisión del equipo.</strong></p>
 </div>
 </div>
 </div>
@@ -1051,6 +1051,19 @@ div.csl-indent {
 </div>
 <div class="callout-body-container">
 <p><strong>Clase C.</strong> Se aplicó a pocos niños, en pocos momentos o con versiones distintas. La ficha documenta la tarea y sus primeros datos; las cifras son descriptivas y no sirven todavía como baremo. <a href="../../limites.html#sec-clases">Qué significa cada clase</a>.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-important">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Auditoría frente a la plataforma (04/12/2026).</strong> Hasta que se recalculen, las cifras de esta ficha que dependen del número de ítems (α, descriptivos, baremo) son provisionales:</p>
+<ul>
+<li>Tiene 2 ítems de entrenamiento (uno por bloque) y 10 de prueba; la puntuación máxima observada (12) indica que se puntúan. Hay que puntuar sobre 10.</li>
+</ul>
 </div>
 </div>
 </div>
@@ -1354,6 +1367,7 @@ div.csl-indent {
 </tr>
 </tbody>
 </table>
+<p>Es un baremo por momento (curso × trimestre). Para fechas entre evaluaciones y momentos sin muestra normativa, el estudio M3 propone un baremo continuo sobre los <strong>meses de enseñanza</strong>, no sobre la edad, con la edad relativa dentro del curso como ajuste.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><a href="../../figuras/Ficha_auto_CF_SUPRESION_SILABA_INICIAL_Y_FINAL_F1_baremo.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Baremo provisional (centros sin Preleo)."><img src="../../figuras/Ficha_auto_CF_SUPRESION_SILABA_INICIAL_Y_FINAL_F1_baremo.png" class="img-fluid figure-img" style="width:85.0%" alt="Baremo provisional (centros sin Preleo)."></a></p>
@@ -1505,6 +1519,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 <tr class="header">
 <th style="text-align: right;">cohorte</th>
 <th style="text-align: right;">mom</th>
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">n</th>
 <th style="text-align: left;">motivo</th>
 </tr>
@@ -1513,6 +1528,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 <tr class="odd">
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1746</td>
 <td style="text-align: right;">5</td>
 <td style="text-align: left;">sin aciertos válidos</td>
 </tr>
@@ -1525,16 +1541,17 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 </summary>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 5%">
-<col style="width: 10%">
+<col style="width: 4%">
 <col style="width: 9%">
-<col style="width: 18%">
+<col style="width: 8%">
+<col style="width: 16%">
+<col style="width: 13%">
+<col style="width: 7%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 10%">
 <col style="width: 14%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 11%">
-<col style="width: 15%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1543,6 +1560,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 <th style="text-align: right;">sesion</th>
 <th style="text-align: left;">curso_escolar</th>
 <th style="text-align: left;">plataforma</th>
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: right;">SIN</th>
 <th style="text-align: right;">CON</th>
@@ -1557,6 +1575,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 <td style="text-align: right;">896</td>
 <td style="text-align: left;">2019/20</td>
 <td style="text-align: left;">nueva</td>
+<td style="text-align: right;">1746</td>
 <td style="text-align: right;">350</td>
 <td style="text-align: right;">13</td>
 <td style="text-align: right;">337</td>
@@ -1569,6 +1588,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 <td style="text-align: right;">130</td>
 <td style="text-align: left;">2015/16</td>
 <td style="text-align: left;">antigua</td>
+<td style="text-align: right;">1746</td>
 <td style="text-align: right;">789</td>
 <td style="text-align: right;">257</td>
 <td style="text-align: right;">531</td>
@@ -1584,22 +1604,24 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 </summary>
 <table class="caption-top table">
 <colgroup>
+<col style="width: 6%">
 <col style="width: 4%">
 <col style="width: 4%">
+<col style="width: 10%">
+<col style="width: 5%">
+<col style="width: 5%">
+<col style="width: 3%">
 <col style="width: 11%">
-<col style="width: 6%">
-<col style="width: 6%">
-<col style="width: 3%">
-<col style="width: 12%">
 <col style="width: 8%">
 <col style="width: 3%">
 <col style="width: 4%">
 <col style="width: 8%">
-<col style="width: 12%">
-<col style="width: 12%">
+<col style="width: 11%">
+<col style="width: 11%">
 </colgroup>
 <thead>
 <tr class="header">
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">mom</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: right;">cohortes</th>
@@ -1617,6 +1639,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">1746</td>
 <td style="text-align: right;">5.2</td>
 <td style="text-align: right;">257</td>
 <td style="text-align: right;">2010</td>
@@ -1640,25 +1663,27 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 </summary>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 4%">
+<col style="width: 3%">
+<col style="width: 5%">
+<col style="width: 7%">
+<col style="width: 10%">
+<col style="width: 3%">
 <col style="width: 8%">
-<col style="width: 11%">
 <col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 2%">
 <col style="width: 9%">
-<col style="width: 5%">
-<col style="width: 5%">
+<col style="width: 6%">
+<col style="width: 2%">
 <col style="width: 3%">
-<col style="width: 10%">
-<col style="width: 7%">
-<col style="width: 3%">
-<col style="width: 4%">
-<col style="width: 7%">
-<col style="width: 10%">
-<col style="width: 10%">
+<col style="width: 6%">
+<col style="width: 9%">
+<col style="width: 9%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: right;">mom</th>
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">cohorte</th>
 <th style="text-align: left;">plataforma</th>
 <th style="text-align: right;">N</th>
@@ -1678,6 +1703,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 <tbody>
 <tr class="odd">
 <td style="text-align: right;">5.1</td>
+<td style="text-align: right;">1746</td>
 <td style="text-align: right;">2014</td>
 <td style="text-align: left;">nueva</td>
 <td style="text-align: right;">350</td>
@@ -1695,6 +1721,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 </tr>
 <tr class="even">
 <td style="text-align: right;">5.2</td>
+<td style="text-align: right;">1746</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: left;">antigua</td>
 <td style="text-align: right;">789</td>
@@ -1830,7 +1857,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 <td style="text-align: right;">76</td>
 <td style="text-align: right;">0,72</td>
 <td style="text-align: right;">0,66</td>
-<td style="text-align: right;">0,77</td>
+<td style="text-align: right;">0,78</td>
 <td style="text-align: right;">0,28</td>
 <td style="text-align: right;">0,92</td>
 <td style="text-align: left;">Predictiva o concurrente (la etiqueta no usa esta tarea)</td>
@@ -1891,21 +1918,23 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 </summary>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 5%">
-<col style="width: 36%">
-<col style="width: 5%">
-<col style="width: 12%">
+<col style="width: 7%">
 <col style="width: 4%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 5%">
-<col style="width: 5%">
+<col style="width: 33%">
+<col style="width: 4%">
+<col style="width: 11%">
+<col style="width: 3%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 4%">
+<col style="width: 4%">
 </colgroup>
 <thead>
 <tr class="header">
+<th style="text-align: right;">forma</th>
 <th style="text-align: right;">mom</th>
 <th style="text-align: left;">referencia</th>
 <th style="text-align: right;">N</th>
@@ -1922,6 +1951,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">1746</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: left;">todos (sin SIN suficiente)</td>
 <td style="text-align: right;">350</td>
@@ -1936,6 +1966,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 <td style="text-align: right;">12</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">1746</td>
 <td style="text-align: right;">5.2</td>
 <td style="text-align: left;">SIN Preleo</td>
 <td style="text-align: right;">257</td>
@@ -2034,6 +2065,7 @@ Tablas completas <code>datos/agregados/AUTO_CF_SUPRESION_SILABA_INICIAL_Y_FINAL/
 </table>
 </details>
 </details>
+<!-- Auditoría frente a la plataforma del 04/12/2026: el aviso sale de datos/auditoria/auditoria_plataforma.csv -->
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
