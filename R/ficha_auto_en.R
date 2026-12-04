@@ -43,6 +43,7 @@ ficha_auto_en <- function(TAREA) {
   est <- if (nrow(ES)) median(ES$rho) else NA
   auc_txt <- if (nrow(VE)) paste0("AUC ", rango(VE$AUC), if (circ) " against persistent difficulty (circular: the label uses this task)" else " against persistent reading difficulty") else NULL
   ed <- as.numeric(strsplit(as.character(ct$edades), ", ")[[1]]); ed_txt <- if (length(ed) > 1) paste0("from age ", min(ed), " to ", max(ed)) else paste0("at age ", ed)
+  au <- auditoria_tarea(TAREA, "en"); if (nzchar(au)) out(au)
   out("**In one sentence.** ", nombre, ", ", ed_txt, " (", num_es(sum(MU$N), 0), " administrations in ", length(unique(MU$cohorte)), " cohorts", if (ff) paste0("; ", length(unique(DS$forma)), " forms") else "", "). ",
       if (is.finite(est)) paste0("Stability across time points ρ = ", r2(est), ". ") else "", if (!is.null(auc_txt)) paste0(auc_txt, ".") else "")
   # ---- description ----

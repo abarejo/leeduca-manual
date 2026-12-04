@@ -14,3 +14,5 @@ source(file.path(dirname(knitr::current_input(dir = TRUE)), "..", "..", "R", "fi
 #| results: asis
 ficha_auto_en("CF_SUPRESION_SILABA_FINAL")
 ```
+
+<!-- Auditoría frente a la plataforma del 04/12/2026: el aviso sale de datos/auditoria/auditoria_plataforma.csv -->

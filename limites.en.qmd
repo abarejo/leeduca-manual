@@ -41,6 +41,21 @@ The analyses in this book also have limitations, and it is better to state them 
 - **The structure by age combines different cohorts pair by pair** of tasks. It is exploratory; the confirmatory analysis must be done by cohort, with the same children.
 - **The publication texts in the catalog are generated automatically.** They serve as drafts, not as final text.
 
+## Item audit against the platform (December 2026) {#sec-auditoria-items}
+
+On 04/12/2026 the phonological awareness and vocabulary tasks in the catalogue were checked against their platform record (instructions, item list and stored responses), which is the source of truth for what was administered. Of 22 codes, 9 match and 13 show some discrepancy or doubt. The main finding is systematic: **in several tasks, practice or training items are stored as responses and enter the accuracy score.** The maximum observed score gives it away: it exceeds the number of test items by exactly the number of practice items (for example, 11 out of 10 in final syllable deletion and 24 out of 20 in initial phoneme identification). In addition, some tasks changed their items under the same code, and two codes grouped as forms of one task are in fact different tasks or a stand-alone practice item.
+
+Consequences for this manual: the 2021 α values, descriptives and norms of those tasks are **provisional** until they are recomputed without practice items and by version. Each affected task card flags this at the top.
+
+```{r}
+#| echo: false
+#| label: tbl-auditoria-items
+#| tbl-cap: "Tasks with discrepancies between the catalogue and the platform record (audit of 04/12/2026)."
+A <- utils::read.csv(file.path(raiz_libro(), "datos", "auditoria", "auditoria_plataforma.csv"), encoding = "UTF-8", stringsAsFactors = FALSE)
+tn <- if ("name_en" %in% names(C)) setNames(C$name_en, C$tarea_canonica) else setNames(C$tarea, C$tarea_canonica)
+knitr::kable(data.frame(Task = ifelse(is.na(tn[A$tarea_canonica]) | tn[A$tarea_canonica] == "", A$tarea_canonica, tn[A$tarea_canonica]), Codes = A$codigos, "What is wrong and what to do" = A$texto_en, check.names = FALSE), row.names = FALSE)
+```
+
 ## Quality classes of each task {#sec-clases}
 
 So that the manual is honest without discarding valuable data, each task is assigned a **quality class** with fixed, public rules, computed automatically in the catalog:

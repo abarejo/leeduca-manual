@@ -173,3 +173,16 @@ plataforma_capturas <- function(codigos, pre = "", ncol = 3) {
   cat(paste0("![", lab, "](", pre, "figuras/plataforma/", codigos, ".jpg){.lightbox", w, " fig-alt=\"", if (en) "Screenshot of activity " else "Captura de la actividad ", codigos, "\"}", collapse = "\n\n"))
   cat("\n:::\n\n"); invisible(TRUE)
 }
+
+# Auditoría de cada tarea frente a su ficha de la plataforma (04/12/2026). Archivo mantenido a mano:
+# datos/auditoria/auditoria_plataforma.csv (no lo sobrescribe exportar_agregados.R). Devuelve un callout o "".
+auditoria_tarea <- function(TAREA, idioma = c("es", "en")) {
+  idioma <- match.arg(idioma)
+  f <- file.path(raiz_libro(), "datos", "auditoria", "auditoria_plataforma.csv"); if (!file.exists(f)) return("")
+  A <- utils::read.csv(f, encoding = "UTF-8", stringsAsFactors = FALSE); A <- A[A$tarea_canonica == TAREA, ]
+  if (!nrow(A)) return("")
+  tit <- if (idioma == "es") "**Auditoría frente a la plataforma (04/12/2026).** Hasta que se recalculen, las cifras de esta ficha que dependen del número de ítems (α, descriptivos, baremo) son provisionales:"
+         else "**Audit against the platform (04/12/2026).** Until they are recomputed, the figures in this card that depend on the number of items (α, descriptives, norms) are provisional:"
+  txt <- if (idioma == "es") A$texto_es else A$texto_en
+  paste0('::: {.callout-important appearance="simple"}\n', tit, "\n\n", paste0("- ", txt, collapse = "\n"), "\n:::")
+}
