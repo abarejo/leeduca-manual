@@ -35,7 +35,7 @@ EXPORTAR <- c(
   TECLE = "ficha_TECLE_R_v1.xlsx",
   TECLE_papel = "ficha_TECLE_papel_R_v2.xlsx",
   TECLE_equiv = "ficha_TECLE_equivalencia_R_v1.xlsx",
-  CATALOGO = "catalogo_tareas_R_v1.xlsx",
+  CATALOGO = { fc <- list.files(diag, pattern = "^catalogo_tareas_R_v[0-9]+\\.xlsx$"); if (length(fc)) fc[which.max(as.numeric(sub("^catalogo_tareas_R_v([0-9]+)\\.xlsx$", "\\1", fc)))] else "catalogo_tareas_R_v1.xlsx" },   # 04/12/2026: la versión más reciente (v2 tras la auditoría)
   ESTRUCTURA = "estructura_bateria_R_v1.xlsx",
   NIVEL_LECTOR = "baremo_nivel_lector_R_v1.xlsx",
   WOODCOCK = "criterio_woodcock_R_v1.xlsx",
