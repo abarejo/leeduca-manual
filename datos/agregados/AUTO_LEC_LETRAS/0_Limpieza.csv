@@ -24,10 +24,12 @@ cohorte,mom,forma,n,motivo
 2014,4.3,535 · nueva,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2014,5.2,5431,339,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2014,5.2,67,3,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2018,4.3,11499,24,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2018,5.2,67,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2018,5.3,67,1,más de 250 aciertos por minuto (implausible)
 2018,6.1,535 · nueva,1,más de 250 aciertos por minuto (implausible)
 2018,6.1,535 · nueva,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2019,4.3,11499,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2019,5.1,535 · nueva,43,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2019,6.1,67,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2019,6.2,67,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
@@ -36,6 +38,7 @@ cohorte,mom,forma,n,motivo
 2020,5.1,535 · nueva,11,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2020,5.2,67,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2020,5.3,67,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2021,4.3,11499,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2021,5.1,67,1,más de 250 aciertos por minuto (implausible)
 2023,3.1,67,1,más de 250 aciertos por minuto (implausible)
 2010,4.3,535 · antigua,1,niño con < 50 % de los momentos esperados (DEC-011)
@@ -65,13 +68,18 @@ cohorte,mom,forma,n,motivo
 2018,5.1,535 · nueva,2,niño con < 50 % de los momentos esperados (DEC-011)
 2018,5.3,67,5,niño con < 50 % de los momentos esperados (DEC-011)
 2018,3.2,535 · nueva,1,niño con < 50 % de los momentos esperados (DEC-011)
+2018,4.3,11499,36,niño con < 50 % de los momentos esperados (DEC-011)
 2018,5.2,67,1,niño con < 50 % de los momentos esperados (DEC-011)
 2018,6.3,67,1,niño con < 50 % de los momentos esperados (DEC-011)
+2019,4.3,11499,13,niño con < 50 % de los momentos esperados (DEC-011)
 2019,4.3,67,1,niño con < 50 % de los momentos esperados (DEC-011)
 2019,5.1,535 · nueva,10,niño con < 50 % de los momentos esperados (DEC-011)
+2019,3.3,11499,1,niño con < 50 % de los momentos esperados (DEC-011)
 2019,5.3,67,6,niño con < 50 % de los momentos esperados (DEC-011)
 2019,6.2,67,1,niño con < 50 % de los momentos esperados (DEC-011)
+2019,5.3,11499,1,niño con < 50 % de los momentos esperados (DEC-011)
 2020,5.1,535 · nueva,22,niño con < 50 % de los momentos esperados (DEC-011)
+2020,3.3,11499,1,niño con < 50 % de los momentos esperados (DEC-011)
 2020,5.2,67,4,niño con < 50 % de los momentos esperados (DEC-011)
 2020,4.3,535 · nueva,1,niño con < 50 % de los momentos esperados (DEC-011)
 2020,3.3,67,1,niño con < 50 % de los momentos esperados (DEC-011)
@@ -98,4 +106,5 @@ cohorte,mom,forma,n,motivo
 2020,5.2,67,420,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
 2020,5.3,67,420,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
 2020,6.1,67,41,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,5.1,12836,8,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
 2020,5.2,535 · nueva,5,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

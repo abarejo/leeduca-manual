@@ -1,0 +1,4 @@
+mom,forma_1,forma_2,referencia,n_1,n_2,cohortes_1,cohortes_2,M_1,M_2,DT_1,DT_2,d_2_menos_1,razon_DT,mismos_ninos,veredicto,n_igualacion,r_entre_formas,pendiente,intercepto
+5.3,12406,12407,todos,38,30,"2018, 2019, 2020","2018, 2019, 2020",45.85,47.97,39.52,35.42,-0.06,0.9,16,equivalentes,16,,,
+5.3,12406,12410,todos,38,34,"2018, 2019, 2020","2018, 2019, 2020",45.85,57.28,39.52,34.44,-0.31,0.87,10,escalas distintas,10,,,
+5.3,12407,12410,todos,30,34,"2018, 2019, 2020","2018, 2019, 2020",47.97,57.28,35.42,34.44,-0.27,0.97,14,escalas distintas,14,,,

@@ -8,11 +8,13 @@ cohorte,mom,forma,n,motivo
 2011,8.2,2263,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2012,5.2,2263,13,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2012,5.2,2263,1,más de 250 aciertos por minuto (implausible)
+2012,5.3,5232,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2012,6.1,2263,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2012,6.1,88,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2013,4.2,2263,16,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2013,5.1,2263,5,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2013,5.2,2263,7,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,5.3,5232,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2013,6.1,2263,3,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2013,6.2,2263,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
 2019,6.2,88,4,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
@@ -25,12 +27,14 @@ cohorte,mom,forma,n,motivo
 2011,6.2,2263,7,niño con < 50 % de los momentos esperados (DEC-011)
 2011,6.3,2263,8,niño con < 50 % de los momentos esperados (DEC-011)
 2012,5.2,2263,3,niño con < 50 % de los momentos esperados (DEC-011)
+2012,5.3,5232,2,niño con < 50 % de los momentos esperados (DEC-011)
 2012,6.1,2263,3,niño con < 50 % de los momentos esperados (DEC-011)
 2012,6.1,88,3,niño con < 50 % de los momentos esperados (DEC-011)
 2012,6.2,2263,2,niño con < 50 % de los momentos esperados (DEC-011)
 2012,6.3,2263,1,niño con < 50 % de los momentos esperados (DEC-011)
 2013,5.1,2263,11,niño con < 50 % de los momentos esperados (DEC-011)
 2013,5.2,2263,2,niño con < 50 % de los momentos esperados (DEC-011)
+2013,5.3,5232,1,niño con < 50 % de los momentos esperados (DEC-011)
 2013,6.1,2263,4,niño con < 50 % de los momentos esperados (DEC-011)
 2013,6.2,2263,1,niño con < 50 % de los momentos esperados (DEC-011)
 2013,7.2,2263,1,niño con < 50 % de los momentos esperados (DEC-011)
@@ -47,10 +51,12 @@ cohorte,mom,forma,n,motivo
 2011,6.2,2263,34,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
 2011,6.3,2263,76,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
 2012,5.2,2263,24,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2012,5.3,5232,24,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
 2012,6.1,2263,85,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
 2012,6.1,88,86,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
 2012,6.2,2263,30,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
 2013,5.2,2263,49,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2013,5.3,5232,126,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
 2013,6.2,2263,61,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
 2014,5.2,2263,3,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
 2019,6.2,88,69,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

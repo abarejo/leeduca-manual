@@ -1,35 +1,36 @@
 mom,dominio,n,r,rho
 4.1,Morfosintaxis oral,1058,0.439,0.425
-4.1,Conciencia fonológica,527,0.426,0.41
-4.1,Vocabulario y comprensión oral,1062,0.348,0.327
-4.1,Denominación rápida (RAN),760,0.3,0.27
-4.1,Memoria verbal,1047,0.274,0.279
+4.1,Conciencia fonológica,1848,0.377,0.363
+4.1,Vocabulario y comprensión oral,1860,0.304,0.283
+4.1,Denominación rápida (RAN),1549,0.248,0.227
+4.1,Memoria verbal,1839,0.213,0.219
 4.2,Morfosintaxis oral,1050,0.519,0.537
-4.2,Conciencia fonológica,2129,0.431,0.431
-4.2,Vocabulario y comprensión oral,1294,0.313,0.297
-4.2,Denominación rápida (RAN),665,0.296,0.332
-4.2,Memoria verbal,642,0.292,0.328
+4.2,Conciencia fonológica,2975,0.409,0.407
+4.2,Vocabulario y comprensión oral,2169,0.327,0.302
 4.2,Conocimiento de letras,360,0.268,0.287
+4.2,Denominación rápida (RAN),1490,0.267,0.284
+4.2,Memoria verbal,1485,0.173,0.195
 4.3,Vocabulario y comprensión oral,577,0.51,0.497
 4.3,Morfosintaxis oral,574,0.382,0.389
 4.3,Conciencia fonológica,615,0.364,0.369
-4.3,Denominación rápida (RAN),578,0.319,0.287
+4.3,Conocimiento de letras,287,0.326,0.329
+4.3,Denominación rápida (RAN),578,0.315,0.282
 4.3,Memoria verbal,567,0.313,0.332
 5.1,Vocabulario y comprensión oral,496,0.506,0.434
 5.1,Conciencia fonológica,491,0.425,0.408
 5.1,Morfosintaxis oral,371,0.414,0.376
-5.1,Denominación rápida (RAN),477,0.389,0.363
+5.1,Denominación rápida (RAN),483,0.316,0.319
 5.1,Memoria verbal,488,0.165,0.167
 5.1,Conocimiento de letras,467,0.052,0.129
 5.2,Vocabulario y comprensión oral,1183,0.424,0.391
-5.2,Denominación rápida (RAN),510,0.391,0.396
 5.2,Conciencia fonológica,1182,0.369,0.369
+5.2,Denominación rápida (RAN),514,0.335,0.37
 5.2,Morfosintaxis oral,361,0.259,0.296
 5.2,Conocimiento de letras,524,0.222,0.203
 5.2,Memoria verbal,517,0.194,0.236
 5.3,Vocabulario y comprensión oral,409,0.475,0.439
-5.3,Denominación rápida (RAN),398,0.253,0.241
-5.3,Conciencia fonológica,409,0.234,0.253
+5.3,Conciencia fonológica,409,0.239,0.26
 5.3,Memoria verbal,363,0.224,0.233
+5.3,Denominación rápida (RAN),401,0.223,0.21
 5.3,Lectura de palabras y texto,364,0.147,0.153
 5.3,Conocimiento de letras,408,0.086,0.112

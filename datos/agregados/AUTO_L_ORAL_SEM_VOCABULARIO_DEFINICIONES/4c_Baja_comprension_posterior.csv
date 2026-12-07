@@ -1,5 +1,5 @@
 desde,criterio,n,casos,AUC,IC_inf,IC_sup
-4.2,Baja comprensión (≤ p25) a los 6 años,549,154,0.607,0.556,0.661
-5.2,Baja comprensión (≤ p25) a los 6 años,614,165,0.635,0.585,0.682
-5.2,Baja comprensión (≤ p25) a los 7 años,606,139,0.597,0.545,0.659
-5.3,Baja comprensión (≤ p25) a los 6 años,48,17,0.461,0.273,0.64
+4.2,Baja comprensión (≤ p25) a los 6 años,549,154,0.607,0.554,0.66
+5.2,Baja comprensión (≤ p25) a los 6 años,614,165,0.635,0.587,0.687
+5.2,Baja comprensión (≤ p25) a los 7 años,606,139,0.597,0.537,0.646
+5.3,Baja comprensión (≤ p25) a los 6 años,48,17,0.461,0.293,0.638
