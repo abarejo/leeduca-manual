@@ -1,1 +1,3 @@
-""
+mom,forma_1,forma_2,referencia,n_1,n_2,cohortes_1,cohortes_2,M_1,M_2,DT_1,DT_2,d_2_menos_1,razon_DT,mismos_ninos,veredicto,n_igualacion,r_entre_formas,pendiente,intercepto
+6.2,10759,2005,todos,30,1374,"2015, 2017, 2018","2010, 2013",9.13,7.98,4.89,3.09,-0.37,0.63,0,escalas distintas,0,,,
+6.3,10759,2005,todos,113,718,2015,"2010, 2011",9.39,8.98,4.7,3.12,-0.12,0.66,0,escalas distintas,0,,,

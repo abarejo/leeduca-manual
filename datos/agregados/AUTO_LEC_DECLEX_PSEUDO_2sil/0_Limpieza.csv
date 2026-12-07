@@ -1,7 +1,21 @@
-"cohorte","mom","forma","n","motivo"
-"2010","11.2","10681",7,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","10.2","10681",4,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2012","9.2","10681",3,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2014","7.1","10681",24,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2015","6.2","10681",18,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","11.2","10681",1,"más de 250 aciertos por minuto (implausible)"
+cohorte,mom,forma,n,motivo
+2010,11.2,10681,3,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,12.1,10681,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,10.2,10681,3,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,11.1,10681,22,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,11.2,10681,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,9.2,10681,8,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,8.2,10681,11,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,8.3,10681,10,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,7.2,10681,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,7.3,10681,17,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2015,6.2,10681,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2015,6.3,10681,12,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,11.2,10681,24,niño con < 50 % de los momentos esperados (DEC-011)
+2011,10.2,10681,11,niño con < 50 % de los momentos esperados (DEC-011)
+2011,11.2,10681,6,niño con < 50 % de los momentos esperados (DEC-011)
+2011,11.1,10681,14,niño con < 50 % de los momentos esperados (DEC-011)
+2012,9.2,10681,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,8.2,10681,2,niño con < 50 % de los momentos esperados (DEC-011)
+2010,11.2,10681,10,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2015,6.3,10681,9,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

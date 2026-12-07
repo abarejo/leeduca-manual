@@ -1,4 +1,21 @@
-"cohorte","mom","forma","n","motivo"
-"2010","5.2","1705",8,"sin aciertos válidos"
-"2011","4.2","1705",14,"sin aciertos válidos"
-"2013","5.2","1705",668,"sin aciertos válidos"
+cohorte,mom,forma,n,motivo
+2018,6.1,1705,1,sin aciertos válidos (o con marca KR)
+2019,5.1,1705,20,sin aciertos válidos (o con marca KR)
+2010,5.2,1705,81,niño con < 50 % de los momentos esperados (DEC-011)
+2010,5.3,1705,3,niño con < 50 % de los momentos esperados (DEC-011)
+2011,4.2,1705,69,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.1,1705,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,4.1,1705,48,niño con < 50 % de los momentos esperados (DEC-011)
+2018,5.3,1705,5,niño con < 50 % de los momentos esperados (DEC-011)
+2018,4.3,1705,36,niño con < 50 % de los momentos esperados (DEC-011)
+2018,5.1,1705,1,niño con < 50 % de los momentos esperados (DEC-011)
+2018,5.2,1705,1,niño con < 50 % de los momentos esperados (DEC-011)
+2018,6.3,1705,1,niño con < 50 % de los momentos esperados (DEC-011)
+2019,5.1,1705,8,niño con < 50 % de los momentos esperados (DEC-011)
+2019,5.3,1705,6,niño con < 50 % de los momentos esperados (DEC-011)
+2020,5.1,1705,23,niño con < 50 % de los momentos esperados (DEC-011)
+2020,5.2,1705,4,niño con < 50 % de los momentos esperados (DEC-011)
+2020,3.3,1705,1,niño con < 50 % de los momentos esperados (DEC-011)
+2020,5.1,1705,587,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,5.2,1705,417,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,5.3,1705,517,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

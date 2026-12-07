@@ -1,0 +1,7 @@
+mom,forma_1,forma_2,referencia,n_1,n_2,cohortes_1,cohortes_2,M_1,M_2,DT_1,DT_2,d_2_menos_1,razon_DT,mismos_ninos,veredicto,n_igualacion,r_entre_formas,pendiente,intercepto
+5.1,1076,1077,SIN Preleo,126,102,2010,2010,19.36,19.35,8.69,9.56,0,1.1,6,equivalentes,6,,,
+5.1,1076,1079,SIN Preleo,126,100,2010,2010,19.36,18.03,8.69,6.46,0.17,0.74,5,escalas distintas,5,,,
+5.1,1077,1079,SIN Preleo,102,100,2010,2010,19.35,18.03,9.56,6.46,0.16,0.68,352,escalas distintas,352,0.37,1.27,-4.28
+4.1,1076,1077,todos,423,359,2011,2011,22.65,20.43,9.58,8.15,0.25,0.85,4,escalas distintas,4,,,
+4.1,1076,1079,todos,423,359,2011,2011,22.65,21.37,9.58,8.72,0.14,0.91,4,equivalentes,4,,,
+4.1,1077,1079,todos,359,359,2011,2011,20.43,21.37,8.15,8.72,-0.11,1.07,355,equivalentes,355,0.44,0.9,1.22

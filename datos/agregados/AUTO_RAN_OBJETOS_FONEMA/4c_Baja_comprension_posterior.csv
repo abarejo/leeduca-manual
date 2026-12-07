@@ -1,11 +1,11 @@
-"desde","criterio","n","casos","AUC","IC_inf","IC_sup"
-"5.1","Baja comprensión (≤ p25) a los 6 años",1332,331,0.501,0.466,0.537
-"5.1","Baja comprensión (≤ p25) a los 7 años",916,216,0.524,0.479,0.572
-"5.2","Baja comprensión (≤ p25) a los 6 años",637,162,0.606,0.556,0.658
-"5.2","Baja comprensión (≤ p25) a los 7 años",434,101,0.628,0.566,0.688
-"5.3","Baja comprensión (≤ p25) a los 6 años",1485,386,0.541,0.506,0.578
-"5.3","Baja comprensión (≤ p25) a los 7 años",1294,298,0.536,0.499,0.571
-"6.1","Baja comprensión (≤ p25) a los 7 años",781,199,0.586,0.54,0.63
-"6.1","Baja comprensión (≤ p25) a los 8 años",486,121,0.541,0.489,0.606
-"6.2","Baja comprensión (≤ p25) a los 7 años",705,182,0.59,0.537,0.641
-"6.2","Baja comprensión (≤ p25) a los 8 años",628,154,0.611,0.562,0.662
+desde,criterio,n,casos,AUC,IC_inf,IC_sup
+5.1,Baja comprensión (≤ p25) a los 6 años,719,198,0.579,0.535,0.624
+5.1,Baja comprensión (≤ p25) a los 7 años,490,121,0.605,0.549,0.664
+5.2,Baja comprensión (≤ p25) a los 6 años,650,183,0.585,0.532,0.634
+5.2,Baja comprensión (≤ p25) a los 7 años,439,106,0.639,0.583,0.698
+5.3,Baja comprensión (≤ p25) a los 6 años,696,184,0.529,0.477,0.577
+5.3,Baja comprensión (≤ p25) a los 7 años,685,150,0.54,0.48,0.59
+6.1,Baja comprensión (≤ p25) a los 7 años,717,178,0.635,0.589,0.683
+6.1,Baja comprensión (≤ p25) a los 8 años,481,123,0.539,0.484,0.6
+6.2,Baja comprensión (≤ p25) a los 7 años,682,167,0.638,0.59,0.688
+6.2,Baja comprensión (≤ p25) a los 8 años,637,159,0.608,0.557,0.657

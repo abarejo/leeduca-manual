@@ -1,7 +1,26 @@
-"cohorte","mom","forma","n","motivo"
-"2010","7.2","1891",46,"tiempo ausente o fuera del 0,5–99,5 %"
-"2010","8.3","1891",14,"tiempo ausente o fuera del 0,5–99,5 %"
-"2011","8.2","18191",468,"tiempo ausente o fuera del 0,5–99,5 %"
-"2011","8.2","1891",39,"tiempo ausente o fuera del 0,5–99,5 %"
-"2012","4.1","529",389,"tiempo ausente o fuera del 0,5–99,5 %"
-"2012","7.2","1891",8,"tiempo ausente o fuera del 0,5–99,5 %"
+cohorte,mom,forma,n,motivo
+2010,7.2,1891,56,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2010,8.3,1891,14,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2011,6.2,1891,13,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2011,8.2,1891,21,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,4.1,529,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,5.2,1891,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,7.2,1891,7,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2013,4.2,1891,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2014,5.2,1891,4,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2020,3.2,1891,9,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2022,3.2,1891,8,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2010,4.3,529,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.2,1891,10,niño con < 50 % de los momentos esperados (DEC-011)
+2011,8.2,1891,5,niño con < 50 % de los momentos esperados (DEC-011)
+2012,7.2,1891,1,niño con < 50 % de los momentos esperados (DEC-011)
+2017,7.1,1891,1,niño con < 50 % de los momentos esperados (DEC-011)
+2019,5.2,1891,1,niño con < 50 % de los momentos esperados (DEC-011)
+2019,5.1,1891,1,niño con < 50 % de los momentos esperados (DEC-011)
+2020,3.2,1891,135,niño con < 50 % de los momentos esperados (DEC-011)
+2020,5.2,1891,1,niño con < 50 % de los momentos esperados (DEC-011)
+2021,3.2,1891,2,niño con < 50 % de los momentos esperados (DEC-011)
+2022,3.2,1891,2,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.2,1891,75,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2014,5.2,1891,3,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,3.2,1891,436,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

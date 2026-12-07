@@ -1,5 +1,6 @@
-"variable","mom","n","efecto","p"
-"ISE del centro (ρ)","9.2",168,0.236,0.002
-"Sexo (d niña − niño; codificación en revisión)","9.2",383,-0.287,0.006
-"Edad relativa (ρ con la edad en meses)","9.2",383,-0.058,0.256
-"Colegio (CCI)","9.2",386,0.063,
+variable,mom,n,efecto,p
+Colegio (CCI),8.2,512,0.071,
+Colegio (CCI),9.2,647,0.046,
+ISE del centro (ρ),8.2,512,0.21,0
+ISE del centro (ρ),9.2,631,0.101,0.011
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",8.2,279,-0.232,0.058

@@ -1,6 +1,25 @@
-"cohorte","mom","forma","n","motivo"
-"2010","5.1","523",4,"sin aciertos válidos"
-"2011","4.1","523",4,"sin aciertos válidos"
-"2011","5.1","523",1,"sin aciertos válidos"
-"2012","4.1","523",2,"sin aciertos válidos"
-"2012","5.1","523",1,"sin aciertos válidos"
+cohorte,mom,forma,n,motivo
+2010,4.3,523,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,5.1,523,154,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.1,523,46,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.2,523,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,523,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.1,523,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,4.1,523,138,niño con < 50 % de los momentos esperados (DEC-011)
+2012,4.1,523,14,niño con < 50 % de los momentos esperados (DEC-011)
+2012,4.3,523,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,4.2,523,2,niño con < 50 % de los momentos esperados (DEC-011)
+2012,5.1,523,2,niño con < 50 % de los momentos esperados (DEC-011)
+2013,4.1,523,47,niño con < 50 % de los momentos esperados (DEC-011)
+2013,5.1,523,11,niño con < 50 % de los momentos esperados (DEC-011)
+2014,4.1,523,10,niño con < 50 % de los momentos esperados (DEC-011)
+2016,5.2,523,1,niño con < 50 % de los momentos esperados (DEC-011)
+2017,5.1,523,1,niño con < 50 % de los momentos esperados (DEC-011)
+2017,4.2,523,1,niño con < 50 % de los momentos esperados (DEC-011)
+2018,3.2,523,1,niño con < 50 % de los momentos esperados (DEC-011)
+2018,4.1,523,61,niño con < 50 % de los momentos esperados (DEC-011)
+2019,4.2,523,4,niño con < 50 % de los momentos esperados (DEC-011)
+2019,3.1,523,2,niño con < 50 % de los momentos esperados (DEC-011)
+2019,5.2,523,1,niño con < 50 % de los momentos esperados (DEC-011)
+2020,4.2,523,17,niño con < 50 % de los momentos esperados (DEC-011)
+2020,4.2,523,311,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

@@ -1,14 +1,17 @@
-"mom","dominio","n","r","rho"
-"7.2","Lectura de palabras y texto",1562,0.715,0.687
-"7.2","Comprensión lectora",1559,0.125,0.06
-"7.2","Denominación rápida (RAN)",1000,0.117,0.112
-"7.2","Memoria verbal",802,0.055,0.051
-"7.3","Lectura de palabras y texto",918,0.724,0.701
-"7.3","Comprensión lectora",384,0.154,0.134
-"8.1","Lectura de palabras y texto",542,0.74,0.708
-"8.1","Comprensión lectora",542,0.161,0.101
-"8.2","Lectura de palabras y texto",435,0.848,0.843
-"8.2","Denominación rápida (RAN)",435,0.495,0.501
-"8.2","Comprensión lectora",435,0.252,0.164
-"8.3","Lectura de palabras y texto",476,0.674,0.666
-"8.3","Denominación rápida (RAN)",476,0.231,0.327
+mom,dominio,n,r,rho
+7.1,Lectura de palabras y texto,299,0.827,0.807
+7.1,Comprensión lectora,258,0.44,0.37
+7.2,Lectura de palabras y texto,1544,0.714,0.679
+7.2,Denominación rápida (RAN),908,0.176,0.138
+7.2,Comprensión lectora,1538,0.106,0.061
+7.2,Memoria verbal,704,0.043,0.041
+7.3,Lectura de palabras y texto,1431,0.715,0.694
+7.3,Comprensión lectora,944,0.149,0.106
+8.1,Conocimiento de letras,519,0.799,0.794
+8.1,Lectura de palabras y texto,594,0.712,0.674
+8.1,Comprensión lectora,578,0.154,0.094
+8.2,Lectura de palabras y texto,548,0.717,0.699
+8.2,Denominación rápida (RAN),405,0.445,0.47
+8.2,Comprensión lectora,543,0.115,0.066
+8.3,Lectura de palabras y texto,539,0.705,0.694
+8.3,Denominación rápida (RAN),466,0.423,0.443

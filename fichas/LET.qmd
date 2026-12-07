@@ -8,6 +8,10 @@ subtitle: "LEC_LETRAS · formas 535 y 67"
 source(file.path(dirname(knitr::current_input(dir = TRUE)), "..", "R", "libro.R"))
 ```
 
+::: {.callout-warning}
+**Aviso (07/12/2026).** Las cifras de esta ficha piloto se calcularon con la tabla larga v2, anterior a la base LEEDUCA 1.0. Las vigentes son las de la ficha automática de LEC_LETRAS, regenerada desde la base 1.0: escala de la plataforma con los ítems de práctica, medidas con errores conocidos fuera y sesión 950 en su trimestre real. Ver la fe de erratas en [Novedades](../novedades.qmd). Esta ficha se rehará con la base 1.0.
+:::
+
 ::: {.callout-note appearance="minimal"}
 **Estado:** Ficha piloto. Borrador del 19/10/2026. Las cifras del texto proceden de los análisis del 16–19/10; las tablas completas del final se leen de `datos/agregados/LET*` y se actualizan solas al regenerar los datos.
 :::

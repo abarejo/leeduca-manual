@@ -1,8 +1,52 @@
-"cohorte","mom","forma","n","motivo"
-"2010","6.3","90",2,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","7.2","2264",1,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","6.2","2264",3,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","7.2","2264",2,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","7.3","3925",3,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2012","6.1","2264",10,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2013","6.2","2264",11,"aciertos o tiempo ausentes, o tiempo < 3 s"
+cohorte,mom,forma,n,motivo
+2010,7.2,2264,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,7.3,2264,7,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,8.2,2264,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,6.2,2264,42,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,7.2,2264,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,7.3,2264,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,5.2,2264,25,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,6.1,2264,12,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,7.2,2264,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,4.2,2264,56,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,6.2,2264,10,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,5.2,2264,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2017,8.1,90,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2018,7.1,90,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2018,7.3,90,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2019,6.2,90,6,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,6.3,90,39,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.2,2264,10,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.3,2264,10,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,90,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.2,2264,6,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.3,2264,8,niño con < 50 % de los momentos esperados (DEC-011)
+2011,7.1,2264,3,niño con < 50 % de los momentos esperados (DEC-011)
+2011,7.2,2264,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,7.3,2264,2,niño con < 50 % de los momentos esperados (DEC-011)
+2012,6.1,2264,2,niño con < 50 % de los momentos esperados (DEC-011)
+2012,6.2,2264,2,niño con < 50 % de los momentos esperados (DEC-011)
+2012,6.3,2264,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,6.3,90,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,6.2,2264,1,niño con < 50 % de los momentos esperados (DEC-011)
+2017,6.3,90,16,niño con < 50 % de los momentos esperados (DEC-011)
+2017,7.1,2264,1,niño con < 50 % de los momentos esperados (DEC-011)
+2017,7.1,90,11,niño con < 50 % de los momentos esperados (DEC-011)
+2017,6.2,90,2,niño con < 50 % de los momentos esperados (DEC-011)
+2017,7.3,90,11,niño con < 50 % de los momentos esperados (DEC-011)
+2017,8.1,90,2,niño con < 50 % de los momentos esperados (DEC-011)
+2018,6.3,90,3,niño con < 50 % de los momentos esperados (DEC-011)
+2018,7.1,90,2,niño con < 50 % de los momentos esperados (DEC-011)
+2018,4.2,2264,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.3,90,84,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,7.2,2264,84,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,7.3,2264,15,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,6.2,2264,33,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,6.3,2264,76,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,7.1,2264,17,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,7.2,2264,17,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2012,6.1,2264,83,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2012,6.2,2264,30,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2013,6.2,2264,60,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2014,5.2,2264,5,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2019,6.2,90,72,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

@@ -1,9 +1,7 @@
-"mom","dominio","n","r","rho"
-"7.2","Lectura de palabras y texto",1513,0.644,0.64
-"7.2","Comprensión lectora",220,0.348,0.321
-"7.2","Denominación rápida (RAN)",221,0.205,0.226
-"8.2","Lectura de palabras y texto",1936,0.558,0.571
-"8.2","Comprensión lectora",468,0.268,0.145
-"8.2","Denominación rápida (RAN)",468,0.062,0.022
-"9.2","Lectura de palabras y texto",1537,0.567,0.561
-"10.2","Lectura de palabras y texto",1557,0.557,0.503
+mom,dominio,n,r,rho
+7.2,Lectura de palabras y texto,219,0.514,0.482
+7.2,Denominación rápida (RAN),217,0.365,0.291
+7.2,Comprensión lectora,218,0.346,0.318
+8.2,Lectura de palabras y texto,436,0.48,0.456
+8.2,Denominación rápida (RAN),436,0.399,0.394
+8.2,Comprensión lectora,436,0.377,0.329

@@ -1,0 +1,26 @@
+forma,mom,referencia,variante,N,P10,P25,P50
+10685,8.2,SIN Preleo,muestra a del control de calidad (sin DEC-013),175,9.3,18.7,25.3
+10685,8.2,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),176,9.3,18.7,25.3
+10685,8.2,SIN Preleo,principal,175,9.3,18.7,25.3
+10685,8.2,SIN Preleo,sin la regla del 50 % (DEC-011),176,9.3,18.7,25.3
+10685,8.2,todos,todos (CON + SIN + sin dato),514,9.1,16,24
+10685,9.2,SIN Preleo,muestra a del control de calidad (sin DEC-013),139,13.3,22,28
+10685,9.2,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),140,13.3,21.3,28
+10685,9.2,SIN Preleo,principal,139,13.3,22,28
+10685,9.2,SIN Preleo,sin la regla del 50 % (DEC-011),140,13.3,21.3,28
+10685,9.2,todos,todos (CON + SIN + sin dato),671,10.7,21.3,28
+10685,10.2,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),508,14.9,24,32
+10685,10.2,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),516,14.8,24,32
+10685,10.2,todos (sin SIN suficiente),principal,508,14.9,24,32
+10685,10.2,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),516,14.8,24,32
+10685,10.2,todos,todos (CON + SIN + sin dato),508,14.9,24,32
+10685,11.1,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),220,25.3,34.7,44
+10685,11.1,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),234,25.3,34.7,45.3
+10685,11.1,todos (sin SIN suficiente),principal,220,25.3,34.7,44
+10685,11.1,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),234,25.3,34.7,45.3
+10685,11.1,todos,todos (CON + SIN + sin dato),220,25.3,34.7,44
+10685,11.2,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),704,21.3,30.7,40
+10685,11.2,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),732,21.3,30.7,40
+10685,11.2,todos (sin SIN suficiente),principal,693,21.3,30.7,40
+10685,11.2,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),721,21.3,30.7,40
+10685,11.2,todos,todos (CON + SIN + sin dato),693,21.3,30.7,40

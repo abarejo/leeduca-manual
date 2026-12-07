@@ -1,1 +1,19 @@
-""
+cohorte,mom,forma,n,motivo
+2017,6.3,89,1,más de 250 aciertos por minuto (implausible)
+2018,7.1,89,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2019,6.2,89,6,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2019,6.3,89,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,6.3,89,39,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,89,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,6.3,89,1,niño con < 50 % de los momentos esperados (DEC-011)
+2017,6.3,89,15,niño con < 50 % de los momentos esperados (DEC-011)
+2017,7.1,89,11,niño con < 50 % de los momentos esperados (DEC-011)
+2017,6.2,89,2,niño con < 50 % de los momentos esperados (DEC-011)
+2018,6.3,89,3,niño con < 50 % de los momentos esperados (DEC-011)
+2018,7.1,89,2,niño con < 50 % de los momentos esperados (DEC-011)
+2019,6.2,89,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.3,89,84,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2019,6.2,89,66,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2019,6.1,89,7,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,6.1,89,38,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,5.3,89,1,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

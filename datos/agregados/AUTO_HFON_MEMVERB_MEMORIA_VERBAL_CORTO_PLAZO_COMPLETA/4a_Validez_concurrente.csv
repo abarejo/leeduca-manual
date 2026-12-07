@@ -1,7 +1,8 @@
-"mom","dominio","n","r","rho"
-"8.1","Conciencia fonológica",419,0.478,0.465
-"8.1","Denominación rápida (RAN)",413,0.214,0.187
-"8.1","Lectura de palabras y texto",414,0.203,0.161
-"8.2","Conciencia fonológica",499,0.504,0.473
-"8.2","Lectura de palabras y texto",487,0.287,0.292
-"8.2","Comprensión lectora",486,0.121,0.104
+mom,dominio,n,r,rho
+8.1,Conciencia fonológica,427,0.485,0.458
+8.1,Lectura de palabras y texto,427,0.23,0.174
+8.1,Denominación rápida (RAN),400,0.211,0.132
+8.2,Conciencia fonológica,499,0.504,0.472
+8.2,Lectura de palabras y texto,486,0.293,0.29
+8.2,Denominación rápida (RAN),212,0.218,0.196
+8.2,Comprensión lectora,486,0.116,0.099

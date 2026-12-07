@@ -1,9 +1,36 @@
-"cohorte","mom","forma","n","motivo"
-"2010","7.2","1893",46,"tiempo ausente o fuera del 0,5–99,5 %"
-"2011","5.1","530",904,"tiempo ausente o fuera del 0,5–99,5 %"
-"2011","8.1","1893",34,"tiempo ausente o fuera del 0,5–99,5 %"
-"2012","4.1","530",388,"tiempo ausente o fuera del 0,5–99,5 %"
-"2012","5.2","2094",62,"tiempo ausente o fuera del 0,5–99,5 %"
-"2012","7.2","1893",6,"tiempo ausente o fuera del 0,5–99,5 %"
-"2013","4.1","2094",294,"tiempo ausente o fuera del 0,5–99,5 %"
-"2013","4.2","2094",233,"tiempo ausente o fuera del 0,5–99,5 %"
+cohorte,mom,forma,n,motivo
+2010,7.2,1893,78,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2010,8.3,1893,19,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2010,9.1,1893,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2011,6.2,1893,9,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2011,6.2,2094,5,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2011,8.1,1893,41,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,4.1,530,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,5.2,1893,6,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,5.2,2094,71,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,7.2,1893,6,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2013,4.1,2094,309,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2013,4.2,2094,285,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2020,3.2,1893,5,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2020,5.2,1893,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2021,3.2,1893,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2022,3.2,1893,6,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2022,3.3,1893,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2010,4.3,530,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.2,1893,9,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.1,2094,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,8.1,1893,2,niño con < 50 % de los momentos esperados (DEC-011)
+2012,5.2,2094,4,niño con < 50 % de los momentos esperados (DEC-011)
+2012,7.2,1893,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,4.1,2094,30,niño con < 50 % de los momentos esperados (DEC-011)
+2013,4.2,2094,36,niño con < 50 % de los momentos esperados (DEC-011)
+2017,7.1,1893,1,niño con < 50 % de los momentos esperados (DEC-011)
+2019,5.2,1893,1,niño con < 50 % de los momentos esperados (DEC-011)
+2019,4.1,2094,7,niño con < 50 % de los momentos esperados (DEC-011)
+2020,3.2,1893,131,niño con < 50 % de los momentos esperados (DEC-011)
+2020,5.2,1893,1,niño con < 50 % de los momentos esperados (DEC-011)
+2021,3.2,1893,2,niño con < 50 % de los momentos esperados (DEC-011)
+2022,3.2,1893,3,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.2,1893,71,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2012,5.2,2094,1,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,3.2,1893,437,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

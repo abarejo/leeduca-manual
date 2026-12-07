@@ -1,1 +1,5 @@
-""
+cohorte,mom,forma,n,motivo
+2014,7.3,10760,1,sin aciertos válidos (o con marca KR)
+2017,7.2,10760,1,niño con < 50 % de los momentos esperados (DEC-011)
+2017,6.2,10760,1,niño con < 50 % de los momentos esperados (DEC-011)
+2015,6.3,10760,10,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

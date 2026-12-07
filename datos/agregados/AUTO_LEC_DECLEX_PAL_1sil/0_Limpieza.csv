@@ -1,3 +1,5 @@
-"cohorte","mom","forma","n","motivo"
-"2014","7.1","10757",40,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2015","6.2","10757",32,"aciertos o tiempo ausentes, o tiempo < 3 s"
+cohorte,mom,forma,n,motivo
+2013,8.3,10757,17,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,7.3,10757,24,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2015,6.3,10757,15,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2015,6.3,10757,12,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

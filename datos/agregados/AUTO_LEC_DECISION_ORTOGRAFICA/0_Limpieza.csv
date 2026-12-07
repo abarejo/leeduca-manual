@@ -1,6 +1,26 @@
-"cohorte","mom","forma","n","motivo"
-"2010","6.3","2039",9,"sin aciertos válidos"
-"2010","7.1","1937",34,"más aciertos que ítems (26)"
-"2010","8.1","1937",46,"más aciertos que ítems (26)"
-"2011","6.3","1937",5,"más aciertos que ítems (26)"
-"2011","7.2","1937",14,"más aciertos que ítems (26)"
+cohorte,mom,forma,n,motivo
+2010,7.3,1937,22,sin aciertos válidos (o con marca KR)
+2019,6.2,1937,1,sin aciertos válidos (o con marca KR)
+2010,6.3,2039,39,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.1,1937,8,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,2039,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.3,1937,8,niño con < 50 % de los momentos esperados (DEC-011)
+2011,7.2,1937,2,niño con < 50 % de los momentos esperados (DEC-011)
+2012,8.2,1937,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,7.2,1937,6,niño con < 50 % de los momentos esperados (DEC-011)
+2017,6.3,1937,14,niño con < 50 % de los momentos esperados (DEC-011)
+2017,7.1,1937,11,niño con < 50 % de los momentos esperados (DEC-011)
+2017,6.2,1937,2,niño con < 50 % de los momentos esperados (DEC-011)
+2017,7.3,1937,11,niño con < 50 % de los momentos esperados (DEC-011)
+2017,8.1,1937,2,niño con < 50 % de los momentos esperados (DEC-011)
+2018,6.3,1937,3,niño con < 50 % de los momentos esperados (DEC-011)
+2018,7.1,1937,2,niño con < 50 % de los momentos esperados (DEC-011)
+2018,4.2,1937,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.3,2039,84,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,7.1,1937,113,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,8.1,1937,23,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,6.3,1937,76,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,7.2,1937,17,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2019,6.2,1937,60,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2019,6.1,1937,15,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,6.1,1937,34,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

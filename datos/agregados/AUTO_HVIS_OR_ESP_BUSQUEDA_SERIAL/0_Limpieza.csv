@@ -1,4 +1,8 @@
-"cohorte","mom","forma","n","motivo"
-"2010","6.2","1987",13,"sin aciertos válidos"
-"2011","5.2","1987",5,"sin aciertos válidos"
-"2013","6.1","1987",559,"sin aciertos válidos"
+cohorte,mom,forma,n,motivo
+2010,7.3,1987,21,sin aciertos válidos (o con marca KR)
+2010,6.2,1987,43,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.2,1987,41,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,1987,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,4.3,1987,46,niño con < 50 % de los momentos esperados (DEC-011)
+2013,5.1,1987,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.2,1987,27,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

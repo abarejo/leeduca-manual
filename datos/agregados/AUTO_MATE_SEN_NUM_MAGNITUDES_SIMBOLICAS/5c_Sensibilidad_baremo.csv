@@ -1,0 +1,86 @@
+forma,mom,referencia,variante,N,P10,P25,P50
+2006,5.1,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),400,13,14,23
+2006,5.1,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),401,13,14,23
+2006,5.1,todos (sin SIN suficiente),principal,321,13,14,24
+2006,5.1,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),322,13,14,24
+2006,5.1,todos,todos (CON + SIN + sin dato),321,13,14,24
+2006,5.2,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),858,14,17,25
+2006,5.2,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),899,14,17,25
+2006,5.2,todos (sin SIN suficiente),principal,858,14,17,25
+2006,5.2,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),899,14,17,25
+2006,5.2,todos,todos (CON + SIN + sin dato),858,14,17,25
+2006,5.3,SIN Preleo,muestra a del control de calidad (sin DEC-013),336,14,18,25
+2006,5.3,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),338,14,18,25
+2006,5.3,SIN Preleo,principal,312,14,16,25
+2006,5.3,SIN Preleo,sin la regla del 50 % (DEC-011),314,14,16,25
+2006,5.3,todos,todos (CON + SIN + sin dato),319,14,16,25
+2006,6.1,SIN Preleo,muestra a del control de calidad (sin DEC-013),324,24,26,26
+2006,6.1,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),327,24,25,26
+2006,6.1,SIN Preleo,principal,324,24,26,26
+2006,6.1,SIN Preleo,sin la regla del 50 % (DEC-011),327,24,25,26
+2006,6.1,todos,todos (CON + SIN + sin dato),473,22.2,25,26
+2006,6.2,SIN Preleo,muestra a del control de calidad (sin DEC-013),252,14,25,26
+2006,6.2,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),263,14,24.5,26
+2006,6.2,SIN Preleo,principal,225,15,25,26
+2006,6.2,SIN Preleo,sin la regla del 50 % (DEC-011),233,14,25,26
+2006,6.2,todos,todos (CON + SIN + sin dato),842,14,25,26
+10750,6.3,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),118,11,15,21
+10750,6.3,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),118,11,15,21
+10750,6.3,todos (sin SIN suficiente),principal,108,11,15,21.5
+10750,6.3,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),108,11,15,21.5
+10750,6.3,todos,todos (CON + SIN + sin dato),108,11,15,21.5
+10750,7.3,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),168,6.7,17,25
+10750,7.3,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),168,6.7,17,25
+10750,7.3,todos (sin SIN suficiente),principal,168,6.7,17,25
+10750,7.3,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),168,6.7,17,25
+10750,7.3,todos,todos (CON + SIN + sin dato),168,6.7,17,25
+10750,8.2,SIN Preleo,muestra a del control de calidad (sin DEC-013),176,21,28,36
+10750,8.2,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),177,21,28,36
+10750,8.2,SIN Preleo,principal,176,21,28,36
+10750,8.2,SIN Preleo,sin la regla del 50 % (DEC-011),177,21,28,36
+10750,8.2,todos,todos (CON + SIN + sin dato),529,19,27,34
+10750,8.3,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),102,0.2,17,28
+10750,8.3,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),102,0.2,17,28
+10750,8.3,todos (sin SIN suficiente),principal,102,0.2,17,28
+10750,8.3,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),102,0.2,17,28
+10750,8.3,todos,todos (CON + SIN + sin dato),102,0.2,17,28
+10750,9.2,SIN Preleo,muestra a del control de calidad (sin DEC-013),137,24.6,33,38
+10750,9.2,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),138,24.7,33,38
+10750,9.2,SIN Preleo,principal,137,24.6,33,38
+10750,9.2,SIN Preleo,sin la regla del 50 % (DEC-011),138,24.7,33,38
+10750,9.2,todos,todos (CON + SIN + sin dato),623,25,32,38
+10747,10.2,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),145,15,24,31
+10747,10.2,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),146,15,24,31
+10747,10.2,todos (sin SIN suficiente),principal,145,15,24,31
+10747,10.2,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),146,15,24,31
+10747,10.2,todos,todos (CON + SIN + sin dato),145,15,24,31
+2006,10.2,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),320,11,20.8,28
+2006,10.2,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),324,11,20.8,28
+2006,10.2,todos (sin SIN suficiente),principal,320,11,20.8,28
+2006,10.2,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),324,11,20.8,28
+2006,10.2,todos,todos (CON + SIN + sin dato),320,11,20.8,28
+10750,11.1,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),261,29,37,39
+10750,11.1,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),276,30,36.8,39
+10750,11.1,todos (sin SIN suficiente),principal,261,29,37,39
+10750,11.1,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),276,30,36.8,39
+10750,11.1,todos,todos (CON + SIN + sin dato),261,29,37,39
+10747,11.2,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),144,25,29,36
+10747,11.2,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),144,25,29,36
+10747,11.2,todos (sin SIN suficiente),principal,143,25,29.5,36
+10747,11.2,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),143,25,29.5,36
+10747,11.2,todos,todos (CON + SIN + sin dato),143,25,29.5,36
+10750,11.2,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),213,25,34,39
+10750,11.2,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),219,24.8,34,39
+10750,11.2,todos (sin SIN suficiente),principal,213,25,34,39
+10750,11.2,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),219,24.8,34,39
+10750,11.2,todos,todos (CON + SIN + sin dato),213,25,34,39
+2006,11.2,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),337,17,25,33
+2006,11.2,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),352,17,26,33
+2006,11.2,todos (sin SIN suficiente),principal,337,17,25,33
+2006,11.2,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),352,17,26,33
+2006,11.2,todos,todos (CON + SIN + sin dato),337,17,25,33
+10747,12.2,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),141,32,37,40
+10747,12.2,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),141,32,37,40
+10747,12.2,todos (sin SIN suficiente),principal,141,32,37,40
+10747,12.2,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),141,32,37,40
+10747,12.2,todos,todos (CON + SIN + sin dato),141,32,37,40

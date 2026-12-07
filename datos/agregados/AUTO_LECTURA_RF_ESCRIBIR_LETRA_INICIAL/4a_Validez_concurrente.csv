@@ -1,17 +1,20 @@
-"mom","dominio","n","r","rho"
-"5.3","Conciencia fonológica",881,0.554,0.645
-"5.3","Conocimiento de letras",1556,0.475,0.604
-"5.3","Lectura de palabras y texto",1554,0.444,0.639
-"6.1","Conciencia fonológica",1697,0.655,0.613
-"6.1","Lectura de palabras y texto",1698,0.518,0.586
-"6.1","Conocimiento de letras",1698,0.376,0.509
-"6.1","Morfosintaxis oral",1690,0.327,0.325
-"6.1","Memoria verbal",1681,0.302,0.269
-"6.1","Denominación rápida (RAN)",1697,0.192,0.302
-"6.1","Vocabulario y comprensión oral",1697,0.164,0.184
-"6.2","Conciencia fonológica",266,0.126,0.295
-"6.2","Comprensión lectora",246,0.123,0.152
-"6.2","Lectura de palabras y texto",260,-0.163,0.019
-"7.1","Conciencia fonológica",266,0.221,0.204
-"7.1","Comprensión lectora",260,0.217,0.289
-"7.1","Lectura de palabras y texto",262,-0.031,0.094
+mom,dominio,n,r,rho
+5.3,Conocimiento de letras,1391,0.562,0.578
+5.3,Conciencia fonológica,850,0.549,0.638
+5.3,Lectura de palabras y texto,1375,0.428,0.638
+6.1,Conciencia fonológica,1520,0.656,0.565
+6.1,Conocimiento de letras,1519,0.536,0.504
+6.1,Lectura de palabras y texto,1518,0.535,0.557
+6.1,Denominación rápida (RAN),1440,0.324,0.318
+6.1,Morfosintaxis oral,1515,0.318,0.275
+6.1,Memoria verbal,1500,0.3,0.258
+6.1,Vocabulario y comprensión oral,1521,0.164,0.172
+6.3,Lectura de palabras y texto,155,0.17,0.17
+6.3,Conciencia fonológica,126,0.146,0.31
+6.3,Comprensión lectora,145,-0.022,0.021
+7.3,Comprensión lectora,230,0.289,0.36
+7.3,Conciencia fonológica,193,0.111,0.167
+7.3,Lectura de palabras y texto,237,0.106,0.127
+8.3,Conciencia fonológica,106,0.237,0.299
+8.3,Comprensión lectora,116,0.065,0.16
+8.3,Lectura de palabras y texto,118,-0.01,0.201

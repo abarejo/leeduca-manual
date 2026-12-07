@@ -1,5 +1,9 @@
-"cohorte","mom","forma","n","motivo"
-"2010","7.1","1940",247,"más aciertos que ítems (12)"
-"2010","8.2","1940",226,"más aciertos que ítems (12)"
-"2011","8.1","1940",175,"más aciertos que ítems (12)"
-"2012","7.1","1940",66,"más aciertos que ítems (12)"
+cohorte,mom,forma,n,motivo
+2010,6.2,2009,42,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.1,1940,9,niño con < 50 % de los momentos esperados (DEC-011)
+2011,8.1,1940,4,niño con < 50 % de los momentos esperados (DEC-011)
+2012,7.1,1940,1,niño con < 50 % de los momentos esperados (DEC-011)
+2017,7.1,1940,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.2,2009,27,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,7.1,1940,112,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2012,7.1,1940,13,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
