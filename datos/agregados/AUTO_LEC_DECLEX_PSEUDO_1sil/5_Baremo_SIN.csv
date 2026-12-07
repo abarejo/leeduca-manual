@@ -1,3 +1,4 @@
-"forma","mom","referencia","N","cohortes","P5","P10","P16","P25","P50","P75","P90","P95"
-"10758","6.2","todos (sin SIN suficiente)",246,"2015",4,5.4,6.7,8.4,13.7,20.4,25.7,28.8
-"10758","7.1","todos (sin SIN suficiente)",218,"2014",8.1,10.8,12.3,16.3,21.5,28.7,34.6,39
+forma,mom,referencia,N,cohortes,P5,P10,P16,P25,P50,P75,P90,P95
+10758,6.3,todos (sin SIN suficiente),146,2015,4,5.4,6.9,8.4,13.2,18.9,25.5,29.6
+10758,7.3,todos (sin SIN suficiente),219,2014,4.3,6.1,9.6,12.4,19,25.8,31.8,37
+10758,8.3,todos (sin SIN suficiente),108,2013,7,10.8,14.8,18,26,34,45.8,58.4

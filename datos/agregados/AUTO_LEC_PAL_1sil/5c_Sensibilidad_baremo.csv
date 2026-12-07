@@ -1,0 +1,31 @@
+forma,mom,referencia,variante,N,P10,P25,P50
+69,5.1,SIN Preleo,muestra a del control de calidad (sin DEC-013),437,0,0,0
+69,5.1,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),443,0,0,0
+69,5.1,SIN Preleo,principal,437,0,0,0
+69,5.1,SIN Preleo,sin la regla del 50 % (DEC-011),443,0,0,0
+69,5.1,todos,todos (CON + SIN + sin dato),689,0,0,0
+69,5.2,SIN Preleo,muestra a del control de calidad (sin DEC-013),730,0,0,4.4
+69,5.2,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),733,0,0,4.4
+69,5.2,SIN Preleo,principal,657,0,0,5.4
+69,5.2,SIN Preleo,sin la regla del 50 % (DEC-011),659,0,0,5.4
+69,5.2,todos,todos (CON + SIN + sin dato),871,0,0,5.4
+69,5.3,SIN Preleo,muestra a del control de calidad (sin DEC-013),738,0,0,8.6
+69,5.3,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),739,0,0,8.6
+69,5.3,SIN Preleo,principal,630,0,0,9.6
+69,5.3,SIN Preleo,sin la regla del 50 % (DEC-011),631,0,0,9.5
+69,5.3,todos,todos (CON + SIN + sin dato),1650,0,1.1,9.8
+69,6.1,SIN Preleo,muestra a del control de calidad (sin DEC-013),984,0,8,24.4
+69,6.1,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),1002,0,7.9,24.4
+69,6.1,SIN Preleo,principal,902,0,7.2,24.1
+69,6.1,SIN Preleo,sin la regla del 50 % (DEC-011),919,0,7.2,24.1
+69,6.1,todos,todos (CON + SIN + sin dato),2534,1,8.7,23.7
+69,6.2,SIN Preleo,muestra a del control de calidad (sin DEC-013),940,6.4,22.8,38.7
+69,6.2,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),952,6.4,22.9,38.7
+69,6.2,SIN Preleo,principal,823,4.3,21.4,37.5
+69,6.2,SIN Preleo,sin la regla del 50 % (DEC-011),832,4.3,21.6,37.5
+69,6.2,todos,todos (CON + SIN + sin dato),1693,6.7,22.7,37.7
+69,6.3,SIN Preleo,muestra a del control de calidad (sin DEC-013),573,19,33.8,47
+69,6.3,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),580,19,34,47
+69,6.3,SIN Preleo,principal,546,18.8,33.6,47
+69,6.3,SIN Preleo,sin la regla del 50 % (DEC-011),551,18.9,33.7,47
+69,6.3,todos,todos (CON + SIN + sin dato),1132,21.9,35,46.9

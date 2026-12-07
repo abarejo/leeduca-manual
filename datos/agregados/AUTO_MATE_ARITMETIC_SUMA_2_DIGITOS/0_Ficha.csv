@@ -1,2 +1,2 @@
-"tarea_canonica","tarea","familia","puntuacion","codigos","clase","items","circular_con_etiqueta"
-"MATE_ARITMETIC_SUMA_2_DIGITOS","Sumas de dos dígitos","A","Aciertos","10751","C",,FALSE
+tarea,familia,puntuacion,codigos,clase,items,circular_con_etiqueta,puntuacion_sin_practica,pct_corregidas,fuente,muestra_qc,regla_50,con_marca_aciertos,con_marca_tiempo,con_marca_velocidad
+Sumas de dos dígitos,A,Aciertos,10751,C,,FALSE,FALSE,,base 1.0 · ejecucion_2026-12-07_192147,b,TRUE,0,0,0

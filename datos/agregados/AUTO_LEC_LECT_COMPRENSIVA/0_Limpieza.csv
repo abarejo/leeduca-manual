@@ -1,27 +1,101 @@
-"cohorte","mom","forma","n","motivo"
-"2010","11.2","10738",16,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","11.2","10741",10,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","6.3","2044",26,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","6.3","2045",34,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","7.1","2044",5,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","7.2","2045",4,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","7.3","2044",1,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","7.3","2045",1,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","8.1","2044",2,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","8.1","2045",2,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","8.2","2044",2,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","8.2","2045",1,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","10.2","10738",20,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","10.2","10741",12,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","6.1","2044",780,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","6.2","2044",26,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","6.3","2045",12,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","7.1","2044",6,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","7.1","2045",4,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","7.2","3981",6,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","7.2","4098",1,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2012","7.2","2044",4,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2012","9.2","10738",9,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2012","9.2","10741",3,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2014","7.1","10741",23,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2015","6.2","10741",14,"aciertos o tiempo ausentes, o tiempo < 3 s"
+cohorte,mom,forma,n,motivo
+2010,11.2,2044,42,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,11.2,2045,44,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,12.1,2044,5,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,12.1,2045,9,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,12.2,2044,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,12.2,2045,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,6.3,2044,30,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,6.3,2045,31,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,7.1,2044,8,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,7.2,2044,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,7.2,2045,9,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,7.3,2044,12,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,7.3,2045,18,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,8.1,2044,4,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,8.1,2045,3,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,8.2,2045,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,10.2,2044,36,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,10.2,2045,33,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,11.1,2044,43,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,11.1,2045,64,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,11.2,2044,13,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,11.2,2045,20,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,5.3,2044,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,5.3,2045,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,6.2,2044,69,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,6.2,2045,16,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,6.3,2045,30,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,7.1,2044,9,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,7.1,2045,6,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,7.2,2044,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,7.2,2045,7,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,5.2,2044,12,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,5.2,2045,6,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,7.2,2044,4,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,11.2,10738,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,11.2,10741,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,4.2,2044,10,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,4.2,2045,11,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,10.2,10741,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,5.2,2044,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,6.2,2044,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2015,9.2,10738,6,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2015,9.2,10741,8,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2016,6.2,2044,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2018,4.2,2044,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2018,4.2,2045,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2020,2.1,2044,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,6.3,2044,34,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.3,2045,34,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.1,2044,8,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.2,2045,10,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.3,2044,9,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.3,2045,9,niño con < 50 % de los momentos esperados (DEC-011)
+2010,11.2,2044,15,niño con < 50 % de los momentos esperados (DEC-011)
+2010,11.2,2045,19,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,2044,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,2045,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.2,2044,5,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.3,2045,7,niño con < 50 % de los momentos esperados (DEC-011)
+2011,7.1,2044,2,niño con < 50 % de los momentos esperados (DEC-011)
+2011,7.1,2045,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,7.2,2044,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,10.2,2044,10,niño con < 50 % de los momentos esperados (DEC-011)
+2011,10.2,2045,9,niño con < 50 % de los momentos esperados (DEC-011)
+2011,11.2,2044,6,niño con < 50 % de los momentos esperados (DEC-011)
+2011,11.2,2045,6,niño con < 50 % de los momentos esperados (DEC-011)
+2011,11.1,2044,13,niño con < 50 % de los momentos esperados (DEC-011)
+2011,11.1,2045,13,niño con < 50 % de los momentos esperados (DEC-011)
+2012,7.2,2044,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,8.2,2044,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,8.2,2045,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,9.2,10738 · aciertos,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,9.2,10741 · aciertos,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,7.2,2044,7,niño con < 50 % de los momentos esperados (DEC-011)
+2013,7.2,3981,5,niño con < 50 % de los momentos esperados (DEC-011)
+2013,7.2,2045,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,8.2,10738 · aciertos,2,niño con < 50 % de los momentos esperados (DEC-011)
+2013,8.2,10741 · aciertos,2,niño con < 50 % de los momentos esperados (DEC-011)
+2014,6.2,2044,3,niño con < 50 % de los momentos esperados (DEC-011)
+2014,6.2,3981,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.3,2044,76,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,6.3,2045,76,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,7.1,2044,113,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,7.2,2045,84,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,7.3,2044,15,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,7.3,2045,15,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,8.1,2044,23,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,8.1,2045,23,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,11.2,2045,8,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,11.2,10738 · aciertos,1,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,11.2,10741 · aciertos,1,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,11.2,2044,4,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,6.2,2044,29,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,6.3,2045,76,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,7.1,2044,6,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,7.1,2045,5,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,7.2,2045,8,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,7.2,2044,4,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2014,5.2,2044,6,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2015,6.3,10741 · aciertos,9,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

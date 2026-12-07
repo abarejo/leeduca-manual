@@ -1,3 +1,4 @@
-"mom","forma_1","forma_2","referencia","n_1","n_2","cohortes_1","cohortes_2","M_1","M_2","DT_1","DT_2","d_2_menos_1","razon_DT","mismos_ninos","veredicto","n_igualacion","r_entre_formas","pendiente","intercepto"
-"4.1","2092","222","SIN Preleo",565,388,"2013","2012",7.9,3.12,1.87,1.35,-2.85,0.72,0,"escalas distintas",0,,,
-"5.1","2092","222","todos",319,898,"2012","2011",8.53,3.62,2.06,1.48,-2.98,0.72,0,"escalas distintas",0,,,
+mom,forma_1,forma_2,referencia,n_1,n_2,cohortes_1,cohortes_2,M_1,M_2,DT_1,DT_2,d_2_menos_1,razon_DT,mismos_ninos,veredicto,n_igualacion,r_entre_formas,pendiente,intercepto
+5.1,2092,222,todos,321,855,2012,2011,8.54,3.65,2.06,1.46,-2.97,0.71,0,escalas distintas,0,,,
+4.1,2092,222,SIN Preleo,520,362,2013,2012,7.94,3.12,1.84,1.36,-2.91,0.74,0,escalas distintas,0,,,
+4.2,2092,222,todos,1040,41,"2015, 2019, 2020, 2021, 2022","2012, 2019",8.76,3.24,2.24,1.16,-2.49,0.52,0,escalas distintas,0,,,

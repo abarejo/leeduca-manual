@@ -1,0 +1,6 @@
+variable,mom,n,efecto,p
+Colegio (CCI),4.1,786,0.138,
+Colegio (CCI),5.1,794,0.144,
+ISE del centro (ρ),4.1,786,-0.109,0.002
+ISE del centro (ρ),5.1,794,-0.065,0.065
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",5.1,794,0.205,0.011

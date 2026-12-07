@@ -1,0 +1,11 @@
+forma,mom,referencia,variante,N,P10,P25,P50
+1834,4.2,SIN Preleo,muestra a del control de calidad (sin DEC-013),369,0,1,6
+1834,4.2,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),385,0,1,5
+1834,4.2,SIN Preleo,principal,369,0,1,6
+1834,4.2,SIN Preleo,sin la regla del 50 % (DEC-011),385,0,1,5
+1834,4.2,todos,todos (CON + SIN + sin dato),373,0,1,6
+1834,4.3,SIN Preleo,muestra a del control de calidad (sin DEC-013),525,0,1,7
+1834,4.3,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),571,0,1,8
+1834,4.3,SIN Preleo,principal,525,0,1,7
+1834,4.3,SIN Preleo,sin la regla del 50 % (DEC-011),571,0,1,8
+1834,4.3,todos,todos (CON + SIN + sin dato),2575,0,2,8

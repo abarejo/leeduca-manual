@@ -1,2 +1,6 @@
-"mom","cohorte","sesion","curso_escolar","plataforma","forma","N","SIN","CON","colegios","pct_con_ISE"
-"4.1","2012","154","2016/17","antigua","1904",384,384,0,17,71
+mom,cohorte,sesion,curso_escolar,plataforma,forma,N,SIN,CON,colegios,pct_con_ISE
+4.1,2012,154,2016/17,antigua,1904,360,360,0,17,81
+4.2,2012,154,2016/17,antigua,1904,7,7,0,4,86
+4.3,2012,154,2016/17,antigua,1904,3,1,0,2,100
+6.1,2010,152,2016/17,antigua,1904,9,1,8,7,100
+7.2,2015,925,2022/23,nueva,1904,1,0,0,1,100

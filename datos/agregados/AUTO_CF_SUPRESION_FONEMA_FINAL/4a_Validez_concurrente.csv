@@ -1,9 +1,10 @@
-"mom","dominio","n","r","rho"
-"5.2","Conciencia fonológica",1939,0.537,0.543
-"5.2","Lectura de palabras y texto",988,0.435,0.528
-"5.2","Morfosintaxis oral",1273,0.364,0.369
-"5.2","Vocabulario y comprensión oral",894,0.256,0.248
-"5.2","Conocimiento de letras",1371,0.246,0.398
-"5.2","Denominación rápida (RAN)",1887,0.108,0.086
-"5.3","Conocimiento de letras",853,0.462,0.566
-"5.3","Denominación rápida (RAN)",859,0.094,0.124
+mom,dominio,n,r,rho
+5.2,Conciencia fonológica,2011,0.577,0.591
+5.2,Lectura de palabras y texto,902,0.516,0.557
+5.2,Conocimiento de letras,1425,0.458,0.463
+5.2,Morfosintaxis oral,1379,0.362,0.355
+5.2,Vocabulario y comprensión oral,1358,0.3,0.29
+5.2,Denominación rápida (RAN),2034,0.288,0.297
+5.2,Memoria verbal,518,0.261,0.305
+5.3,Conocimiento de letras,755,0.448,0.562
+5.3,Denominación rápida (RAN),760,0.102,0.126

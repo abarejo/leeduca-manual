@@ -1,25 +1,16 @@
-"variable","mom","n","efecto","p"
-"ISE del centro (ρ)","4.1",509,-0.024,0.596
-"Sexo (d niña − niño; codificación en revisión)","4.1",731,0.174,0.018
-"Edad relativa (ρ con la edad en meses)","4.1",723,0.131,0
-"Colegio (CCI)","4.1",731,0.04,
-"ISE del centro (ρ)","4.2",245,-0.124,0.052
-"Sexo (d niña − niño; codificación en revisión)","4.2",358,0.293,0.006
-"Edad relativa (ρ con la edad en meses)","4.2",355,0.14,0.008
-"Colegio (CCI)","4.2",358,0.187,
-"ISE del centro (ρ)","5.1",1919,0.009,0.683
-"Sexo (d niña − niño; codificación en revisión)","5.1",1935,-0.009,0.843
-"Edad relativa (ρ con la edad en meses)","5.1",1921,0.024,0.289
-"Colegio (CCI)","5.1",1943,0.002,
-"ISE del centro (ρ)","5.2",800,0.026,0.463
-"Sexo (d niña − niño; codificación en revisión)","5.2",799,0.102,0.149
-"Edad relativa (ρ con la edad en meses)","5.2",795,0.111,0.002
-"Colegio (CCI)","5.2",801,0.029,
-"ISE del centro (ρ)","6.1",1624,0.07,0.005
-"Sexo (d niña − niño; codificación en revisión)","6.1",1632,0.043,0.386
-"Edad relativa (ρ con la edad en meses)","6.1",1627,0.068,0.006
-"Colegio (CCI)","6.1",1637,0.06,
-"ISE del centro (ρ)","6.2",1289,0.14,0
-"Sexo (d niña − niño; codificación en revisión)","6.2",1285,0.047,0.402
-"Edad relativa (ρ con la edad en meses)","6.2",1286,0.034,0.229
-"Colegio (CCI)","6.2",1289,0.097,
+variable,mom,n,efecto,p
+Colegio (CCI),4.1,353,0.097,
+Colegio (CCI),4.2,358,0.203,
+Colegio (CCI),5.1,1092,0.033,
+Colegio (CCI),5.2,763,0.037,
+Colegio (CCI),6.1,1439,0.059,
+Colegio (CCI),6.2,1210,0.079,
+ISE del centro (ρ),4.1,285,-0.079,0.186
+ISE del centro (ρ),4.2,290,-0.191,0.001
+ISE del centro (ρ),5.1,1089,0.012,0.695
+ISE del centro (ρ),5.2,763,0.066,0.067
+ISE del centro (ρ),6.1,1439,0.099,0
+ISE del centro (ρ),6.2,1187,0.164,0
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",5.1,1086,0.017,0.817
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",6.1,1437,0.051,0.482
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",6.2,1208,-0.016,0.789

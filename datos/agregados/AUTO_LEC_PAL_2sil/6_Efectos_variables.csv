@@ -1,41 +1,32 @@
-"variable","mom","n","efecto","p"
-"ISE del centro (ρ)","5.2",880,0.171,0
-"Sexo (d niña − niño; codificación en revisión)","5.2",901,-0.137,0.04
-"Edad relativa (ρ con la edad en meses)","5.2",900,0.124,0
-"Colegio (CCI)","5.2",920,0.16,
-"ISE del centro (ρ)","5.3",1724,0.154,0
-"Sexo (d niña − niño; codificación en revisión)","5.3",1743,-0.108,0.023
-"Edad relativa (ρ con la edad en meses)","5.3",1740,0.184,0
-"Colegio (CCI)","5.3",1750,0.149,
-"ISE del centro (ρ)","6.1",1976,0.157,0
-"Sexo (d niña − niño; codificación en revisión)","6.1",1983,-0.028,0.532
-"Edad relativa (ρ con la edad en meses)","6.1",1974,0.115,0
-"Colegio (CCI)","6.1",1995,0.164,
-"ISE del centro (ρ)","6.2",3643,0.14,0
-"Sexo (d niña − niño; codificación en revisión)","6.2",3671,-0.092,0.005
-"Edad relativa (ρ con la edad en meses)","6.2",3661,0.065,0
-"Colegio (CCI)","6.2",3691,0.173,
-"ISE del centro (ρ)","6.3",3158,0.124,0
-"Sexo (d niña − niño; codificación en revisión)","6.3",3147,-0.048,0.182
-"Edad relativa (ρ con la edad en meses)","6.3",3134,0.08,0
-"Colegio (CCI)","6.3",3162,0.133,
-"ISE del centro (ρ)","7.1",1491,0.111,0
-"Sexo (d niña − niño; codificación en revisión)","7.1",1529,-0.114,0.025
-"Edad relativa (ρ con la edad en meses)","7.1",1525,0.031,0.225
-"Colegio (CCI)","7.1",1534,0.108,
-"ISE del centro (ρ)","7.2",726,0.166,0
-"Sexo (d niña − niño; codificación en revisión)","7.2",790,-0.096,0.178
-"Edad relativa (ρ con la edad en meses)","7.2",789,-0.006,0.863
-"Colegio (CCI)","7.2",794,0.122,
-"ISE del centro (ρ)","7.3",419,0.112,0.022
-"Sexo (d niña − niño; codificación en revisión)","7.3",416,-0.167,0.088
-"Edad relativa (ρ con la edad en meses)","7.3",416,0.004,0.937
-"Colegio (CCI)","7.3",419,0.145,
-"ISE del centro (ρ)","8.1",535,0.202,0
-"Sexo (d niña − niño; codificación en revisión)","8.1",524,-0.102,0.241
-"Edad relativa (ρ con la edad en meses)","8.1",523,-0.023,0.603
-"Colegio (CCI)","8.1",535,0.101,
-"ISE del centro (ρ)","8.3",473,0.154,0.001
-"Sexo (d niña − niño; codificación en revisión)","8.3",467,-0.041,0.656
-"Edad relativa (ρ con la edad en meses)","8.3",466,-0.057,0.223
-"Colegio (CCI)","8.3",473,0.148,
+variable,mom,n,efecto,p
+Colegio (CCI),5.2,843,0.118,
+Colegio (CCI),5.3,1591,0.128,
+Colegio (CCI),6.1,1923,0.158,
+Colegio (CCI),6.2,2594,0.121,
+Colegio (CCI),6.3,2231,0.107,
+Colegio (CCI),7.1,1701,0.08,
+Colegio (CCI),7.2,844,0.091,
+Colegio (CCI),7.3,963,0.089,
+Colegio (CCI),8.1,597,0.064,
+Colegio (CCI),8.3,516,0.13,
+ISE del centro (ρ),5.2,802,0.121,0.001
+ISE del centro (ρ),5.3,1566,0.143,0
+ISE del centro (ρ),6.1,1830,0.191,0
+ISE del centro (ρ),6.2,2551,0.145,0
+ISE del centro (ρ),6.3,2205,0.125,0
+ISE del centro (ρ),7.1,1497,0.141,0
+ISE del centro (ρ),7.2,828,0.178,0
+ISE del centro (ρ),7.3,923,0.139,0
+ISE del centro (ρ),8.1,577,0.165,0
+ISE del centro (ρ),8.2,128,0.089,0.317
+ISE del centro (ρ),8.3,515,0.149,0.001
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",5.2,837,-0.056,0.495
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",5.3,1585,-0.042,0.422
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",6.1,1867,0.015,0.786
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",6.2,2587,0.001,0.974
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",6.3,2225,0.017,0.701
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",7.1,1598,0.033,0.556
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",7.2,843,0.123,0.108
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",7.3,960,0.062,0.406
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",8.1,580,-0.059,0.529
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",8.3,511,-0.108,0.314

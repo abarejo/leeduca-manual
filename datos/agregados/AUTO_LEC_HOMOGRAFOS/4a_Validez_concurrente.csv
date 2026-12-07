@@ -1,7 +1,13 @@
-"mom","dominio","n","r","rho"
-"9.2","Lectura de palabras y texto",387,0.113,0.306
-"9.2","Comprensión lectora",387,0.096,0.087
-"10.2","Lectura de palabras y texto",427,0.248,0.363
-"10.2","Comprensión lectora",426,0.085,0.101
-"11.2","Comprensión lectora",424,0.185,0.17
-"11.2","Lectura de palabras y texto",425,0.129,0.381
+mom,dominio,n,r,rho
+7.3,Lectura de palabras y texto,147,0.624,0.711
+7.3,Comprensión lectora,147,0.174,0.252
+8.2,Lectura de palabras y texto,510,0.151,0.101
+8.2,Comprensión lectora,510,0.145,0.148
+9.2,Comprensión lectora,667,0.127,0.121
+9.2,Lectura de palabras y texto,654,0.027,0.111
+10.2,Lectura de palabras y texto,467,0.277,0.334
+10.2,Comprensión lectora,455,0.088,0.049
+11.1,Lectura de palabras y texto,255,0.574,0.546
+11.1,Comprensión lectora,260,0.061,0.037
+11.2,Lectura de palabras y texto,662,0.38,0.391
+11.2,Comprensión lectora,669,0.203,0.136

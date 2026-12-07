@@ -1,0 +1,36 @@
+forma,mom,referencia,variante,N,P10,P25,P50
+522,4.1,SIN Preleo,muestra a del control de calidad (sin DEC-013),366,5,7,9
+522,4.1,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),380,5,7,9
+522,4.1,SIN Preleo,principal,366,5,7,9
+522,4.1,SIN Preleo,sin la regla del 50 % (DEC-011),380,5,7,9
+522,4.1,todos,todos (CON + SIN + sin dato),1155,6,7,10
+1942,5.1,SIN Preleo,muestra a del control de calidad (sin DEC-013),330,4,6,8
+1942,5.1,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),332,4,6,8
+1942,5.1,SIN Preleo,principal,317,4,6,8
+1942,5.1,SIN Preleo,sin la regla del 50 % (DEC-011),319,4,6,8
+1942,5.1,todos,todos (CON + SIN + sin dato),635,5,7,9
+522,5.1,SIN Preleo,muestra a del control de calidad (sin DEC-013),231,8,9,11
+522,5.1,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),261,8,9,11
+522,5.1,SIN Preleo,principal,231,8,9,11
+522,5.1,SIN Preleo,sin la regla del 50 % (DEC-011),261,8,9,11
+522,5.1,todos,todos (CON + SIN + sin dato),1660,7,9,11
+1942,6.1,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),739,6,8,10
+1942,6.1,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),752,6,8,10
+1942,6.1,todos (sin SIN suficiente),principal,694,6,8,10
+1942,6.1,todos (sin SIN suficiente),sin la regla del 50 % (DEC-011),707,6,8,10
+1942,6.1,todos,todos (CON + SIN + sin dato),694,6,8,10
+522,6.1,SIN Preleo,muestra a del control de calidad (sin DEC-013),250,8,10,12
+522,6.1,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),263,8,10,12
+522,6.1,SIN Preleo,principal,250,8,10,12
+522,6.1,SIN Preleo,sin la regla del 50 % (DEC-011),263,8,10,12
+522,6.1,todos,todos (CON + SIN + sin dato),813,8,10,12
+1942,6.2,SIN Preleo,muestra a del control de calidad (sin DEC-013),376,6,8,10
+1942,6.2,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),376,6,8,10
+1942,6.2,SIN Preleo,principal,319,6,8,10
+1942,6.2,SIN Preleo,sin la regla del 50 % (DEC-011),319,6,8,10
+1942,6.2,todos,todos (CON + SIN + sin dato),529,6,8,10
+1942,7.1,SIN Preleo,muestra a del control de calidad (sin DEC-013),259,7,9,12
+1942,7.1,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),262,7,9,11
+1942,7.1,SIN Preleo,principal,259,7,9,12
+1942,7.1,SIN Preleo,sin la regla del 50 % (DEC-011),262,7,9,11
+1942,7.1,todos,todos (CON + SIN + sin dato),692,7,9,11

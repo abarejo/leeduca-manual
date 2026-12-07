@@ -1,1 +1,8 @@
-""
+cohorte,mom,forma,n,motivo
+2011,6.2,2267,40,sin aciertos válidos (o con marca KR)
+2012,5.2,2267,26,sin aciertos válidos (o con marca KR)
+2013,4.2,2267,65,sin aciertos válidos (o con marca KR)
+2010,7.2,2267,10,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.2,2267,5,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.2,2267,84,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,6.2,2267,35,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

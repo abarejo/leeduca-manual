@@ -1,2 +1,4 @@
-"cohorte","mom","forma","n","motivo"
-"2012","4.1","1911",6,"sin aciertos válidos"
+cohorte,mom,forma,n,motivo
+2012,4.1,1911,15,niño con < 50 % de los momentos esperados (DEC-011)
+2012,4.3,1911,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,4.2,1911,2,niño con < 50 % de los momentos esperados (DEC-011)

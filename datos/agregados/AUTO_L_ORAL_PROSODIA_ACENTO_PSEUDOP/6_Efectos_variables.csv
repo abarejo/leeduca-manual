@@ -1,13 +1,7 @@
-"variable","mom","n","efecto","p"
-"ISE del centro (ρ)","4.1",573,-0.011,0.802
-"Sexo (d niña − niño; codificación en revisión)","4.1",570,0.148,0.076
-"Edad relativa (ρ con la edad en meses)","4.1",572,0.015,0.723
-"Colegio (CCI)","4.1",573,0.117,
-"ISE del centro (ρ)","4.2",566,0.096,0.022
-"Sexo (d niña − niño; codificación en revisión)","4.2",563,0.149,0.079
-"Edad relativa (ρ con la edad en meses)","4.2",566,0.079,0.061
-"Colegio (CCI)","4.2",566,0.185,
-"ISE del centro (ρ)","5.2",301,-0.104,0.073
-"Sexo (d niña − niño; codificación en revisión)","5.2",325,0.014,0.896
-"Edad relativa (ρ con la edad en meses)","5.2",321,0.215,0
-"Colegio (CCI)","5.2",327,0.25,
+variable,mom,n,efecto,p
+Colegio (CCI),4.1,523,0.121,
+Colegio (CCI),4.2,524,0.166,
+Colegio (CCI),5.2,299,0.231,
+ISE del centro (ρ),4.1,496,0.028,0.529
+ISE del centro (ρ),4.2,497,0.117,0.009
+ISE del centro (ρ),5.2,297,0.123,0.034

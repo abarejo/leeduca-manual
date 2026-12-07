@@ -1,19 +1,101 @@
-"cohorte","mom","forma","n","motivo"
-"2010","5.3","535",11,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","6.1","1887",830,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","6.1","67",1,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","5.3","67",2,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","6.1","1887",698,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2012","5.2","535",2,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2012","5.3","535",1,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2013","4.2","535",12,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2013","4.3","1887",491,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2013","4.3","535",7,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2013","5.1","67",3,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2013","5.2","1887",538,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2013","5.2","67",5,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2013","5.3","67",2,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2014","4.2","535",3,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2014","4.3","535",2,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2014","5.2","5431",377,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2014","5.2","67",2,"aciertos o tiempo ausentes, o tiempo < 3 s"
+cohorte,mom,forma,n,motivo
+2008,6.1,67,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,6.1,1887,826,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,6.1,67,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,7.1,1887,11,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,7.3,1887,17,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,7.3,535 · antigua,46,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,5.1,1887,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,5.3,67,3,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,6.1,1887,680,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,6.2,535 · antigua,23,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,8.2,535 · nueva,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,5.2,535 · antigua,3,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,5.3,535 · antigua,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,6.2,1887,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,4.2,535 · antigua,12,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,4.3,1887,491,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,4.3,535 · antigua,7,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,5.1,67,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,5.2,1887,536,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,5.2,67,5,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,5.3,67,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,4.2,535 · nueva,3,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,4.3,535 · nueva,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,5.2,5431,339,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,5.2,67,3,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2018,5.2,67,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2018,5.3,67,1,más de 250 aciertos por minuto (implausible)
+2018,6.1,535 · nueva,1,más de 250 aciertos por minuto (implausible)
+2018,6.1,535 · nueva,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2019,5.1,535 · nueva,43,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2019,6.1,67,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2019,6.2,67,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2020,4.1,535 · nueva,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2020,5.1,535 · nueva,2,más de 250 aciertos por minuto (implausible)
+2020,5.1,535 · nueva,11,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2020,5.2,67,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2020,5.3,67,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2021,5.1,67,1,más de 250 aciertos por minuto (implausible)
+2023,3.1,67,1,más de 250 aciertos por minuto (implausible)
+2010,4.3,535 · antigua,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,5.3,535 · antigua,95,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.1,67,54,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.1,1887,6,niño con < 50 % de los momentos esperados (DEC-011)
+2011,4.3,535 · antigua,78,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,67,37,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.1,67,13,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.1,1887,2,niño con < 50 % de los momentos esperados (DEC-011)
+2012,5.2,535 · antigua,3,niño con < 50 % de los momentos esperados (DEC-011)
+2012,5.3,535 · antigua,2,niño con < 50 % de los momentos esperados (DEC-011)
+2013,4.2,535 · antigua,43,niño con < 50 % de los momentos esperados (DEC-011)
+2013,5.3,1887,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,4.3,535 · antigua,47,niño con < 50 % de los momentos esperados (DEC-011)
+2013,5.3,535 · nueva,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,4.3,1887,5,niño con < 50 % de los momentos esperados (DEC-011)
+2013,5.1,67,11,niño con < 50 % de los momentos esperados (DEC-011)
+2013,5.2,67,2,niño con < 50 % de los momentos esperados (DEC-011)
+2013,5.3,67,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,6.1,67,4,niño con < 50 % de los momentos esperados (DEC-011)
+2013,7.2,67,1,niño con < 50 % de los momentos esperados (DEC-011)
+2014,4.2,535 · nueva,2,niño con < 50 % de los momentos esperados (DEC-011)
+2014,6.2,67,3,niño con < 50 % de los momentos esperados (DEC-011)
+2017,6.1,67,1,niño con < 50 % de los momentos esperados (DEC-011)
+2017,6.2,67,4,niño con < 50 % de los momentos esperados (DEC-011)
+2018,5.1,535 · nueva,2,niño con < 50 % de los momentos esperados (DEC-011)
+2018,5.3,67,5,niño con < 50 % de los momentos esperados (DEC-011)
+2018,3.2,535 · nueva,1,niño con < 50 % de los momentos esperados (DEC-011)
+2018,5.2,67,1,niño con < 50 % de los momentos esperados (DEC-011)
+2018,6.3,67,1,niño con < 50 % de los momentos esperados (DEC-011)
+2019,4.3,67,1,niño con < 50 % de los momentos esperados (DEC-011)
+2019,5.1,535 · nueva,10,niño con < 50 % de los momentos esperados (DEC-011)
+2019,5.3,67,6,niño con < 50 % de los momentos esperados (DEC-011)
+2019,6.2,67,1,niño con < 50 % de los momentos esperados (DEC-011)
+2020,5.1,535 · nueva,22,niño con < 50 % de los momentos esperados (DEC-011)
+2020,5.2,67,4,niño con < 50 % de los momentos esperados (DEC-011)
+2020,4.3,535 · nueva,1,niño con < 50 % de los momentos esperados (DEC-011)
+2020,3.3,67,1,niño con < 50 % de los momentos esperados (DEC-011)
+2021,3.2,67,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.1,67,55,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,6.1,1887,3,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,8.1,67,23,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,6.1,67,45,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,6.1,1887,6,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2012,5.2,535 · antigua,20,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2012,5.3,535 · antigua,24,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2013,5.2,67,49,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2013,5.2,1887,1,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2013,5.3,67,126,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2014,4.2,535 · nueva,17,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2014,4.3,535 · nueva,14,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2014,5.1,535 · nueva,79,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2014,5.1,67,1,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2014,5.2,67,323,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2014,5.2,5431,4,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2019,6.2,67,69,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2019,6.1,67,9,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,5.1,535 · nueva,578,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,5.2,67,420,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,5.3,67,420,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,6.1,67,41,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,5.2,535 · nueva,5,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

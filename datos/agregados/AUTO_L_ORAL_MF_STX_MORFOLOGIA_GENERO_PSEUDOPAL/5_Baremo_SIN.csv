@@ -1,2 +1,3 @@
-"forma","mom","referencia","N","cohortes","P5","P10","P16","P25","P50","P75","P90","P95"
-"194","6.1","SIN Preleo",661,"2010, 2013",1,2,3,3,4,5,5,5
+forma,mom,referencia,N,cohortes,P5,P10,P16,P25,P50,P75,P90,P95
+194,5.1,todos (sin SIN suficiente),377,"2011, 2014, 2020, 2021",0,0,1,2,4,5,5,5
+194,6.1,SIN Preleo,668,"2010, 2011, 2013",1,2,3,3,4.5,5,5,5

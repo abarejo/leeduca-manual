@@ -1,4 +1,16 @@
-"cohorte","mom","forma","n","motivo"
-"2010","6.2","70",7,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","6.3","70",11,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2012","6.2","70",3,"aciertos o tiempo ausentes, o tiempo < 3 s"
+cohorte,mom,forma,n,motivo
+2010,6.2,70,6,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,6.3,70,9,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,6.2,70,3,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2017,6.2,70,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2018,4.1,70,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2018,4.2,70,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,6.2,70,41,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.3,70,36,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,70,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,6.2,70,1,niño con < 50 % de los momentos esperados (DEC-011)
+2016,6.2,70,2,niño con < 50 % de los momentos esperados (DEC-011)
+2017,6.2,70,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.2,70,26,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,6.3,70,81,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2012,6.2,70,30,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

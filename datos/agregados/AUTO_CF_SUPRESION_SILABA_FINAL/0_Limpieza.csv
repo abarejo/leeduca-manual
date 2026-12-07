@@ -1,6 +1,9 @@
-"cohorte","mom","forma","n","motivo"
-"2011","4.3","1834",4,"sin aciertos válidos"
-"2012","4.2","1834",3,"sin aciertos válidos"
-"2011","4.3","1834",229,"más aciertos que ítems (10)"
-"2012","4.2","1834",52,"más aciertos que ítems (10)"
-"2013","4.3","1834",157,"más aciertos que ítems (10)"
+cohorte,mom,forma,n,motivo
+2010,7.3,1834,1,sin aciertos válidos (o con marca KR)
+2011,4.3,1834,78,niño con < 50 % de los momentos esperados (DEC-011)
+2012,4.2,1834,16,niño con < 50 % de los momentos esperados (DEC-011)
+2013,4.3,1834,47,niño con < 50 % de los momentos esperados (DEC-011)
+2013,5.3,1834,1,niño con < 50 % de los momentos esperados (DEC-011)
+2018,4.3,1834,36,niño con < 50 % de los momentos esperados (DEC-011)
+2020,4.3,1834,20,niño con < 50 % de los momentos esperados (DEC-011)
+2020,4.3,1834,337,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

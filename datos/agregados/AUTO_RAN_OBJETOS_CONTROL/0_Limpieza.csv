@@ -1,13 +1,45 @@
-"cohorte","mom","forma","n","motivo"
-"2010","6.1","1921",907,"tiempo ausente o fuera del 0,5–99,5 %"
-"2010","6.1","1922",10,"tiempo ausente o fuera del 0,5–99,5 %"
-"2010","6.2","1921",102,"tiempo ausente o fuera del 0,5–99,5 %"
-"2011","5.1","1921",95,"tiempo ausente o fuera del 0,5–99,5 %"
-"2011","5.1","1922",7,"tiempo ausente o fuera del 0,5–99,5 %"
-"2011","5.2","1921",96,"tiempo ausente o fuera del 0,5–99,5 %"
-"2011","6.1","1921",71,"tiempo ausente o fuera del 0,5–99,5 %"
-"2012","4.1","1921",32,"tiempo ausente o fuera del 0,5–99,5 %"
-"2012","4.1","1922",15,"tiempo ausente o fuera del 0,5–99,5 %"
-"2012","4.2","1921",34,"tiempo ausente o fuera del 0,5–99,5 %"
-"2012","5.1","1921",85,"tiempo ausente o fuera del 0,5–99,5 %"
-"2013","6.2","1921",125,"tiempo ausente o fuera del 0,5–99,5 %"
+cohorte,mom,forma,n,motivo
+2010,6.1,1921,918,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2010,6.1,1922,6,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2010,6.2,1921,103,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2011,5.1,1921,903,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2011,5.1,1922,5,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2011,5.2,1921,94,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2011,5.3,1921,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2011,6.1,1921,76,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,10.1,1921,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,4.1,1921,376,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,4.1,1922,11,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,4.2,1921,36,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,4.3,1921,5,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,5.1,1921,84,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2012,7.2,1921,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2013,6.2,1921,126,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2014,5.2,1921,4,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2014,8.2,1921,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2017,5.2,1921,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2017,8.2,1921,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2019,5.1,1921,1,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2019,5.2,1921,2,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2019,5.3,1921,2,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2020,4.3,1921,2,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2022,3.3,1921,2,"tiempo ausente (o con marca KR) o fuera del 0,5–99,5 %"
+2010,6.1,1922,53,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.2,1921,34,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.1,1922,45,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.2,1922,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,1922,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.2,1921,37,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,1921,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.1,1921,13,niño con < 50 % de los momentos esperados (DEC-011)
+2012,4.1,1922,14,niño con < 50 % de los momentos esperados (DEC-011)
+2012,4.3,1922,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,4.2,1922,2,niño con < 50 % de los momentos esperados (DEC-011)
+2012,4.2,1921,14,niño con < 50 % de los momentos esperados (DEC-011)
+2012,5.1,1921,2,niño con < 50 % de los momentos esperados (DEC-011)
+2013,6.2,1921,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.1,1922,54,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,6.2,1921,26,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,6.1,1921,45,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2013,6.2,1921,6,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2014,5.2,1921,2,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

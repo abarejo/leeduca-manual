@@ -1,25 +1,19 @@
-"variable","mom","n","efecto","p"
-"ISE del centro (ρ)","6.1",318,0.108,0.055
-"Sexo (d niña − niño; codificación en revisión)","6.1",317,-0.084,0.449
-"Edad relativa (ρ con la edad en meses)","6.1",313,0.112,0.048
-"Colegio (CCI)","6.1",324,0.264,
-"ISE del centro (ρ)","6.2",1632,0.148,0
-"Sexo (d niña − niño; codificación en revisión)","6.2",1666,-0.027,0.582
-"Edad relativa (ρ con la edad en meses)","6.2",1661,0.059,0.016
-"Colegio (CCI)","6.2",1675,0.178,
-"ISE del centro (ρ)","6.3",2266,0.078,0
-"Sexo (d niña − niño; codificación en revisión)","6.3",2257,-0.012,0.775
-"Edad relativa (ρ con la edad en meses)","6.3",2245,0.06,0.005
-"Colegio (CCI)","6.3",2270,0.111,
-"ISE del centro (ρ)","7.1",571,0.13,0.002
-"Sexo (d niña − niño; codificación en revisión)","7.1",566,0.015,0.859
-"Edad relativa (ρ con la edad en meses)","7.1",563,0.079,0.063
-"Colegio (CCI)","7.1",571,0.191,
-"ISE del centro (ρ)","7.2",1300,0.179,0
-"Sexo (d niña − niño; codificación en revisión)","7.2",1362,-0.099,0.065
-"Edad relativa (ρ con la edad en meses)","7.2",1359,0.019,0.492
-"Colegio (CCI)","7.2",1369,0.118,
-"ISE del centro (ρ)","7.3",933,0.089,0.006
-"Sexo (d niña − niño; codificación en revisión)","7.3",927,-0.112,0.087
-"Edad relativa (ρ con la edad en meses)","7.3",924,0.02,0.538
-"Colegio (CCI)","7.3",933,0.093,
+variable,mom,n,efecto,p
+Colegio (CCI),6.1,235,0.112,
+Colegio (CCI),6.2,1556,0.115,
+Colegio (CCI),6.3,2258,0.089,
+Colegio (CCI),7.1,850,0.099,
+Colegio (CCI),7.2,1377,0.09,
+Colegio (CCI),7.3,1464,0.084,
+Colegio (CCI),8.2,144,0.069,
+ISE del centro (ρ),6.1,233,0.105,0.11
+ISE del centro (ρ),6.2,1510,0.16,0
+ISE del centro (ρ),6.3,2231,0.097,0
+ISE del centro (ρ),7.1,642,0.099,0.012
+ISE del centro (ρ),7.2,1358,0.157,0
+ISE del centro (ρ),7.3,1420,0.11,0
+ISE del centro (ρ),8.2,144,0.065,0.438
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",6.2,1552,0.007,0.9
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",6.3,2252,0.018,0.681
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",7.2,1374,0.109,0.142
+"Preleo (d CON − SIN; sin ajustar, no es el efecto del programa)",7.3,1456,0.061,0.394

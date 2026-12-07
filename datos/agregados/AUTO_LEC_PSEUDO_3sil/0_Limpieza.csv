@@ -1,15 +1,62 @@
-"cohorte","mom","forma","n","motivo"
-"2010","6.3","76",18,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","7.1","1935",10,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","7.2","1935",10,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","7.3","1935",4,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2010","8.3","1935",14,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","6.2","1935",19,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","6.3","1935",8,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","7.1","1935",4,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","7.2","1935",14,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","7.3","3934",3,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","8.1","1935",19,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2011","8.2","1935",39,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2012","7.1","1935",4,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2012","7.2","1935",3,"aciertos o tiempo ausentes, o tiempo < 3 s"
+cohorte,mom,forma,n,motivo
+2010,6.3,76,13,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,7.1,1935,10,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,7.2,1935,12,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,7.3,1935,36,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,8.2,1935,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,8.3,1935,14,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,6.2,1935,51,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,6.3,1935,11,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,7.1,1935,4,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,7.2,1935,12,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,7.3,1935,2,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,8.1,1935,21,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,8.2,1935,32,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,5.2,1935,15,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,7.1,1935,5,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,7.2,1935,3,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,8.2,1935,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,4.2,1935,7,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,5.2,1935,4,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2019,6.1,1935,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,6.3,76,35,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.1,1935,8,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.2,1935,10,niño con < 50 % de los momentos esperados (DEC-011)
+2010,7.3,1935,9,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,76,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.2,1935,5,niño con < 50 % de los momentos esperados (DEC-011)
+2011,6.3,1935,8,niño con < 50 % de los momentos esperados (DEC-011)
+2011,7.1,1935,3,niño con < 50 % de los momentos esperados (DEC-011)
+2011,7.2,1935,1,niño con < 50 % de los momentos esperados (DEC-011)
+2011,7.3,1935,2,niño con < 50 % de los momentos esperados (DEC-011)
+2011,8.1,1935,4,niño con < 50 % de los momentos esperados (DEC-011)
+2011,8.2,1935,4,niño con < 50 % de los momentos esperados (DEC-011)
+2012,6.3,76,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,7.1,1935,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,7.2,1935,1,niño con < 50 % de los momentos esperados (DEC-011)
+2012,8.2,1935,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,7.2,76,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,7.2,1935,6,niño con < 50 % de los momentos esperados (DEC-011)
+2014,6.2,76,3,niño con < 50 % de los momentos esperados (DEC-011)
+2014,6.2,1935,1,niño con < 50 % de los momentos esperados (DEC-011)
+2017,6.3,1935,14,niño con < 50 % de los momentos esperados (DEC-011)
+2017,7.1,1935,11,niño con < 50 % de los momentos esperados (DEC-011)
+2017,6.2,1935,2,niño con < 50 % de los momentos esperados (DEC-011)
+2017,7.3,1935,12,niño con < 50 % de los momentos esperados (DEC-011)
+2017,8.1,1935,2,niño con < 50 % de los momentos esperados (DEC-011)
+2018,6.3,1935,3,niño con < 50 % de los momentos esperados (DEC-011)
+2018,7.1,1935,2,niño con < 50 % de los momentos esperados (DEC-011)
+2018,4.2,1935,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.3,76,79,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,7.1,1935,113,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,7.2,1935,81,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2010,7.3,1935,14,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,6.2,1935,28,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,6.3,1935,74,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,7.1,1935,17,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2011,7.2,1935,17,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2012,7.1,1935,11,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2014,5.2,1935,5,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2019,6.2,1935,66,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2019,6.1,1935,11,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,6.1,1935,35,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

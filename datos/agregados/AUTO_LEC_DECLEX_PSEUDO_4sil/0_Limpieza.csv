@@ -1,3 +1,17 @@
-"cohorte","mom","forma","n","motivo"
-"2011","10.2","10686",5,"aciertos o tiempo ausentes, o tiempo < 3 s"
-"2012","9.2","10686",1,"aciertos o tiempo ausentes, o tiempo < 3 s"
+cohorte,mom,forma,n,motivo
+2010,11.2,10686,5,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,12.1,10686,5,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2010,12.2,10686,1,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,10.2,10686,3,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,11.1,10686,53,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2011,11.2,10686,38,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2012,9.2,10686,5,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2013,8.2,10686,14,"aciertos o tiempo ausentes (o con marca KR), o tiempo < 3 s"
+2014,9.2,10686,1,más de 250 aciertos por minuto (implausible)
+2010,11.2,10686,18,niño con < 50 % de los momentos esperados (DEC-011)
+2011,10.2,10686,9,niño con < 50 % de los momentos esperados (DEC-011)
+2011,11.2,10686,5,niño con < 50 % de los momentos esperados (DEC-011)
+2011,11.1,10686,11,niño con < 50 % de los momentos esperados (DEC-011)
+2012,9.2,10686,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,8.2,10686,2,niño con < 50 % de los momentos esperados (DEC-011)
+2010,11.2,10686,11,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

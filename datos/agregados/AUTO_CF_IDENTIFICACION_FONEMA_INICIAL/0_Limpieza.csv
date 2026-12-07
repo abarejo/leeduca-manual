@@ -1,8 +1,16 @@
-"cohorte","mom","forma","n","motivo"
-"2010","5.2","1675",5,"sin aciertos válidos"
-"2010","6.1","1896",3,"sin aciertos válidos"
-"2011","5.2","2012",4,"sin aciertos válidos"
-"2010","5.2","1675",638,"más aciertos que ítems (11)"
-"2011","5.2","2012",701,"más aciertos que ítems (11)"
-"2013","5.2","1675",580,"más aciertos que ítems (11)"
-"2014","5.2","1675",307,"más aciertos que ítems (11)"
+cohorte,mom,forma,n,motivo
+2010,5.2,1675,83,niño con < 50 % de los momentos esperados (DEC-011)
+2010,5.3,1675,3,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.1,1896,54,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.2,1675,41,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.3,1675,1,niño con < 50 % de los momentos esperados (DEC-011)
+2013,5.2,1675,2,niño con < 50 % de los momentos esperados (DEC-011)
+2013,6.1,1896,4,niño con < 50 % de los momentos esperados (DEC-011)
+2018,5.1,1896,2,niño con < 50 % de los momentos esperados (DEC-011)
+2019,5.1,1896,8,niño con < 50 % de los momentos esperados (DEC-011)
+2020,5.1,1896,23,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.1,1896,55,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2013,5.2,1675,49,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2014,5.2,1675,317,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2019,5.1,1896,15,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
+2020,5.1,1896,604,centro × sesión fuera de la muestra b del control de calidad (DEC-013)

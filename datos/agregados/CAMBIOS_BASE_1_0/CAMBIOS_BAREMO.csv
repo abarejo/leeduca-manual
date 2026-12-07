@@ -1,0 +1,699 @@
+﻿tarea_canonica,familia,forma,mom,N_antes,N_despues,P10_antes,P10_despues,P25_antes,P25_despues,P50_antes,P50_despues,referencia_antes,referencia_despues,delta_P50,delta_P50_en_DT,cambio,kr_en_la_celda,forma_antes
+CF_CONTAR_SILABAS,A,523,4.1,1003,884,3,3,6,6,10,9,SIN Preleo,SIN Preleo,-1.0,-0.192,pequeño,,523
+CF_CONTAR_SILABAS,A,523,4.2,,757,,4,,8,,12,,todos (sin SIN suficiente),,,nueva,,
+CF_CONTAR_SILABAS,A,523,5.1,1089,991,6,6,11,11,14,14,SIN Preleo,SIN Preleo,0.0,0.0,igual,,523
+CF_EMPAREJA_SILABA_FINAL,A,2014,4.2,386,363,0,0,0,0,1,1,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2014
+CF_EMPAREJA_SILABA_FINAL,A,526,4.2,949,890,0,1,1,1,2,2,SIN Preleo,SIN Preleo,0.0,0.0,igual,,526
+CF_EMPAREJA_SILABA_FINAL,A,526,4.3,385,425,1,1,2,2,3,3,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,526
+CF_EMPAREJA_SILABA_FINAL,A,526,5.1,261,229,1,1,2,2,3,3,SIN Preleo,SIN Preleo,0.0,0.0,igual,,526
+CF_EMPAREJA_SILABA_INICIAL,A,525,4.1,1001,884,2,2,2,2,4,4,SIN Preleo,SIN Preleo,0.0,0.0,igual,,525
+CF_EMPAREJA_SILABA_INICIAL,A,525,4.2,389,1117,2,2,4,3,5,5,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,525
+CF_EMPAREJA_SILABA_INICIAL,A,525,4.3,385,379,2,2,4,3,5,5,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,525
+CF_EMPAREJA_SILABA_INICIAL,A,525,5.1,1086,974,2,3,4,4,5,5,SIN Preleo,SIN Preleo,0.0,0.0,igual,,525
+CF_IDENTIFICACION_FONEMA_FINAL,A,1897,5.1,,526,,0,,1,,4,,todos (sin SIN suficiente),,,nueva,,
+CF_IDENTIFICACION_FONEMA_FINAL,A,1897,6.1,662,668,2,2,5,5,8,8,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1897
+CF_IDENTIFICACION_FONEMA_INICIAL,A,1896,5.1,,534,,0,,3,,7,,todos (sin SIN suficiente),,,nueva,,
+CF_IDENTIFICACION_FONEMA_INICIAL,A,1675,5.2,116,612,1,8,3.8,16.8,7,22,SIN Preleo,SIN Preleo,15.0,4.777,grande,,1675
+CF_IDENTIFICACION_FONEMA_INICIAL,A,2012,5.2,192,,2,,4.8,,7,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,2012
+CF_IDENTIFICACION_FONEMA_INICIAL,A,1896,6.1,661,663,3,4,8,8,11,11,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1896
+CF_SEGMENTACION_FONEMICA,A,1890,5.1,349,321,0,0,0,0,2,2,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,2017
+CF_SEGMENTACION_FONEMICA,A,1890,5.3,338,314,0,0.3,2,2,4,4,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2017
+CF_SEGMENTACION_FONEMICA,A,1890,6.1,195,251,1,1,3.5,4,6,7,SIN Preleo,SIN Preleo,1.0,0.312,moderado,,1890
+CF_SEGMENTACION_FONEMICA,A,1890,6.2,162,226,1,1.5,4,6,7,10,SIN Preleo,SIN Preleo,3.0,0.912,grande,,1890
+CF_SEGMENTACION_FONEMICA,A,1890,6.3,,140,,0,,5,,9,,todos (sin SIN suficiente),,,nueva,,
+CF_SEGMENTACION_FONEMICA,A,1890,7.1,117,,0,,3,,7,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,1890
+CF_SEGMENTACION_FONEMICA,A,1890,7.3,,195,,0,,6,,10,,todos (sin SIN suficiente),,,nueva,,
+CF_SEGMENTACION_FONEMICA,A,1890,8.3,,106,,2,,7,,11,,todos (sin SIN suficiente),,,nueva,,
+CF_SINTESIS_FONEMICA,A,1899,6.1,261,247,1,1,3,3,7,7,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1899
+CF_SUPRESION_FONEMAS_TP,A,2009,6.2,266,227,2,2,7,7.5,10,10,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2009
+CF_SUPRESION_FONEMAS_TP,A,1940,7.1,334,467,1,2,4,6,8,10,SIN Preleo,SIN Preleo,2.0,0.536,grande,,1940
+CF_SUPRESION_FONEMAS_TP,A,1940,8.1,244,430,4,5,6,9,9,12,todos (sin SIN suficiente),todos (sin SIN suficiente),3.0,,sin comparación,,1940
+CF_SUPRESION_FONEMAS_TP,A,1940,8.2,276,141,4,5,7,8,9,12,todos (sin SIN suficiente),SIN Preleo,3.0,0.94,grande,,1940
+CF_SUPRESION_FONEMA_FINAL,A,1839,5.2,771,680,1,1,3,3,6,6,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-42,1839
+CF_SUPRESION_FONEMA_FINAL,A,1839,5.3,256,226,1,1,2,2,6,6,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1839
+CF_SUPRESION_FONEMA_INICIAL,A,1552,5.2,201,227,0,0,0,1,1,3,SIN Preleo,SIN Preleo,2.0,0.565,grande,,1552
+CF_SUPRESION_FONEMA_INICIAL,A,1552,5.3,279,318,0,0,0,0.2,1,2,SIN Preleo,SIN Preleo,1.0,0.273,moderado,,1552
+CF_SUPRESION_SILABAS_TP,A,1941,7.1,466,466,3.5,3,7,7,10,10,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1941
+CF_SUPRESION_SILABAS_TP,A,1941,8.1,419,430,6,6.9,9,9,11,11,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,1941
+CF_SUPRESION_SILABAS_TP,A,1941,8.2,143,142,6.2,6.1,9,9,11,11,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1941
+CF_SUPRESION_SILABA_FINAL,A,1834,4.2,334,369,0,0,1,1,3,6,SIN Preleo,SIN Preleo,3.0,0.789,grande,,1834
+CF_SUPRESION_SILABA_FINAL,A,1834,4.3,414,525,0,0,1,1,3,7,SIN Preleo,SIN Preleo,4.0,1.036,grande,,1834
+CF_SUPRESION_SILABA_INICIAL,A,1551,4.2,565,523,0,0,0,0,1,2,SIN Preleo,SIN Preleo,1.0,0.313,moderado,,1551
+CF_SUPRESION_SILABA_INICIAL,A,1551,4.3,379,367,0,0,0,0,1,1,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1551
+CF_SUPRESION_SILABA_INICIAL,A,1551,5.1,825,759,0,0,1,2,5,5,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1551
+CF_SUPRESION_SILABA_INICIAL_Y_FINAL,A,1746,5.1,350,320,2,2,5,5,8,9,todos (sin SIN suficiente),todos (sin SIN suficiente),1.0,,sin comparación,,1746
+CF_SUPRESION_SILABA_INICIAL_Y_FINAL,A,1746,5.2,257,227,1,1,2,3,8,8,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1746
+CF_SUPRESION_SILABA_JA_TODAS_POSIC,A,1886,6.1,665,670,3,3,7,7,10,10,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1886
+ESCRITURA_ESCRITURA_DICTADO_LETRA,A,1864,5.3,,227,,6.6,,14.5,,22,,SIN Preleo,,,nueva,,
+ESCRITURA_ESCRITURA_DICTADO_LETRA,A,1864,6.2,,715,,20,,23,,24,,todos (sin SIN suficiente),,,nueva,,
+EXPERIMENTO_RECONOCIMIENTO_FONEMA_CONTROL,A,2024,4.3,,368,,6,,20,,20,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECONOCIMIENTO_FONEMA_CONTROL,A,2024,5.3,,850,,11,,20,,20,,todos (sin SIN suficiente),,,nueva,,
+EXPERIMENTO_RECONOCIMIENTO_FONEMA_CONTROL,A,2024,6.3,,223,,0,,20,,20,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECONOCIMIENTO_FONEMA_EXPERIMENTAL,A,2022,4.3,,366,,7,,20,,20,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECONOCIMIENTO_FONEMA_EXPERIMENTAL,A,2022,5.3,,849,,11,,20,,20,,todos (sin SIN suficiente),,,nueva,,
+EXPERIMENTO_RECONOCIMIENTO_FONEMA_EXPERIMENTAL,A,2022,6.3,,222,,0,,20,,20,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECONOCIMIENTO_SILABA_CONTROL,A,2020,4.3,,368,,0,,20,,20,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECONOCIMIENTO_SILABA_CONTROL,A,2020,5.3,,848,,11,,20,,20,,todos (sin SIN suficiente),,,nueva,,
+EXPERIMENTO_RECONOCIMIENTO_SILABA_CONTROL,A,2020,6.3,,224,,1,,20,,20,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECONOCIMIENTO_SILABA_EXPERIMENTAL,A,2018,4.3,,367,,0,,20,,20,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECONOCIMIENTO_SILABA_EXPERIMENTAL,A,2018,5.3,,850,,10.9,,20,,20,,todos (sin SIN suficiente),,,nueva,,
+EXPERIMENTO_RECONOCIMIENTO_SILABA_EXPERIMENTAL,A,2018,6.3,,224,,1,,20,,20,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECUERDO E INTERFERENCIA_FONEMAS,A,2023,4.3,,368,,1,,3,,5,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECUERDO E INTERFERENCIA_FONEMAS,A,2025,4.3,,368,,4,,5,,5,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECUERDO E INTERFERENCIA_FONEMAS,A,2023,5.3,,857,,1,,4,,5,,todos (sin SIN suficiente),,,nueva,,
+EXPERIMENTO_RECUERDO E INTERFERENCIA_FONEMAS,A,2025,5.3,,856,,4,,5,,5,,todos (sin SIN suficiente),,,nueva,,
+EXPERIMENTO_RECUERDO E INTERFERENCIA_FONEMAS,A,2023,6.3,,224,,3,,4,,5,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECUERDO E INTERFERENCIA_FONEMAS,A,2025,6.3,,223,,4,,5,,5,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECUERDO E INTERFERENCIA_SILABA,A,2019,4.3,,368,,3,,5,,5,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECUERDO E INTERFERENCIA_SILABA,A,2021,4.3,,368,,4,,5,,5,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECUERDO E INTERFERENCIA_SILABA,A,2019,5.3,,859,,4,,5,,5,,todos (sin SIN suficiente),,,nueva,,
+EXPERIMENTO_RECUERDO E INTERFERENCIA_SILABA,A,2021,5.3,,857,,4,,5,,5,,todos (sin SIN suficiente),,,nueva,,
+EXPERIMENTO_RECUERDO E INTERFERENCIA_SILABA,A,2019,6.3,,224,,4,,5,,5,,SIN Preleo,,,nueva,,
+EXPERIMENTO_RECUERDO E INTERFERENCIA_SILABA,A,2021,6.3,,224,,4,,5,,5,,SIN Preleo,,,nueva,,
+F_EJEC_ATENCIÓN_ATENCION_SOSTENIDA,E,1865,4.2,559,,43,,44,,45,,SIN Preleo,,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1865
+F_EJEC_ATENCIÓN_ATENCION_SOSTENIDA,E,1865,5.2,323,,39.4,,44,,45,,SIN Preleo,,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1865
+F_EJEC_ATENCIÓN_ATENCION_SOSTENIDA,E,1865,5.3,254,,42,,44,,44,,SIN Preleo,,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1865
+F_EJEC_ATENCIÓN_ATENCION_SOSTENIDA,E,1865,6.2,766,,43,,44,,45,,todos (sin SIN suficiente),,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1865
+F_EJEC_ATENCIÓN_ATENCION_SOSTENIDA,E,1865,7.3,151,,43,,44,,45,,SIN Preleo,,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1865
+F_EJEC_ATENCIÓN_ATENCION_SOSTENIDA,E,1865,8.3,100,,44,,44.8,,45,,SIN Preleo,,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1865
+F_EJEC_INH_INHIBICION,E,1863,4.2,560,,34,,84,,91,,SIN Preleo,,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1863
+F_EJEC_INH_INHIBICION,E,1863,4.3,795,,63.4,,86,,90,,todos (sin SIN suficiente),,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1863
+F_EJEC_INH_INHIBICION,E,1863,5.2,322,,59,,63,,89,,SIN Preleo,,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1863
+F_EJEC_INH_INHIBICION,E,1863,5.3,252,,72.1,,88,,90,,SIN Preleo,,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1863
+F_EJEC_INH_INHIBICION,E,1863,6.2,768,,58.7,,68,,91,,todos (sin SIN suficiente),,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1863
+F_EJEC_INH_INHIBICION,E,1863,7.3,165,,31,,61,,90,,SIN Preleo,,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1863
+F_EJEC_MOP_MEMORIA_OPERATIVA,F,1846,8.3,,113,,41,,42,,43,,SIN Preleo,,,nueva,,
+HFON_MEMVERB_MEMORIA_VERBAL,F,522,4.1,389,366,5,5,7,7,9,9,SIN Preleo,SIN Preleo,0.0,0.0,igual,,522
+HFON_MEMVERB_MEMORIA_VERBAL,F,1942,5.1,328,317,4,4,6,6,8,8,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1942
+HFON_MEMVERB_MEMORIA_VERBAL,F,522,5.1,261,231,8,8,10,9,11,11,SIN Preleo,SIN Preleo,0.0,0.0,igual,,522
+HFON_MEMVERB_MEMORIA_VERBAL,F,1942,6.1,764,694,6,6,8,8,10,10,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,1942
+HFON_MEMVERB_MEMORIA_VERBAL,F,522,6.1,264,250,8,8,10,10,12,12,SIN Preleo,SIN Preleo,0.0,0.0,igual,,522
+HFON_MEMVERB_MEMORIA_VERBAL,F,1942,6.2,379,319,6,6,8,8,10,10,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1942
+HFON_MEMVERB_MEMORIA_VERBAL,F,1942,7.1,257,259,7,7,9,9,12,12,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1942
+HFON_MEMVERB_MEMORIA_VERBAL_1_4_CV,F,2095,4.1,616,521,4,4,5,5,7,7,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2095
+HFON_MEMVERB_MEMORIA_VERBAL_1_4_CV,F,2095,4.2,,1479,,0,,5,,8,,todos (sin SIN suficiente),,,nueva,,
+HFON_MEMVERB_MEMORIA_VERBAL_1_4_CV,F,2095,4.3,,1404,,0,,5,,8,,todos (sin SIN suficiente),,,nueva,,
+HFON_MEMVERB_MEMORIA_VERBAL_1_4_CV,F,2095,5.1,,512,,0,,5,,7,,todos (sin SIN suficiente),,,nueva,,
+HFON_MEMVERB_MEMORIA_VERBAL_1_4_CV,F,2095,5.2,,531,,4,,6,,8,,todos (sin SIN suficiente),,,nueva,,
+HFON_MEMVERB_MEMORIA_VERBAL_1_4_CV,F,2095,5.3,,373,,1.2,,6,,8,,todos (sin SIN suficiente),,,nueva,,
+HFON_MEMVERB_MEMORIA_VERBAL_CORTO_PLAZO_COMPLETA,F,3889,8.1,421,428,11,11,13,13,15,15,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,3889
+HFON_MEMVERB_MEMORIA_VERBAL_CORTO_PLAZO_COMPLETA,F,3889,8.2,142,141,12,12,13,13,15,15,SIN Preleo,SIN Preleo,0.0,0.0,igual,,3889
+HFON_MEMVERB_MEMORIA_VERBAL_CVC_1_5,F,2261,7.2,255,225,2,2,3,3,3,3,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2261
+HVIS_CAP_VAten_LETRAS_1,F,1904,4.1,384,360,1,1,3,3,4,4,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1904
+HVIS_CAP_VAten_LETRAS_2,F,1905,4.1,384,360,0,0,1,1,2,2,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1905
+HVIS_CAP_VAten_LETRAS_2,F,1905,5.1,900,856,1,1,1,1,2,2,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,1905
+HVIS_CAP_VAten_LETRAS_3,F,1907,5.1,901,860,1,1,1,1,2,2,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,1907
+HVIS_CAP_VAten_LETRAS_3,F,1907,6.1,263,193,1,1,2,2,3,3,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1907
+HVIS_CAP_VAten_LETRAS_4,F,1994,5.1,306,308,0,0,1,1,3,3,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1994
+HVIS_CAP_VAten_LETRAS_4,F,1909,6.1,263,,1,,1,,2,,SIN Preleo,,,,retirada (no llega a N ≥ 100 o la base no la tiene),,1909
+HVIS_CAP_VAten_LETRAS_4,F,1994,6.1,751,156,2,1,3,1,4,2,todos (sin SIN suficiente),SIN Preleo,-2.0,,sin comparación,,1994
+HVIS_CAP_VAten_NUMEROS_5,F,2002,4.2,386,370,3,4,5,5,6,6,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2002
+HVIS_CAP_VAten_NUMEROS_5,F,2002,5.1,315,317,4,4,5,5,7,7,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2002
+HVIS_CAP_VAten_NUMEROS_5,F,4035,5.1,350,,3,,5,,7,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,4035
+HVIS_CAP_VAten_NUMEROS_5,F,2002,5.2,893,853,4,4,5,5,7,7,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,2002
+HVIS_CAP_VAten_NUMEROS_5,F,2002,6.1,777,420,5,4,7,6,9,8,todos (sin SIN suficiente),SIN Preleo,-1.0,,sin comparación,,2002
+HVIS_CAP_VAten_NUMEROS_5,F,4036,6.1,399,,4,,6,,8,,SIN Preleo,,,,retirada (no llega a N ≥ 100 o la base no la tiene),,4036
+HVIS_CAP_VAten_NUMEROS_5,F,2002,6.2,265,,4,,6,,8,,SIN Preleo,,,,retirada (no llega a N ≥ 100 o la base no la tiene),,2002
+HVIS_CAP_VAten_NUMEROS_5,F,2002,7.3,159,255,7,7,9,9,10,10,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2002
+HVIS_CAP_VAten_NUMEROS_LETRAS_2_3,F,2259,4.3,537,494,8,8,11,11,13,13,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2259
+HVIS_CAP_VAten_NUMEROS_LETRAS_2_3,F,2259,5.3,337,311,10,10,13,13,16,16,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2259
+HVIS_CAP_VAten_SIMBOLOS_1,F,1911,4.1,383,359,1,1,2,2,3,3,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1911
+HVIS_CAP_VAten_SIMBOLOS_2,F,1913,4.1,382,359,0,0,1,1,2,2,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1913
+HVIS_CAP_VAten_SIMBOLOS_2,F,1913,5.1,900,857,1,1,1,1,2,2,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,1913
+HVIS_CAP_VAten_SIMBOLOS_3,F,1915,5.1,898,856,1,1,1,1,2,2,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,1915
+HVIS_CAP_VAten_SIMBOLOS_3,F,1915,6.1,263,249,1,1,1,1,2,2,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1915
+HVIS_CAP_VAten_SIMBOLOS_4,F,1917,6.1,263,249,0,0,1,1,2,2,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1917
+HVIS_OR_ESP_BUSQUEDA_SERIAL,E,1987,4.3,568,523,16,16,19,19,21,21,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1987
+HVIS_OR_ESP_BUSQUEDA_SERIAL,E,1987,5.2,892,851,17,17,20,20,22,22,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,1987
+HVIS_OR_ESP_BUSQUEDA_SERIAL,E,1987,6.2,265,225,18,16.4,21,21,22,22,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1987
+INTELIGENCIA_RAVEN_A,A,1027,5.1,,548,,4,,5,,7,,SIN Preleo,,,nueva,,
+INTELIGENCIA_RAVEN_AB,A,1029,5.1,,544,,2,,2,,3,,SIN Preleo,,,nueva,,
+INTELIGENCIA_RAVEN_B,A,1028,5.1,,546,,2,,3,,4,,SIN Preleo,,,nueva,,
+LECTURA_DECODIFIC_VOCABULARIO,D,1950,7.2,217,217,5,4.7,8,8,11.3,11.3,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1950
+LECTURA_DECODIFIC_VOCABULARIO,D,VOC,7.2,249,,3.3,,6.3,,9.7,,SIN Preleo,,,,retirada (no llega a N ≥ 100 o la base no la tiene),,VOC
+LECTURA_DECODIFIC_VOCABULARIO,D,1950,8.2,468,436,1.7,8.7,1.7,14,1.7,18.3,todos (sin SIN suficiente),todos (sin SIN suficiente),16.6,,sin comparación,,1950
+LECTURA_DECODIFIC_VOCABULARIO,D,VOC,8.2,152,,7.7,,13.6,,18,,SIN Preleo,,,,retirada (no llega a N ≥ 100 o la base no la tiene),,VOC
+LECTURA_DECODIFIC_VOCABULARIO,D,VOC,9.2,1537,,12.5,,17.3,,23.3,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,VOC
+LECTURA_DECODIFIC_VOCABULARIO,D,VOC,10.2,111,,16.7,,21.5,,27.3,,SIN Preleo,,,,retirada (no llega a N ≥ 100 o la base no la tiene),,VOC
+LECTURA_RF_ESCRIBIR_LETRA_INICIAL,A,1884,5.3,417,335,15,17,21,22,24,24,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1884
+LECTURA_RF_ESCRIBIR_LETRA_INICIAL,A,1884,6.1,264,257,17,17,22,21,24,24,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1884
+LECTURA_RF_ESCRIBIR_LETRA_INICIAL,A,4047,6.2,269,,9.6,,22,,23,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,4047
+LECTURA_RF_ESCRIBIR_LETRA_INICIAL,A,1884,6.3,,158,,17.7,,22,,23,,todos (sin SIN suficiente),,,nueva,,
+LECTURA_RF_ESCRIBIR_LETRA_INICIAL,A,4047,7.1,266,,21,,23,,24,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,4047
+LECTURA_RF_ESCRIBIR_LETRA_INICIAL,A,1884,7.3,,242,,5,,23,,24,,todos (sin SIN suficiente),,,nueva,,
+LECTURA_RF_ESCRIBIR_LETRA_INICIAL,A,1884,8.3,,121,,22,,23,,24,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,2041,6.2,,712,,4,,5,,7,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,10742,6.3,,148,,2,,3,,5,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,2041,6.3,,220,,4,,5,,6,,SIN Preleo,,,nueva,,
+LEC_COMPR_TEXTO,G,2042,6.3,,223,,4,,5,,6,,SIN Preleo,,,nueva,,
+LEC_COMPR_TEXTO,G,2041,7.1,,256,,4,,5,,7,,SIN Preleo,,,nueva,,
+LEC_COMPR_TEXTO,G,2042,7.1,,287,,5,,6,,7,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,2041,7.2,,219,,5,,6,,7,,SIN Preleo,,,nueva,,
+LEC_COMPR_TEXTO,G,2042,7.2,,225,,5,,5,,7,,SIN Preleo,,,nueva,,
+LEC_COMPR_TEXTO,G,10742,7.3,,232,,1,,3,,5,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,2041,7.3,,252,,5,,6,,7,,SIN Preleo,,,nueva,,
+LEC_COMPR_TEXTO,G,2042,7.3,,255,,5,,6,,7,,SIN Preleo,,,nueva,,
+LEC_COMPR_TEXTO,G,2041,8.1,,103,,5,,6,,8,,SIN Preleo,,,nueva,,
+LEC_COMPR_TEXTO,G,2042,8.1,,351,,5,,6,,7,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,10739,8.2,,175,,3,,4,,6,,SIN Preleo,,,nueva,KR-12,
+LEC_COMPR_TEXTO,G,10742,8.2,,176,,3,,4,,6,,SIN Preleo,,,nueva,,
+LEC_COMPR_TEXTO,G,2041,8.2,,665,,6,,7,,8,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,2042,8.2,,425,,5,,6,,7,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,10742,8.3,,116,,2,,4,,6,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,10739,9.2,,139,,4,,5,,7,,SIN Preleo,,,nueva,KR-12,
+LEC_COMPR_TEXTO,G,10742,9.2,,139,,4,,6,,7,,SIN Preleo,,,nueva,,
+LEC_COMPR_TEXTO,G,10739,10.2,,159,,4,,5,,7,,todos (sin SIN suficiente),,,nueva,KR-12,
+LEC_COMPR_TEXTO,G,10742,10.2,,162,,4.1,,5.2,,7,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,2041,10.2,,318,,4,,6,,8,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,2042,10.2,,294,,5,,6,,8,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,2041,11.1,,261,,4,,6,,8,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,2042,11.1,,262,,4,,6,,8,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,10739,11.2,,165,,4,,5,,7,,todos (sin SIN suficiente),,,nueva,KR-12,
+LEC_COMPR_TEXTO,G,10742,11.2,,166,,4,,5,,7,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,2041,11.2,,503,,4,,6,,8,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_TEXTO,G,2042,11.2,,522,,5,,6,,8,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_WOODCOCK,G,10682,6.3,,125,,3,,9,,15,,todos (sin SIN suficiente),,,nueva,KR-15,
+LEC_COMPR_WOODCOCK,G,10682,7.2,,160,,10.9,,16,,24,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_WOODCOCK,G,10682,7.3,,188,,5,,13,,21,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_WOODCOCK,G,10682,8.2,,176,,20,,27,,34,,SIN Preleo,,,nueva,,
+LEC_COMPR_WOODCOCK,G,10682,8.3,,103,,4.6,,18,,26,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_WOODCOCK,G,10682,9.2,,138,,26,,32,,36,,SIN Preleo,,,nueva,,
+LEC_COMPR_WOODCOCK,G,10682,10.2,,505,,24,,34,,42,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_WOODCOCK,G,10682,11.1,,261,,33,,41,,48,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_WOODCOCK,G,10682,11.2,,726,,28,,38,,47,,todos (sin SIN suficiente),,,nueva,,
+LEC_COMPR_WOODCOCK,G,10682,12.2,,152,,36,,40,,46,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECISION_ORTOGRAFICA,E,1937,6.1,,186,,3,,8,,13.5,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECISION_ORTOGRAFICA,E,1937,6.3,670,790,13,12,15,14,17,17,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,1937
+LEC_DECISION_ORTOGRAFICA,E,2039,6.3,256,221,10,10,11,11,13,13,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2039
+LEC_DECISION_ORTOGRAFICA,E,1937,7.1,252,254,14,14,16,16,19,19,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1937
+LEC_DECISION_ORTOGRAFICA,E,1937,7.2,543,628,11,12,15.5,16,20,20,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,1937
+LEC_DECISION_ORTOGRAFICA,E,1937,7.3,,167,,11.6,,15,,20,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECISION_ORTOGRAFICA,E,1937,8.1,154,166,16,16,19,19,21,22,SIN Preleo,SIN Preleo,1.0,0.253,moderado,,1937
+LEC_DECISION_ORTOGRAFICA,E,1937,8.2,,143,,12.2,,16,,21,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PAL_1sil,C,10757,6.2,233,,3,,6.7,,10.8,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10757
+LEC_DECLEX_PAL_1sil,C,10757,6.3,,138,,2.5,,5.5,,9.3,,todos (sin SIN suficiente),,,nueva,KR-15,
+LEC_DECLEX_PAL_1sil,C,10757,7.1,226,,7,,11.4,,18.9,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10757
+LEC_DECLEX_PAL_1sil,C,10757,7.3,,218,,5.7,,9.6,,16,,todos (sin SIN suficiente),,,nueva,KR-15,
+LEC_DECLEX_PAL_1sil,C,10757,8.3,,103,,7,,13.5,,20.4,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PAL_2sil,C,10680,6.2,242,,4.3,,7,,12.2,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10680
+LEC_DECLEX_PAL_2sil,C,10680,6.3,,115,,3.2,,6.7,,12,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PAL_2sil,C,10680,7.1,236,,8.3,,14.4,,22.3,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10680
+LEC_DECLEX_PAL_2sil,C,10680,7.3,,169,,5.3,,8,,17.3,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PAL_2sil,C,10680,8.2,,174,,2.7,,8,,16,,SIN Preleo,,,nueva,,
+LEC_DECLEX_PAL_2sil,C,10680,9.2,386,138,4.8,4,10.8,10.7,20,18.7,todos (sin SIN suficiente),SIN Preleo,-1.3,-0.12,pequeño,,10680
+LEC_DECLEX_PAL_2sil,C,10680,10.2,461,490,14,9.3,23,17.3,31.1,28,todos (sin SIN suficiente),todos (sin SIN suficiente),-3.1,,sin comparación,,10680
+LEC_DECLEX_PAL_2sil,C,10680,11.1,,239,,18.7,,28,,37.3,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PAL_2sil,C,10680,11.2,470,103,17.5,9.3,27.2,22,36.8,34.7,todos (sin SIN suficiente),SIN Preleo,-2.1,-0.153,pequeño,,10680
+LEC_DECLEX_PAL_3sil,C,10683,6.2,242,,4,,7.5,,12.5,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10683
+LEC_DECLEX_PAL_3sil,C,10683,6.3,,116,,2.7,,8,,12,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PAL_3sil,C,10683,7.1,241,,8.7,,15.4,,21.2,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10683
+LEC_DECLEX_PAL_3sil,C,10683,7.3,,172,,5.3,,9.3,,17.3,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PAL_3sil,C,10683,8.2,,175,,8,,16,,24,,SIN Preleo,,,nueva,,
+LEC_DECLEX_PAL_3sil,C,10683,9.2,385,140,9.4,15.9,19.5,22.7,27.9,28,todos (sin SIN suficiente),SIN Preleo,0.1,0.01,igual,,10683
+LEC_DECLEX_PAL_3sil,C,10683,10.2,463,500,16.2,13.3,25.6,21.3,34.7,32,todos (sin SIN suficiente),todos (sin SIN suficiente),-2.7,,sin comparación,,10683
+LEC_DECLEX_PAL_3sil,C,10683,11.1,,243,,24,,34.7,,44,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PAL_3sil,C,10683,11.2,466,102,25.3,14.8,32.7,30,40.4,40,todos (sin SIN suficiente),SIN Preleo,-0.4,-0.031,igual,,10683
+LEC_DECLEX_PAL_4sil,C,10685,8.2,,175,,9.3,,18.7,,25.3,,SIN Preleo,,,nueva,,
+LEC_DECLEX_PAL_4sil,C,10685,9.2,390,139,14.1,13.3,23.7,22,29.9,28,todos (sin SIN suficiente),SIN Preleo,-1.9,-0.195,pequeño,,10685
+LEC_DECLEX_PAL_4sil,C,10685,10.2,432,508,15.8,14.9,26.9,24,34.8,32,todos (sin SIN suficiente),todos (sin SIN suficiente),-2.8,,sin comparación,,10685
+LEC_DECLEX_PAL_4sil,C,10685,11.1,,220,,25.3,,34.7,,44,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PAL_4sil,C,10685,11.2,424,693,24.7,21.3,32.6,30.7,43.1,40,todos (sin SIN suficiente),todos (sin SIN suficiente),-3.1,-0.196,pequeño,,10685
+LEC_DECLEX_PSEUDO_1sil,C,10758,6.2,246,,5.4,,8.4,,13.7,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10758
+LEC_DECLEX_PSEUDO_1sil,C,10758,6.3,,146,,5.4,,8.4,,13.2,,todos (sin SIN suficiente),,,nueva,KR-15,
+LEC_DECLEX_PSEUDO_1sil,C,10758,7.1,218,,10.8,,16.3,,21.5,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10758
+LEC_DECLEX_PSEUDO_1sil,C,10758,7.3,,219,,6.1,,12.4,,19,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PSEUDO_1sil,C,10758,8.3,,108,,10.8,,18,,26,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PSEUDO_2sil,C,10681,6.2,243,,5.8,,8.5,,13,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10681
+LEC_DECLEX_PSEUDO_2sil,C,10681,6.3,,115,,4,,8,,12,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PSEUDO_2sil,C,10681,7.1,237,,9.3,,14.1,,20.1,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10681
+LEC_DECLEX_PSEUDO_2sil,C,10681,7.3,,171,,6.7,,10.7,,16,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PSEUDO_2sil,C,10681,8.2,,174,,6.7,,13.3,,20,,SIN Preleo,,,nueva,,
+LEC_DECLEX_PSEUDO_2sil,C,10681,9.2,392,136,10.9,12,17.6,18.7,24.5,25.3,todos (sin SIN suficiente),SIN Preleo,0.8,0.08,pequeño,,10681
+LEC_DECLEX_PSEUDO_2sil,C,10681,10.2,461,506,18.6,12,25.4,21.3,33.1,30.7,todos (sin SIN suficiente),todos (sin SIN suficiente),-2.4,,sin comparación,,10681
+LEC_DECLEX_PSEUDO_2sil,C,10681,11.1,,239,,23.7,,30.7,,38.7,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PSEUDO_2sil,C,10681,11.2,462,104,21.5,18.1,29.5,27.7,38.5,38,todos (sin SIN suficiente),SIN Preleo,-0.5,-0.041,igual,,10681
+LEC_DECLEX_PSEUDO_3sil,C,10684,6.2,235,,6,,9,,12.9,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10684
+LEC_DECLEX_PSEUDO_3sil,C,10684,6.3,,114,,5.3,,9.3,,12,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PSEUDO_3sil,C,10684,7.1,241,,9.3,,13.8,,19.1,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10684
+LEC_DECLEX_PSEUDO_3sil,C,10684,7.3,,166,,6.7,,10.7,,14.7,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PSEUDO_3sil,C,10684,8.2,,173,,9.3,,14.7,,22.7,,SIN Preleo,,,nueva,,
+LEC_DECLEX_PSEUDO_3sil,C,10684,9.2,388,135,11.1,16,19.4,20,26.6,26.7,todos (sin SIN suficiente),SIN Preleo,0.1,0.009,igual,,10684
+LEC_DECLEX_PSEUDO_3sil,C,10684,10.2,461,502,15.8,12.1,24.4,21.3,33.4,30.7,todos (sin SIN suficiente),todos (sin SIN suficiente),-2.7,,sin comparación,,10684
+LEC_DECLEX_PSEUDO_3sil,C,10684,11.1,,242,,22.8,,33.3,,44.2,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PSEUDO_3sil,C,10684,11.2,455,101,19.7,18.1,29.4,29.3,39.3,40,todos (sin SIN suficiente),SIN Preleo,0.7,0.05,pequeño,,10684
+LEC_DECLEX_PSEUDO_4sil,C,10686,8.2,,173,,9.3,,13.3,,20,,SIN Preleo,,,nueva,,
+LEC_DECLEX_PSEUDO_4sil,C,10686,9.2,393,138,13.7,12.9,19.8,17.7,26.2,23.3,todos (sin SIN suficiente),SIN Preleo,-2.9,-0.253,moderado,,10686
+LEC_DECLEX_PSEUDO_4sil,C,10686,10.2,425,488,15.1,12.4,23.4,21.3,32.4,30.7,todos (sin SIN suficiente),todos (sin SIN suficiente),-1.7,,sin comparación,,10686
+LEC_DECLEX_PSEUDO_4sil,C,10686,11.1,,210,,21.3,,28,,38.7,,todos (sin SIN suficiente),,,nueva,,
+LEC_DECLEX_PSEUDO_4sil,C,10686,11.2,427,650,18.2,16,28,25.3,39,34.7,todos (sin SIN suficiente),todos (sin SIN suficiente),-4.3,-0.274,moderado,,10686
+LEC_HOMOGRAFOS,G,10746,7.3,,147,,5,,7,,10,,todos (sin SIN suficiente),,,nueva,,
+LEC_HOMOGRAFOS,G,10746,8.2,,176,,9,,13,,19,,SIN Preleo,,,nueva,,
+LEC_HOMOGRAFOS,G,10746,9.2,387,137,12,12.6,16,17,21,20,todos (sin SIN suficiente),SIN Preleo,-1.0,-0.174,pequeño,,10746
+LEC_HOMOGRAFOS,G,10746,10.2,428,489,15,12,20,18,24,23,todos (sin SIN suficiente),todos (sin SIN suficiente),-1.0,,sin comparación,,10746
+LEC_HOMOGRAFOS,G,10746,11.1,,260,,18.9,,22.8,,27,,todos (sin SIN suficiente),,,nueva,,
+LEC_HOMOGRAFOS,G,10746,11.2,427,102,19,16.1,23,22.2,28,28,todos (sin SIN suficiente),SIN Preleo,0.0,0.0,igual,,10746
+LEC_HOMOGRAFOS,G,10746,12.2,,150,,22,,26,,30,,todos (sin SIN suficiente),,,nueva,,
+LEC_LECT_COMPRENSIVA,C,10741,6.2,238,,3.9,,5.5,,8.3,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10741
+LEC_LECT_COMPRENSIVA,C,2044,6.2,705,643,2.3,3,5.2,5.5,8.1,8.3,todos (sin SIN suficiente),todos (sin SIN suficiente),0.2,,sin comparación,KR-10,2044
+LEC_LECT_COMPRENSIVA,C,10741 · aciertos,6.3,,148,,11,,11,,11,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_LECT_COMPRENSIVA,C,2044,6.3,250,212,3.1,3.5,6.3,6.4,9.9,10.1,SIN Preleo,SIN Preleo,0.2,0.029,igual,KR-10,2044
+LEC_LECT_COMPRENSIVA,C,2045,6.3,249,216,3.6,3.4,6.9,6.7,10.4,10.3,SIN Preleo,SIN Preleo,-0.1,-0.009,igual,KR-10,2045
+LEC_LECT_COMPRENSIVA,C,10741,7.1,236,,8.7,,12,,15.5,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10741
+LEC_LECT_COMPRENSIVA,C,2044,7.1,257,256,4.9,4.8,9.2,9,12.6,12.5,SIN Preleo,SIN Preleo,-0.1,-0.019,igual,KR-10,2044
+LEC_LECT_COMPRENSIVA,C,2045,7.1,302,280,5.5,5.8,8.4,8.6,12.3,12.5,todos (sin SIN suficiente),todos (sin SIN suficiente),0.2,,sin comparación,KR-10,2045
+LEC_LECT_COMPRENSIVA,C,2044,7.2,215,217,7.9,7.8,10.2,10.2,13,12.9,SIN Preleo,SIN Preleo,-0.1,-0.022,igual,KR-10,2044
+LEC_LECT_COMPRENSIVA,C,2045,7.2,249,224,7.2,6.9,11.1,10.6,14.2,14,SIN Preleo,SIN Preleo,-0.2,-0.04,igual,KR-10,2045
+LEC_LECT_COMPRENSIVA,C,3981,7.2,337,,6.8,,10.7,,14,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,3981
+LEC_LECT_COMPRENSIVA,C,4098,7.2,253,,7.4,,10.4,,13.4,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,4098
+LEC_LECT_COMPRENSIVA,C,10741 · aciertos,7.3,,232,,11,,11,,11,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_LECT_COMPRENSIVA,C,2044,7.3,153,252,8.5,8.5,12.2,11.4,16.6,16,SIN Preleo,SIN Preleo,-0.6,-0.113,pequeño,KR-10,2044
+LEC_LECT_COMPRENSIVA,C,2045,7.3,153,256,9.4,8.7,12.7,11.9,16,15.5,SIN Preleo,SIN Preleo,-0.5,-0.1,pequeño,KR-10,2045
+LEC_LECT_COMPRENSIVA,C,2044,8.1,314,102,10.1,8.7,13.2,12.3,17.2,16.9,todos (sin SIN suficiente),SIN Preleo,-0.3,-0.018,igual,KR-10,2044
+LEC_LECT_COMPRENSIVA,C,2045,8.1,300,290,10.5,9.9,14.3,13.4,17.1,16.8,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.3,-0.053,pequeño,KR-10,2045
+LEC_LECT_COMPRENSIVA,C,10738 · aciertos,8.2,,177,,9,,9,,9,,SIN Preleo,,,nueva,KR-10;KR-12,
+LEC_LECT_COMPRENSIVA,C,10741 · aciertos,8.2,,176,,11,,11,,11,,SIN Preleo,,,nueva,KR-10;KR-12,
+LEC_LECT_COMPRENSIVA,C,2044,8.2,682,,9.2,,12.7,,16.1,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,2044
+LEC_LECT_COMPRENSIVA,C,2045,8.2,294,304,11.7,11.1,15.1,14.7,17.7,17.6,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.1,-0.025,igual,KR-10,2045
+LEC_LECT_COMPRENSIVA,C,10741 · aciertos,8.3,,118,,11,,11,,11,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_LECT_COMPRENSIVA,C,10738,9.2,380,,12.4,,16.9,,22.3,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-12;KR-42,10738
+LEC_LECT_COMPRENSIVA,C,10738 · aciertos,9.2,,139,,9,,9,,9,,SIN Preleo,,,nueva,KR-10;KR-12,
+LEC_LECT_COMPRENSIVA,C,10741,9.2,379,,12.8,,17,,22.7,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-12;KR-42,10741
+LEC_LECT_COMPRENSIVA,C,10741 · aciertos,9.2,,137,,11,,11,,11,,SIN Preleo,,,nueva,KR-10;KR-12,
+LEC_LECT_COMPRENSIVA,C,10738,10.2,386,,17.1,,21.6,,27.5,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10738
+LEC_LECT_COMPRENSIVA,C,10738 · aciertos,10.2,,159,,9,,9,,9,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_LECT_COMPRENSIVA,C,10741,10.2,412,,15.9,,20.7,,27.1,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-12;KR-42,10741
+LEC_LECT_COMPRENSIVA,C,10741 · aciertos,10.2,,155,,11,,11,,11,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_LECT_COMPRENSIVA,C,2044,10.2,,305,,11.9,,17.5,,23.8,,todos (sin SIN suficiente),,,nueva,KR-10,
+LEC_LECT_COMPRENSIVA,C,2045,10.2,,254,,10.1,,16.6,,23.5,,todos (sin SIN suficiente),,,nueva,KR-10,
+LEC_LECT_COMPRENSIVA,C,2044,11.1,,220,,19.5,,25,,31.8,,todos (sin SIN suficiente),,,nueva,KR-10,
+LEC_LECT_COMPRENSIVA,C,2045,11.1,,199,,16.2,,22.8,,30,,todos (sin SIN suficiente),,,nueva,KR-10,
+LEC_LECT_COMPRENSIVA,C,10738,11.2,385,,19.2,,24.1,,29.6,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-12;KR-42,10738
+LEC_LECT_COMPRENSIVA,C,10738 · aciertos,11.2,,163,,9,,9,,9,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_LECT_COMPRENSIVA,C,10741,11.2,415,,20.4,,25.3,,31.4,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-12;KR-42,10741
+LEC_LECT_COMPRENSIVA,C,10741 · aciertos,11.2,,164,,11,,11,,11,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_LECT_COMPRENSIVA,C,2044,11.2,,480,,14.5,,21.4,,27.8,,todos (sin SIN suficiente),,,nueva,KR-10,
+LEC_LECT_COMPRENSIVA,C,2045,11.2,,457,,12.1,,19.9,,25.9,,todos (sin SIN suficiente),,,nueva,KR-10,
+LEC_LETRAS,C,535,4.2,548,,1.4,,4.7,,11.9,,SIN Preleo,,,,retirada (no llega a N ≥ 100 o la base no la tiene),,535
+LEC_LETRAS,C,535 · antigua,4.2,,499,,1.4,,4.6,,11.3,,SIN Preleo,,,nueva,KR-31,
+LEC_LETRAS,C,535 · nueva,4.2,,361,,2.5,,4.4,,10.8,,todos (sin SIN suficiente),,,nueva,KR-31,
+LEC_LETRAS,C,535,4.3,555,,2.1,,5.2,,12.2,,SIN Preleo,,,,retirada (no llega a N ≥ 100 o la base no la tiene),,535
+LEC_LETRAS,C,535 · antigua,4.3,,511,,2.1,,5.2,,12.1,,SIN Preleo,,,nueva,KR-31,
+LEC_LETRAS,C,535 · nueva,4.3,,381,,2.5,,5.4,,12.5,,todos (sin SIN suficiente),,,nueva,KR-31,
+LEC_LETRAS,C,535 · nueva,5.1,348,798,3.8,3,10.1,7.3,19.2,15.1,todos (sin SIN suficiente),todos (sin SIN suficiente),-4.1,,sin comparación,KR-31;KR-42,535
+LEC_LETRAS,C,67,5.1,510,442,3.1,3.2,7.2,8.1,13.6,15.1,SIN Preleo,SIN Preleo,1.5,0.145,pequeño,,67
+LEC_LETRAS,C,535 · antigua,5.2,322,282,4,3.6,11.5,11.2,21.3,20.8,SIN Preleo,SIN Preleo,-0.5,-0.037,igual,KR-31,535
+LEC_LETRAS,C,67,5.2,448,384,6.1,7.2,12.6,15.3,23.3,25.2,SIN Preleo,SIN Preleo,1.9,0.146,pequeño,KR-15,67
+LEC_LETRAS,C,535 · antigua,5.3,589,533,7.2,7.1,18,17.8,28.4,28.2,SIN Preleo,SIN Preleo,-0.2,-0.014,igual,KR-31,535
+LEC_LETRAS,C,67,5.3,415,332,7.2,9.6,15,16.6,26,27.5,SIN Preleo,SIN Preleo,1.5,0.111,pequeño,KR-15,67
+LEC_LETRAS,C,1887,6.1,175,158,0,0,0,0,0,0,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,0.0,igual,,1887
+LEC_LETRAS,C,67,6.1,666,674,11.3,11.7,21.8,22.4,33,33.3,SIN Preleo,SIN Preleo,0.3,0.023,igual,,67
+LEC_LETRAS,C,67,8.1,,165,,15.2,,19.1,,25,,SIN Preleo,,,nueva,,
+LEC_PAL_1sil,C,69,5.1,504,437,0,0,0,0,0,0,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-15,69
+LEC_PAL_1sil,C,69,5.2,734,657,0,0,0,0,4.4,5.4,SIN Preleo,SIN Preleo,1.0,0.074,pequeño,KR-15,69
+LEC_PAL_1sil,C,69,5.3,736,630,0,0,0,0,8.7,9.6,SIN Preleo,SIN Preleo,0.9,0.056,pequeño,,69
+LEC_PAL_1sil,C,69,6.1,982,902,0,0,7.1,7.2,24.3,24.1,SIN Preleo,SIN Preleo,-0.2,-0.011,igual,KR-15,69
+LEC_PAL_1sil,C,69,6.2,959,823,6.4,4.3,22.9,21.4,38.7,37.5,SIN Preleo,SIN Preleo,-1.2,-0.064,pequeño,KR-15,69
+LEC_PAL_1sil,C,69,6.3,583,546,19.4,18.8,34.2,33.6,47.1,47,SIN Preleo,SIN Preleo,-0.1,-0.006,igual,,69
+LEC_PAL_2sil,C,71,5.2,723,647,0,0,0,0,3.7,4.5,SIN Preleo,SIN Preleo,0.8,0.068,pequeño,KR-10;KR-15,71
+LEC_PAL_2sil,C,71,5.3,707,601,0,0,0,0,8.4,9.6,SIN Preleo,SIN Preleo,1.2,0.083,pequeño,KR-10;KR-15,71
+LEC_PAL_2sil,C,1931,6.1,,190,,0,,1,,6.4,,todos (sin SIN suficiente),,,nueva,,
+LEC_PAL_2sil,C,71,6.1,571,475,0.3,0.4,7,6.2,21.8,20.6,SIN Preleo,SIN Preleo,-1.2,-0.07,pequeño,KR-10;KR-15,71
+LEC_PAL_2sil,C,1931,6.2,323,287,1.9,1.7,8.6,7.2,19.6,18.5,SIN Preleo,SIN Preleo,-1.1,-0.057,pequeño,,1931
+LEC_PAL_2sil,C,71,6.2,570,276,8.4,5.8,22.4,20.9,34.3,31.9,SIN Preleo,SIN Preleo,-2.4,-0.144,pequeño,KR-10;KR-23,71
+LEC_PAL_2sil,C,73,6.2,567,494,4.2,2.7,15,13.1,26.1,25.8,SIN Preleo,SIN Preleo,-0.3,-0.019,igual,KR-10;KR-25,73
+LEC_PAL_2sil,C,1931,6.3,672,785,8.8,7.4,21.1,19.7,32.2,31.6,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.6,,sin comparación,,1931
+LEC_PAL_2sil,C,71,6.3,580,323,19.2,17.7,29.7,30.3,40.3,40.2,SIN Preleo,SIN Preleo,-0.1,-0.006,igual,KR-10;KR-23,71
+LEC_PAL_2sil,C,73,6.3,579,538,10.6,10.3,23.1,23.1,32.8,32.8,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-10;KR-25,73
+LEC_PAL_2sil,C,1931,7.1,441,447,19.7,19.1,29.5,29.3,41.9,41.6,SIN Preleo,SIN Preleo,-0.3,-0.016,igual,,1931
+LEC_PAL_2sil,C,1931,7.2,245,232,25.3,21.9,36.7,32.7,50.4,49.7,SIN Preleo,SIN Preleo,-0.7,-0.038,igual,,1931
+LEC_PAL_2sil,C,1931,7.3,162,254,32.6,30.5,42.2,41.9,53.6,53.6,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1931
+LEC_PAL_2sil,C,1931,8.1,161,168,33.3,31.6,45.3,44.9,59.9,57.9,SIN Preleo,SIN Preleo,-2.0,-0.103,pequeño,,1931
+LEC_PAL_2sil,C,1931,8.2,,129,,18,,35.9,,48.7,,todos (sin SIN suficiente),,,nueva,,
+LEC_PAL_2sil,C,1931,8.3,110,111,40.8,40.7,56.4,56.3,69.4,69.1,SIN Preleo,SIN Preleo,-0.3,-0.017,igual,,1931
+LEC_PAL_3sil,C,1932,6.1,,187,,0,,1,,5.3,,todos (sin SIN suficiente),,,nueva,,
+LEC_PAL_3sil,C,1932,6.2,724,718,4.3,2.9,10.8,10.4,18,18.1,todos (sin SIN suficiente),todos (sin SIN suficiente),0.1,,sin comparación,,1932
+LEC_PAL_3sil,C,1932,6.3,670,779,8.4,7,15.9,15.2,24.4,23.7,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.7,,sin comparación,,1932
+LEC_PAL_3sil,C,75,6.3,578,541,9.5,9.2,16.6,16.5,22.6,22.6,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-25,75
+LEC_PAL_3sil,C,1932,7.1,454,461,13.7,12.7,21.1,20.8,29.7,29.5,SIN Preleo,SIN Preleo,-0.2,-0.011,igual,,1932
+LEC_PAL_3sil,C,1932,7.2,458,436,17.8,17.4,24.7,24.1,36.4,35.9,SIN Preleo,SIN Preleo,-0.5,-0.029,igual,,1932
+LEC_PAL_3sil,C,1932,7.3,164,258,20.7,18.5,32.1,29.6,45.2,44.1,SIN Preleo,SIN Preleo,-1.1,-0.058,pequeño,,1932
+LEC_PAL_3sil,C,3954,7.3,499,,19.7,,29.6,,42.2,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,3954
+LEC_PAL_3sil,C,1932,8.1,163,172,24.5,22.8,33.1,31.3,48,47.3,SIN Preleo,SIN Preleo,-0.7,-0.036,igual,,1932
+LEC_PAL_3sil,C,1932,8.2,457,544,3.1,21.5,4,34.6,5,49.7,todos (sin SIN suficiente),todos (sin SIN suficiente),44.7,,sin comparación,,1932
+LEC_PAL_3sil,C,1932,8.3,112,123,29.4,26.8,43,40.1,61.9,58.9,SIN Preleo,SIN Preleo,-3.0,-0.14,pequeño,,1932
+LEC_PAL_4sil,C,1933,6.1,,188,,0,,0.5,,4.3,,todos (sin SIN suficiente),,,nueva,,
+LEC_PAL_4sil,C,1933,7.1,,297,,2.6,,9.5,,19.4,,todos (sin SIN suficiente),,,nueva,,
+LEC_PAL_4sil,C,1933,7.2,456,431,16,15.7,23.6,23,33.8,33.8,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1933
+LEC_PAL_4sil,C,1933,7.3,161,252,19.3,19.3,27.8,26.3,42.7,42.3,SIN Preleo,SIN Preleo,-0.4,-0.022,igual,,1933
+LEC_PAL_4sil,C,3960,7.3,501,,19.1,,26.1,,38.8,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,3960
+LEC_PAL_4sil,C,1933,8.1,165,167,21.2,21.1,31.5,31.5,44.2,44.2,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1933
+LEC_PAL_4sil,C,1933,8.2,436,546,14.9,20.5,19.4,33.8,24.9,46.6,todos (sin SIN suficiente),todos (sin SIN suficiente),21.7,,sin comparación,,1933
+LEC_PAL_4sil,C,1933,8.3,112,123,28.9,27.7,41.7,37.7,54.3,52.4,SIN Preleo,SIN Preleo,-1.9,-0.098,pequeño,,1933
+LEC_PSEUDO_1sil,C,70,6.2,574,500,6.9,6.3,23,22.2,35.4,35.2,SIN Preleo,SIN Preleo,-0.2,-0.012,igual,,70
+LEC_PSEUDO_1sil,C,70,6.3,256,221,19.3,19.2,32.3,31.5,42.8,42,SIN Preleo,SIN Preleo,-0.8,-0.049,igual,,70
+LEC_PSEUDO_2sil,C,72,5.2,285,261,0,0,0,0,2.2,3.3,SIN Preleo,SIN Preleo,1.1,0.114,pequeño,KR-10,72
+LEC_PSEUDO_2sil,C,72,5.3,290,267,0,0,0,0,7.8,8.8,SIN Preleo,SIN Preleo,1.0,0.092,pequeño,KR-10,72
+LEC_PSEUDO_2sil,C,1934,6.1,,203,,0,,0.6,,4.3,,todos (sin SIN suficiente),,,nueva,,
+LEC_PSEUDO_2sil,C,72,6.1,567,468,0,0,6.6,5.8,18.7,17.5,SIN Preleo,SIN Preleo,-1.2,-0.096,pequeño,KR-10;KR-15,72
+LEC_PSEUDO_2sil,C,1934,6.2,339,292,2,1.6,8,6.9,16.9,16,SIN Preleo,SIN Preleo,-0.9,-0.064,pequeño,,1934
+LEC_PSEUDO_2sil,C,72,6.2,566,273,8.6,6.5,18,17.2,25.3,23.9,SIN Preleo,SIN Preleo,-1.4,-0.121,pequeño,KR-10;KR-23,72
+LEC_PSEUDO_2sil,C,74,6.2,565,492,4.1,3.2,12,11,20,19.8,SIN Preleo,SIN Preleo,-0.2,-0.019,igual,KR-10;KR-25,74
+LEC_PSEUDO_2sil,C,1934,6.3,664,781,8.1,6.6,15.4,15,22.5,22.1,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.4,,sin comparación,,1934
+LEC_PSEUDO_2sil,C,72,6.3,577,319,14,13,22,22,29.3,29.4,SIN Preleo,SIN Preleo,0.1,0.009,igual,KR-10;KR-23,72
+LEC_PSEUDO_2sil,C,74,6.3,576,539,9.3,8.9,16.6,16.6,23.8,23.8,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-10;KR-25,74
+LEC_PSEUDO_2sil,C,1934,7.1,455,458,12.4,11.5,19.6,19.3,25.5,25.4,SIN Preleo,SIN Preleo,-0.1,-0.009,igual,,1934
+LEC_PSEUDO_2sil,C,1934,7.2,245,232,16.2,13,23.5,22,30.4,29.9,SIN Preleo,SIN Preleo,-0.5,-0.044,igual,,1934
+LEC_PSEUDO_2sil,C,1934,7.3,164,256,21.9,17.7,27,26.8,32.9,33.2,SIN Preleo,SIN Preleo,0.3,0.025,igual,,1934
+LEC_PSEUDO_2sil,C,1934,8.1,165,172,22.8,20.7,29.2,27,35.9,35.5,SIN Preleo,SIN Preleo,-0.4,-0.032,igual,,1934
+LEC_PSEUDO_2sil,C,1934,8.2,,129,,12.9,,22.3,,31.3,,todos (sin SIN suficiente),,,nueva,,
+LEC_PSEUDO_2sil,C,1934,8.3,112,113,25.7,25.8,33.2,33.1,38.7,38.6,SIN Preleo,SIN Preleo,-0.1,-0.009,igual,,1934
+LEC_PSEUDO_3sil,C,1935,6.1,,193,,0,,0,,3.6,,todos (sin SIN suficiente),,,nueva,,
+LEC_PSEUDO_3sil,C,1935,6.2,723,717,3,2.3,8.5,8,14,13.9,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.1,,sin comparación,,1935
+LEC_PSEUDO_3sil,C,1935,6.3,663,776,6.5,5.7,11.9,11.4,16.9,16.8,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.1,,sin comparación,,1935
+LEC_PSEUDO_3sil,C,76,6.3,577,540,6.1,5.3,12.4,12.5,17.1,17.1,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-25,76
+LEC_PSEUDO_3sil,C,1935,7.1,457,459,9.4,8.9,14,13.9,18.2,18.1,SIN Preleo,SIN Preleo,-0.1,-0.013,igual,,1935
+LEC_PSEUDO_3sil,C,1935,7.2,463,442,11.8,11.7,16.4,16.4,20.4,20.4,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1935
+LEC_PSEUDO_3sil,C,1935,7.3,163,257,13.4,12.7,17.2,17.1,22.7,22.5,SIN Preleo,SIN Preleo,-0.2,-0.022,igual,,1935
+LEC_PSEUDO_3sil,C,3934,7.3,500,,12.9,,17.4,,22.2,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,3934
+LEC_PSEUDO_3sil,C,1935,8.1,165,503,15.2,11,19.1,16.1,25,21.2,SIN Preleo,todos (sin SIN suficiente),-3.8,-0.386,moderado,,1935
+LEC_PSEUDO_3sil,C,1935,8.2,429,549,26.7,12.5,38.9,17.9,52.9,24.1,todos (sin SIN suficiente),todos (sin SIN suficiente),-28.8,,sin comparación,,1935
+LEC_PSEUDO_3sil,C,1935,8.3,112,123,18.6,17.8,21.4,21.3,26.7,26.6,SIN Preleo,SIN Preleo,-0.1,-0.01,igual,,1935
+LEC_PSEUDO_4sil,C,1936,7.1,,299,,0.9,,5.6,,10,,todos (sin SIN suficiente),,,nueva,,
+LEC_PSEUDO_4sil,C,1936,7.2,464,437,7.6,7.6,10.6,10.4,14.1,14.2,SIN Preleo,SIN Preleo,0.1,0.018,igual,,1936
+LEC_PSEUDO_4sil,C,1936,7.3,161,252,8.7,8.5,12.3,11.7,16.1,15.7,SIN Preleo,SIN Preleo,-0.4,-0.065,pequeño,,1936
+LEC_PSEUDO_4sil,C,3936,7.3,502,,8.3,,12,,15.7,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,3936
+LEC_PSEUDO_4sil,C,1936,8.1,165,166,9,9,12.6,12.5,18,17.9,SIN Preleo,SIN Preleo,-0.1,-0.016,igual,,1936
+LEC_PSEUDO_4sil,C,1936,8.2,435,548,24.4,7.9,36.2,12.2,48.3,15.9,todos (sin SIN suficiente),todos (sin SIN suficiente),-32.4,,sin comparación,,1936
+LEC_PSEUDO_4sil,C,1936,8.3,112,122,11.4,11.1,14.2,14.1,18.4,18.3,SIN Preleo,SIN Preleo,-0.1,-0.016,igual,,1936
+LEC_SILABAS_COMPLEJA,C,2264,6.1,320,231,0,0,3.1,2.2,12.4,9,SIN Preleo,SIN Preleo,-3.4,-0.234,moderado,,2264
+LEC_SILABAS_COMPLEJA,C,2264,6.2,699,603,3.2,2.4,13.7,12.1,28.5,27.3,SIN Preleo,SIN Preleo,-1.2,-0.071,pequeño,,2264
+LEC_SILABAS_COMPLEJA,C,2264,6.3,327,326,12.2,12.2,24.8,24.6,37.3,37.1,SIN Preleo,SIN Preleo,-0.2,-0.013,igual,,2264
+LEC_SILABAS_COMPLEJA,C,90,6.3,583,544,4.6,4.6,23.1,23,33.4,33.2,SIN Preleo,SIN Preleo,-0.2,-0.013,igual,,90
+LEC_SILABAS_COMPLEJA,C,2264,7.1,571,539,16.4,18.6,28,28.9,37.6,37.9,todos (sin SIN suficiente),todos (sin SIN suficiente),0.3,,sin comparación,,2264
+LEC_SILABAS_COMPLEJA,C,90,7.1,,312,,0,,11.1,,27.6,,todos (sin SIN suficiente),,,nueva,,
+LEC_SILABAS_COMPLEJA,C,2264,7.2,251,240,25.3,19.2,35.2,31.7,43.6,42.6,SIN Preleo,SIN Preleo,-1.0,-0.078,pequeño,,2264
+LEC_SILABAS_COMPLEJA,C,90,7.2,,107,,7.9,,28.7,,39.3,,todos (sin SIN suficiente),,,nueva,,
+LEC_SILABAS_COMPLEJA,C,2264,7.3,166,261,28,26,38,36.1,45.3,44.9,SIN Preleo,SIN Preleo,-0.4,-0.032,igual,,2264
+LEC_SILABAS_COMPLEJA,C,90,7.3,503,161,28.5,15.1,38.1,25.8,46,37.7,todos (sin SIN suficiente),todos (sin SIN suficiente),-8.3,,sin comparación,,3925
+LEC_SILABAS_COMPLEJA,C,90,8.2,,125,,16.6,,31.7,,43.5,,todos (sin SIN suficiente),,,nueva,,
+LEC_SILABAS_MEDIA,C,89,6.1,,208,,0,,1.5,,10.4,,todos (sin SIN suficiente),,,nueva,,
+LEC_SILABAS_MEDIA,C,89,6.3,583,543,18.8,17.9,30.6,29.9,39.7,39.5,SIN Preleo,SIN Preleo,-0.2,-0.015,igual,KR-15,89
+LEC_SILABAS_MEDIA,C,89,7.1,,292,,4.5,,15.5,,31.1,,todos (sin SIN suficiente),,,nueva,,
+LEC_SILABAS_SIMPLE,C,2263,5.1,472,440,0,0,0,0,4.2,5.2,SIN Preleo,SIN Preleo,1.0,0.087,pequeño,KR-15,2263
+LEC_SILABAS_SIMPLE,C,2263,5.2,756,677,0,0,2.1,2.2,11.7,14.2,SIN Preleo,SIN Preleo,2.5,0.152,pequeño,,2263
+LEC_SILABAS_SIMPLE,C,2263,5.3,754,,2.2,,4.8,,8.2,,SIN Preleo,,,,retirada (no llega a N ≥ 100 o la base no la tiene),,2263
+LEC_SILABAS_SIMPLE,C,88,5.3,872,1217,0,0,5.7,3.2,14.5,12.4,todos (sin SIN suficiente),todos (sin SIN suficiente),-2.1,,sin comparación,KR-15,88
+LEC_SILABAS_SIMPLE,C,2263,6.1,733,659,5,4.8,16.4,16.4,38,37.6,SIN Preleo,SIN Preleo,-0.4,-0.02,igual,,2263
+LEC_SILABAS_SIMPLE,C,88,6.1,598,494,4.2,3.5,12.6,12,27.3,25.8,SIN Preleo,SIN Preleo,-1.5,-0.101,pequeño,KR-15,88
+LEC_SILABAS_SIMPLE,C,2263,6.2,704,609,15.5,13.6,36.5,35,47.9,46.9,SIN Preleo,SIN Preleo,-1.0,-0.059,pequeño,,2263
+LEC_SILABAS_SIMPLE,C,2263,6.3,320,319,33.4,33,47.9,47,55.7,55.2,SIN Preleo,SIN Preleo,-0.5,-0.033,igual,,2263
+LEC_TECLE,D,1930,7.1,,467,,5,,9,,13.3,,SIN Preleo,,,nueva,KR-15,
+LEC_TECLE,D,1930,8.1,,175,,9.3,,13,,19,,SIN Preleo,,,nueva,KR-15,
+LEC_VEL_TEXTO,C,1090,5.3,299,275,0,0,1.5,1.1,5,5.1,SIN Preleo,SIN Preleo,0.1,0.017,igual,KR-10;KR-15,1090
+LEC_VEL_TEXTO,C,100,6.1,488,393,0,0,2.5,2.3,4.8,4.7,SIN Preleo,SIN Preleo,-0.1,-0.025,igual,KR-15,100
+LEC_VEL_TEXTO,C,10740,6.2,252,,2.7,,4.1,,6.2,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10740
+LEC_VEL_TEXTO,C,1090,6.2,554,483,4.3,3.5,9.1,8.3,13.2,13.2,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-10;KR-15,1090
+LEC_VEL_TEXTO,C,2034,6.2,721,705,1.6,1.4,3.9,3.8,6.7,6.8,todos (sin SIN suficiente),todos (sin SIN suficiente),0.1,,sin comparación,KR-10,2034
+LEC_VEL_TEXTO,C,10740 · aciertos,6.3,,156,,11,,11,,11,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_VEL_TEXTO,C,2034,6.3,529,492,1.9,1.8,4.8,4.7,7.7,7.6,SIN Preleo,SIN Preleo,-0.1,-0.022,igual,KR-10;KR-13,2034
+LEC_VEL_TEXTO,C,2035,6.3,467,433,1.8,1.5,4.7,4.6,7.5,7.5,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-10,2035
+LEC_VEL_TEXTO,C,10740,7.1,246,,6.5,,8.8,,11.6,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10740
+LEC_VEL_TEXTO,C,2034,7.1,256,257,4.6,4.5,7.8,7.8,11,11,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-10;KR-42,2034
+LEC_VEL_TEXTO,C,2035,7.1,304,286,5,5,8,8,10.5,10.8,todos (sin SIN suficiente),todos (sin SIN suficiente),0.3,,sin comparación,KR-10,2035
+LEC_VEL_TEXTO,C,2034,7.2,215,218,6.2,6.2,8.8,8.7,11.8,11.6,SIN Preleo,SIN Preleo,-0.2,-0.047,igual,KR-10,2034
+LEC_VEL_TEXTO,C,2035,7.2,250,225,5.6,5.3,8.8,8.6,11.9,11.6,SIN Preleo,SIN Preleo,-0.3,-0.065,pequeño,KR-10,2035
+LEC_VEL_TEXTO,C,3979,7.2,341,,5.6,,8.6,,12.2,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,3979
+LEC_VEL_TEXTO,C,4099,7.2,256,,6.4,,8.8,,11.8,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,4099
+LEC_VEL_TEXTO,C,10740 · aciertos,7.3,,239,,11,,11,,11,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_VEL_TEXTO,C,1090,7.3,,482,,13.5,,17.8,,24.5,,todos (sin SIN suficiente),,,nueva,KR-10;KR-15,
+LEC_VEL_TEXTO,C,2034,7.3,156,252,7.4,6.6,10.4,10.3,14.8,14.2,SIN Preleo,SIN Preleo,-0.6,-0.117,pequeño,KR-10,2034
+LEC_VEL_TEXTO,C,2035,7.3,152,259,8.1,7.1,11.2,10.6,14.9,14.6,SIN Preleo,SIN Preleo,-0.3,-0.06,pequeño,KR-10,2035
+LEC_VEL_TEXTO,C,4402,7.3,500,,12.9,,17.5,,24.4,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,4402
+LEC_VEL_TEXTO,C,2034,8.1,314,103,8.6,7.9,11.5,10.8,15.1,15.2,todos (sin SIN suficiente),SIN Preleo,0.1,0.02,igual,KR-10,2034
+LEC_VEL_TEXTO,C,2035,8.1,301,344,9.3,6.9,12.5,10.5,15.1,14,todos (sin SIN suficiente),todos (sin SIN suficiente),-1.1,-0.231,moderado,KR-10;KR-42,2035
+LEC_VEL_TEXTO,C,10737 · aciertos,8.2,,175,,9,,9,,9,,SIN Preleo,,,nueva,KR-10;KR-12,
+LEC_VEL_TEXTO,C,10740 · aciertos,8.2,,175,,11,,11,,11,,SIN Preleo,,,nueva,KR-10;KR-12,
+LEC_VEL_TEXTO,C,2034,8.2,648,665,3.1,8.9,4.1,12.2,5.5,15.2,todos (sin SIN suficiente),todos (sin SIN suficiente),9.7,2.118,grande,,2034
+LEC_VEL_TEXTO,C,2035,8.2,295,425,10.4,8.6,12.7,11.8,15.9,15.3,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.6,-0.14,pequeño,KR-10,2035
+LEC_VEL_TEXTO,C,10740 · aciertos,8.3,,119,,11,,11,,11,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_VEL_TEXTO,C,1090,8.3,112,122,19,16,25.5,25.2,30.3,29.1,SIN Preleo,SIN Preleo,-1.2,-0.13,pequeño,KR-10;KR-15,1090
+LEC_VEL_TEXTO,C,10737,9.2,385,,11.8,,14.6,,18.2,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-12;KR-42,10737
+LEC_VEL_TEXTO,C,10737 · aciertos,9.2,,139,,9,,9,,9,,SIN Preleo,,,nueva,KR-10;KR-12,
+LEC_VEL_TEXTO,C,10740,9.2,387,,9.4,,11.4,,14.6,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-12;KR-42,10740
+LEC_VEL_TEXTO,C,10740 · aciertos,9.2,,138,,11,,11,,11,,SIN Preleo,,,nueva,KR-10;KR-12,
+LEC_VEL_TEXTO,C,10737,10.2,384,,14.2,,17.4,,21.6,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10737
+LEC_VEL_TEXTO,C,10737 · aciertos,10.2,,160,,9,,9,,9,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_VEL_TEXTO,C,10740,10.2,420,,11.7,,15.5,,19.6,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-12;KR-42,10740
+LEC_VEL_TEXTO,C,10740 · aciertos,10.2,,161,,11,,11,,11,,todos (sin SIN suficiente),,,nueva,KR-12,
+LEC_VEL_TEXTO,C,2034,10.2,,325,,9.9,,14.3,,19.3,,todos (sin SIN suficiente),,,nueva,KR-10,
+LEC_VEL_TEXTO,C,2035,10.2,,253,,9.7,,15.8,,21.4,,todos (sin SIN suficiente),,,nueva,KR-10,
+LEC_VEL_TEXTO,C,2034,11.1,,245,,16.1,,19.9,,23.4,,todos (sin SIN suficiente),,,nueva,KR-10,
+LEC_VEL_TEXTO,C,2035,11.1,,235,,16.8,,20.8,,25.5,,todos (sin SIN suficiente),,,nueva,KR-10,
+LEC_VEL_TEXTO,C,10737,11.2,394,,15.3,,19.8,,23.9,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-12;KR-42,10737
+LEC_VEL_TEXTO,C,10737 · aciertos,11.2,,164,,9,,9,,9,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_VEL_TEXTO,C,10740,11.2,423,,13.3,,17.3,,23,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-12;KR-42,10740
+LEC_VEL_TEXTO,C,10740 · aciertos,11.2,,165,,11,,11,,11,,todos (sin SIN suficiente),,,nueva,KR-10;KR-12,
+LEC_VEL_TEXTO,C,2034,11.2,,499,,11.6,,16.4,,21.6,,todos (sin SIN suficiente),,,nueva,KR-10,
+LEC_VEL_TEXTO,C,2035,11.2,,483,,11,,16.7,,22.7,,todos (sin SIN suficiente),,,nueva,KR-10,
+L_ORAL_FON_DIADO,A,1674,4.2,,684,,2,,4,,7,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1723,4.2,,683,,4,,6,,8,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1724,4.2,,678,,2,,4,,6.5,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1725,4.2,,679,,0,,2,,6,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1726,4.2,,681,,2,,5,,7,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1727,4.2,,674,,0,,1,,4,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1729,4.2,,673,,0,,1,,3,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1730,4.2,,670,,0,,3,,5,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1731,4.2,,677,,1,,2,,4,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1733,4.2,,667,,0,,0,,1,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1735,4.2,,669,,0,,0,,1,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1736,4.2,,665,,0,,0,,1,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1737,4.2,,669,,0,,0,,1,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1738,4.2,,665,,0,,0,,0,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1739,4.2,,666,,0,,0,,1,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_DIADO,A,1674,5.2,,229,,4,,7,,9,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1723,5.2,,229,,6,,8,,11,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1724,5.2,,225,,4,,6,,8,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1725,5.2,,227,,3,,6,,8,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1726,5.2,,228,,5,,7,,9,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1727,5.2,,227,,0,,2,,5,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1729,5.2,,227,,0,,2,,4,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1730,5.2,,224,,2,,5,,7,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1731,5.2,,228,,2,,4,,6,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1733,5.2,,227,,0,,1,,4,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1735,5.2,,226,,0,,1,,3.5,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1736,5.2,,227,,0,,0,,3,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1737,5.2,,226,,0,,0,,2,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1738,5.2,,227,,0,,0,,2,,SIN Preleo,,,nueva,,
+L_ORAL_FON_DIADO,A,1739,5.2,,225,,0,,0,,2,,SIN Preleo,,,nueva,,
+L_ORAL_FON_FLUIDEZ_FONOLOGICA,A,2028,5.3,793,762,1,1,1,1,2,2,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,2028
+L_ORAL_FON_FLUIDEZ_SEMANTICA,A,2027,4.3,,365,,3,,4,,5,,SIN Preleo,,,nueva,,
+L_ORAL_FON_PARES_MINIMOS,A,1989,4.2,386,,6,,7,,9,,SIN Preleo,,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1989
+L_ORAL_FON_PARES_MINIMOS,A,1989,5.2,893,,7,,8,,10,,todos (sin SIN suficiente),,,,sin ficha en la base 1.0 (la tarea no se generó o dio error),,1989
+L_ORAL_FON_PC_DISCRIMINA,A,2008,4.2,382,366,12,12,12,12,16,16,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2008
+L_ORAL_FON_PC_DISCRIMINA,A,2008,5.2,894,1276,12,12,14,13,18,17,todos (sin SIN suficiente),todos (sin SIN suficiente),-1.0,,sin comparación,,2008
+L_ORAL_FON_PC_DISCRIMINA,A,2008,5.3,,344,,9,,13,,16,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_FON_PC_DISCRIMINA,A,2008,6.2,266,226,12,12,15,15,18.5,19,SIN Preleo,SIN Preleo,0.5,0.108,pequeño,,2008
+L_ORAL_FON_PC_DISCRIMINA_II,A,2046,4.3,380,368,12,12,12,12,15,15,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2046
+L_ORAL_FON_PC_IDENTIFICA,A,2007,4.3,380,368,6,6,9,9,11,11,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2007
+L_ORAL_FON_PC_IDENTIFICA,A,2007,5.2,1226,881,5,6,10,10,11,11,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,2007
+L_ORAL_FON_PC_IDENTIFICA,A,2007,6.2,264,224,8,8,10,10,11,11,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2007
+L_ORAL_FON_PC_IDENTIFICA_II,A,2026,4.3,380,368,5,5,9,9,11,11,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2026
+L_ORAL_MF_STX_MORFOLOGIA_GENERO_PAL,A,217,3.2,,476,,0,,2,,4,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_MF_STX_MORFOLOGIA_GENERO_PAL,A,217,4.1,956,883,2,2,3,3,4,4,SIN Preleo,SIN Preleo,0.0,0.0,igual,,217
+L_ORAL_MF_STX_MORFOLOGIA_GENERO_PAL,A,217,5.1,329,320,3,3,4,4,5,5,SIN Preleo,SIN Preleo,0.0,0.0,igual,,217
+L_ORAL_MF_STX_MORFOLOGIA_GENERO_PSEUDOPAL,A,194,5.1,,377,,0,,2,,4,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_MF_STX_MORFOLOGIA_GENERO_PSEUDOPAL,A,194,6.1,661,668,2,2,3,3,4,4.5,SIN Preleo,SIN Preleo,0.5,0.368,moderado,,194
+L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL,A,2092,3.3,,345,,5,,6,,8,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL,A,2092,4.1,565,520,6,6,7,7,8,8,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-43,2092
+L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL,A,222,4.1,388,362,1,1,2,2,3,3,SIN Preleo,SIN Preleo,0.0,0.0,igual,,222
+L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL,A,2092,4.2,428,1040,5,6,6,7,8,9,todos (sin SIN suficiente),todos (sin SIN suficiente),1.0,,sin comparación,KR-43,2092
+L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL,A,2092,5.1,315,317,6,6,7,7,9,9,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2092
+L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL,A,222,5.1,898,855,2,2,3,3,4,4,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,222
+L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL,A,2092,5.2,379,,7,,9,,10,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-43,2092
+L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PSEUDOPAL,A,196,5.2,,362,,0,,0,,2,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PSEUDOPAL,A,196,6.1,263,252,0,0,0,0,2,2,SIN Preleo,SIN Preleo,0.0,0.0,igual,,196
+L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PSEUDOPAL,A,196,6.2,380,317,0,0,1,0,2,2,SIN Preleo,SIN Preleo,0.0,0.0,igual,,196
+L_ORAL_MF_STX_MORFOLOGIA_TIEMPO_PAL,A,219,4.3,,580,,0,,1,,2,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_MF_STX_MORFOLOGIA_TIEMPO_PAL,A,219,6.2,265,225,2,2,3,3,4,4,SIN Preleo,SIN Preleo,0.0,0.0,igual,,219
+L_ORAL_MF_STX_ORDENAR_FRASES,A,193,5.2,896,855,0,0,1,1,3,3,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,193
+L_ORAL_MF_STX_ORDENAR_FRASES,A,193,6.2,266,226,1,1,2.2,2,4,4,SIN Preleo,SIN Preleo,0.0,0.0,igual,,193
+L_ORAL_MF_STX_RECEPCION_GRAMATICAL,A,1542,4.1,567,521,8,8,10,10,12,12,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-43,1542
+L_ORAL_MF_STX_RECEPCION_GRAMATICAL,A,1542,4.2,1616,2134,9,9,11,11,14,14,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,KR-43,1542
+L_ORAL_MF_STX_RECEPCION_GRAMATICAL,A,1542,4.3,,637,,9,,12,,15,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_MF_STX_RECEPCION_GRAMATICAL,A,1542,5.1,,496,,10,,13,,16,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_MF_STX_RECEPCION_GRAMATICAL,A,1542,5.2,258,223,10,11,13,13,15,15,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-43,1542
+L_ORAL_MF_STX_RECEPCION_GRAMATICAL,A,1542,5.3,,411,,12,,15,,17,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_PERCEP_PARES_MINIMOS,A,2129,3.3,,328,,4,,5,,8,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_PERCEP_PARES_MINIMOS,A,2129,4.1,568,520,4,4,6,6,8,8,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2129
+L_ORAL_PERCEP_PARES_MINIMOS,A,2129,4.2,,370,,6,,7,,9,,SIN Preleo,,,nueva,,
+L_ORAL_PERCEP_PARES_MINIMOS,A,2129,4.3,,577,,4,,6,,8,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_PERCEP_PARES_MINIMOS,A,2129,5.1,347,799,4,4,6,6,8,8,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,2129
+L_ORAL_PERCEP_PARES_MINIMOS,A,2129,5.2,319,293,5,5,7,7,9,9,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2129
+L_ORAL_PERCEP_PARES_MINIMOS,A,2129,6.1,726,651,6,6,7,8,10,10,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2129
+L_ORAL_PERCEP_PARES_MINIMOS,A,2129,7.2,253,227,7,8,9,9,11,11,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2129
+L_ORAL_PROSODIA_ACENTO_DE_PALABRAS,A,2267,6.2,766,720,5,5,7,7,8,9,todos (sin SIN suficiente),todos (sin SIN suficiente),1.0,,sin comparación,,2267
+L_ORAL_PROSODIA_ACENTO_DE_PALABRAS,A,2267,7.2,243,221,6,6,8,7,10,9,SIN Preleo,SIN Preleo,-1.0,-0.286,moderado,,2267
+L_ORAL_PROSODIA_ACENTO_PSEUDOP,A,2154,4.1,565,517,5,5,6,6,7,7,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2154
+L_ORAL_PROSODIA_ACENTO_PSEUDOP,A,2154,4.2,558,516,10,10,15,15,20,19,SIN Preleo,SIN Preleo,-1.0,-0.149,pequeño,,2154
+L_ORAL_PROSODIA_ACENTO_PSEUDOP,A,2154,5.2,324,296,15,15,18,18,22,23,SIN Preleo,SIN Preleo,1.0,0.192,pequeño,,2154
+L_ORAL_SEM_COMPRENSION_CP,G,93,4.2,,372,,5,,6,,7,,SIN Preleo,,,nueva,,
+L_ORAL_SEM_COMPRENSION_CP,G,93,4.3,,583,,5,,6,,7,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_SEM_COMPRENSION_CP,G,93,5.2,,854,,6,,7,,8,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_SEM_COMPRENSION_NCP,G,91,5.1,,500,,4,,6,,7,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_SEM_COMPRENSION_NCP,G,91,5.2,,520,,5,,6,,7,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_SEM_COMPRENSION_NCP,G,91,5.3,,373,,5,,6,,7,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_SEM_COMPRENSION_NCP,G,91,6.1,263,252,6,6,7,7,7,7,SIN Preleo,SIN Preleo,0.0,0.0,igual,,91
+L_ORAL_SEM_VOCABULARIO_DEFINICIONES,A,1705,4.1,569,522,5,5,8,8,11,11,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1705
+L_ORAL_SEM_VOCABULARIO_DEFINICIONES,A,1705,4.2,799,677,5,5,8,8,11,11,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,1705
+L_ORAL_SEM_VOCABULARIO_DEFINICIONES,A,1705,4.3,,785,,5,,8,,11,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_SEM_VOCABULARIO_DEFINICIONES,A,1705,5.1,,502,,6,,10,,13,,todos (sin SIN suficiente),,,nueva,KR-42,
+L_ORAL_SEM_VOCABULARIO_DEFINICIONES,A,1705,5.2,255,224,6.4,7,9,10,12,12,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1705
+L_ORAL_SEM_VOCABULARIO_DEFINICIONES,A,1705,5.3,,416,,7,,10,,14,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_SEM_VOCABULARIO_OPCIONES,A,124,4.1,954,885,3,3,5,5,6,6,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-43,124
+L_ORAL_SEM_VOCABULARIO_OPCIONES,A,124,4.2,,680,,3,,5,,7,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_SEM_VOCABULARIO_OPCIONES,A,124,4.3,,579,,4,,6,,7,,todos (sin SIN suficiente),,,nueva,,
+L_ORAL_SEM_VOCABULARIO_OPCIONES,A,124,5.1,329,319,4,4,6,6,7,7,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-43,124
+L_ORAL_SEM_VOCABULARIO_OPCIONES,A,124,6.1,642,667,5,5,7,7,8,8,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-43,124
+MATE_ARITMETIC_RESTA_1_DIGITO,A,10760,6.2,226,,2,,5,,8,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10760
+MATE_ARITMETIC_RESTA_1_DIGITO,A,10760,6.3,,137,,2,,5,,7,,todos (sin SIN suficiente),,,nueva,,
+MATE_ARITMETIC_RESTA_1_DIGITO,A,10760,7.1,256,,4.5,,8,,11,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10760
+MATE_ARITMETIC_RESTA_1_DIGITO,A,10760,7.3,,217,,4,,7,,10,,todos (sin SIN suficiente),,,nueva,KR-15,
+MATE_ARITMETIC_RESTA_1_DIGITO,A,10760,8.3,,117,,2.4,,9,,12,,todos (sin SIN suficiente),,,nueva,,
+MATE_ARITMETIC_RESTA_2_DIGITOS,A,10753,8.2,,174,,10,,12,,14,,SIN Preleo,,,nueva,,
+MATE_ARITMETIC_RESTA_2_DIGITOS,A,10753,9.2,384,138,10,11,13,13,15,16,todos (sin SIN suficiente),SIN Preleo,1.0,0.288,moderado,,10753
+MATE_ARITMETIC_SUMA_1_DIGITO,A,2005,6.2,647,542,4,4,6,6,8,8,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2005
+MATE_ARITMETIC_SUMA_1_DIGITO,A,10759,6.3,,113,,4,,6,,9,,todos (sin SIN suficiente),,,nueva,,
+MATE_ARITMETIC_SUMA_1_DIGITO,A,2005,6.3,679,718,5,5,7,7,9,9,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,KR-15,2005
+MATE_ARITMETIC_SUMA_1_DIGITO,A,10759,7.1,259,,6,,10,,14,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10759
+MATE_ARITMETIC_SUMA_1_DIGITO,A,10759,7.3,,174,,5,,8,,12,,todos (sin SIN suficiente),,,nueva,,
+MATE_ARITMETIC_SUMA_1_DIGITO,A,10759,8.3,,103,,8,,12,,14,,todos (sin SIN suficiente),,,nueva,,
+MATE_ARITMETIC_SUMA_2_DIGITOS,A,10751,8.2,,174,,10,,12,,15,,SIN Preleo,,,nueva,,
+MATE_ARITMETIC_SUMA_2_DIGITOS,A,10751,9.2,386,138,11,12,13,14,15,16,todos (sin SIN suficiente),SIN Preleo,1.0,0.373,moderado,,10751
+MATE_ARITMETIC_SUMA_Y_RESTA_2_DIGITOS,A,10748,10.2,414,144,10,11,13,13,15,15,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,10748
+MATE_ARITMETIC_SUMA_Y_RESTA_2_DIGITOS,A,10748,11.2,410,141,11,12,14,15,17,19,todos (sin SIN suficiente),todos (sin SIN suficiente),2.0,0.49,moderado,,10748
+MATE_ARITMETIC_SUMA_Y_RESTA_2_DIGITOS,A,10748,12.2,,142,,15,,16,,19,,todos (sin SIN suficiente),,,nueva,,
+MATE_ARITM_SUMA_RESTA_2_DIGITOS,A,10759,6.2,215,,4,,6,,9,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10759
+MATE_ARITM_SUMA_RESTA_2_DIGITOS,A,2258,7.1,219,210,8,8,11,11,14,14,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2258
+MATE_ARITM_SUMA_RESTA_2_DIGITOS,A,2258,7.3,166,255,11,11,13,13,15,15,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2258
+MATE_ARITM_SUMA_RESTA_2_DIGITOS,A,2258,8.1,467,431,12,12,13,13,15,15,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,2258
+MATE_ARITM_SUMA_RESTA_2_DIGITOS,A,2258,10.2,,314,,11,,13,,15,,todos (sin SIN suficiente),,,nueva,,
+MATE_ARITM_SUMA_RESTA_2_DIGITOS,A,2258,11.2,,315,,11,,14,,17,,todos (sin SIN suficiente),,,nueva,,
+MATE_ARIT_CONTEO_1_10,A,1707,4.2,797,1531,6,5,8,7,9,9,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,1707
+MATE_ARIT_CONTEO_1_10,A,1707,4.3,,844,,6,,8.8,,10,,todos (sin SIN suficiente),,,nueva,,
+MATE_ARIT_CONTEO_1_10,A,1707,5.1,315,319,7,7,9,9,10,10,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1707
+MATE_ARIT_CONTEO_1_10,A,1707,5.2,270,226,8,8,9,9,10,10,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1707
+MATE_CONTAR_H_ATRAS_1O_DECENA,A,2031,5.3,338,314,1,1,5,5,6,6,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2031
+MATE_CONTAR_H_ATRAS_2A_DECENA,A,2032,5.3,338,314,0,0,0,0,1,1,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2032
+MATE_CONTAR_H_DELANTE_1O_DECENA,A,2029,5.3,338,314,5,5,6,6,6,6,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2029
+MATE_CONTAR_H_DELANTE_2A_DECENA,A,2030,5.3,338,314,1,1,4,4,6,6,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2030
+MATE_ET_VERB_ARABIGOS,A,1676,4.3,951,895,5,5,8,8,10,10,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1676
+MATE_ET_VERB_ARABIGOS,A,1676,5.3,258,228,10,10,11,11,11,11,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1676
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,1744,4.2,387,,10,,12,,14,,SIN Preleo,,,,retirada (no llega a N ≥ 100 o la base no la tiene),,1744
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,1744,4.3,570,527,10,10,12,12,14,14,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1744
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,1744,5.1,315,319,11,11,13,13,14,14,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1744
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,1744,5.3,212,229,13,14,15,15,16,16,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1744
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,10752,6.2,191,,10,,12,,14,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10752
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,10752,6.3,,113,,11,,12,,15,,todos (sin SIN suficiente),,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,10752,7.1,199,,6.8,,12,,13,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10752
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,10752,7.3,,182,,10,,12,,15,,todos (sin SIN suficiente),,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,10752,8.2,,176,,11,,14,,16,,SIN Preleo,,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,10752,8.3,,103,,9.2,,12,,15,,todos (sin SIN suficiente),,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,10752,9.2,230,138,11,12,13,15,15,16,todos (sin SIN suficiente),SIN Preleo,1.0,0.444,moderado,,10752
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,10752,11.1,,260,,11,,13,,16,,todos (sin SIN suficiente),,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,10752,11.2,,214,,11,,12,,15,,todos (sin SIN suficiente),,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_NO_SIMB,E,10752,12.2,,151,,15,,16,,18,,todos (sin SIN suficiente),,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,2006,5.1,352,321,13,13,14,14,23,24,todos (sin SIN suficiente),todos (sin SIN suficiente),1.0,,sin comparación,,2006
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,2006,5.2,896,858,14,14,17,17,25,25,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,2006
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,2006,5.3,338,312,14,14,18,16,25,25,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2006
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,2006,6.1,401,324,14,24,15,26,26,26,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-47,2006
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,10750,6.2,224,,11,,16,,22,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10750
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,2006,6.2,265,225,14,15,25,25,26,26,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2006
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,10750,6.3,,108,,11,,15,,21.5,,todos (sin SIN suficiente),,,nueva,KR-15,
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,10750,7.1,257,,5,,19,,28,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),,10750
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,10750,7.3,,168,,6.7,,17,,25,,todos (sin SIN suficiente),,,nueva,KR-15,
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,10750,8.2,,176,,21,,28,,36,,SIN Preleo,,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,10750,8.3,,102,,0.2,,17,,28,,todos (sin SIN suficiente),,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,10750,9.2,388,137,25,24.6,32,33,38,38,todos (sin SIN suficiente),SIN Preleo,0.0,0.0,igual,,10750
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,10747,10.2,415,145,12,15,23,24,29,31,todos (sin SIN suficiente),todos (sin SIN suficiente),2.0,,sin comparación,,10747
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,2006,10.2,,320,,11,,20.8,,28,,todos (sin SIN suficiente),,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,10750,11.1,,261,,29,,37,,39,,todos (sin SIN suficiente),,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,10747,11.2,416,143,20,25,28,29.5,34.5,36,todos (sin SIN suficiente),todos (sin SIN suficiente),1.5,0.143,pequeño,,10747
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,10750,11.2,,213,,25,,34,,39,,todos (sin SIN suficiente),,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,2006,11.2,,337,,17,,25,,33,,todos (sin SIN suficiente),,,nueva,,
+MATE_SEN_NUM_MAGNITUDES_SIMBOLICAS,E,10747,12.2,,141,,32,,37,,40,,todos (sin SIN suficiente),,,nueva,,
+RAN_COLORES,B,2093,4.1,,193,,60.6,,49,,39.4,,SIN Preleo,,,nueva,KR-03;KR-08,
+RAN_COLORES,B,528,4.1,,1957,,52.1,,41.4,,33.9,,todos (sin SIN suficiente),,,nueva,KR-05,
+RAN_COLORES,B,2093,4.2,,302,,64,,50.9,,39.5,,SIN Preleo,,,nueva,KR-03;KR-08,
+RAN_COLORES,B,2093,4.3,,590,,61,,47.9,,39.2,,todos (sin SIN suficiente),,,nueva,,
+RAN_COLORES,B,528,4.3,,368,,45,,36.6,,30.7,,SIN Preleo,,,nueva,,
+RAN_COLORES,B,528,5.1,,226,,38.7,,32.5,,26.9,,SIN Preleo,,,nueva,,
+RAN_COLORES,B,2093,5.2,,257,,51.3,,40.9,,33.6,,SIN Preleo,,,nueva,,
+RAN_NUMEROS,B,1054,4.1,,1752,,55.3,,41.3,,32.5,,todos (sin SIN suficiente),,,nueva,,
+RAN_NUMEROS,B,1054,4.2,,1472,,46.2,,34.5,,28.2,,todos (sin SIN suficiente),,,nueva,KR-42,
+RAN_NUMEROS,B,1054,4.3,,588,,45,,34.4,,28.4,,todos (sin SIN suficiente),,,nueva,,
+RAN_NUMEROS,B,1054,5.1,,227,,35.7,,30.1,,25.9,,SIN Preleo,,,nueva,,
+RAN_OBJETOS_CONTROL,B,1921,4.1,357,,0,,0,,0,,SIN Preleo,,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-02;KR-15,1921
+RAN_OBJETOS_CONTROL,B,1922,4.1,374,352,63.7,65.8,52.8,53.3,44.3,44.5,SIN Preleo,SIN Preleo,0.2,0.017,igual,,1922
+RAN_OBJETOS_CONTROL,B,1921,4.2,355,342,62.9,63.9,52.6,52.7,43.3,43.2,SIN Preleo,SIN Preleo,-0.1,-0.008,igual,KR-02,1921
+RAN_OBJETOS_CONTROL,B,1921,5.1,231,233,52.5,52.5,43.6,43.4,37.2,36.7,SIN Preleo,SIN Preleo,-0.5,-0.043,igual,KR-01;KR-15,1921
+RAN_OBJETOS_CONTROL,B,1922,5.1,898,855,53.8,53.7,46.4,46.4,39.8,39.7,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.1,,sin comparación,,1922
+RAN_OBJETOS_CONTROL,B,1921,5.2,801,766,51.9,51.9,42.4,42.1,35.4,35.1,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.3,,sin comparación,,1921
+RAN_OBJETOS_CONTROL,B,1921,6.1,725,635,42.4,42.2,35.9,36,30,30.3,todos (sin SIN suficiente),todos (sin SIN suficiente),0.3,,sin comparación,KR-02;KR-15,1921
+RAN_OBJETOS_CONTROL,B,1922,6.1,263,248,50.7,51.6,39.8,40.2,34.9,35.1,SIN Preleo,SIN Preleo,0.2,0.021,igual,,1922
+RAN_OBJETOS_CONTROL,B,1921,6.2,540,493,43,43.3,35.5,35.6,29.8,30.1,SIN Preleo,SIN Preleo,0.3,0.033,igual,,1921
+RAN_OBJETOS_FONEMA,B,1926,4.1,387,357,52.1,92.5,39.9,77.2,30.7,60.3,SIN Preleo,SIN Preleo,29.6,2.142,grande,,1925
+RAN_OBJETOS_FONEMA,B,1925,4.2,356,345,88.3,89.4,71,71.7,58.2,58,SIN Preleo,SIN Preleo,-0.2,-0.011,igual,,1925
+RAN_OBJETOS_FONEMA,B,1925,5.1,325,299,72,72.1,62.5,62.7,52.7,52.5,SIN Preleo,SIN Preleo,-0.2,-0.013,igual,KR-01;KR-15,1925
+RAN_OBJETOS_FONEMA,B,1926,5.1,895,854,81.4,80.5,67.3,66.9,55.2,54.9,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.3,,sin comparación,,1926
+RAN_OBJETOS_FONEMA,B,1925,5.2,297,288,58.1,58,49.2,49.3,40.9,41,SIN Preleo,SIN Preleo,0.1,0.008,igual,,1925
+RAN_OBJETOS_FONEMA,B,1866,5.3,243,214,59,58.5,48.1,47.9,38.9,38.8,SIN Preleo,SIN Preleo,-0.1,-0.007,igual,,1866
+RAN_OBJETOS_FONEMA,B,1868,5.3,251,222,47.7,47.5,41.5,41.1,33.6,33.6,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1868
+RAN_OBJETOS_FONEMA,B,1925,5.3,,362,,69.9,,57,,46.3,,todos (sin SIN suficiente),,,nueva,,
+RAN_OBJETOS_FONEMA,B,1926,6.1,262,249,75,75.1,56.4,57.5,46.8,46.7,SIN Preleo,SIN Preleo,-0.1,-0.006,igual,,1926
+RAN_OBJETOS_FONEMA,B,1925,6.2,545,507,64.7,64.2,50,49.8,40.6,40.5,SIN Preleo,SIN Preleo,-0.1,-0.007,igual,,1925
+RAN_OBJETOS_REPETIDOS_CORTOS,B,1893,3.2,,504,,55.3,,43.6,,34.9,,todos (sin SIN suficiente),,,nueva,KR-42,
+RAN_OBJETOS_REPETIDOS_CORTOS,B,2094,4.1,226,182,44.1,47.6,34.8,35.4,28.4,30.2,SIN Preleo,SIN Preleo,1.8,0.138,pequeño,KR-03;KR-08,2094
+RAN_OBJETOS_REPETIDOS_CORTOS,B,2094,4.2,329,295,45,46.1,36.5,36.9,29.4,29.4,SIN Preleo,SIN Preleo,0.0,0.0,igual,KR-08,2094
+RAN_OBJETOS_REPETIDOS_CORTOS,B,2094,5.2,262,258,37.8,37.9,30.6,30.4,24.8,24.8,SIN Preleo,SIN Preleo,0.0,0.0,igual,,2094
+RAN_OBJETOS_REPETIDOS_CORTOS,B,1893,7.2,461,424,20,20.1,17.2,17.5,14.6,14.8,SIN Preleo,SIN Preleo,0.2,0.027,igual,KR-04,1893
+RAN_OBJETOS_REPETIDOS_CORTOS,B,1893,8.1,379,389,19.7,19.6,17.3,17.3,15.2,15.1,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.1,,sin comparación,,1893
+RAN_OBJETOS_REPETIDOS_CORTOS,B,1893,8.3,,470,,19,,16.7,,14.5,,todos (sin SIN suficiente),,,nueva,,
+RAN_OBJETOS_REPETIDOS_LARGOS,B,1945,3.3,,371,,55.2,,44.8,,36.8,,todos (sin SIN suficiente),,,nueva,,
+RAN_OBJETOS_REPETIDOS_LARGOS,B,1945,7.1,223,224,27,27.3,22.5,23.2,19.5,19.5,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1945
+RAN_OBJETOS_REPETIDOS_LARGOS,B,1945,7.2,187,186,24.6,24.7,21.3,21.3,18.4,18.4,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1945
+RAN_OBJETOS_REPETIDOS_LARGOS,B,1945,8.1,369,385,22.1,21.9,19.5,19.3,17.2,17.1,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.1,,sin comparación,,1945
+RAN_OBJETOS_REPETIDOS_LARGOS,B,1945,8.3,103,103,21.7,21.7,19.1,19.1,16.4,16.4,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1945
+RAN_OBJETOS_SILABA,B,1923,4.1,350,578,0,80.1,0,64.7,0,51.7,SIN Preleo,todos (sin SIN suficiente),51.7,4.11,grande,KR-02,1923
+RAN_OBJETOS_SILABA,B,1924,4.1,375,355,77.8,81.5,64.5,64.6,55.2,55.5,SIN Preleo,SIN Preleo,0.3,0.019,igual,,1924
+RAN_OBJETOS_SILABA,B,1923,4.2,354,344,76.7,78.8,63.9,64.6,50.9,51.1,SIN Preleo,SIN Preleo,0.2,0.012,igual,KR-02,1923
+RAN_OBJETOS_SILABA,B,1923,4.3,,615,,68.3,,56.3,,47.1,,todos (sin SIN suficiente),,,nueva,KR-02,
+RAN_OBJETOS_SILABA,B,1923,5.1,819,,0,,0,,0,,todos (sin SIN suficiente),,,,retirada (no llega a N ≥ 100 o la base no la tiene),KR-01;KR-15,1923
+RAN_OBJETOS_SILABA,B,1924,5.1,891,855,69.3,68.5,58,57.8,48.3,47.9,todos (sin SIN suficiente),todos (sin SIN suficiente),-0.4,,sin comparación,,1924
+RAN_OBJETOS_SILABA,B,1923,5.2,809,775,69.2,69.1,56.7,56.6,44.5,44.5,todos (sin SIN suficiente),todos (sin SIN suficiente),0.0,,sin comparación,,1923
+RAN_OBJETOS_SILABA,B,1924,6.1,261,247,61.6,62.5,50.2,50.2,42.1,42.2,SIN Preleo,SIN Preleo,0.1,0.008,igual,,1924
+RAN_OBJETOS_SILABA,B,1923,6.2,535,494,59.5,59.6,49.2,49.2,39.1,39,SIN Preleo,SIN Preleo,-0.1,-0.007,igual,,1923
+RAN_OBJETOS_VARIADOS_CORTOS,B,1891,3.2,,478,,66.4,,50.3,,41.1,,todos (sin SIN suficiente),,,nueva,KR-42,
+RAN_OBJETOS_VARIADOS_CORTOS,B,1891,7.2,459,430,31.8,31.8,25.8,26.2,20.1,20.2,SIN Preleo,SIN Preleo,0.1,0.008,igual,KR-04,1891
+RAN_OBJETOS_VARIADOS_CORTOS,B,1891,8.2,429,414,49.7,29.1,41.6,23.9,35.6,20.3,todos (sin SIN suficiente),todos (sin SIN suficiente),-15.3,,sin comparación,,1891
+RAN_OBJETOS_VARIADOS_CORTOS,B,1891,8.3,100,100,27.1,27.1,23.9,23.9,20.9,20.9,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1891
+RAN_OBJETOS_VARIADOS_LARGOS,B,1946,3.3,,379,,73.1,,59.2,,44.4,,todos (sin SIN suficiente),,,nueva,,
+RAN_OBJETOS_VARIADOS_LARGOS,B,1946,7.1,231,227,42.7,42.7,34.6,34.7,28.7,28.1,SIN Preleo,SIN Preleo,-0.6,-0.07,pequeño,,1946
+RAN_OBJETOS_VARIADOS_LARGOS,B,1946,7.2,186,188,46.2,47.1,37.8,38.1,32.3,32.3,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1946
+RAN_OBJETOS_VARIADOS_LARGOS,B,1946,8.2,442,643,29.5,51.8,24.1,42.8,20.7,36.3,todos (sin SIN suficiente),todos (sin SIN suficiente),15.6,,sin comparación,,1946
+RAN_OBJETOS_VARIADOS_LARGOS,B,1946,8.3,100,100,36,36,31.1,31.1,25.8,25.8,SIN Preleo,SIN Preleo,0.0,0.0,igual,,1946
+RAN_SILABAS_CONT_AZAR,B,1076,4.1,,423,,36,,26.2,,19.9,,todos (sin SIN suficiente),,,nueva,,
+RAN_SILABAS_CONT_AZAR,B,1077,4.1,,359,,29.7,,24.9,,18.5,,todos (sin SIN suficiente),,,nueva,,
+RAN_SILABAS_CONT_AZAR,B,1079,4.1,,359,,30.7,,23.7,,19.1,,todos (sin SIN suficiente),,,nueva,,
+RAN_SILABAS_CONT_AZAR,B,1076,5.1,,126,,27.1,,20.7,,16.9,,SIN Preleo,,,nueva,,
+RAN_SILABAS_CONT_AZAR,B,1077,5.1,,102,,30.3,,21.6,,16.4,,SIN Preleo,,,nueva,,
+RAN_SILABAS_CONT_AZAR,B,1079,5.1,,100,,23.9,,20,,16.5,,SIN Preleo,,,nueva,,
+RAN_SILABAS_CONT_OR,B,1075,4.1,,425,,34.1,,27,,21.4,,todos (sin SIN suficiente),,,nueva,,
+RAN_SILABAS_CONT_OR,B,1080,4.1,,357,,31.9,,24.4,,19.1,,todos (sin SIN suficiente),,,nueva,,
+RAN_SILABAS_CONT_OR,B,1075,5.1,,125,,24.8,,20.2,,16.7,,SIN Preleo,,,nueva,,
+RAN_SILABAS_CONT_OR,B,1080,5.1,,101,,26.5,,21.5,,15.9,,SIN Preleo,,,nueva,,
+RAN_SILABAS_EXP_AZAR,B,1074,4.1,,423,,42,,31.1,,24.9,,todos (sin SIN suficiente),,,nueva,,
+RAN_SILABAS_EXP_AZAR,B,1074,5.1,,126,,33.9,,26.7,,20.7,,SIN Preleo,,,nueva,,
+RAN_SILABAS_EXP_OR,B,1073,4.1,,430,,28.1,,21.4,,16.7,,todos (sin SIN suficiente),,,nueva,,
+RAN_SILABAS_EXP_OR,B,1078,4.1,,356,,37.9,,29.4,,23.3,,todos (sin SIN suficiente),,,nueva,,
+RAN_SILABAS_EXP_OR,B,1073,5.1,,126,,23.8,,18.6,,15.9,,SIN Preleo,,,nueva,,
+RAN_SILABAS_EXP_OR,B,1078,5.1,,102,,31.9,,24.7,,19.3,,SIN Preleo,,,nueva,,

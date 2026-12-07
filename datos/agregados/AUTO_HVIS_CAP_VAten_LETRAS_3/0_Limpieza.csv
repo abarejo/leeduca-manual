@@ -1,3 +1,5 @@
-"cohorte","mom","forma","n","motivo"
-"2010","6.1","1907",6,"sin aciertos válidos"
-"2011","5.1","1907",4,"sin aciertos válidos"
+cohorte,mom,forma,n,motivo
+2010,6.1,1907,40,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.1,1907,45,niño con < 50 % de los momentos esperados (DEC-011)
+2011,5.2,1907,1,niño con < 50 % de los momentos esperados (DEC-011)
+2010,6.1,1907,42,centro × sesión fuera de la muestra b del control de calidad (DEC-013)
