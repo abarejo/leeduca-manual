@@ -1,34 +1,36 @@
 mom,dominio,n,r,rho
-3.3,Denominación rápida (RAN),325,0.202,0.205
+3.3,Denominación rápida (RAN),325,0.198,0.202
 3.3,Morfosintaxis oral,319,0.079,0.081
+3.3,Conciencia fonológica,321,0.049,0.029
+4.1,Conciencia fonológica,1529,0.243,0.213
 4.1,Morfosintaxis oral,1522,0.236,0.223
-4.1,Conciencia fonológica,1000,0.203,0.171
 4.1,Vocabulario y comprensión oral,1526,0.172,0.146
 4.1,Memoria verbal,1526,0.126,0.132
-4.1,Denominación rápida (RAN),1129,0.068,0.054
+4.1,Denominación rápida (RAN),1129,0.068,0.055
 4.2,Morfosintaxis oral,621,0.272,0.269
 4.2,Conciencia fonológica,993,0.246,0.244
 4.2,Vocabulario y comprensión oral,990,0.203,0.191
-4.2,Denominación rápida (RAN),979,0.182,0.183
+4.2,Denominación rápida (RAN),979,0.18,0.18
 4.2,Memoria verbal,628,0.164,0.193
 4.3,Vocabulario y comprensión oral,575,0.355,0.326
 4.3,Morfosintaxis oral,572,0.307,0.294
 4.3,Memoria verbal,573,0.222,0.242
-4.3,Denominación rápida (RAN),577,0.221,0.219
+4.3,Denominación rápida (RAN),577,0.219,0.216
 4.3,Conciencia fonológica,558,0.157,0.168
+4.3,Conocimiento de letras,230,0.147,0.117
 5.1,Conciencia fonológica,797,0.296,0.284
 5.1,Morfosintaxis oral,786,0.205,0.224
 5.1,Vocabulario y comprensión oral,793,0.194,0.193
 5.1,Memoria verbal,789,0.173,0.177
 5.1,Conocimiento de letras,759,0.17,0.186
-5.1,Denominación rápida (RAN),707,0.11,0.125
+5.1,Denominación rápida (RAN),713,0.083,0.105
 5.2,Conciencia fonológica,1144,0.353,0.363
 5.2,Morfosintaxis oral,850,0.279,0.283
-5.2,Denominación rápida (RAN),1044,0.256,0.249
+5.2,Denominación rápida (RAN),1044,0.256,0.25
 5.2,Vocabulario y comprensión oral,851,0.255,0.237
 5.2,Conocimiento de letras,280,0.237,0.267
 5.2,Lectura de palabras y texto,293,0.195,0.239
-6.1,Conciencia fonológica,602,0.307,0.333
+6.1,Conciencia fonológica,603,0.308,0.334
 6.1,Conocimiento de letras,601,0.236,0.239
 6.1,Lectura de palabras y texto,841,0.213,0.243
 6.1,Morfosintaxis oral,600,0.15,0.155

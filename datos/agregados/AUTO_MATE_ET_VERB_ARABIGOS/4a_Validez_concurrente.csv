@@ -1,9 +1,14 @@
 mom,dominio,n,r,rho
-4.3,Conocimiento de letras,1636,0.559,0.631
+4.1,Denominación rápida (RAN),789,0.374,0.353
+4.1,Conciencia fonológica,796,0.355,0.377
+4.1,Morfosintaxis oral,796,0.233,0.24
+4.1,Vocabulario y comprensión oral,796,0.216,0.194
+4.1,Memoria verbal,793,0.122,0.146
 4.3,Denominación rápida (RAN),382,0.496,0.409
+4.3,Conocimiento de letras,2383,0.485,0.608
 4.3,Conciencia fonológica,2803,0.377,0.357
 4.3,Vocabulario y comprensión oral,784,0.365,0.277
 4.3,Memoria verbal,792,0.174,0.125
 5.3,Conocimiento de letras,759,0.356,0.412
 5.3,Conciencia fonológica,756,0.33,0.338
-5.3,Denominación rápida (RAN),766,0.086,0.109
+5.3,Denominación rápida (RAN),766,0.082,0.099

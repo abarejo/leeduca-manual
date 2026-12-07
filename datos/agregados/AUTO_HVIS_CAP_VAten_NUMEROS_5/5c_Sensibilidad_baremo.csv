@@ -19,6 +19,11 @@ forma,mom,referencia,variante,N,P10,P25,P50
 2002,6.1,SIN Preleo,principal,420,4,6,8
 2002,6.1,SIN Preleo,sin la regla del 50 % (DEC-011),423,4,6,8
 2002,6.1,todos,todos (CON + SIN + sin dato),1313,5,7,9
+10791,6.2,SIN Preleo,muestra a del control de calidad (sin DEC-013),252,4,6,8.5
+10791,6.2,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),263,4,6,8
+10791,6.2,SIN Preleo,principal,225,4,6,8
+10791,6.2,SIN Preleo,sin la regla del 50 % (DEC-011),233,4,6,8
+10791,6.2,todos,todos (CON + SIN + sin dato),844,5,7,9
 2002,7.3,SIN Preleo,muestra a del control de calidad (sin DEC-013),255,7,9,10
 2002,7.3,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),257,7,9,10
 2002,7.3,SIN Preleo,principal,255,7,9,10
