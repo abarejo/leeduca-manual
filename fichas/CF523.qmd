@@ -8,6 +8,10 @@ subtitle: "Tarea 523 · 4 y 5 años"
 source(file.path(dirname(knitr::current_input(dir = TRUE)), "..", "R", "libro.R"))
 ```
 
+::: {.callout-warning}
+**Aviso (07/12/2026).** Las cifras de esta ficha piloto se calcularon con la tabla larga v2, anterior a la base LEEDUCA 1.0. Las vigentes son las de la ficha automática de CF_CONTAR_SILABAS, regenerada desde la base 1.0: escala de la plataforma con los ítems de práctica, medidas con errores conocidos fuera y sesión 950 en su trimestre real. Ver la fe de erratas en [Novedades](../novedades.qmd). Esta ficha se rehará con la base 1.0.
+:::
+
 ::: {.callout-note appearance="minimal"}
 **Estado:** ficha piloto, borrador del 20/10/2026, a petición del grupo. Versión corta de la estructura común. Las tablas completas se leen de `datos/agregados/CF523` y se actualizan al regenerar los datos con `scripts/R/ficha_borrador_tarea.R --tarea CF523`.
 :::

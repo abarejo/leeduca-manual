@@ -15,6 +15,10 @@ Q4 <- leer("TECLE_equiv", "Q4_Correlaciones")
 r_ <- function(x, d = 2) sub("^0", "", sprintf(paste0("%.", d, "f"), x))  # correlaciones y AUC: .99
 ```
 
+::: {.callout-warning}
+**Aviso (07/12/2026).** Las cifras de esta ficha piloto se calcularon con la tabla larga v2, anterior a la base LEEDUCA 1.0. Las vigentes son las de la ficha automática de LEC_TECLE, regenerada desde la base 1.0: escala de la plataforma con los ítems de práctica, medidas con errores conocidos fuera y sesión 950 en su trimestre real. Ver la fe de erratas en [Novedades](../novedades.qmd). Esta ficha se rehará con la base 1.0.
+:::
+
 ::: {.callout-note appearance="minimal"}
 **Estado:** ficha piloto, borrador del 20/10/2026, ampliada con el TECLE en papel de 2020/21 y el análisis de ítems. Las tablas se leen de `datos/agregados/TECLE` (plataforma) y `datos/agregados/TECLE_papel` (papel e ítems), y se regeneran con `scripts/R/ficha_borrador_tarea.R --tarea TECLE` y `scripts/R/ficha_TECLE_papel_items.R`. Los percentiles en papel no se reproducen aquí: son el baremo del estudio normativo publicado por el grupo [@carrillo2024tecle].
 :::
