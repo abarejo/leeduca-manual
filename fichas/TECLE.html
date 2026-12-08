@@ -1044,26 +1044,13 @@ div.csl-indent {
 </header>
 
 
-<div class="callout callout-style-default callout-warning callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Advertencia
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><strong>Aviso (08/12/2026).</strong> Las tablas completas del final de esta ficha y sus figuras ya salen de la base LEEDUCA 1.0 (cohortes 2010–2015, con la misma muestra que las fichas automáticas). Las cifras escritas en el texto son todavía las del borrador, calculado con la tabla larga v2: pueden no coincidir con las tablas hasta que se reescriba el texto (pendiente; la ficha de RAN ya está rehecha). Ver <a href="../novedades.html">Novedades</a>.</p>
-</div>
-</div>
 <div class="callout callout-style-simple callout-note no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<p><strong>Estado:</strong> ficha piloto, borrador del 20/10/2026, ampliada con el TECLE en papel de 2020/21 y el análisis de ítems. Las tablas se leen de <code>datos/agregados/TECLE</code> (plataforma) y <code>datos/agregados/TECLE_papel</code> (papel e ítems), y se regeneran con <code>scripts/R/ficha_borrador_tarea.R --tarea TECLE</code> y <code>scripts/R/ficha_TECLE_papel_items.R</code>. Los percentiles en papel no se reproducen aquí: son el baremo del estudio normativo publicado por el grupo <span class="citation" data-cites="carrillo2024tecle">(<a href="../referencias.html#ref-carrillo2024tecle" role="doc-biblioref">Carrillo et&nbsp;al. 2024</a>)</span>.</p>
+<p><strong>Estado:</strong> ficha piloto, borrador del 20/10/2026, ampliada con el TECLE en papel de 2020/21 y el análisis de ítems. La parte de la plataforma se rehízo el 08/12/2026 con la base LEEDUCA 1.0 (cohortes 2010–2015, misma muestra que las fichas automáticas); las conclusiones no cambian. La comparación con el papel en la misma escala (<code>TECLE_equiv</code>) sigue siendo la del borrador: la recorrección de la sesión 184 con la clave de papel lee las respuestas ítem a ítem por NIE y todavía no está enlazada con la base 1.0. Las tablas se leen de <code>datos/agregados/TECLE</code> (plataforma) y <code>datos/agregados/TECLE_papel</code> (papel e ítems), y se regeneran con <code>scripts/R/ficha_borrador_tarea.R --tarea TECLE</code> y <code>scripts/R/ficha_TECLE_papel_items.R</code>. Los percentiles en papel no se reproducen aquí: son el baremo del estudio normativo publicado por el grupo <span class="citation" data-cites="carrillo2024tecle">(<a href="../referencias.html#ref-carrillo2024tecle" role="doc-biblioref">Carrillo et&nbsp;al. 2024</a>)</span>.</p>
 </div>
 </div>
 </div>
@@ -1102,7 +1089,7 @@ Advertencia
 </tr>
 <tr class="even">
 <td>Niños</td>
-<td>1.571 a los 7 años y 950 a los 8</td>
+<td>1.417 a los 7 años y 965 a los 8</td>
 <td>6.492 en 52 centros</td>
 </tr>
 <tr class="odd">
@@ -1350,15 +1337,15 @@ Tabla&nbsp;25.3: TECLE de la plataforma (aciertos − errores/3) frente al papel
 <div class="cell-output-display">
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 8%">
-<col style="width: 7%">
-<col style="width: 11%">
-<col style="width: 11%">
-<col style="width: 4%">
-<col style="width: 17%">
-<col style="width: 12%">
+<col style="width: 6%">
 <col style="width: 5%">
-<col style="width: 24%">
+<col style="width: 25%">
+<col style="width: 9%">
+<col style="width: 3%">
+<col style="width: 14%">
+<col style="width: 10%">
+<col style="width: 4%">
+<col style="width: 20%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1379,77 +1366,66 @@ Tabla&nbsp;25.3: TECLE de la plataforma (aciertos − errores/3) frente al papel
 <td style="text-align: right;">184</td>
 <td style="text-align: left;">A − E/3</td>
 <td style="text-align: left;">2.º (nov.)</td>
-<td style="text-align: right;">677</td>
-<td style="text-align: right;">15,4</td>
+<td style="text-align: right;">799</td>
+<td style="text-align: right;">15,3</td>
 <td style="text-align: right;">14,8</td>
 <td style="text-align: right;">0,1</td>
-<td style="text-align: right;">23,8</td>
+<td style="text-align: right;">23,9</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">7.1</td>
+<td style="text-align: right;">184</td>
+<td style="text-align: left;">A − E/3 con la clave de papel</td>
+<td style="text-align: left;">2.º (nov.)</td>
+<td style="text-align: right;">797</td>
+<td style="text-align: right;">17,3</td>
+<td style="text-align: right;">14,8</td>
+<td style="text-align: right;">0,3</td>
+<td style="text-align: right;">20,1</td>
+</tr>
+<tr class="odd">
 <td style="text-align: right;">7.1</td>
 <td style="text-align: right;">635</td>
 <td style="text-align: left;">A − E/3</td>
 <td style="text-align: left;">2.º (nov.)</td>
-<td style="text-align: right;">531</td>
-<td style="text-align: right;">13,2</td>
+<td style="text-align: right;">563</td>
+<td style="text-align: right;">12,9</td>
 <td style="text-align: right;">14,8</td>
-<td style="text-align: right;">-0,2</td>
-<td style="text-align: right;">30,9</td>
+<td style="text-align: right;">-0,3</td>
+<td style="text-align: right;">32,1</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: right;">7.1</td>
 <td style="text-align: right;">899</td>
 <td style="text-align: left;">A − E/3</td>
 <td style="text-align: left;">2.º (nov.)</td>
 <td style="text-align: right;">209</td>
-<td style="text-align: right;">13,4</td>
+<td style="text-align: right;">13,6</td>
 <td style="text-align: right;">14,8</td>
-<td style="text-align: right;">-0,2</td>
+<td style="text-align: right;">-0,1</td>
 <td style="text-align: right;">34,0</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">8.1</td>
-<td style="text-align: right;">635</td>
-<td style="text-align: left;">A − E/3</td>
-<td style="text-align: left;">3.º (nov.)</td>
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">9,1</td>
-<td style="text-align: right;">22,4</td>
-<td style="text-align: right;">-2,0</td>
-<td style="text-align: right;">100,0</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">8.1</td>
 <td style="text-align: right;">638</td>
 <td style="text-align: left;">A − E/3</td>
 <td style="text-align: left;">3.º (nov.)</td>
-<td style="text-align: right;">518</td>
-<td style="text-align: right;">19,5</td>
+<td style="text-align: right;">540</td>
+<td style="text-align: right;">19,4</td>
 <td style="text-align: right;">22,4</td>
 <td style="text-align: right;">-0,4</td>
-<td style="text-align: right;">39,0</td>
+<td style="text-align: right;">38,5</td>
 </tr>
 <tr class="even">
-<td style="text-align: right;">8.1</td>
-<td style="text-align: right;">899</td>
-<td style="text-align: left;">A − E/3</td>
-<td style="text-align: left;">3.º (nov.)</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">11,0</td>
-<td style="text-align: right;">22,4</td>
-<td style="text-align: right;">-1,6</td>
-<td style="text-align: right;">100,0</td>
-</tr>
-<tr class="odd">
 <td style="text-align: right;">8.1</td>
 <td style="text-align: right;">900</td>
 <td style="text-align: left;">A − E/3</td>
 <td style="text-align: left;">3.º (nov.)</td>
-<td style="text-align: right;">426</td>
-<td style="text-align: right;">20,5</td>
+<td style="text-align: right;">410</td>
+<td style="text-align: right;">20,0</td>
 <td style="text-align: right;">22,4</td>
-<td style="text-align: right;">-0,2</td>
-<td style="text-align: right;">33,3</td>
+<td style="text-align: right;">-0,3</td>
+<td style="text-align: right;">35,9</td>
 </tr>
 </tbody>
 </table>
@@ -1459,8 +1435,8 @@ Tabla&nbsp;25.3: TECLE de la plataforma (aciertos − errores/3) frente al papel
 </div>
 </div>
 <ul>
-<li><strong>Mide lo mismo que los aciertos por minuto.</strong> La correlación entre las dos puntuaciones es de NA–NA en todas las sesiones. Pasar a la escala del papel no cambia el orden de los niños; solo facilita la comparación.</li>
-<li><strong>Los niveles son parecidos.</strong> Las diferencias con el papel del mismo curso van de d = -2,03 a 0,08, y entre el 20 % y el 39 % de los niños de la plataforma queda por debajo del p25 del papel (25 % si fueran iguales).</li>
+<li><strong>Mide lo mismo que los aciertos por minuto.</strong> La correlación entre las dos puntuaciones es de .94–.99 en todas las sesiones. Pasar a la escala del papel no cambia el orden de los niños; solo facilita la comparación.</li>
+<li><strong>Los niveles son parecidos.</strong> Las diferencias con el papel del mismo curso van de d = -0,38 a 0,30, y entre el 20 % y el 39 % de los niños de la plataforma queda por debajo del p25 del papel (25 % si fueran iguales).</li>
 <li><strong>Pero no se pueden separar las causas.</strong> Formato, cohorte y momento van juntos: el papel es de noviembre de 2020, tras el confinamiento, y la plataforma de 2017–2020. Además, las sesiones de la plataforma nueva aún no están recorregidas con la clave buena, que suma algo más de un acierto de media.</li>
 <li><strong>Propuesta:</strong> dar en la ficha las dos puntuaciones, aciertos por minuto y aciertos − errores/3, y construir el baremo de la plataforma en la escala del papel cuando estén recorregidas todas las sesiones.</li>
 </ul>
@@ -1478,7 +1454,7 @@ Tabla&nbsp;25.3: TECLE de la plataforma (aciertos − errores/3) frente al papel
 <li>con los 64 ítems, α = .91–.95, y la división par-impar da más de .95. Están infladas: un niño que no llega a un ítem tiene cero en ese y en todos los siguientes;</li>
 <li>con solo los ítems que alcanza el 90 % del curso, α = .64–.77 y ω = .63–.78. Están rebajadas: son ítems muy fáciles y casi sin varianza.</li>
 </ul>
-<p>El manual normativo advierte lo mismo y estima la fiabilidad por test-retest: r = .87–.91 con cuatro semanas de intervalo y .64–.80 con un año <span class="citation" data-cites="carrillo2024tecle">(<a href="../referencias.html#ref-carrillo2024tecle" role="doc-biblioref">Carrillo et&nbsp;al. 2024</a>)</span>. En nuestros datos, la <strong>estabilidad entre aplicaciones</strong> es parecida: r = .67–.70 de 7 a 8 años en la plataforma, y r = .57 entre la plataforma en noviembre de 2019 y el papel en noviembre de 2020 en los mismos 107 niños (con un año, un cambio de formato y el confinamiento de por medio).</p>
+<p>El manual normativo advierte lo mismo y estima la fiabilidad por test-retest: r = .87–.91 con cuatro semanas de intervalo y .64–.80 con un año <span class="citation" data-cites="carrillo2024tecle">(<a href="../referencias.html#ref-carrillo2024tecle" role="doc-biblioref">Carrillo et&nbsp;al. 2024</a>)</span>. En nuestros datos, la <strong>estabilidad entre aplicaciones</strong> es parecida: r = .67–.72 de 7 a 8 años en la plataforma, y r = .57 entre la plataforma en noviembre de 2019 y el papel en noviembre de 2020 en los mismos 107 niños (con un año, un cambio de formato y el confinamiento de por medio).</p>
 </section>
 <section id="en-la-plataforma-7-y-8-años" class="level3">
 <h3 class="anchored" data-anchor-id="en-la-plataforma-7-y-8-años">En la plataforma (7 y 8 años)</h3>
@@ -1544,11 +1520,11 @@ Tabla&nbsp;25.4: Baremo de TECLE en la plataforma (aciertos por minuto), muestra
 </figure>
 </div>
 <ul>
-<li><strong>Distribución.</strong> A los 7 años, mediana de 16 aciertos (3,2 por minuto) y unos 7 errores. A los 8 años, 21 aciertos (4,3 por minuto). Sin suelo ni techo.</li>
-<li><strong>Validez concurrente.</strong> Se relaciona sobre todo con palabras, pseudopalabras y velocidad de texto (r = .69 a los 7 años y .79 a los 8). Menos con conciencia fonológica (.38–.45) y poco con comprensión lectora (.17–.29).</li>
-<li><strong>Frente a la etiqueta de dificultad persistente</strong>, el AUC es .90–.92. Pero la etiqueta se construye con TECLE, así que es <strong>acuerdo, no validez predictiva</strong>.</li>
-<li><strong>Criterio no circular.</strong> Frente a la baja comprensión (≤ p25) un curso después, el AUC es .59 (7 → 8 años, 875 niños).</li>
-<li><strong>Variables que la afectan.</strong> El nivel socioeconómico del centro, moderadamente (d = 0,36 a los 7 años). Los colegios explican el 6–8 % de la varianza.</li>
+<li><strong>Distribución.</strong> A los 7 años, mediana de 15 aciertos (3,2 por minuto) y unos 7 errores. A los 8 años, 21 aciertos (4,3 por minuto). Sin suelo ni techo.</li>
+<li><strong>Validez concurrente.</strong> Se relaciona sobre todo con palabras, pseudopalabras y velocidad de texto (r = .73 a los 7 años y .80 a los 8). Menos con conciencia fonológica (.43–.44) y poco con comprensión lectora (.18–.28).</li>
+<li><strong>Frente a la etiqueta de dificultad persistente</strong>, el AUC es .90–.91. Pero la etiqueta se construye con TECLE, así que es <strong>acuerdo, no validez predictiva</strong>.</li>
+<li><strong>Criterio no circular.</strong> Frente a la baja comprensión (≤ p25) un curso después, el AUC es .55 (7 → 8 años, 788 niños; IC .50–.59): casi no anticipa la comprensión.</li>
+<li><strong>Variables que la afectan.</strong> El nivel socioeconómico del centro, moderadamente (d = 0,37 a los 7 años y 0,24 a los 8). Los colegios explican el 6–9 % de la varianza.</li>
 </ul>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -1667,7 +1643,8 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <ul>
 <li><strong>Clave de la plataforma:</strong> errónea en los ítems 15, 19, 36, 37 y 51 (comprobado en la sesión 184 con la opción elegida); ítem 31 por comprobar en pantalla. Hay que recorregir el resto de sesiones antes de usar el baremo de la plataforma para decisiones individuales.</li>
 <li><strong>Uso recomendado:</strong> medida rápida y colectiva de eficiencia lectora, junto a las listas de palabras. <strong>No usar como medida de comprensión.</strong></li>
-<li><strong>Cautelas:</strong> en la cohorte 2010, 7.1 está en la plataforma antigua y 8.1 en la nueva; el baremo de 8.1 tiene solo 166 niños sin Preleo.</li>
+<li><strong>Cautelas:</strong> en la cohorte 2010, 7.1 está en la plataforma antigua y 8.1 en la nueva; el baremo de 8.1 tiene solo 175 niños sin Preleo.</li>
+<li><strong>Enlazar con la base 1.0 las respuestas ítem a ítem del TECLE</strong> (archivo de M. Carrillo, por NIE) para rehacer la recorrección de la 184 y la comparación con el papel (<code>TECLE_equiv</code>).</li>
 <li><strong>Pendiente de acordar con M. Carrillo:</strong> cómo presentar los datos en papel junto a su manual normativo.</li>
 <li>Revisar la codificación del sexo en la plataforma (incidencia común a todas las fichas).</li>
 </ul>
