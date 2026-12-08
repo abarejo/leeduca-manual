@@ -1,27 +1,24 @@
-"edad","tarea_canonica","tarea","dominio","F1","F2","F3","F4","F5","F6","factor_principal","carga_max","comunalidad"
-7,"LEC_PSEUDO_3sil","Lectura de pseudopalabras trisílabas","Lectura",0.99,0.02,-0.02,-0.02,-0.11,-0.14,"F1",0.99,0.87
-7,"LEC_PSEUDO_4sil","Lectura de pseudopalabras cuatrisílabas","Lectura",0.91,-0.02,-0.07,-0.02,-0.05,-0.13,"F1",0.91,0.7
-7,"LEC_PSEUDO_2sil","Lectura de pseudopalabras bisílabas","Lectura",0.86,0.05,0.05,0,-0.05,-0.03,"F1",0.86,0.78
-7,"LEC_PAL_3sil","Lectura de palabras trisílabas","Lectura",0.8,-0.03,0.05,0.07,0.14,0.12,"F1",0.8,0.89
-7,"LEC_PAL_2sil","Lectura de palabras bisílabas","Lectura",0.77,-0.05,0.05,0.09,0.06,0.15,"F1",0.77,0.8
-7,"LEC_SILABAS_COMPLEJA","Lectura de sílabas complejas","Lectura",0.75,0.08,0.05,0,-0.07,0.03,"F1",0.75,0.63
-7,"LEC_PAL_4sil","Lectura de palabras cuatrisílabas","Lectura",0.73,-0.03,0.06,0.06,0.15,0.16,"F1",0.73,0.81
-7,"LEC_VEL_TEXTO","Velocidad lectora en texto","Lectura",0.63,0.08,0.12,0.06,0.21,0.15,"F1",0.63,0.87
-7,"LEC_LECT_COMPRENSIVA","Lectura comprensiva (segunda lectura)","Lectura",0.56,0.1,0.1,0.07,0.23,0.12,"F1",0.56,0.77
-7,"LEC_TECLE","TECLE (eficiencia lectora)","Lectura",0.51,0.18,0.07,0.09,0.09,0.16,"F1",0.51,0.63
-7,"CF_SUPRESION_FONEMAS_TP","Supresión de fonemas (todas las posiciones)","Habilidades fonológicas",0.05,0.7,0.01,0.07,0.04,0.09,"F2",0.7,0.63
-7,"CF_SUPRESION_SILABAS_TP","Supresión de sílabas (todas las posiciones)","Habilidades fonológicas",0.01,0.7,0.02,0.06,0.06,-0.18,"F2",0.7,0.57
-7,"HFON_MEMVERB_MEMORIA_VERBAL","Memoria verbal","Habilidades fonológicas",0.03,0.55,0.03,0.07,-0.23,0.22,"F2",0.55,0.42
-7,"L_ORAL_PROSODIA_ACENTO_DE_PALABRAS","Acento de palabras","Lenguaje oral",-0.03,0.29,0.09,-0.03,0.23,-0.19,"F2",0.29,0.17
-7,"RAN_OBJETOS_REPETIDOS_LARGOS","Denominación rápida de objetos repetidos (largos)","Habilidades fonológicas",0.07,0.04,0.66,-0.03,-0.07,-0.01,"F3",0.66,0.47
-7,"RAN_OBJETOS_VARIADOS_LARGOS","Denominación rápida de objetos variados (largos)","Habilidades fonológicas",-0.02,-0.05,0.66,0.03,0.04,-0.03,"F3",0.66,0.42
-7,"RAN_OBJETOS_VARIADOS_CORTOS","Denominación rápida de objetos variados (cortos)","Habilidades fonológicas",-0.09,-0.08,0.44,0.05,-0.08,-0.14,"F3",0.44,0.16
-7,"RAN_OBJETOS_REPETIDOS_CORTOS","Denominación rápida de objetos repetidos (cortos)","Habilidades fonológicas",0.02,0.06,0.36,-0.02,-0.14,-0.01,"F3",0.36,0.14
-7,"MATE_ARITM_SUMA_RESTA_2_DIGITOS","Sumas y restas de dos dígitos","Cognición numérica",0.03,0.01,-0.02,0.78,-0.05,-0.05,"F4",0.78,0.59
-7,"LEC_COMPR_TEXTO","Comprensión de textos","Lectura",-0.12,0.11,0.12,0.46,0,-0.03,"F4",0.46,0.28
-7,"HVIS_CAP_VAten_NUMEROS_5","Amplitud visoatencional: números","Visoatencional",0,0.07,-0.06,0.26,0.2,-0.08,"F4",0.26,0.14
-7,"F_EJEC_ATENCIÓN_ATENCION_SOSTENIDA","Atención sostenida","Funciones ejecutivas",0.03,-0.18,-0.03,0.21,-0.21,0.14,"F4",0.21,0.08
-7,"L_ORAL_PERCEP_PARES_MINIMOS","Pares mínimos (percepción)","Lenguaje oral",0.03,0.16,0.02,0.19,-0.02,0.08,"F4",0.19,0.13
-7,"LEC_DECISION_ORTOGRAFICA","Decisión ortográfica","Lectura",0.26,0.26,0.06,0.09,0.42,0.01,"F5",0.42,0.61
-7,"F_EJEC_INH_INHIBICION","Inhibición","Funciones ejecutivas",0.14,-0.18,-0.11,0.06,0.05,-0.26,"F6",0.26,0.1
-7,"HFON_MEMVERB_MEMORIA_VERBAL_CVC_1_5","Memoria verbal (1–5 sílabas CVC)","Habilidades fonológicas",0.06,0.16,0.02,-0.13,-0.19,0.2,"F6",0.2,0.07
+"edad","tarea_canonica","tarea","dominio","F1","F2","F3","F4","factor_principal","carga_max","comunalidad"
+7,"LEC_VEL_TEXTO","Velocidad lectora en texto","Lectura",0.87,0.03,0.03,0.04,"F1",0.87,0.87
+7,"LEC_LECT_COMPRENSIVA","Lectura comprensiva (segunda lectura)","Lectura",0.84,0,0.04,0.05,"F1",0.84,0.77
+7,"LEC_PAL_4sil","Lectura de palabras cuatrisílabas","Lectura",0.84,0.11,-0.08,0.03,"F1",0.84,0.82
+7,"LEC_PAL_3sil","Lectura de palabras trisílabas","Lectura",0.82,0.19,-0.06,0.01,"F1",0.82,0.91
+7,"LEC_DECISION_ORTOGRAFICA","Decisión ortográfica","Lectura",0.78,-0.19,0.18,0.01,"F1",0.78,0.55
+7,"LEC_PAL_2sil","Lectura de palabras bisílabas","Lectura",0.7,0.25,-0.07,0.03,"F1",0.7,0.81
+7,"LEC_TECLE","TECLE (eficiencia lectora)","Lectura",0.64,0.07,0.18,0.03,"F1",0.64,0.64
+7,"HVIS_CAP_VAten_NUMEROS_5","Amplitud visoatencional: números","Visoatencional",0.36,-0.13,0.1,-0.01,"F1",0.36,0.11
+7,"LEC_PSEUDO_3sil","Lectura de pseudopalabras trisílabas","Lectura",0.11,0.82,0.07,0.04,"F2",0.82,0.88
+7,"LEC_PSEUDO_4sil","Lectura de pseudopalabras cuatrisílabas","Lectura",0.05,0.76,0.05,0.01,"F2",0.76,0.66
+7,"LEC_PSEUDO_2sil","Lectura de pseudopalabras bisílabas","Lectura",0.31,0.59,0.05,0.07,"F2",0.59,0.79
+7,"LEC_SILABAS_COMPLEJA","Lectura de sílabas complejas","Lectura",0.36,0.45,0.04,0.06,"F2",0.45,0.64
+7,"CF_SUPRESION_SILABAS_TP","Supresión de sílabas (todas las posiciones)","Habilidades fonológicas",0,0.14,0.59,0.04,"F3",0.59,0.42
+7,"HFON_MEMVERB_MEMORIA_VERBAL","Memoria verbal","Habilidades fonológicas",-0.05,0.16,0.59,-0.01,"F3",0.59,0.37
+7,"LEC_COMPR_TEXTO","Comprensión de textos","Lectura",0.17,-0.14,0.36,0.16,"F3",0.36,0.25
+7,"MATE_ARITM_SUMA_RESTA_2_DIGITOS","Sumas y restas de dos dígitos","Cognición numérica",0.28,-0.02,0.34,0.08,"F3",0.34,0.3
+7,"L_ORAL_PERCEP_PARES_MINIMOS","Pares mínimos (percepción)","Lenguaje oral",0.16,-0.01,0.29,-0.02,"F3",0.29,0.14
+7,"L_ORAL_PROSODIA_ACENTO_DE_PALABRAS","Acento de palabras","Lenguaje oral",0.12,-0.01,0.22,0.05,"F3",0.22,0.09
+7,"HFON_MEMVERB_MEMORIA_VERBAL_CVC_1_5","Memoria verbal (1–5 sílabas CVC)","Habilidades fonológicas",-0.06,0.06,0.1,0,"F3",0.1,0.01
+7,"RAN_OBJETOS_REPETIDOS_LARGOS","Denominación rápida de objetos repetidos (largos)","Habilidades fonológicas",0.08,0.04,0.06,0.59,"F4",0.59,0.45
+7,"RAN_OBJETOS_VARIADOS_LARGOS","Denominación rápida de objetos variados (largos)","Habilidades fonológicas",0.21,-0.15,-0.02,0.58,"F4",0.58,0.4
+7,"RAN_OBJETOS_VARIADOS_CORTOS","Denominación rápida de objetos variados (cortos)","Habilidades fonológicas",-0.21,0.06,-0.03,0.52,"F4",0.52,0.22
+7,"RAN_OBJETOS_REPETIDOS_CORTOS","Denominación rápida de objetos repetidos (cortos)","Habilidades fonológicas",-0.21,0.19,0.07,0.45,"F4",0.45,0.2

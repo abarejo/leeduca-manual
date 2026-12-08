@@ -1,42 +1,46 @@
 "variable","cod","forma","mom","cohorte","n","efecto_d","p","efecto_rho","colegios","efecto_CCI"
-"Preleo (CON − SIN)","535","May (28)","5.3","2010",859,0.113,0.131,,,
-"Preleo (CON − SIN)","67","May+min (52)","6.1","2010",921,0.006,0.935,,,
-"Preleo (CON − SIN)","67","May+min (52)","5.1","2013",775,-0.025,0.735,,,
-"Preleo (CON − SIN)","67","May+min (52)","5.2","2013",668,-0.098,0.218,,,
-"Preleo (CON − SIN)","67","May+min (52)","5.3","2013",675,-0.117,0.131,,,
-"Preleo (CON − SIN)","67","May+min (52)","6.1","2013",573,-0.221,0.015,,,
-"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","535","May (28)","4.2","todas",908,0.27,0.617,-0.017,,
-"Sexo (niña − niño)","535","May (28)","4.2","todas",895,0.066,0.325,,,
-"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","535","May (28)","4.2","todas",918,0.189,0.001,0.106,,
-"Colegio (CCI)","535","May (28)","4.2","todas",944,,,,26,0.316
-"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","535","May (28)","4.3","todas",1735,0.453,0,0.159,,
-"Sexo (niña − niño)","535","May (28)","4.3","todas",1690,0.052,0.285,,,
-"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","535","May (28)","4.3","todas",1712,0.244,0,0.136,,
-"Colegio (CCI)","535","May (28)","4.3","todas",1764,,,,57,0.254
-"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","535","May (28)","5.1","todas",323,0.48,0.006,0.152,,
-"Sexo (niña − niño)","535","May (28)","5.1","todas",319,-0.129,0.254,,,
-"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","535","May (28)","5.1","todas",335,0.016,0.51,0.036,,
-"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","67","May+min (52)","5.1","todas",711,0.623,0,0.167,,
-"Sexo (niña − niño)","67","May+min (52)","5.1","todas",704,0.064,0.393,,,
-"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","67","May+min (52)","5.1","todas",707,0.152,0.002,0.114,,
-"Colegio (CCI)","67","May+min (52)","5.1","todas",775,,,,33,0.292
-"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","535","May (28)","5.2","todas",301,-0.107,0.109,-0.093,,
-"Sexo (niña − niño)","535","May (28)","5.2","todas",325,0.07,0.528,,,
-"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","535","May (28)","5.2","todas",321,0.427,0,0.204,,
-"Colegio (CCI)","535","May (28)","5.2","todas",327,,,,16,0.13
-"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","67","May+min (52)","5.2","todas",1002,0.701,0,0.167,,
-"Sexo (niña − niño)","67","May+min (52)","5.2","todas",992,-0.074,0.244,,,
-"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","67","May+min (52)","5.2","todas",1019,0.116,0.001,0.1,,
-"Colegio (CCI)","67","May+min (52)","5.2","todas",1047,,,,36,0.299
-"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","535","May (28)","5.3","todas",1175,0.351,0,0.149,,
-"Sexo (niña − niño)","535","May (28)","5.3","todas",1160,0.002,0.972,,,
-"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","535","May (28)","5.3","todas",1155,0.227,0,0.118,,
-"Colegio (CCI)","535","May (28)","5.3","todas",1201,,,,50,0.156
-"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","67","May+min (52)","5.3","todas",1559,0.397,0,0.109,,
-"Sexo (niña − niño)","67","May+min (52)","5.3","todas",1553,-0.012,0.812,,,
-"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","67","May+min (52)","5.3","todas",1551,0.23,0,0.144,,
-"Colegio (CCI)","67","May+min (52)","5.3","todas",1559,,,,66,0.272
-"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","67","May+min (52)","6.1","todas",2263,0.384,0,0.157,,
-"Sexo (niña − niño)","67","May+min (52)","6.1","todas",2269,-0.022,0.607,,,
-"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","67","May+min (52)","6.1","todas",2265,0.186,0,0.078,,
-"Colegio (CCI)","67","May+min (52)","6.1","todas",2276,,,,70,0.219
+"Preleo (CON − SIN)","535","May (28)","5.3","2010",762,0.167,0.036,,,
+"Preleo (CON − SIN)","67","May+min (52)","6.1","2010",810,-0.017,0.826,,,
+"Preleo (CON − SIN)","67","May+min (52)","8.1","2010",518,-0.156,0.105,,,
+"Preleo (CON − SIN)","67","May+min (52)","5.1","2013",697,-0.123,0.105,,,
+"Preleo (CON − SIN)","67","May+min (52)","5.2","2013",612,-0.18,0.031,,,
+"Preleo (CON − SIN)","67","May+min (52)","5.3","2013",545,-0.065,0.45,,,
+"Preleo (CON − SIN)","67","May+min (52)","6.1","2013",607,-0.164,0.066,,,
+"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","535","May (28)","4.2","todas",836,0.346,0.14,0.051,,
+"Sexo (niña − niño)","535","May (28)","4.2","todas",832,0.048,0.494,,,
+"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","535","May (28)","4.2","todas",855,0.175,0.004,0.099,,
+"Colegio (CCI)","535","May (28)","4.2","todas",880,,,,25,0.327
+"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","535","May (28)","4.3","todas",1579,0.533,0,0.219,,
+"Sexo (niña − niño)","535","May (28)","4.3","todas",1577,0.048,0.344,,,
+"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","535","May (28)","4.3","todas",1600,0.221,0,0.123,,
+"Colegio (CCI)","535","May (28)","4.3","todas",1627,,,,55,0.269
+"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","535","May (28)","5.1","todas",298,0.652,0,0.298,,
+"Sexo (niña − niño)","535","May (28)","5.1","todas",295,-0.071,0.545,,,
+"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","535","May (28)","5.1","todas",305,0.031,0.318,0.057,,
+"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","67","May+min (52)","5.1","todas",672,0.721,0,0.214,,
+"Sexo (niña − niño)","67","May+min (52)","5.1","todas",695,0.069,0.363,,,
+"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","67","May+min (52)","5.1","todas",698,0.155,0.002,0.118,,
+"Colegio (CCI)","67","May+min (52)","5.1","todas",698,,,,32,0.283
+"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","535","May (28)","5.2","todas",283,-0.127,0.495,-0.041,,
+"Sexo (niña − niño)","535","May (28)","5.2","todas",284,0.017,0.883,,,
+"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","535","May (28)","5.2","todas",280,0.459,0,0.214,,
+"Colegio (CCI)","535","May (28)","5.2","todas",285,,,,15,0.135
+"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","67","May+min (52)","5.2","todas",599,0.692,0,0.204,,
+"Sexo (niña − niño)","67","May+min (52)","5.2","todas",621,0.016,0.84,,,
+"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","67","May+min (52)","5.2","todas",624,0.167,0.002,0.122,,
+"Colegio (CCI)","67","May+min (52)","5.2","todas",638,,,,32,0.369
+"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","535","May (28)","5.3","todas",1075,0.448,0,0.2,,
+"Sexo (niña − niño)","535","May (28)","5.3","todas",1071,0.014,0.82,,,
+"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","535","May (28)","5.3","todas",1067,0.218,0,0.109,,
+"Colegio (CCI)","535","May (28)","5.3","todas",1077,,,,47,0.152
+"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","67","May+min (52)","5.3","todas",1378,0.259,0.013,0.067,,
+"Sexo (niña − niño)","67","May+min (52)","5.3","todas",1395,-0.034,0.529,,,
+"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","67","May+min (52)","5.3","todas",1394,0.242,0,0.159,,
+"Colegio (CCI)","67","May+min (52)","5.3","todas",1401,,,,59,0.215
+"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","67","May+min (52)","6.1","todas",2099,0.422,0,0.188,,
+"Sexo (niña − niño)","67","May+min (52)","6.1","todas",2126,-0.021,0.624,,,
+"Edad relativa (ρ con edad en meses; d nacidos ene–jun − jul–dic)","67","May+min (52)","6.1","todas",2122,0.171,0,0.086,,
+"Colegio (CCI)","67","May+min (52)","6.1","todas",2129,,,,67,0.221
+"ISE del centro (ρ; d alto 7–10 − bajo 1–3)","67","May+min (52)","8.1","todas",519,0.278,0.001,0.151,,
+"Sexo (niña − niño)","67","May+min (52)","8.1","todas",508,0.039,0.657,,,
+"Colegio (CCI)","67","May+min (52)","8.1","todas",519,,,,24,0.067

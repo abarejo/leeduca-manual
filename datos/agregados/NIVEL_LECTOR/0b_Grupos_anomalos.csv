@@ -1,3 +1,5 @@
 "tarea_canonica","cohorte","mom","t","N","Md","fuera","Md_vecinos","anomalo","tarea"
-"LEC_PAL_3sil","2011","8.2",8.33333333333333,468,5,TRUE,46.4,TRUE,"Palabras trisílabas"
-"LEC_PSEUDO_3sil","2011","8.2",8.33333333333333,468,50.4,TRUE,22.2,TRUE,"Pseudopalabras trisílabas"
+"LEC_PAL_2sil","2012","7.2",7.33333333333333,10,13.1,TRUE,40.7,TRUE,"Palabras bisílabas"
+"LEC_PAL_3sil","2010","8.2",8.33333333333333,21,21.5,TRUE,45.8,TRUE,"Palabras trisílabas"
+"LEC_PSEUDO_2sil","2012","7.2",7.33333333333333,10,8.9,TRUE,25.5,TRUE,"Pseudopalabras bisílabas"
+"LEC_SILABAS_SIMPLE","2012","7.2",7.33333333333333,10,23.7,TRUE,52,TRUE,"Sílabas simples"

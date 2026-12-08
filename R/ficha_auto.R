@@ -141,7 +141,7 @@ ficha_auto <- function(TAREA) {
   if (nrow(VE) || nrow(BC)) {
     out("**Frente a la dificultad lectora y la comprensión.** ", if (nrow(VE)) paste0("Frente a la dificultad persistente, AUC ", rango(VE$AUC), if (circ) " (circular: solo acuerdo)" else "", ". ") else "",
         if (nrow(BC)) paste0("Frente a la baja comprensión uno o dos cursos después (criterio no circular), AUC ", rango(BC$AUC), ".") else "")
-    f2 <- file.path(rl, "figuras", paste0("Ficha_auto_", TAREA, "_F2_validez.png")); if (file.exists(f2)) out("![Validez: AUC con intervalo de confianza del 95 %.](../../figuras/Ficha_auto_", TAREA, "_F2_validez.png){width=85%}") }
+    f2 <- file.path(rl, "figuras", paste0("Ficha_auto_", TAREA, "_F2_validez_base10.png")); if (file.exists(f2)) out("![Validez: AUC con intervalo de confianza del 95 %.](../../figuras/Ficha_auto_", TAREA, "_F2_validez_base10.png){width=85%}") }
   WC <- criterio_ext("WOODCOCK", TAREA); MC <- if (startsWith(TAREA, "MATE_")) criterio_ext("MATE_CRITERIO", TAREA, "AUC_mate") else data.frame()
   if (nrow(WC) || nrow(MC)) {
     out("**Frente a un criterio externo, años después.** ",
@@ -159,7 +159,7 @@ ficha_auto <- function(TAREA) {
                              if (length(suelo25)) paste0(" (en ", y_es(suelo25), ", también el P25)") else "",
                              ": muchos niños empatan en el mínimo y el baremo no distingue entre ellos. En esos momentos esta tarea no sirve para graduar la dificultad.")
     out("Es un baremo por momento (curso × trimestre). Para fechas entre evaluaciones y momentos sin muestra normativa, el estudio M3 propone un baremo continuo sobre los **meses de enseñanza**, no sobre la edad, con la edad relativa dentro del curso como ajuste.")
-    f1 <- file.path(rl, "figuras", paste0("Ficha_auto_", TAREA, "_F1_baremo.png")); if (file.exists(f1)) out("![Baremo provisional (centros sin Preleo).](../../figuras/Ficha_auto_", TAREA, "_F1_baremo.png){width=85%}")
+    f1 <- file.path(rl, "figuras", paste0("Ficha_auto_", TAREA, "_F1_baremo_base10.png")); if (file.exists(f1)) out("![Baremo provisional (centros sin Preleo).](../../figuras/Ficha_auto_", TAREA, "_F1_baremo_base10.png){width=85%}")
   } else out("No hay momentos con al menos 100 niños de referencia.")
   if (ff && nrow(EQ)) {
     out("### Formas: ¿se pueden unir?")

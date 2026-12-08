@@ -9,7 +9,7 @@ source(file.path(dirname(knitr::current_input(dir = TRUE)), "..", "R", "libro.R"
 ```
 
 ::: {.callout-warning}
-**Aviso (07/12/2026).** Las cifras de esta ficha piloto se calcularon con la tabla larga v2, anterior a la base LEEDUCA 1.0. Las vigentes son las de la ficha automática de CF_CONTAR_SILABAS, regenerada desde la base 1.0: escala de la plataforma con los ítems de práctica, medidas con errores conocidos fuera y sesión 950 en su trimestre real. Ver la fe de erratas en [Novedades](../novedades.qmd). Esta ficha se rehará con la base 1.0.
+**Aviso (08/12/2026).** Las tablas completas del final de esta ficha y sus figuras ya salen de la base LEEDUCA 1.0 (cohortes 2010–2015, con la misma muestra que las fichas automáticas). Las cifras escritas en el texto son todavía las del borrador, calculado con la tabla larga v2: pueden no coincidir con las tablas hasta que se reescriba el texto (pendiente; la ficha de RAN ya está rehecha). Ver [Novedades](../novedades.qmd).
 :::
 
 ::: {.callout-note appearance="minimal"}

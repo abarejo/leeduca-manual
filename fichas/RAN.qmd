@@ -9,19 +9,15 @@ source(file.path(dirname(knitr::current_input(dir = TRUE)), "..", "R", "libro.R"
 source(file.path(dirname(knitr::current_input(dir = TRUE)), "..", "R", "fichas_RAN.R"))
 ```
 
-::: {.callout-warning}
-**Aviso (07/12/2026).** Las cifras de esta ficha piloto se calcularon con la tabla larga v2, anterior a la base LEEDUCA 1.0. Las vigentes son las de la ficha automática de RAN_COLORES, RAN_NUMEROS y RAN de objetos, regenerada desde la base 1.0: escala de la plataforma con los ítems de práctica, medidas con errores conocidos fuera y sesión 950 en su trimestre real. Ver la fe de erratas en [Novedades](../novedades.qmd). Esta ficha se rehará con la base 1.0.
-:::
-
 ::: {.callout-note appearance="minimal"}
-**Estado:** Ficha piloto. Borrador del 19/10/2026. Las cifras del texto proceden de los análisis del 19/10; las tablas completas del final se leen de `datos/agregados/RAN*` y se actualizan solas al regenerar los datos.
+**Estado:** Ficha piloto, rehecha el 08/12/2026 con la base LEEDUCA 1.0 (cohortes 2010–2015). Es la misma muestra que las fichas automáticas: aplicaciones principales, marcas de datos según su efecto (DEC-014), sin niños con menos de la mitad de las evaluaciones (DEC-011) y sin los centros con alertas de calidad (DEC-013). Frente al borrador del 19/10 la muestra es un 15 % menor y las conclusiones no cambian; los cambios están en [Novedades](../novedades.qmd). El criterio de lectura posterior (etiquetas de certeza) sigue siendo el calculado con la tabla larga v2. Las tablas completas del final se leen de `datos/agregados/RAN*`.
 :::
 
-**Hallazgo principal.** En los mismos niños y en la misma sesión, el RAN de números predice la dificultad lectora persistente mejor que el de colores: AUC 0,76 frente a 0,70 a los 4 años (p = .046) y 0,74 frente a 0,67 a los 5 años (p = .014, prueba de DeLong para curvas emparejadas). A los 4 años, el RAN de números añade información a la conciencia fonológica y las letras (OR = 2,0 por DT; +0,03 de AUC con validación cruzada). A los 5 años ya no añade nada.
+**Hallazgo principal.** En los mismos niños y en la misma sesión, el RAN de números predice la dificultad lectora persistente mejor que el de colores: AUC 0,76 frente a 0,69 a los 4 años (p = .019) y 0,74 frente a 0,66 a los 5 años (p = .008, prueba de DeLong para curvas emparejadas). A los 4 años, el RAN de números añade información a la conciencia fonológica y las letras (OR = 1,9 por DT; +0,03 de AUC con validación cruzada). A los 5 años ya no añade nada.
 
-**Consecuencia para el artículo L2.** El compuesto RAN que usan las etiquetas de certeza y L2 promedia todas las tareas RAN de cada momento, incluidas versiones con otro formato de puntuación. Predice bastante peor que el RAN de números solo (AUC 0,65 y 0,62; p ≤ .001). Eso explica, al menos en parte, por qué en L2 el RAN «no aportaba». Hay que repetir el modelo de 4 años de L2 con el RAN de números.
+**Consecuencia para el artículo L2.** El compuesto RAN que usan las etiquetas de certeza y L2 promedia todas las tareas RAN de cada momento, incluidas versiones con otro formato de puntuación. Predice bastante peor que el RAN de números solo (AUC 0,63 y 0,62; p < .001). Eso explica, al menos en parte, por qué en L2 el RAN «no aportaba». Hay que repetir el modelo de 4 años de L2 con el RAN de números.
 
-Ficha generada con `scripts/R/ficha_RAN.R` (salida `DIAGNOSTICO/R/ficha_RAN_R_v1.xlsx`), con la misma estructura que la ficha piloto de letras y la de velocidad lectora. Datos agregados; referencia SIN Preleo salvo donde se indica.
+Ficha generada con `scripts/R/ficha_RAN.R` sobre la base 1.0 (puente `scripts/BASE_1_0/puente_base10_v4.R`; salida `DIAGNOSTICO/R_base10/…/ficha_RAN_R_v1.xlsx`), con la misma estructura que la ficha piloto de letras y la de velocidad lectora. Datos agregados; referencia SIN Preleo salvo donde se indica.
 
 ## 1. Descripción de las tareas
 
@@ -76,55 +72,55 @@ Una fila por variante, momento y cohorte. Todos los datos son de la primera apli
 
 | Variante (código) | Momento | Cohorte | Sesión | Plataforma | N | SIN | CON | Colegios | % con ISE | % con edad | % niñas |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Colores (528) | 4.1 | 2011 | 67 | antigua | 900 | 0 | 900 | 34 | 100 | 91 | 48 |
-| Colores (528) | 4.1 | 2014 | 625 | nueva | 441 | 47 | 394 | 20 | 82 | 84 | 51 |
-| Colores (528) | 4.3 | 2012 | 158 | antigua | 382 | 378 | 0 | 17 | 70 | 99 | 48 |
-| Colores (528) | 5.1 | 2010 | 66 | antigua | 929 | 259 | 668 | 36 | 100 | 91 | 47 |
-| Números (1054) | 4.1 | 2011 | 67 | antigua | 898 | 0 | 898 | 34 | 100 | 91 | 48 |
-| Números (1054) | 4.1 | 2014 | 625 | nueva | 436 | 47 | 389 | 20 | 82 | 84 | 51 |
-| Números (1053) | 5.1 | 2010 | 66 | antigua | 934 | 260 | 672 | 36 | 100 | 91 | 47 |
-| Objetos (1922) | 6.1 | 2010 | 152 | antigua | 906 | 262 | 643 | 34 | 100 | 100 | 46 |
+| Colores (528) | 4.1 | 2011 | 67 | antigua | 763 | 1 | 760 | 33 | 100 | 99 | 47 |
+| Colores (528) | 4.1 | 2014 | 625 | nueva | 384 | 0 | 384 | 19 | 94 | 95 | 51 |
+| Colores (528) | 4.3 | 2012 | 158 | antigua | 370 | 366 | 0 | 17 | 81 | 99 | 48 |
+| Colores (528) | 5.1 | 2010 | 66 | antigua | 776 | 226 | 550 | 33 | 100 | 99 | 46 |
+| Números (1054) | 4.1 | 2011 | 67 | antigua | 762 | 1 | 759 | 33 | 100 | 99 | 47 |
+| Números (1054) | 4.1 | 2014 | 625 | nueva | 380 | 0 | 380 | 19 | 94 | 94 | 51 |
+| Números (1054) | 5.1 | 2010 | 66 | antigua | 779 | 227 | 552 | 33 | 100 | 99 | 46 |
+| Objetos (1922) | 6.1 | 2010 | 152 | antigua | 799 | 248 | 550 | 31 | 100 | 100 | 45 |
+
+Se omiten las filas residuales (menos de 15 niños: 3 de la cohorte 2011 con la sesión 66 a 4.1, y 12 con RAN de objetos fuera de su momento), que están en las tablas completas. El RAN de números a 5.1 se registra en la base con el código 1054, igual que a 4.1 (en la tabla larga v2 figuraba como 1053).
 
 SIN y CON: colegios sin y con Preleo (06\_PRELEO\_COLEGIOS). Edad: % de niños con fecha de nacimiento válida, necesaria para la edad relativa.
 
 **Límites de la muestra.**
 
-- **4.1 no tiene un grupo SIN suficiente.** La cohorte 2011 es toda CON y la 2014 solo tiene 47 niños SIN. El baremo de 4.1 usa a todos los niños y lo dice en la tabla.
+- **4.1 no tiene grupo SIN.** Con la asignación de Preleo de la base 1.0, las cohortes 2011 y 2014 son CON a los 4 años (en el borrador, la 2014 tenía 47 niños SIN). El baremo de 4.1 usa a todos los niños y lo dice en la tabla.
 - **Cada momento depende de una o dos cohortes.** Cuando se añadan cohortes, puede cambiar lo que aquí parece propio de una edad.
-- **2012 a 4.3:** solo el 70 % de los niños tiene ISE.
+- **2012 a 4.3:** el 81 % de los niños tiene ISE.
 
 **Depuración.** Se excluyeron:
 
 | Motivo | Casos | Dónde |
 | --- | --- | --- |
-| Sesiones 153 y 154: valores constantes, la tarea no registró datos | 1.290 | objetos 2011 a 5.1 (901) y 2012 a 4.1 (388); colores 2012 a 4.1 (1) |
-| Tiempo ausente o menor de 5 s, o ningún acierto | 135 | todas las variantes; máximo, 32 niños en colores 2011 |
+| Sesiones 153 y 154: valores constantes en las matrices antiguas | 1.222 | objetos 2011 a 5.1 (858) y 2012 a 4.1 (364) |
+| Tiempo ausente o menor de 5 s, o ningún acierto | 115 | todas las variantes; máximo, 28 niños en colores 2011 |
 | Eficiencia mayor de 120 ítems por minuto (imposible) | 1 | objetos 2010 a 6.1 |
 | Versiones en lámina 2093 y 2094 (0–2 aciertos: fallo de registro) | todas | sin analizar |
 | Sesión 5431 | toda | sin analizar |
 
-La pérdida por datos inválidos es de un 1–4 % en las sesiones válidas. Las sesiones 153 y 154 dejan sin RAN de objetos a las cohortes 2011 y 2012.
+Antes de esta depuración, la base 1.0 ya deja fuera las medidas con un error conocido (marcas KR), a los niños con menos de la mitad de las evaluaciones y los centros × sesión con alertas de calidad; por eso las N son menores que en el borrador. La pérdida por datos inválidos es de un 1–4 % en las sesiones válidas. Las sesiones 153 y 154 dejan sin RAN de objetos a las cohortes 2011 y 2012. Queda por comprobar si, en la base construida desde el bruto, esos valores siguen siendo constantes (§ 7).
 
 ## 3. Descriptivos y fiabilidad
 
 ### 3.1 Descriptivos (grupo SIN)
 
-Eficiencia = aciertos por minuto. La fila de 4.1 tiene solo 47 niños SIN (cohorte 2014); se muestra como orientación.
+Eficiencia = aciertos por minuto. A 4.1 no hay grupo SIN (apartado 2); como orientación se da la fila de todos los niños en el baremo (§ 5.1).
 
 | Variante | Momento | N | M | DT | Md | P10–P90 | Asimetría | Tiempo Md (s) | Errores M | % sin errores |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Colores | 4.1 | 47 | 31,7 | 11,8 | 31,8 | 14,6–45,7 | −0,16 | 37,3 | 1,13 | 77 |
-| Números | 4.1 | 47 | 26,6 | 16,4 | 27,1 | 3,2–48,3 | −0,14 | 41,7 | 4,36 | 51 |
-| Colores | 4.3 | 378 | 37,6 | 10,5 | 38,7 | 23,7–50,2 | −0,48 | 30,7 | 0,80 | 76 |
-| Colores | 5.1 | 259 | 42,8 | 9,8 | 44,3 | 29,3–54,6 | −0,33 | 27,1 | 0,26 | 89 |
-| Números | 5.1 | 260 | 44,2 | 11,3 | 45,6 | 30,6–56,5 | −0,75 | 26,0 | 0,77 | 74 |
-| Objetos | 6.1 | 262 | 42,2 | 9,4 | 42,5 | 29,1–54,3 | 0,04 | 34,9 | 0,26 | 87 |
+| Colores | 4.3 | 366 | 37,7 | 10,5 | 38,7 | 23,7–50,2 | −0,49 | 30,6 | 0,78 | 77 |
+| Colores | 5.1 | 226 | 43,1 | 9,7 | 44,5 | 29,6–54,1 | −0,34 | 26,9 | 0,23 | 89 |
+| Números | 5.1 | 227 | 44,7 | 10,6 | 45,6 | 31,6–56,7 | −0,56 | 25,9 | 0,63 | 75 |
+| Objetos | 6.1 | 248 | 42,1 | 9,5 | 42,3 | 28,9–53,9 | 0,06 | 35,0 | 0,27 | 87 |
 
 Qué se ve:
 
-- **Se gana velocidad entre los 4 y los 5 años:** colores pasa de unos 32–39 a 43 ítems por minuto.
-- **Sin efecto techo ni suelo** en la eficiencia. Las distribuciones son casi simétricas; números a 5.1 tiene una cola hacia los valores bajos (asimetría −0,75).
-- **A los 4 años, números mide también el conocimiento de los dígitos.** Con todos los niños de 4.1, el 41 % comete algún error en números (2,3 de media en 20 ítems) frente al 29 % en colores (1,2). A 5.1 el error ya es raro. Por eso, a 4.1 la eficiencia (aciertos por minuto) mezcla velocidad y conocimiento. Hay que informar de los dos componentes por separado (§ 6, E2).
+- **Se gana velocidad entre los 4 y los 5 años:** colores pasa de una mediana de 34 a 4.1 (todos los niños) y 39 a 4.3 a 44 ítems por minuto a 5.1.
+- **Sin efecto techo ni suelo** en la eficiencia. Las distribuciones son casi simétricas; números a 5.1 tiene una cola hacia los valores bajos (asimetría −0,56).
+- **A los 4 años, números mide también el conocimiento de los dígitos.** Con todos los niños de 4.1, números tiene más errores que colores y un P5 mucho más bajo (7 frente a 14 ítems por minuto; § 5.1). A 5.1 el error ya es raro. Por eso, a 4.1 la eficiencia (aciertos por minuto) mezcla velocidad y conocimiento. Hay que informar de los dos componentes por separado (§ 6, E2).
 - **Objetos es más lento** que colores y números a pesar de tener un año más: tiene 25 ítems y los nombres son más largos.
 
 ### 3.2 Fiabilidad
@@ -133,20 +129,20 @@ El formato discreto no tiene ítems independientes que permitan un α clásico: 
 
 | Tipo | Cohorte | Momento(s) | n | r | ρ | Fiabilidad del compuesto (Spearman-Brown) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Formas alternativas: números y colores en la misma sesión | 2011 | 4.1 | 883 | 0,59 | 0,59 | 0,74 |
-| Formas alternativas: números y colores en la misma sesión | 2014 | 4.1 | 432 | 0,58 | 0,57 | 0,73 |
-| Formas alternativas: números y colores en la misma sesión | 2010 | 5.1 | 923 | 0,60 | 0,60 | 0,75 |
-| Estabilidad: colores a 5.1 → objetos a 6.1 | 2010 | 5.1 → 6.1 | 772 | 0,29 | 0,31 | — |
-| Estabilidad: números a 5.1 → objetos a 6.1 | 2010 | 5.1 → 6.1 | 775 | 0,29 | 0,29 | — |
+| Formas alternativas: números y colores en la misma sesión | 2011 | 4.1 | 751 | 0,58 | 0,59 | 0,74 |
+| Formas alternativas: números y colores en la misma sesión | 2014 | 4.1 | 378 | 0,54 | 0,55 | 0,70 |
+| Formas alternativas: números y colores en la misma sesión | 2010 | 5.1 | 770 | 0,58 | 0,60 | 0,74 |
+| Estabilidad: colores a 5.1 → objetos a 6.1 | 2010 | 5.1 → 6.1 | 681 | 0,30 | 0,32 | — |
+| Estabilidad: números a 5.1 → objetos a 6.1 | 2010 | 5.1 → 6.1 | 684 | 0,30 | 0,29 | — |
 
 Cómo leerla:
 
-- **La correlación entre números y colores (0,58–0,60) es un límite inferior de la fiabilidad** de cada una. Las dos tareas comparten la velocidad de nombrado, pero no el tipo de estímulo. Un índice de velocidad de nombrado que promedie las dos tendría una fiabilidad de 0,73–0,75, aceptable para investigación y algo baja para decisiones individuales.
-- **La estabilidad de un año es baja (0,29–0,31).** No es test-retest: cambia el tipo de estímulo (objetos), el número de ítems y la edad. Es un límite inferior muy prudente.
+- **La correlación entre números y colores (0,54–0,60) es un límite inferior de la fiabilidad** de cada una. Las dos tareas comparten la velocidad de nombrado, pero no el tipo de estímulo. Un índice de velocidad de nombrado que promedie las dos tendría una fiabilidad de 0,70–0,74, aceptable para investigación y algo baja para decisiones individuales.
+- **La estabilidad de un año es baja (0,29–0,32).** No es test-retest: cambia el tipo de estímulo (objetos), el número de ítems y la edad. Es un límite inferior muy prudente.
 - **Falta un test-retest propiamente dicho.** El RAN no se repite con los mismos estímulos en dos trimestres de la misma cohorte.
 - **Se puede estimar α/ω con los datos de la plataforma nueva.** La cohorte 2014 tiene los tiempos ítem a ítem (\_di); con ellos se puede calcular la consistencia interna de los tiempos de nombrado (pendiente, § 7).
 
-**Implicación práctica.** Con una fiabilidad de 0,6 a 0,75, una sola puntuación RAN no basta para clasificar a un niño. Sirve como un indicador más dentro del perfil (con letras y conciencia fonológica) y para el seguimiento del grupo.
+**Implicación práctica.** Con una fiabilidad de 0,55 a 0,74, una sola puntuación RAN no basta para clasificar a un niño. Sirve como un indicador más dentro del perfil (con letras y conciencia fonológica) y para el seguimiento del grupo.
 
 ## 4. Validez
 
@@ -154,23 +150,23 @@ Cómo leerla:
 
 | Variante | Momento | Se compara con | n | r | ρ |
 | --- | --- | --- | --- | --- | --- |
-| Colores | 4.1 | Conciencia fonológica | 1.340 | 0,32 | 0,32 |
-| Números | 4.1 | Conciencia fonológica | 1.333 | 0,37 | 0,37 |
-| Números | 4.1 | RAN colores (misma sesión) | 1.315 | 0,58 | 0,58 |
-| Colores | 4.3 | Conciencia fonológica | 381 | 0,23 | 0,25 |
-| Colores | 5.1 | Conciencia fonológica | 928 | 0,31 | 0,31 |
-| Números | 5.1 | Conciencia fonológica | 933 | 0,43 | 0,41 |
-| Números | 5.1 | RAN colores (misma sesión) | 923 | 0,60 | 0,60 |
-| Objetos | 6.1 | Conocimiento de letras | 906 | 0,40 | 0,42 |
-| Objetos | 6.1 | Lectura de sílabas y palabras | 906 | 0,37 | 0,38 |
-| Objetos | 6.1 | Conciencia fonológica | 906 | 0,30 | 0,32 |
-| Objetos | 6.1 | Vocabulario | 906 | 0,16 | 0,17 |
+| Colores | 4.1 | Conciencia fonológica | 1.150 | 0,32 | 0,32 |
+| Números | 4.1 | Conciencia fonológica | 1.145 | 0,39 | 0,39 |
+| Números | 4.1 | RAN colores (misma sesión) | 1.129 | 0,57 | 0,57 |
+| Colores | 4.3 | Conciencia fonológica | 369 | 0,24 | 0,27 |
+| Colores | 5.1 | Conciencia fonológica | 776 | 0,30 | 0,31 |
+| Números | 5.1 | Conciencia fonológica | 779 | 0,43 | 0,41 |
+| Números | 5.1 | RAN colores (misma sesión) | 770 | 0,58 | 0,60 |
+| Objetos | 6.1 | Conocimiento de letras | 797 | 0,41 | 0,44 |
+| Objetos | 6.1 | Lectura de sílabas y palabras | 798 | 0,37 | 0,39 |
+| Objetos | 6.1 | Conciencia fonológica | 799 | 0,31 | 0,34 |
+| Objetos | 6.1 | Vocabulario | 799 | 0,16 | 0,17 |
 
-El patrón es el esperado. El RAN se relaciona de forma moderada con la conciencia fonológica (0,23–0,43), sin llegar a confundirse con ella. Números comparte más con la conciencia fonológica que colores: es otra señal de que a estas edades conocer los símbolos forma parte de la tarea. La relación con el vocabulario es baja (0,16): el RAN no mide sobre todo el léxico (validez discriminante).
+El patrón es el esperado. El RAN se relaciona de forma moderada con la conciencia fonológica (0,24–0,43), sin llegar a confundirse con ella. Números comparte más con la conciencia fonológica que colores: es otra señal de que a estas edades conocer los símbolos forma parte de la tarea. La relación con el vocabulario es baja (0,16): el RAN no mide sobre todo el léxico (validez discriminante).
 
 ### 4.2 Validez predictiva
 
-Criterio: dificultad lectora persistente en primaria, el mismo que en las fichas de letras y velocidad. Los casos son entre el 12 y el 17 % de cada muestra.
+Criterio: dificultad lectora persistente en primaria, el mismo que en las fichas de letras y velocidad. Los casos son entre el 13 y el 17 % de cada muestra.
 
 ```{r}
 #| label: fig-ran-validez
@@ -182,18 +178,18 @@ fig_ran_validez()
 
 | Variante | Momento | Cohorte | n | Casos | AUC (IC 95 %) | Sens. / esp. con p16 | Sens. / esp. con p25 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Números | 4.1 | 2011 | 491 | 81 | **0,76** (0,70–0,81) | 0,38 / 0,89 | 0,59 / 0,82 |
-| Colores | 4.1 | 2011 | 497 | 83 | 0,71 (0,64–0,77) | 0,37 / 0,87 | 0,53 / 0,80 |
-| Colores | 4.3 | 2012 | 220 | 38 | 0,61 (0,52–0,69) | 0,18 / 0,84 | 0,32 / 0,79 |
-| Números | 5.1 | 2010 | 716 | 89 | **0,74** (0,68–0,79) | 0,27 / 0,92 | 0,44 / 0,84 |
-| Colores | 5.1 | 2010 | 711 | 88 | 0,66 (0,61–0,72) | 0,19 / 0,89 | 0,30 / 0,82 |
-| Objetos | 6.1 | 2010 | 795 | 114 | 0,65 (0,59–0,71) | 0,32 / 0,88 | 0,43 / 0,79 |
+| Números | 4.1 | 2011 | 484 | 83 | **0,76** (0,70–0,81) | 0,39 / 0,89 | 0,60 / 0,82 |
+| Colores | 4.1 | 2011 | 491 | 85 | 0,70 (0,63–0,76) | 0,37 / 0,87 | 0,51 / 0,81 |
+| Colores | 4.3 | 2012 | 220 | 38 | 0,61 (0,52–0,70) | 0,18 / 0,85 | 0,32 / 0,79 |
+| Números | 5.1 | 2010 | 689 | 88 | **0,74** (0,68–0,79) | 0,31 / 0,91 | 0,44 / 0,84 |
+| Colores | 5.1 | 2010 | 684 | 87 | 0,66 (0,61–0,71) | 0,21 / 0,88 | 0,32 / 0,80 |
+| Objetos | 6.1 | 2010 | 718 | 110 | 0,66 (0,61–0,72) | 0,33 / 0,88 | 0,45 / 0,79 |
 
 IC del AUC por *bootstrap* (1.000 remuestras).
 
 Cómo leerla:
 
-- **Por sí solo, el RAN no basta para detectar.** Con el p16, la especificidad es alta (0,84–0,92), pero la sensibilidad es baja (0,18–0,38): señala a pocos de los niños que luego tendrán dificultades. Con el p25 se detecta a más de la mitad en números a 4.1. El RAN es útil como parte de un perfil, no como criba aislada.
+- **Por sí solo, el RAN no basta para detectar.** Con el p16, la especificidad es alta (0,85–0,91), pero la sensibilidad es baja (0,18–0,39): señala a pocos de los niños que luego tendrán dificultades. Con el p25 se detecta a más de la mitad en números a 4.1. El RAN es útil como parte de un perfil, no como criba aislada.
 - **El RAN de colores a 4.3 (cohorte 2012) predice poco.** Puede deberse a la cohorte, a la muestra pequeña (38 casos) o a la sesión. Con una sola cohorte no se puede saber.
 
 ### 4.3 Números frente a colores en los mismos niños
@@ -202,8 +198,8 @@ Este es el análisis que más aporta de la ficha. Se compara en los mismos niño
 
 | Cohorte | Momento | n | Casos | AUC números | AUC colores | Diferencia | p (DeLong) | AUC compuesto RAN de certeza v2 | p (números frente a compuesto) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2011 | 4.1 | 489 | 80 | 0,76 | 0,70 | +0,06 | .046 | 0,65 | .001 |
-| 2010 | 5.1 | 708 | 88 | 0,74 | 0,67 | +0,07 | .014 | 0,62 | < .001 |
+| 2011 | 4.1 | 482 | 82 | 0,76 | 0,69 | +0,07 | .019 | 0,63 | < .001 |
+| 2010 | 5.1 | 681 | 87 | 0,74 | 0,66 | +0,08 | .008 | 0,62 | < .001 |
 
 - **El RAN de números predice mejor que el de colores** a los 4 y a los 5 años. Coincide con McWeeny et al. (2022) y con Chen et al. (2021).
 - **El compuesto RAN del modelo de certeza (v2) predice peor que el RAN de números solo.** El compuesto mezcla variantes que aquí salen ruidosas o inválidas (sesiones 153/154, versiones en lámina). **Para el artículo L2: hay que repetir el modelo de 4 años con el RAN de números depurado.**
@@ -214,13 +210,13 @@ Regresión logística con conciencia fonológica y conocimiento de letras (CF + 
 
 | Variante | Momento | n | Casos | OR por 1 DT de RAN | p (razón de verosimilitud) | AUC CF + LET | AUC CF + LET + RAN | ΔAUC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Números | 4.1 | 431 | 75 | **1,97** | < .001 | 0,749 | 0,778 | **+0,029** |
-| Colores | 4.1 | 435 | 76 | 1,38 | .021 | 0,757 | 0,765 | +0,008 |
-| Números | 5.1 | 645 | 73 | 1,16 | .418 | 0,813 | 0,811 | −0,002 |
-| Colores | 5.1 | 640 | 72 | 1,01 | .942 | 0,815 | 0,813 | −0,001 |
+| Números | 4.1 | 424 | 75 | **1,93** | < .001 | 0,750 | 0,776 | **+0,026** |
+| Colores | 4.1 | 429 | 76 | 1,32 | .045 | 0,758 | 0,760 | +0,002 |
+| Números | 5.1 | 630 | 72 | 1,16 | .405 | 0,817 | 0,815 | −0,002 |
+| Colores | 5.1 | 625 | 71 | 1,02 | .914 | 0,814 | 0,812 | −0,002 |
 
 - **A los 4 años, el RAN de números añade información** a la conciencia fonológica y las letras: por cada DT más lento, el riesgo casi se duplica.
-- **A los 5 años ya no añade nada.** Las letras y la conciencia fonológica alcanzan un AUC de 0,81 y recogen lo que el RAN aportaba.
+- **A los 5 años ya no añade nada.** Las letras y la conciencia fonológica alcanzan un AUC de 0,81–0,82 y recogen lo que el RAN aportaba.
 - **Lectura clínica:** el RAN de números es más útil en 2.º de infantil, cuando el conocimiento de letras todavía varía poco entre niños. Puede que esa ventaja venga en parte del conocimiento de los dígitos (§ 3.1); para separar los dos componentes está el estudio E2 (§ 6).
 
 ## 5. Baremos y variables que influyen
@@ -239,49 +235,52 @@ fig_ran_baremos()
 
 | Variante | Momento | Referencia | N | P5 | P10 | **P16** | P25 | P50 | P75 | P90 | Tiempo P50 (s) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Números | 4.1 | todos (sin SIN suficiente) | 1.334 | 6,8 | 12,4 | **18,1** | 25,5 | 35,5 | 42,0 | 46,7 | 32,7 |
-| Colores | 4.1 | todos (sin SIN suficiente) | 1.341 | 13,6 | 18,2 | **22,7** | 26,8 | 34,1 | 39,8 | 45,2 | 34,6 |
-| Colores | 4.3 | SIN | 378 | 18,5 | 23,7 | **27,6** | 31,3 | 38,6 | 44,9 | 50,2 | 30,7 |
-| Colores | 5.1 | SIN | 259 | 26,2 | 29,3 | **32,6** | 35,9 | 44,3 | 49,9 | 54,6 | 27,1 |
-| Números | 5.1 | SIN | 260 | 25,7 | 30,6 | **33,8** | 38,4 | 45,6 | 51,0 | 56,5 | 26,0 |
-| Objetos | 6.1 | SIN | 262 | 25,7 | 29,1 | **33,3** | 36,6 | 42,5 | 47,7 | 54,3 | 34,9 |
+| Números | 4.1 | todos (sin grupo SIN) | 1.145 | 7,2 | 12,9 | **18,4** | 25,5 | 35,5 | 41,9 | 46,5 | 32,8 |
+| Colores | 4.1 | todos (sin grupo SIN) | 1.150 | 14,0 | 18,9 | **22,7** | 26,6 | 34,1 | 39,6 | 44,5 | 34,7 |
+| Colores | 4.3 | SIN | 366 | 18,7 | 23,7 | **27,5** | 31,5 | 38,7 | 44,9 | 50,2 | 30,6 |
+| Colores | 5.1 | SIN | 226 | 26,8 | 29,6 | **33,1** | 36,6 | 44,5 | 50,0 | 54,1 | 26,9 |
+| Números | 5.1 | SIN | 227 | 27,4 | 31,6 | **35,1** | 38,5 | 45,5 | 51,0 | 56,7 | 25,9 |
+| Objetos | 6.1 | SIN | 248 | 25,5 | 28,9 | **33,3** | 36,5 | 42,3 | 47,7 | 53,9 | 35,0 |
 
-- **4.1 se barema con todos los niños**, casi todos de colegios CON Preleo. Si Preleo mejora el RAN a esa edad, el baremo es algo exigente (ver el efecto de Preleo abajo). Es provisional hasta tener una cohorte SIN a los 4 años.
-- **Los baremos de 5.1 y 6.1 se basan en unos 260 niños de una sola cohorte (2010).** Los percentiles extremos (P5) son poco precisos.
+- **4.1 se barema con todos los niños**, todos de colegios CON Preleo. Si Preleo mejora el RAN a esa edad, el baremo es algo exigente; con la base 1.0 no hay grupo SIN a los 4 años para comprobarlo. Es provisional hasta tener una cohorte SIN a esa edad.
+- **Los baremos de 5.1 y 6.1 se basan en unos 230–250 niños de una sola cohorte (2010).** Los percentiles extremos (P5) son poco precisos.
 
 ### 5.2 Variables que influyen
 
 | Variable | Colores 4.1 | Números 4.1 | Colores 4.3 | Colores 5.1 | Números 5.1 | Objetos 6.1 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Edad relativa (d: 1.er semestre − 2.º) | **0,42** | **0,41** | 0,35 | 0,30 | 0,28 | 0,04 |
-| ISE del centro (d alto − bajo) | 0,24 | 0,25 | −0,24 | 0,19 | 0,27 | 0,13 |
-| Sexo (d niña − niño) | 0,03 | 0,01 | 0,00 | −0,10 | 0,00 | −0,01 |
-| Preleo (d CON − SIN) | 0,21 (2014) | **0,67** (2014) | — | 0,03 (2010) | 0,05 (2010) | 0,06 (2010) |
-| Colegio (CCI) | 0,14 | 0,09 | 0,09 | 0,08 | 0,11 | 0,06 |
+| Edad relativa (d: 1.er semestre − 2.º) | **0,40** | **0,37** | **0,38** | 0,31 | 0,28 | −0,01 |
+| ISE del centro (d alto − bajo) | 0,16 | 0,16 | 0,23 | 0,15 | 0,32 | 0,17 |
+| Sexo (d niña − niño) | 0,04 | 0,02 | 0,01 | −0,08 | 0,01 | 0,02 |
+| Preleo (d CON − SIN) | — | — | — | 0,02 (2010) | 0,05 (2010) | 0,07 (2010) |
+| Colegio (CCI) | 0,15 | 0,08 | 0,09 | 0,09 | 0,14 | 0,05 |
+
+ISE: grupo ISC del centro (1–10, índice de la Junta de Andalucía), el que da la base 1.0.
 
 En negrita, los efectos medianos o grandes.
 
 Qué se ve:
 
-- **La edad relativa es la variable que más pesa a los 4 años** (d ≈ 0,4; ρ = 0,22 con la edad en meses). Disminuye a 0,3 a los 5 años y desaparece a los 6. Como en letras, un niño de finales de año puede parecer lento solo por ser más pequeño. Recomendación: a los 4 años, interpretar con la edad en meses (como en la ficha de letras).
-- **El ISE pesa poco** (d ≈ 0,2) y no tiene un sentido constante (a 4.3 es negativo).
+- **La edad relativa es la variable que más pesa a los 4 años** (d ≈ 0,4; ρ = 0,21–0,22 con la edad en meses). Disminuye a 0,3 a los 5 años y desaparece a los 6. Como en letras, un niño de finales de año puede parecer lento solo por ser más pequeño. Recomendación: a los 4 años, interpretar con la edad en meses (como en la ficha de letras).
+- **El ISE pesa poco** (d entre 0,15 y 0,32, siempre a favor de los centros de ISE alto). En el borrador, a 4.3 salía negativo; con el ISE de la base 1.0 ya no.
 - **No hay diferencias entre niñas y niños.**
-- **Preleo no cambia el RAN en 2010.** En 2014, el d de 0,67 en números se basa en 47 niños SIN de pocos colegios. Puede ser un efecto de colegio y no de Preleo; no se puede interpretar.
-- **El colegio explica poco** (CCI 0,06–0,14): la variación está sobre todo entre niños.
+- **Preleo no cambia el RAN en 2010.** A los 4 años no se puede estimar: no hay grupo SIN (el d de 0,67 del borrador en 2014 se basaba en 47 niños que la base 1.0 asigna a CON).
+- **El colegio explica poco** (CCI 0,05–0,15): la variación está sobre todo entre niños.
 
 ### 5.3 Predicción diferencial (números, 4.1 y 5.1 juntos)
 
-¿Predice igual de bien en todos los grupos? Se compara el intercepto y la pendiente de la regresión logística entre grupos (n = 1.207; 170 casos).
+¿Predice igual de bien en todos los grupos? Se compara el intercepto y la pendiente de la regresión logística entre grupos (n = 1.173; 171 casos).
 
 | Variable | Grupo | AUC | p intercepto | p pendiente |
 | --- | --- | --- | --- | --- |
-| Sexo | Niña | 0,72 | .94 | .069 |
+| Sexo | Niña | 0,72 | .73 | .052 |
 | Sexo | Niño | 0,78 |  |  |
-| ISE | Bajo (1–3) | 0,74 | .17 | .39 |
-| ISE | Medio (4–6) | 0,72 |  |  |
+| ISE | Bajo (1–3) | 0,73 | **.018** | .33 |
+| ISE | Medio (4–6) | 0,74 |  |  |
 | ISE | Alto (7–10) | 0,78 |  |  |
 
-No hay sesgo de predicción por ISE ni por sexo: los mismos puntos de corte valen para todos los grupos. En los niños el AUC es algo mayor (p = .069): hay que vigilarlo en otras cohortes.
+- **Por sexo no hay sesgo de intercepto.** En los niños el AUC es algo mayor (pendiente, p = .052): hay que vigilarlo en otras cohortes.
+- **Por ISE, la pendiente es la misma pero el intercepto difiere (p = .018).** Con el mismo RAN, el riesgo de dificultad lectora no es igual en los tres tramos de ISE: un punto de corte común clasificaría peor en algún tramo. En el borrador, con el ISE anterior, no salía (p = .17). Hay que mirar en qué sentido va antes de proponer cortes por ISE (§ 7).
 
 ## 6. Estudios que abre
 
@@ -289,7 +288,7 @@ La plataforma tiene «experimentos implícitos»: comparaciones que el diseño d
 
 | # | Estudio | Tipo | Pregunta | Qué hay ya |
 | --- | --- | --- | --- | --- |
-| E1 | **L2 con el RAN depurado** | Prueba de hipótesis | ¿Mejora el modelo de 4 años de L2 si el compuesto RAN se sustituye por el RAN de números depurado? | AUC 0,76 frente a 0,65 del compuesto (§ 4.3). Falta repetir el modelo completo. |
+| E1 | **L2 con el RAN depurado** | Prueba de hipótesis | ¿Mejora el modelo de 4 años de L2 si el compuesto RAN se sustituye por el RAN de números depurado? | AUC 0,76 frente a 0,63 del compuesto (§ 4.3). Falta repetir el modelo completo. |
 | E2 | **Velocidad frente a conocimiento de símbolos** | Teórico | A los 4 años, ¿predice el RAN de números por la velocidad de nombrado o por saber los dígitos? Se separan aciertos y tiempo por acierto. | Aciertos y tiempo por niño (2011, 2014). |
 | E3 | **Alfanumérico frente a no alfanumérico** | Experimento implícito | Misma sesión, mismos niños, dos tipos de estímulo. ¿Se mantiene la ventaja de números con modelos de dos factores (Rodríguez et al., 2015)? | 2.200 niños con las dos variantes (§ 4.3). |
 | E4 | **Discreto frente a lámina** | Metodológico | ¿Predice más el formato en lámina, como encontró de Jong (2011)? | Las versiones en lámina 2093/2094 existen, pero sus datos no son válidos. Se puede proponer para la plataforma nueva. |
@@ -329,11 +328,14 @@ Detalle en el estudio M3.
 - [ ] Calcular α/ω con los tiempos ítem a ítem de 2014 (E6).
 - [ ] Separar aciertos y tiempo por acierto en números a 4.1 (E2).
 - [ ] Baremo de 4.1 con un grupo SIN suficiente (nuevas cohortes).
+- [ ] Predicción diferencial por ISE: ver el sentido de la diferencia de intercepto (p = .018) antes de proponer cortes por ISE.
+- [ ] Comprobar en la base 1.0 (construida desde el bruto) si el RAN de objetos de las sesiones 153 y 154 sigue siendo constante; si no, recuperarlo.
+- [ ] Rehacer el criterio de lectura posterior (etiquetas de certeza) con la base 1.0.
 - [ ] Comprobar si hay RAN en cohortes posteriores a 2014 y en las aplicaciones en papel o con tabletas (2020–2022).
 - [ ] Preguntar al ingeniero qué registran las versiones en lámina y las sesiones 153/154.
 - [ ] Comprobar volúmenes y páginas de las referencias.
 
-**Reproducibilidad.** Todo sale de `scripts/R/ficha_RAN.R` (salida `DIAGNOSTICO/R/ficha_RAN_R_v1.xlsx` y figuras `Ficha_RAN_F1` y `F2`). Solo datos agregados; el `.rds` intermedio contiene NIE y no sale de la carpeta.
+**Reproducibilidad.** Todo sale de `scripts/R/ficha_RAN.R`, ejecutado sobre la base 1.0 con `scripts/BASE_1_0/puente_base10_v4.R` y `scripts/R_base10/ejecutar_base10_v2.R` (salida en `DIAGNOSTICO/R_base10/`). Solo datos agregados; el `.rds` intermedio contiene seudónimos de niños y no sale de la carpeta.
 
 ## Tablas completas {.unnumbered}
 
