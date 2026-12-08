@@ -56,6 +56,11 @@ OMITIR_HOJAS <- c("1c_PROLEC_R_en_ppm", "P3_Percentiles_NO_PUBLICAR", "P_Woodcoc
 OMITIR_PATRON <- "NO_PUBLICAR"   # además, cualquier hoja cuyo nombre lo contenga
 OMITIR_COLUMNAS <- "^(PROLEC|EDICOLE_baremo|clave|opcion_modal)"  # clave y opcion_modal = respuestas correctas de TECLE: solo en el PC
 
+# Algunos scripts ejecutados con Rscript en Windows (sesión no UTF-8) escriben «<U+00FA>» en vez de «ú»: se devuelve el carácter.
+uni1 <- function(v) { if (is.na(v) || !grepl("<U\\+[0-9A-Fa-f]{4}>", v)) return(v)
+  for (k in unique(regmatches(v, gregexpr("<U\\+[0-9A-Fa-f]{4}>", v))[[1]])) v <- gsub(k, intToUtf8(strtoi(substr(k, 4, 7), 16L)), v, fixed = TRUE); v }
+arreglar_unicode <- function(t) { for (j in names(t)) if (is.character(t[[j]])) t[[j]] <- vapply(t[[j]], uni1, "", USE.NAMES = FALSE)
+  names(t) <- vapply(names(t), uni1, "", USE.NAMES = FALSE); t }
 slug <- function(x) { x <- iconv(x, "UTF-8", "ASCII//TRANSLIT"); gsub("[^A-Za-z0-9_]+", "_", x) }
 dir.create(destino, recursive = TRUE, showWarnings = FALSE)
 total <- 0
@@ -64,7 +69,7 @@ for (ficha in names(EXPORTAR)) {
   if (!file.exists(f)) { message("· falta ", EXPORTAR[[ficha]], " (se omite)"); next }
   dir.create(file.path(destino, ficha), showWarnings = FALSE)
   for (h in setdiff(excel_sheets(f), c("LEEME", OMITIR_HOJAS, grep(OMITIR_PATRON, excel_sheets(f), value = TRUE)))) {
-    t <- read_excel(f, h)
+    t <- arreglar_unicode(read_excel(f, h))
     t <- t[, !grepl(OMITIR_COLUMNAS, names(t)), drop = FALSE]
     malas <- grep(PROHIBIDAS, names(t), ignore.case = TRUE, value = TRUE)
     if (length(malas)) stop("PRIVACIDAD: ", EXPORTAR[[ficha]], " / ", h, " tiene columnas identificativas: ", paste(malas, collapse = ", "))
