@@ -113,7 +113,7 @@ ficha_auto_en <- function(TAREA) {
   if (nrow(VE) || nrow(BC)) {
     out("**Against reading difficulty and comprehension.** ", if (nrow(VE)) paste0("Against persistent difficulty, AUC ", rango(VE$AUC), if (circ) " (circular: agreement only)" else "", ". ") else "",
         if (nrow(BC)) paste0("Against poor comprehension one or two school years later (non-circular criterion), AUC ", rango(BC$AUC), ".") else "")
-    f2 <- file.path(rl, "figuras", paste0("Ficha_auto_", TAREA, "_F2_validez.png")); if (file.exists(f2)) out("![Validity: AUC with 95% confidence interval (labels in Spanish).](../../figuras/Ficha_auto_", TAREA, "_F2_validez.png){width=85%}") }
+    f2 <- file.path(rl, "figuras", paste0("Ficha_auto_", TAREA, "_F2_validez_base10.png")); if (file.exists(f2)) out("![Validity: AUC with 95% confidence interval (labels in Spanish).](../../figuras/Ficha_auto_", TAREA, "_F2_validez_base10.png){width=85%}") }
   WC <- criterio_ext("WOODCOCK", TAREA); MC <- if (startsWith(TAREA, "MATE_")) criterio_ext("MATE_CRITERIO", TAREA, "AUC_mate") else data.frame()
   if (nrow(WC) || nrow(MC)) {
     out("**Against an external criterion, years later.** ",
@@ -131,7 +131,7 @@ ficha_auto_en <- function(TAREA) {
                              if (length(suelo25)) paste0(" (at ", and_en(suelo25), ", P25 too)") else "",
                              ": many children are tied at the minimum and the norms do not distinguish between them. At those time points this task cannot be used to grade difficulty.")
     out("These are norms by time point (school year × term). For dates between assessments and time points without a normative sample, study M3 proposes continuous norms on **months of instruction**, not on age, with relative age within the school year as an adjustment.")
-    f1 <- file.path(rl, "figuras", paste0("Ficha_auto_", TAREA, "_F1_baremo.png")); if (file.exists(f1)) out("![Provisional norms (non-Preleo schools; labels in Spanish).](../../figuras/Ficha_auto_", TAREA, "_F1_baremo.png){width=85%}")
+    f1 <- file.path(rl, "figuras", paste0("Ficha_auto_", TAREA, "_F1_baremo_base10.png")); if (file.exists(f1)) out("![Provisional norms (non-Preleo schools; labels in Spanish).](../../figuras/Ficha_auto_", TAREA, "_F1_baremo_base10.png){width=85%}")
   } else out("There are no time points with at least 100 reference children.")
   if (ff && nrow(EQ)) {
     out("### Forms: can they be pooled?")
