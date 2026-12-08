@@ -15,12 +15,8 @@ Q4 <- leer("TECLE_equiv", "Q4_Correlaciones")
 r_ <- function(x, d = 2) sub("^0", "", sprintf(paste0("%.", d, "f"), x))  # correlaciones y AUC: .99
 ```
 
-::: {.callout-warning}
-**Aviso (08/12/2026).** Las tablas completas del final de esta ficha y sus figuras ya salen de la base LEEDUCA 1.0 (cohortes 2010–2015, con la misma muestra que las fichas automáticas). Las cifras escritas en el texto son todavía las del borrador, calculado con la tabla larga v2: pueden no coincidir con las tablas hasta que se reescriba el texto (pendiente; la ficha de RAN ya está rehecha). Ver [Novedades](../novedades.qmd).
-:::
-
 ::: {.callout-note appearance="minimal"}
-**Estado:** ficha piloto, borrador del 20/10/2026, ampliada con el TECLE en papel de 2020/21 y el análisis de ítems. Las tablas se leen de `datos/agregados/TECLE` (plataforma) y `datos/agregados/TECLE_papel` (papel e ítems), y se regeneran con `scripts/R/ficha_borrador_tarea.R --tarea TECLE` y `scripts/R/ficha_TECLE_papel_items.R`. Los percentiles en papel no se reproducen aquí: son el baremo del estudio normativo publicado por el grupo [@carrillo2024tecle].
+**Estado:** ficha piloto, borrador del 20/10/2026, ampliada con el TECLE en papel de 2020/21 y el análisis de ítems. La parte de la plataforma se rehízo el 08/12/2026 con la base LEEDUCA 1.0 (cohortes 2010–2015, misma muestra que las fichas automáticas); las conclusiones no cambian. La comparación con el papel en la misma escala (`TECLE_equiv`) sigue siendo la del borrador: la recorrección de la sesión 184 con la clave de papel lee las respuestas ítem a ítem por NIE y todavía no está enlazada con la base 1.0. Las tablas se leen de `datos/agregados/TECLE` (plataforma) y `datos/agregados/TECLE_papel` (papel e ítems), y se regeneran con `scripts/R/ficha_borrador_tarea.R --tarea TECLE` y `scripts/R/ficha_TECLE_papel_items.R`. Los percentiles en papel no se reproducen aquí: son el baremo del estudio normativo publicado por el grupo [@carrillo2024tecle].
 :::
 
 **En una frase.** TECLE mide **eficiencia lectora**: es estable de un curso a otro, distingue muy bien a los niños con dislexia diagnosticada (AUC = `r r_(V1$AUC[V1$curso == "Todos (z por curso)"])`) y sus ítems funcionan igual en papel que en la plataforma (r = `r r_(E1$r_dificultad[2])`). Pero anticipa poco la comprensión, y la versión de la plataforma tiene **cinco ítems con la respuesta correcta mal grabada**.
@@ -34,7 +30,7 @@ En cada ítem aparece una frase a la que le falta la última palabra. El niño l
 | Código | 1930 | — |
 | Cuándo | 7.1 (sesiones 184, 635, 899) y 8.1 (638, 900); cohortes 2010–2012 | Curso 2020/21, por la pandemia; 2.º a 6.º (cohortes 2013–2009) |
 | Aplicación | Individual, en el ordenador | Colectiva, en el aula |
-| Niños | 1.571 a los 7 años y 950 a los 8 | `r num_es(sum(P$N), 0)` en 52 centros |
+| Niños | 1.417 a los 7 años y 965 a los 8 | `r num_es(sum(P$N), 0)` en 52 centros |
 | Medida principal | Aciertos por minuto (aciertos × 60 / tiempo) | Aciertos − errores/3 (corrige el azar con cuatro opciones) |
 
 En la plataforma se usan aciertos por minuto porque el tiempo real varía unos segundos entre niños (272–302 s). Con 5 minutos, 1 acierto por minuto equivale a unos 5 aciertos.
@@ -129,7 +125,7 @@ Casi todas las frases son fáciles para quien llega a ellas: lo difícil es lleg
 - con los 64 ítems, α = .91–.95, y la división par-impar da más de .95. Están infladas: un niño que no llega a un ítem tiene cero en ese y en todos los siguientes;
 - con solo los ítems que alcanza el 90 % del curso, α = .64–.77 y ω = .63–.78. Están rebajadas: son ítems muy fáciles y casi sin varianza.
 
-El manual normativo advierte lo mismo y estima la fiabilidad por test-retest: r = .87–.91 con cuatro semanas de intervalo y .64–.80 con un año [@carrillo2024tecle]. En nuestros datos, la **estabilidad entre aplicaciones** es parecida: r = .67–.70 de 7 a 8 años en la plataforma, y r = .57 entre la plataforma en noviembre de 2019 y el papel en noviembre de 2020 en los mismos 107 niños (con un año, un cambio de formato y el confinamiento de por medio).
+El manual normativo advierte lo mismo y estima la fiabilidad por test-retest: r = .87–.91 con cuatro semanas de intervalo y .64–.80 con un año [@carrillo2024tecle]. En nuestros datos, la **estabilidad entre aplicaciones** es parecida: r = .67–.72 de 7 a 8 años en la plataforma, y r = .57 entre la plataforma en noviembre de 2019 y el papel en noviembre de 2020 en los mismos 107 niños (con un año, un cambio de formato y el confinamiento de por medio).
 
 ### En la plataforma (7 y 8 años)
 
@@ -142,11 +138,11 @@ tabla(B[, c("mom", "N", "cohortes", "P5", "P10", "P16", "P25", "P50", "P75", "P9
 
 ![Baremo de TECLE en la plataforma: P10–P90, P25–P75, mediana y p16.](../figuras/Ficha_TECLE_F1_baremo.png){width=80%}
 
-- **Distribución.** A los 7 años, mediana de 16 aciertos (3,2 por minuto) y unos 7 errores. A los 8 años, 21 aciertos (4,3 por minuto). Sin suelo ni techo.
-- **Validez concurrente.** Se relaciona sobre todo con palabras, pseudopalabras y velocidad de texto (r = .69 a los 7 años y .79 a los 8). Menos con conciencia fonológica (.38–.45) y poco con comprensión lectora (.17–.29).
-- **Frente a la etiqueta de dificultad persistente**, el AUC es .90–.92. Pero la etiqueta se construye con TECLE, así que es **acuerdo, no validez predictiva**.
-- **Criterio no circular.** Frente a la baja comprensión (≤ p25) un curso después, el AUC es .59 (7 → 8 años, 875 niños).
-- **Variables que la afectan.** El nivel socioeconómico del centro, moderadamente (d = 0,36 a los 7 años). Los colegios explican el 6–8 % de la varianza.
+- **Distribución.** A los 7 años, mediana de 15 aciertos (3,2 por minuto) y unos 7 errores. A los 8 años, 21 aciertos (4,3 por minuto). Sin suelo ni techo.
+- **Validez concurrente.** Se relaciona sobre todo con palabras, pseudopalabras y velocidad de texto (r = .73 a los 7 años y .80 a los 8). Menos con conciencia fonológica (.43–.44) y poco con comprensión lectora (.18–.28).
+- **Frente a la etiqueta de dificultad persistente**, el AUC es .90–.91. Pero la etiqueta se construye con TECLE, así que es **acuerdo, no validez predictiva**.
+- **Criterio no circular.** Frente a la baja comprensión (≤ p25) un curso después, el AUC es .55 (7 → 8 años, 788 niños; IC .50–.59): casi no anticipa la comprensión.
+- **Variables que la afectan.** El nivel socioeconómico del centro, moderadamente (d = 0,37 a los 7 años y 0,24 a los 8). Los colegios explican el 6–9 % de la varianza.
 
 ::: {.callout-note}
 ## Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
@@ -195,7 +191,8 @@ Forma parte de las 11 escalas de DIS-ESP aplicadas en papel antes de pasar a la 
 
 - **Clave de la plataforma:** errónea en los ítems 15, 19, 36, 37 y 51 (comprobado en la sesión 184 con la opción elegida); ítem 31 por comprobar en pantalla. Hay que recorregir el resto de sesiones antes de usar el baremo de la plataforma para decisiones individuales.
 - **Uso recomendado:** medida rápida y colectiva de eficiencia lectora, junto a las listas de palabras. **No usar como medida de comprensión.**
-- **Cautelas:** en la cohorte 2010, 7.1 está en la plataforma antigua y 8.1 en la nueva; el baremo de 8.1 tiene solo 166 niños sin Preleo.
+- **Cautelas:** en la cohorte 2010, 7.1 está en la plataforma antigua y 8.1 en la nueva; el baremo de 8.1 tiene solo 175 niños sin Preleo.
+- **Enlazar con la base 1.0 las respuestas ítem a ítem del TECLE** (archivo de M. Carrillo, por NIE) para rehacer la recorrección de la 184 y la comparación con el papel (`TECLE_equiv`).
 - **Pendiente de acordar con M. Carrillo:** cómo presentar los datos en papel junto a su manual normativo.
 - Revisar la codificación del sexo en la plataforma (incidencia común a todas las fichas).
 
