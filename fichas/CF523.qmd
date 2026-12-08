@@ -8,15 +8,11 @@ subtitle: "Tarea 523 · 4 y 5 años"
 source(file.path(dirname(knitr::current_input(dir = TRUE)), "..", "R", "libro.R"))
 ```
 
-::: {.callout-warning}
-**Aviso (08/12/2026).** Las tablas completas del final de esta ficha y sus figuras ya salen de la base LEEDUCA 1.0 (cohortes 2010–2015, con la misma muestra que las fichas automáticas). Las cifras escritas en el texto son todavía las del borrador, calculado con la tabla larga v2: pueden no coincidir con las tablas hasta que se reescriba el texto (pendiente; la ficha de RAN ya está rehecha). Ver [Novedades](../novedades.qmd).
-:::
-
 ::: {.callout-note appearance="minimal"}
-**Estado:** ficha piloto, borrador del 20/10/2026, a petición del grupo. Versión corta de la estructura común. Las tablas completas se leen de `datos/agregados/CF523` y se actualizan al regenerar los datos con `scripts/R/ficha_borrador_tarea.R --tarea CF523`.
+**Estado:** ficha piloto, borrador del 20/10/2026, rehecha el 08/12/2026 con la base LEEDUCA 1.0 (cohortes 2010–2015, misma muestra que las fichas automáticas). Las conclusiones no cambian. Versión corta de la estructura común. Las tablas completas se leen de `datos/agregados/CF523` y se regeneran con `scripts/R/ficha_borrador_tarea.R --tarea CF523` sobre el puente de la base 1.0 (`scripts/R_base10`). Puntuación de 0 a 20 aciertos, sin los ítems de práctica (la ficha automática de contar sílabas usa la escala de la plataforma, con ellos).
 :::
 
-**En una frase.** Es la tarea de conciencia fonológica con más niños y cohortes de la plataforma: unos 5.800 niños de seis cohortes. Mide bien lo que pretende: se relaciona sobre todo con otras tareas de conciencia fonológica, no tiene suelo y apenas techo a los 4 años. Pero **sola es una medida débil**: es poco estable de un curso a otro (r ≈ .35) y predice poco la dificultad lectora persistente (AUC ≈ .65). No debe usarse sola para clasificar a un niño. Su lugar natural es dentro de un compuesto de conciencia fonológica.
+**En una frase.** Es la tarea de conciencia fonológica con más niños y cohortes de la plataforma: unas 5.200 aplicaciones de seis cohortes. Mide bien lo que pretende: se relaciona sobre todo con otras tareas de conciencia fonológica, no tiene suelo y apenas techo a los 4 años. Pero **sola es una medida débil**: es poco estable de un curso a otro (r ≈ .35) y predice poco la dificultad lectora persistente (AUC ≈ .65). No debe usarse sola para clasificar a un niño. Su lugar natural es dentro de un compuesto de conciencia fonológica.
 
 ## Descripción
 
@@ -66,12 +62,12 @@ tabla(B[, c("mom", "N", "cohortes", "P5", "P10", "P16", "P25", "P50", "P75", "P9
 
 ![Baremo de contar sílabas: P10–P90, P25–P75, mediana y p16.](../figuras/Ficha_CF523_F1_baremo.png){width=80%}
 
-- **Distribución.** A los 4 años, mediana de 10 aciertos, casi simétrica, sin suelo (≈ 3 % con 0) ni techo (≈ 3 % con 20). A los 5 años, mediana de 14, con un 12 % de techo: la tarea empieza a quedarse corta para los mejores.
-- **Fiabilidad.** La correlación entre 4.1 y 5.1 en los mismos niños es de .33–.40 en tres cohortes. Es baja para una tarea de 20 ítems: parte se debe al cambio real en un año de desarrollo rápido, pero también indica bastante error. La consistencia interna (α, ω) queda pendiente: la tabla larga no tiene las respuestas ítem a ítem de esta tarea.
-- **Validez concurrente.** Se relaciona más con otras tareas de conciencia fonológica del mismo momento (r = .40–.46) que con vocabulario (.11–.25), letras (.29) o denominación rápida (.08–.16). Es el patrón esperado.
-- **Validez predictiva.** Frente a la dificultad lectora persistente de 6 a 11 años, el AUC es .66 a los 4 años y .64 a los 5. Por debajo de p25 detecta al 40 % de los futuros casos con un 20 % de falsos positivos.
+- **Distribución.** A los 4 años, mediana de 9 aciertos, casi simétrica, sin suelo (≈ 4 % con 0) ni techo (≈ 3 % con 20). A los 5 años, mediana de 14, con un 12 % de techo: la tarea empieza a quedarse corta para los mejores.
+- **Fiabilidad.** La correlación entre 4.1 y 5.1 en los mismos niños es de .34–.38 en tres cohortes. Es baja para una tarea de 20 ítems: parte se debe al cambio real en un año de desarrollo rápido, pero también indica bastante error. La consistencia interna (α, ω) queda pendiente: la tabla larga no tiene las respuestas ítem a ítem de esta tarea.
+- **Validez concurrente.** Se relaciona más con otras tareas de conciencia fonológica del mismo momento (r = .41–.46) que con vocabulario (.10–.23), letras (.30) o denominación rápida (.18–.27). Es el patrón esperado.
+- **Validez predictiva.** Frente a la dificultad lectora persistente de 6 a 11 años, el AUC es .66 a los 4 años y .65 a los 5. Por debajo de p25 detecta al 42 % de los futuros casos con un 21 % de falsos positivos. El criterio (etiquetas de certeza) es todavía el calculado con la tabla larga v2.
 - **Validez incremental.** Sobre letras y denominación rápida, añade muy poco: +0,005 de AUC a los 4 años y +0,002 a los 5, con validación cruzada.
-- **Variables que la afectan.** La edad relativa pesa a los 4 años (d = 0,44 entre nacidos en el primer y el segundo semestre) y menos a los 5 (d = 0,24). El nivel socioeconómico del centro, poco (d = 0,26 a los 4 años; nulo a los 5). Los colegios explican el 14–19 % de la varianza.
+- **Variables que la afectan.** La edad relativa pesa a los 4 años (d = 0,45 entre nacidos en el primer y el segundo semestre) y menos a los 5 (d = 0,25). El nivel socioeconómico del centro (grupo ISC), poco (d = 0,30 a los 4 años; 0,14 a los 5, no significativo). Los colegios explican el 13–17 % de la varianza.
 
 ::: {.callout-note}
 ## Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
@@ -89,7 +85,7 @@ Detalle en el estudio M3.
 | E2 | **Sílaba frente a fonema en los mismos niños** | Teórico | ¿Predice más la omisión de fonemas (5.2) que las tareas silábicas (5.1), como apunta la literatura? | Cohortes 2011–2014 con las dos. |
 | E3 | **Consistencia interna e ítems** | Metodológico | α, ω y dificultad de cada ítem: ¿hay palabras que no discriminan o que dependen del dialecto (sílabas con diptongos)? | Respuestas ítem a ítem de la plataforma nueva (2013–2015), pendientes de procesar. |
 | E4 | **Una o varias habilidades** | Teórico | ¿Replicamos la estructura de un factor general de Anthony et al. (2011) con las tareas de la plataforma? | Varias tareas de CF por momento. |
-| E5 | **Edad relativa** | Exploratorio | El efecto de la edad relativa a los 4 años (d ≈ 0,44) ¿explica parte del riesgo de los nacidos a final de año? | Edad en meses (§ efectos). |
+| E5 | **Edad relativa** | Exploratorio | El efecto de la edad relativa a los 4 años (d ≈ 0,45) ¿explica parte del riesgo de los nacidos a final de año? | Edad en meses (§ efectos). |
 | E6 | **Comprobación de Preleo** | Prueba de hipótesis | Preleo trabaja la conciencia silábica a los 4 años: ¿mejora contar sílabas entre 4.1 y 5.1 en los colegios que lo aplican? | Cohorte 2011 (asignación v5 propuesta). Análisis en el espacio interno del grupo. |
 
 **Utilidad de cada resultado.**
