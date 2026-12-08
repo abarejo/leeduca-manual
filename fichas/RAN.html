@@ -40,7 +40,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-549806ee2085284f45b00abea8c6df48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-53c9eca0dba066daa21217ca13b26a44.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e01e92ab3eea49296e7f9c1c28bd1566.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -1031,32 +1031,19 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="callout callout-style-default callout-warning callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Advertencia
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><strong>Aviso (07/12/2026).</strong> Las cifras de esta ficha piloto se calcularon con la tabla larga v2, anterior a la base LEEDUCA 1.0. Las vigentes son las de la ficha automática de RAN_COLORES, RAN_NUMEROS y RAN de objetos, regenerada desde la base 1.0: escala de la plataforma con los ítems de práctica, medidas con errores conocidos fuera y sesión 950 en su trimestre real. Ver la fe de erratas en <a href="../novedades.html">Novedades</a>. Esta ficha se rehará con la base 1.0.</p>
-</div>
-</div>
 <div class="callout callout-style-simple callout-note no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<p><strong>Estado:</strong> Ficha piloto. Borrador del 19/10/2026. Las cifras del texto proceden de los análisis del 19/10; las tablas completas del final se leen de <code>datos/agregados/RAN*</code> y se actualizan solas al regenerar los datos.</p>
+<p><strong>Estado:</strong> Ficha piloto, rehecha el 08/12/2026 con la base LEEDUCA 1.0 (cohortes 2010–2015). Es la misma muestra que las fichas automáticas: aplicaciones principales, marcas de datos según su efecto (DEC-014), sin niños con menos de la mitad de las evaluaciones (DEC-011) y sin los centros con alertas de calidad (DEC-013). Frente al borrador del 19/10 la muestra es un 15 % menor y las conclusiones no cambian; los cambios están en <a href="../novedades.html">Novedades</a>. El criterio de lectura posterior (etiquetas de certeza) sigue siendo el calculado con la tabla larga v2. Las tablas completas del final se leen de <code>datos/agregados/RAN*</code>.</p>
 </div>
 </div>
 </div>
-<p><strong>Hallazgo principal.</strong> En los mismos niños y en la misma sesión, el RAN de números predice la dificultad lectora persistente mejor que el de colores: AUC 0,76 frente a 0,70 a los 4 años (p = .046) y 0,74 frente a 0,67 a los 5 años (p = .014, prueba de DeLong para curvas emparejadas). A los 4 años, el RAN de números añade información a la conciencia fonológica y las letras (OR = 2,0 por DT; +0,03 de AUC con validación cruzada). A los 5 años ya no añade nada.</p>
-<p><strong>Consecuencia para el artículo L2.</strong> El compuesto RAN que usan las etiquetas de certeza y L2 promedia todas las tareas RAN de cada momento, incluidas versiones con otro formato de puntuación. Predice bastante peor que el RAN de números solo (AUC 0,65 y 0,62; p ≤ .001). Eso explica, al menos en parte, por qué en L2 el RAN «no aportaba». Hay que repetir el modelo de 4 años de L2 con el RAN de números.</p>
-<p>Ficha generada con <code>scripts/R/ficha_RAN.R</code> (salida <code>DIAGNOSTICO/R/ficha_RAN_R_v1.xlsx</code>), con la misma estructura que la ficha piloto de letras y la de velocidad lectora. Datos agregados; referencia SIN Preleo salvo donde se indica.</p>
+<p><strong>Hallazgo principal.</strong> En los mismos niños y en la misma sesión, el RAN de números predice la dificultad lectora persistente mejor que el de colores: AUC 0,76 frente a 0,69 a los 4 años (p = .019) y 0,74 frente a 0,66 a los 5 años (p = .008, prueba de DeLong para curvas emparejadas). A los 4 años, el RAN de números añade información a la conciencia fonológica y las letras (OR = 1,9 por DT; +0,03 de AUC con validación cruzada). A los 5 años ya no añade nada.</p>
+<p><strong>Consecuencia para el artículo L2.</strong> El compuesto RAN que usan las etiquetas de certeza y L2 promedia todas las tareas RAN de cada momento, incluidas versiones con otro formato de puntuación. Predice bastante peor que el RAN de números solo (AUC 0,63 y 0,62; p &lt; .001). Eso explica, al menos en parte, por qué en L2 el RAN «no aportaba». Hay que repetir el modelo de 4 años de L2 con el RAN de números.</p>
+<p>Ficha generada con <code>scripts/R/ficha_RAN.R</code> sobre la base 1.0 (puente <code>scripts/BASE_1_0/puente_base10_v4.R</code>; salida <code>DIAGNOSTICO/R_base10/…/ficha_RAN_R_v1.xlsx</code>), con la misma estructura que la ficha piloto de letras y la de velocidad lectora. Datos agregados; referencia SIN Preleo salvo donde se indica.</p>
 <section id="descripción-de-las-tareas" class="level2">
 <h2 class="anchored" data-anchor-id="descripción-de-las-tareas">1. Descripción de las tareas</h2>
 <p>El niño nombra en voz alta, lo más rápido que puede, estímulos muy conocidos que aparecen en la pantalla <strong>de uno en uno</strong> (formato discreto). El evaluador pulsa el botón izquierdo del ratón si acierta y el derecho si se equivoca; al pulsar aparece el siguiente. La plataforma registra aciertos, errores y tiempo total.</p>
@@ -1301,13 +1288,13 @@ Advertencia
 <td>2011</td>
 <td>67</td>
 <td>antigua</td>
-<td>900</td>
-<td>0</td>
-<td>900</td>
-<td>34</td>
+<td>763</td>
+<td>1</td>
+<td>760</td>
+<td>33</td>
 <td>100</td>
-<td>91</td>
-<td>48</td>
+<td>99</td>
+<td>47</td>
 </tr>
 <tr class="even">
 <td>Colores (528)</td>
@@ -1315,12 +1302,12 @@ Advertencia
 <td>2014</td>
 <td>625</td>
 <td>nueva</td>
-<td>441</td>
-<td>47</td>
-<td>394</td>
-<td>20</td>
-<td>82</td>
-<td>84</td>
+<td>384</td>
+<td>0</td>
+<td>384</td>
+<td>19</td>
+<td>94</td>
+<td>95</td>
 <td>51</td>
 </tr>
 <tr class="odd">
@@ -1329,11 +1316,11 @@ Advertencia
 <td>2012</td>
 <td>158</td>
 <td>antigua</td>
-<td>382</td>
-<td>378</td>
+<td>370</td>
+<td>366</td>
 <td>0</td>
 <td>17</td>
-<td>70</td>
+<td>81</td>
 <td>99</td>
 <td>48</td>
 </tr>
@@ -1343,13 +1330,13 @@ Advertencia
 <td>2010</td>
 <td>66</td>
 <td>antigua</td>
-<td>929</td>
-<td>259</td>
-<td>668</td>
-<td>36</td>
+<td>776</td>
+<td>226</td>
+<td>550</td>
+<td>33</td>
 <td>100</td>
-<td>91</td>
-<td>47</td>
+<td>99</td>
+<td>46</td>
 </tr>
 <tr class="odd">
 <td>Números (1054)</td>
@@ -1357,13 +1344,13 @@ Advertencia
 <td>2011</td>
 <td>67</td>
 <td>antigua</td>
-<td>898</td>
-<td>0</td>
-<td>898</td>
-<td>34</td>
+<td>762</td>
+<td>1</td>
+<td>759</td>
+<td>33</td>
 <td>100</td>
-<td>91</td>
-<td>48</td>
+<td>99</td>
+<td>47</td>
 </tr>
 <tr class="even">
 <td>Números (1054)</td>
@@ -1371,27 +1358,27 @@ Advertencia
 <td>2014</td>
 <td>625</td>
 <td>nueva</td>
-<td>436</td>
-<td>47</td>
-<td>389</td>
-<td>20</td>
-<td>82</td>
-<td>84</td>
+<td>380</td>
+<td>0</td>
+<td>380</td>
+<td>19</td>
+<td>94</td>
+<td>94</td>
 <td>51</td>
 </tr>
 <tr class="odd">
-<td>Números (1053)</td>
+<td>Números (1054)</td>
 <td>5.1</td>
 <td>2010</td>
 <td>66</td>
 <td>antigua</td>
-<td>934</td>
-<td>260</td>
-<td>672</td>
-<td>36</td>
+<td>779</td>
+<td>227</td>
+<td>552</td>
+<td>33</td>
 <td>100</td>
-<td>91</td>
-<td>47</td>
+<td>99</td>
+<td>46</td>
 </tr>
 <tr class="even">
 <td>Objetos (1922)</td>
@@ -1399,22 +1386,23 @@ Advertencia
 <td>2010</td>
 <td>152</td>
 <td>antigua</td>
-<td>906</td>
-<td>262</td>
-<td>643</td>
-<td>34</td>
+<td>799</td>
+<td>248</td>
+<td>550</td>
+<td>31</td>
 <td>100</td>
 <td>100</td>
-<td>46</td>
+<td>45</td>
 </tr>
 </tbody>
 </table>
+<p>Se omiten las filas residuales (menos de 15 niños: 3 de la cohorte 2011 con la sesión 66 a 4.1, y 12 con RAN de objetos fuera de su momento), que están en las tablas completas. El RAN de números a 5.1 se registra en la base con el código 1054, igual que a 4.1 (en la tabla larga v2 figuraba como 1053).</p>
 <p>SIN y CON: colegios sin y con Preleo (06_PRELEO_COLEGIOS). Edad: % de niños con fecha de nacimiento válida, necesaria para la edad relativa.</p>
 <p><strong>Límites de la muestra.</strong></p>
 <ul>
-<li><strong>4.1 no tiene un grupo SIN suficiente.</strong> La cohorte 2011 es toda CON y la 2014 solo tiene 47 niños SIN. El baremo de 4.1 usa a todos los niños y lo dice en la tabla.</li>
+<li><strong>4.1 no tiene grupo SIN.</strong> Con la asignación de Preleo de la base 1.0, las cohortes 2011 y 2014 son CON a los 4 años (en el borrador, la 2014 tenía 47 niños SIN). El baremo de 4.1 usa a todos los niños y lo dice en la tabla.</li>
 <li><strong>Cada momento depende de una o dos cohortes.</strong> Cuando se añadan cohortes, puede cambiar lo que aquí parece propio de una edad.</li>
-<li><strong>2012 a 4.3:</strong> solo el 70 % de los niños tiene ISE.</li>
+<li><strong>2012 a 4.3:</strong> el 81 % de los niños tiene ISE.</li>
 </ul>
 <p><strong>Depuración.</strong> Se excluyeron:</p>
 <table class="caption-top table">
@@ -1432,14 +1420,14 @@ Advertencia
 </thead>
 <tbody>
 <tr class="odd">
-<td>Sesiones 153 y 154: valores constantes, la tarea no registró datos</td>
-<td>1.290</td>
-<td>objetos 2011 a 5.1 (901) y 2012 a 4.1 (388); colores 2012 a 4.1 (1)</td>
+<td>Sesiones 153 y 154: valores constantes en las matrices antiguas</td>
+<td>1.222</td>
+<td>objetos 2011 a 5.1 (858) y 2012 a 4.1 (364)</td>
 </tr>
 <tr class="even">
 <td>Tiempo ausente o menor de 5 s, o ningún acierto</td>
-<td>135</td>
-<td>todas las variantes; máximo, 32 niños en colores 2011</td>
+<td>115</td>
+<td>todas las variantes; máximo, 28 niños en colores 2011</td>
 </tr>
 <tr class="odd">
 <td>Eficiencia mayor de 120 ítems por minuto (imposible)</td>
@@ -1458,13 +1446,13 @@ Advertencia
 </tr>
 </tbody>
 </table>
-<p>La pérdida por datos inválidos es de un 1–4 % en las sesiones válidas. Las sesiones 153 y 154 dejan sin RAN de objetos a las cohortes 2011 y 2012.</p>
+<p>Antes de esta depuración, la base 1.0 ya deja fuera las medidas con un error conocido (marcas KR), a los niños con menos de la mitad de las evaluaciones y los centros × sesión con alertas de calidad; por eso las N son menores que en el borrador. La pérdida por datos inválidos es de un 1–4 % en las sesiones válidas. Las sesiones 153 y 154 dejan sin RAN de objetos a las cohortes 2011 y 2012. Queda por comprobar si, en la base construida desde el bruto, esos valores siguen siendo constantes (§ 7).</p>
 </section>
 <section id="descriptivos-y-fiabilidad" class="level2">
 <h2 class="anchored" data-anchor-id="descriptivos-y-fiabilidad">3. Descriptivos y fiabilidad</h2>
 <section id="descriptivos-grupo-sin" class="level3">
 <h3 class="anchored" data-anchor-id="descriptivos-grupo-sin">3.1 Descriptivos (grupo SIN)</h3>
-<p>Eficiencia = aciertos por minuto. La fila de 4.1 tiene solo 47 niños SIN (cohorte 2014); se muestra como orientación.</p>
+<p>Eficiencia = aciertos por minuto. A 4.1 no hay grupo SIN (apartado 2); como orientación se da la fila de todos los niños en el baremo (§ 5.1).</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 9%">
@@ -1497,89 +1485,63 @@ Advertencia
 <tbody>
 <tr class="odd">
 <td>Colores</td>
-<td>4.1</td>
-<td>47</td>
-<td>31,7</td>
-<td>11,8</td>
-<td>31,8</td>
-<td>14,6–45,7</td>
-<td>−0,16</td>
-<td>37,3</td>
-<td>1,13</td>
-<td>77</td>
-</tr>
-<tr class="even">
-<td>Números</td>
-<td>4.1</td>
-<td>47</td>
-<td>26,6</td>
-<td>16,4</td>
-<td>27,1</td>
-<td>3,2–48,3</td>
-<td>−0,14</td>
-<td>41,7</td>
-<td>4,36</td>
-<td>51</td>
-</tr>
-<tr class="odd">
-<td>Colores</td>
 <td>4.3</td>
-<td>378</td>
-<td>37,6</td>
+<td>366</td>
+<td>37,7</td>
 <td>10,5</td>
 <td>38,7</td>
 <td>23,7–50,2</td>
-<td>−0,48</td>
-<td>30,7</td>
-<td>0,80</td>
-<td>76</td>
+<td>−0,49</td>
+<td>30,6</td>
+<td>0,78</td>
+<td>77</td>
 </tr>
 <tr class="even">
 <td>Colores</td>
 <td>5.1</td>
-<td>259</td>
-<td>42,8</td>
-<td>9,8</td>
-<td>44,3</td>
-<td>29,3–54,6</td>
-<td>−0,33</td>
-<td>27,1</td>
-<td>0,26</td>
+<td>226</td>
+<td>43,1</td>
+<td>9,7</td>
+<td>44,5</td>
+<td>29,6–54,1</td>
+<td>−0,34</td>
+<td>26,9</td>
+<td>0,23</td>
 <td>89</td>
 </tr>
 <tr class="odd">
 <td>Números</td>
 <td>5.1</td>
-<td>260</td>
-<td>44,2</td>
-<td>11,3</td>
+<td>227</td>
+<td>44,7</td>
+<td>10,6</td>
 <td>45,6</td>
-<td>30,6–56,5</td>
-<td>−0,75</td>
-<td>26,0</td>
-<td>0,77</td>
-<td>74</td>
+<td>31,6–56,7</td>
+<td>−0,56</td>
+<td>25,9</td>
+<td>0,63</td>
+<td>75</td>
 </tr>
 <tr class="even">
 <td>Objetos</td>
 <td>6.1</td>
-<td>262</td>
-<td>42,2</td>
-<td>9,4</td>
-<td>42,5</td>
-<td>29,1–54,3</td>
-<td>0,04</td>
-<td>34,9</td>
-<td>0,26</td>
+<td>248</td>
+<td>42,1</td>
+<td>9,5</td>
+<td>42,3</td>
+<td>28,9–53,9</td>
+<td>0,06</td>
+<td>35,0</td>
+<td>0,27</td>
 <td>87</td>
 </tr>
 </tbody>
 </table>
 <p>Qué se ve:</p>
 <ul>
-<li><strong>Se gana velocidad entre los 4 y los 5 años:</strong> colores pasa de unos 32–39 a 43 ítems por minuto.</li>
-<li><strong>Sin efecto techo ni suelo</strong> en la eficiencia. Las distribuciones son casi simétricas; números a 5.1 tiene una cola hacia los valores bajos (asimetría −0,75).</li>
-<li><strong>A los 4 años, números mide también el conocimiento de los dígitos.</strong> Con todos los niños de 4.1, el 41 % comete algún error en números (2,3 de media en 20 ítems) frente al 29 % en colores (1,2). A 5.1 el error ya es raro. Por eso, a 4.1 la eficiencia (aciertos por minuto) mezcla velocidad y conocimiento. Hay que informar de los dos componentes por separado (§ 6, E2).</li>
+<li><strong>Se gana velocidad entre los 4 y los 5 años:</strong> colores pasa de una mediana de 34 a 4.1 (todos los niños) y 39 a 4.3 a 44 ítems por minuto a 5.1.</li>
+<li><strong>Sin efecto techo ni suelo</strong> en la eficiencia. Las distribuciones son casi simétricas; números a 5.1 tiene una cola hacia los valores bajos (asimetría −0,56).</li>
+<li><strong>A los 4 años, números mide también el conocimiento de los dígitos.</strong> Con todos los niños de 4.1, números tiene más errores que colores y un P5 mucho más bajo (7 frente a 14 ítems por minuto; § 5.1). A 5.1 el error ya es raro. Por eso, a 4.1 la eficiencia (aciertos por minuto) mezcla velocidad y conocimiento. Hay que informar de los dos componentes por separado (§ 6, E2).</li>
 <li><strong>Objetos es más lento</strong> que colores y números a pesar de tener un año más: tiene 25 ítems y los nombres son más largos.</li>
 </ul>
 </section>
@@ -1612,8 +1574,8 @@ Advertencia
 <td>Formas alternativas: números y colores en la misma sesión</td>
 <td>2011</td>
 <td>4.1</td>
-<td>883</td>
-<td>0,59</td>
+<td>751</td>
+<td>0,58</td>
 <td>0,59</td>
 <td>0,74</td>
 </tr>
@@ -1621,35 +1583,35 @@ Advertencia
 <td>Formas alternativas: números y colores en la misma sesión</td>
 <td>2014</td>
 <td>4.1</td>
-<td>432</td>
-<td>0,58</td>
-<td>0,57</td>
-<td>0,73</td>
+<td>378</td>
+<td>0,54</td>
+<td>0,55</td>
+<td>0,70</td>
 </tr>
 <tr class="odd">
 <td>Formas alternativas: números y colores en la misma sesión</td>
 <td>2010</td>
 <td>5.1</td>
-<td>923</td>
+<td>770</td>
+<td>0,58</td>
 <td>0,60</td>
-<td>0,60</td>
-<td>0,75</td>
+<td>0,74</td>
 </tr>
 <tr class="even">
 <td>Estabilidad: colores a 5.1 → objetos a 6.1</td>
 <td>2010</td>
 <td>5.1 → 6.1</td>
-<td>772</td>
-<td>0,29</td>
-<td>0,31</td>
+<td>681</td>
+<td>0,30</td>
+<td>0,32</td>
 <td>—</td>
 </tr>
 <tr class="odd">
 <td>Estabilidad: números a 5.1 → objetos a 6.1</td>
 <td>2010</td>
 <td>5.1 → 6.1</td>
-<td>775</td>
-<td>0,29</td>
+<td>684</td>
+<td>0,30</td>
 <td>0,29</td>
 <td>—</td>
 </tr>
@@ -1657,12 +1619,12 @@ Advertencia
 </table>
 <p>Cómo leerla:</p>
 <ul>
-<li><strong>La correlación entre números y colores (0,58–0,60) es un límite inferior de la fiabilidad</strong> de cada una. Las dos tareas comparten la velocidad de nombrado, pero no el tipo de estímulo. Un índice de velocidad de nombrado que promedie las dos tendría una fiabilidad de 0,73–0,75, aceptable para investigación y algo baja para decisiones individuales.</li>
-<li><strong>La estabilidad de un año es baja (0,29–0,31).</strong> No es test-retest: cambia el tipo de estímulo (objetos), el número de ítems y la edad. Es un límite inferior muy prudente.</li>
+<li><strong>La correlación entre números y colores (0,54–0,60) es un límite inferior de la fiabilidad</strong> de cada una. Las dos tareas comparten la velocidad de nombrado, pero no el tipo de estímulo. Un índice de velocidad de nombrado que promedie las dos tendría una fiabilidad de 0,70–0,74, aceptable para investigación y algo baja para decisiones individuales.</li>
+<li><strong>La estabilidad de un año es baja (0,29–0,32).</strong> No es test-retest: cambia el tipo de estímulo (objetos), el número de ítems y la edad. Es un límite inferior muy prudente.</li>
 <li><strong>Falta un test-retest propiamente dicho.</strong> El RAN no se repite con los mismos estímulos en dos trimestres de la misma cohorte.</li>
 <li><strong>Se puede estimar α/ω con los datos de la plataforma nueva.</strong> La cohorte 2014 tiene los tiempos ítem a ítem (_di); con ellos se puede calcular la consistencia interna de los tiempos de nombrado (pendiente, § 7).</li>
 </ul>
-<p><strong>Implicación práctica.</strong> Con una fiabilidad de 0,6 a 0,75, una sola puntuación RAN no basta para clasificar a un niño. Sirve como un indicador más dentro del perfil (con letras y conciencia fonológica) y para el seguimiento del grupo.</p>
+<p><strong>Implicación práctica.</strong> Con una fiabilidad de 0,55 a 0,74, una sola puntuación RAN no basta para clasificar a un niño. Sirve como un indicador más dentro del perfil (con letras y conciencia fonológica) y para el seguimiento del grupo.</p>
 </section>
 </section>
 <section id="validez" class="level2">
@@ -1685,7 +1647,7 @@ Advertencia
 <td>Colores</td>
 <td>4.1</td>
 <td>Conciencia fonológica</td>
-<td>1.340</td>
+<td>1.150</td>
 <td>0,32</td>
 <td>0,32</td>
 </tr>
@@ -1693,39 +1655,39 @@ Advertencia
 <td>Números</td>
 <td>4.1</td>
 <td>Conciencia fonológica</td>
-<td>1.333</td>
-<td>0,37</td>
-<td>0,37</td>
+<td>1.145</td>
+<td>0,39</td>
+<td>0,39</td>
 </tr>
 <tr class="odd">
 <td>Números</td>
 <td>4.1</td>
 <td>RAN colores (misma sesión)</td>
-<td>1.315</td>
-<td>0,58</td>
-<td>0,58</td>
+<td>1.129</td>
+<td>0,57</td>
+<td>0,57</td>
 </tr>
 <tr class="even">
 <td>Colores</td>
 <td>4.3</td>
 <td>Conciencia fonológica</td>
-<td>381</td>
-<td>0,23</td>
-<td>0,25</td>
+<td>369</td>
+<td>0,24</td>
+<td>0,27</td>
 </tr>
 <tr class="odd">
 <td>Colores</td>
 <td>5.1</td>
 <td>Conciencia fonológica</td>
-<td>928</td>
-<td>0,31</td>
+<td>776</td>
+<td>0,30</td>
 <td>0,31</td>
 </tr>
 <tr class="even">
 <td>Números</td>
 <td>5.1</td>
 <td>Conciencia fonológica</td>
-<td>933</td>
+<td>779</td>
 <td>0,43</td>
 <td>0,41</td>
 </tr>
@@ -1733,49 +1695,49 @@ Advertencia
 <td>Números</td>
 <td>5.1</td>
 <td>RAN colores (misma sesión)</td>
-<td>923</td>
-<td>0,60</td>
+<td>770</td>
+<td>0,58</td>
 <td>0,60</td>
 </tr>
 <tr class="even">
 <td>Objetos</td>
 <td>6.1</td>
 <td>Conocimiento de letras</td>
-<td>906</td>
-<td>0,40</td>
-<td>0,42</td>
+<td>797</td>
+<td>0,41</td>
+<td>0,44</td>
 </tr>
 <tr class="odd">
 <td>Objetos</td>
 <td>6.1</td>
 <td>Lectura de sílabas y palabras</td>
-<td>906</td>
+<td>798</td>
 <td>0,37</td>
-<td>0,38</td>
+<td>0,39</td>
 </tr>
 <tr class="even">
 <td>Objetos</td>
 <td>6.1</td>
 <td>Conciencia fonológica</td>
-<td>906</td>
-<td>0,30</td>
-<td>0,32</td>
+<td>799</td>
+<td>0,31</td>
+<td>0,34</td>
 </tr>
 <tr class="odd">
 <td>Objetos</td>
 <td>6.1</td>
 <td>Vocabulario</td>
-<td>906</td>
+<td>799</td>
 <td>0,16</td>
 <td>0,17</td>
 </tr>
 </tbody>
 </table>
-<p>El patrón es el esperado. El RAN se relaciona de forma moderada con la conciencia fonológica (0,23–0,43), sin llegar a confundirse con ella. Números comparte más con la conciencia fonológica que colores: es otra señal de que a estas edades conocer los símbolos forma parte de la tarea. La relación con el vocabulario es baja (0,16): el RAN no mide sobre todo el léxico (validez discriminante).</p>
+<p>El patrón es el esperado. El RAN se relaciona de forma moderada con la conciencia fonológica (0,24–0,43), sin llegar a confundirse con ella. Números comparte más con la conciencia fonológica que colores: es otra señal de que a estas edades conocer los símbolos forma parte de la tarea. La relación con el vocabulario es baja (0,16): el RAN no mide sobre todo el léxico (validez discriminante).</p>
 </section>
 <section id="validez-predictiva" class="level3">
 <h3 class="anchored" data-anchor-id="validez-predictiva">4.2 Validez predictiva</h3>
-<p>Criterio: dificultad lectora persistente en primaria, el mismo que en las fichas de letras y velocidad. Los casos son entre el 12 y el 17 % de cada muestra.</p>
+<p>Criterio: dificultad lectora persistente en primaria, el mismo que en las fichas de letras y velocidad. Los casos son entre el 13 y el 17 % de cada muestra.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-ran-validez" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -1818,21 +1780,21 @@ Figura&nbsp;53.1: Validez predictiva del RAN: AUC con IC 95 % por variante y mom
 <td>Números</td>
 <td>4.1</td>
 <td>2011</td>
-<td>491</td>
-<td>81</td>
+<td>484</td>
+<td>83</td>
 <td><strong>0,76</strong> (0,70–0,81)</td>
-<td>0,38 / 0,89</td>
-<td>0,59 / 0,82</td>
+<td>0,39 / 0,89</td>
+<td>0,60 / 0,82</td>
 </tr>
 <tr class="even">
 <td>Colores</td>
 <td>4.1</td>
 <td>2011</td>
-<td>497</td>
-<td>83</td>
-<td>0,71 (0,64–0,77)</td>
+<td>491</td>
+<td>85</td>
+<td>0,70 (0,63–0,76)</td>
 <td>0,37 / 0,87</td>
-<td>0,53 / 0,80</td>
+<td>0,51 / 0,81</td>
 </tr>
 <tr class="odd">
 <td>Colores</td>
@@ -1840,46 +1802,46 @@ Figura&nbsp;53.1: Validez predictiva del RAN: AUC con IC 95 % por variante y mom
 <td>2012</td>
 <td>220</td>
 <td>38</td>
-<td>0,61 (0,52–0,69)</td>
-<td>0,18 / 0,84</td>
+<td>0,61 (0,52–0,70)</td>
+<td>0,18 / 0,85</td>
 <td>0,32 / 0,79</td>
 </tr>
 <tr class="even">
 <td>Números</td>
 <td>5.1</td>
 <td>2010</td>
-<td>716</td>
-<td>89</td>
+<td>689</td>
+<td>88</td>
 <td><strong>0,74</strong> (0,68–0,79)</td>
-<td>0,27 / 0,92</td>
+<td>0,31 / 0,91</td>
 <td>0,44 / 0,84</td>
 </tr>
 <tr class="odd">
 <td>Colores</td>
 <td>5.1</td>
 <td>2010</td>
-<td>711</td>
-<td>88</td>
-<td>0,66 (0,61–0,72)</td>
-<td>0,19 / 0,89</td>
-<td>0,30 / 0,82</td>
+<td>684</td>
+<td>87</td>
+<td>0,66 (0,61–0,71)</td>
+<td>0,21 / 0,88</td>
+<td>0,32 / 0,80</td>
 </tr>
 <tr class="even">
 <td>Objetos</td>
 <td>6.1</td>
 <td>2010</td>
-<td>795</td>
-<td>114</td>
-<td>0,65 (0,59–0,71)</td>
-<td>0,32 / 0,88</td>
-<td>0,43 / 0,79</td>
+<td>718</td>
+<td>110</td>
+<td>0,66 (0,61–0,72)</td>
+<td>0,33 / 0,88</td>
+<td>0,45 / 0,79</td>
 </tr>
 </tbody>
 </table>
 <p>IC del AUC por <em>bootstrap</em> (1.000 remuestras).</p>
 <p>Cómo leerla:</p>
 <ul>
-<li><strong>Por sí solo, el RAN no basta para detectar.</strong> Con el p16, la especificidad es alta (0,84–0,92), pero la sensibilidad es baja (0,18–0,38): señala a pocos de los niños que luego tendrán dificultades. Con el p25 se detecta a más de la mitad en números a 4.1. El RAN es útil como parte de un perfil, no como criba aislada.</li>
+<li><strong>Por sí solo, el RAN no basta para detectar.</strong> Con el p16, la especificidad es alta (0,85–0,91), pero la sensibilidad es baja (0,18–0,39): señala a pocos de los niños que luego tendrán dificultades. Con el p25 se detecta a más de la mitad en números a 4.1. El RAN es útil como parte de un perfil, no como criba aislada.</li>
 <li><strong>El RAN de colores a 4.3 (cohorte 2012) predice poco.</strong> Puede deberse a la cohorte, a la muestra pequeña (38 casos) o a la sesión. Con una sola cohorte no se puede saber.</li>
 </ul>
 </section>
@@ -1917,24 +1879,24 @@ Figura&nbsp;53.1: Validez predictiva del RAN: AUC con IC 95 % por variante y mom
 <tr class="odd">
 <td>2011</td>
 <td>4.1</td>
-<td>489</td>
-<td>80</td>
+<td>482</td>
+<td>82</td>
 <td>0,76</td>
-<td>0,70</td>
-<td>+0,06</td>
-<td>.046</td>
-<td>0,65</td>
-<td>.001</td>
+<td>0,69</td>
+<td>+0,07</td>
+<td>.019</td>
+<td>0,63</td>
+<td>&lt; .001</td>
 </tr>
 <tr class="even">
 <td>2010</td>
 <td>5.1</td>
-<td>708</td>
-<td>88</td>
+<td>681</td>
+<td>87</td>
 <td>0,74</td>
-<td>0,67</td>
-<td>+0,07</td>
-<td>.014</td>
+<td>0,66</td>
+<td>+0,08</td>
+<td>.008</td>
 <td>0,62</td>
 <td>&lt; .001</td>
 </tr>
@@ -1977,52 +1939,52 @@ Figura&nbsp;53.1: Validez predictiva del RAN: AUC con IC 95 % por variante y mom
 <tr class="odd">
 <td>Números</td>
 <td>4.1</td>
-<td>431</td>
+<td>424</td>
 <td>75</td>
-<td><strong>1,97</strong></td>
+<td><strong>1,93</strong></td>
 <td>&lt; .001</td>
-<td>0,749</td>
-<td>0,778</td>
-<td><strong>+0,029</strong></td>
+<td>0,750</td>
+<td>0,776</td>
+<td><strong>+0,026</strong></td>
 </tr>
 <tr class="even">
 <td>Colores</td>
 <td>4.1</td>
-<td>435</td>
+<td>429</td>
 <td>76</td>
-<td>1,38</td>
-<td>.021</td>
-<td>0,757</td>
-<td>0,765</td>
-<td>+0,008</td>
+<td>1,32</td>
+<td>.045</td>
+<td>0,758</td>
+<td>0,760</td>
+<td>+0,002</td>
 </tr>
 <tr class="odd">
 <td>Números</td>
 <td>5.1</td>
-<td>645</td>
-<td>73</td>
+<td>630</td>
+<td>72</td>
 <td>1,16</td>
-<td>.418</td>
-<td>0,813</td>
-<td>0,811</td>
+<td>.405</td>
+<td>0,817</td>
+<td>0,815</td>
 <td>−0,002</td>
 </tr>
 <tr class="even">
 <td>Colores</td>
 <td>5.1</td>
-<td>640</td>
-<td>72</td>
-<td>1,01</td>
-<td>.942</td>
-<td>0,815</td>
-<td>0,813</td>
-<td>−0,001</td>
+<td>625</td>
+<td>71</td>
+<td>1,02</td>
+<td>.914</td>
+<td>0,814</td>
+<td>0,812</td>
+<td>−0,002</td>
 </tr>
 </tbody>
 </table>
 <ul>
 <li><strong>A los 4 años, el RAN de números añade información</strong> a la conciencia fonológica y las letras: por cada DT más lento, el riesgo casi se duplica.</li>
-<li><strong>A los 5 años ya no añade nada.</strong> Las letras y la conciencia fonológica alcanzan un AUC de 0,81 y recogen lo que el RAN aportaba.</li>
+<li><strong>A los 5 años ya no añade nada.</strong> Las letras y la conciencia fonológica alcanzan un AUC de 0,81–0,82 y recogen lo que el RAN aportaba.</li>
 <li><strong>Lectura clínica:</strong> el RAN de números es más útil en 2.º de infantil, cuando el conocimiento de letras todavía varía poco entre niños. Puede que esa ventaja venga en parte del conocimiento de los dígitos (§ 3.1); para separar los dos componentes está el estudio E2 (§ 6).</li>
 </ul>
 </section>
@@ -2081,92 +2043,92 @@ Figura&nbsp;53.2: Baremo del RAN: P10–P90, P25–P75, mediana (punto) y p16 (r
 <tr class="odd">
 <td>Números</td>
 <td>4.1</td>
-<td>todos (sin SIN suficiente)</td>
-<td>1.334</td>
-<td>6,8</td>
-<td>12,4</td>
-<td><strong>18,1</strong></td>
+<td>todos (sin grupo SIN)</td>
+<td>1.145</td>
+<td>7,2</td>
+<td>12,9</td>
+<td><strong>18,4</strong></td>
 <td>25,5</td>
 <td>35,5</td>
-<td>42,0</td>
-<td>46,7</td>
-<td>32,7</td>
+<td>41,9</td>
+<td>46,5</td>
+<td>32,8</td>
 </tr>
 <tr class="even">
 <td>Colores</td>
 <td>4.1</td>
-<td>todos (sin SIN suficiente)</td>
-<td>1.341</td>
-<td>13,6</td>
-<td>18,2</td>
+<td>todos (sin grupo SIN)</td>
+<td>1.150</td>
+<td>14,0</td>
+<td>18,9</td>
 <td><strong>22,7</strong></td>
-<td>26,8</td>
+<td>26,6</td>
 <td>34,1</td>
-<td>39,8</td>
-<td>45,2</td>
-<td>34,6</td>
+<td>39,6</td>
+<td>44,5</td>
+<td>34,7</td>
 </tr>
 <tr class="odd">
 <td>Colores</td>
 <td>4.3</td>
 <td>SIN</td>
-<td>378</td>
-<td>18,5</td>
+<td>366</td>
+<td>18,7</td>
 <td>23,7</td>
-<td><strong>27,6</strong></td>
-<td>31,3</td>
-<td>38,6</td>
+<td><strong>27,5</strong></td>
+<td>31,5</td>
+<td>38,7</td>
 <td>44,9</td>
 <td>50,2</td>
-<td>30,7</td>
+<td>30,6</td>
 </tr>
 <tr class="even">
 <td>Colores</td>
 <td>5.1</td>
 <td>SIN</td>
-<td>259</td>
-<td>26,2</td>
-<td>29,3</td>
-<td><strong>32,6</strong></td>
-<td>35,9</td>
-<td>44,3</td>
-<td>49,9</td>
-<td>54,6</td>
-<td>27,1</td>
+<td>226</td>
+<td>26,8</td>
+<td>29,6</td>
+<td><strong>33,1</strong></td>
+<td>36,6</td>
+<td>44,5</td>
+<td>50,0</td>
+<td>54,1</td>
+<td>26,9</td>
 </tr>
 <tr class="odd">
 <td>Números</td>
 <td>5.1</td>
 <td>SIN</td>
-<td>260</td>
-<td>25,7</td>
-<td>30,6</td>
-<td><strong>33,8</strong></td>
-<td>38,4</td>
-<td>45,6</td>
+<td>227</td>
+<td>27,4</td>
+<td>31,6</td>
+<td><strong>35,1</strong></td>
+<td>38,5</td>
+<td>45,5</td>
 <td>51,0</td>
-<td>56,5</td>
-<td>26,0</td>
+<td>56,7</td>
+<td>25,9</td>
 </tr>
 <tr class="even">
 <td>Objetos</td>
 <td>6.1</td>
 <td>SIN</td>
-<td>262</td>
-<td>25,7</td>
-<td>29,1</td>
+<td>248</td>
+<td>25,5</td>
+<td>28,9</td>
 <td><strong>33,3</strong></td>
-<td>36,6</td>
-<td>42,5</td>
+<td>36,5</td>
+<td>42,3</td>
 <td>47,7</td>
-<td>54,3</td>
-<td>34,9</td>
+<td>53,9</td>
+<td>35,0</td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li><strong>4.1 se barema con todos los niños</strong>, casi todos de colegios CON Preleo. Si Preleo mejora el RAN a esa edad, el baremo es algo exigente (ver el efecto de Preleo abajo). Es provisional hasta tener una cohorte SIN a los 4 años.</li>
-<li><strong>Los baremos de 5.1 y 6.1 se basan en unos 260 niños de una sola cohorte (2010).</strong> Los percentiles extremos (P5) son poco precisos.</li>
+<li><strong>4.1 se barema con todos los niños</strong>, todos de colegios CON Preleo. Si Preleo mejora el RAN a esa edad, el baremo es algo exigente; con la base 1.0 no hay grupo SIN a los 4 años para comprobarlo. Es provisional hasta tener una cohorte SIN a esa edad.</li>
+<li><strong>Los baremos de 5.1 y 6.1 se basan en unos 230–250 niños de una sola cohorte (2010).</strong> Los percentiles extremos (P5) son poco precisos.</li>
 </ul>
 </section>
 <section id="variables-que-influyen" class="level3">
@@ -2195,64 +2157,65 @@ Figura&nbsp;53.2: Baremo del RAN: P10–P90, P25–P75, mediana (punto) y p16 (r
 <tbody>
 <tr class="odd">
 <td>Edad relativa (d: 1.er semestre − 2.º)</td>
-<td><strong>0,42</strong></td>
-<td><strong>0,41</strong></td>
-<td>0,35</td>
-<td>0,30</td>
+<td><strong>0,40</strong></td>
+<td><strong>0,37</strong></td>
+<td><strong>0,38</strong></td>
+<td>0,31</td>
 <td>0,28</td>
-<td>0,04</td>
-</tr>
-<tr class="even">
-<td>ISE del centro (d alto − bajo)</td>
-<td>0,24</td>
-<td>0,25</td>
-<td>−0,24</td>
-<td>0,19</td>
-<td>0,27</td>
-<td>0,13</td>
-</tr>
-<tr class="odd">
-<td>Sexo (d niña − niño)</td>
-<td>0,03</td>
-<td>0,01</td>
-<td>0,00</td>
-<td>−0,10</td>
-<td>0,00</td>
 <td>−0,01</td>
 </tr>
 <tr class="even">
+<td>ISE del centro (d alto − bajo)</td>
+<td>0,16</td>
+<td>0,16</td>
+<td>0,23</td>
+<td>0,15</td>
+<td>0,32</td>
+<td>0,17</td>
+</tr>
+<tr class="odd">
+<td>Sexo (d niña − niño)</td>
+<td>0,04</td>
+<td>0,02</td>
+<td>0,01</td>
+<td>−0,08</td>
+<td>0,01</td>
+<td>0,02</td>
+</tr>
+<tr class="even">
 <td>Preleo (d CON − SIN)</td>
-<td>0,21 (2014)</td>
-<td><strong>0,67</strong> (2014)</td>
 <td>—</td>
-<td>0,03 (2010)</td>
+<td>—</td>
+<td>—</td>
+<td>0,02 (2010)</td>
 <td>0,05 (2010)</td>
-<td>0,06 (2010)</td>
+<td>0,07 (2010)</td>
 </tr>
 <tr class="odd">
 <td>Colegio (CCI)</td>
-<td>0,14</td>
-<td>0,09</td>
-<td>0,09</td>
+<td>0,15</td>
 <td>0,08</td>
-<td>0,11</td>
-<td>0,06</td>
+<td>0,09</td>
+<td>0,09</td>
+<td>0,14</td>
+<td>0,05</td>
 </tr>
 </tbody>
 </table>
+<p>ISE: grupo ISC del centro (1–10, índice de la Junta de Andalucía), el que da la base 1.0.</p>
 <p>En negrita, los efectos medianos o grandes.</p>
 <p>Qué se ve:</p>
 <ul>
-<li><strong>La edad relativa es la variable que más pesa a los 4 años</strong> (d ≈ 0,4; ρ = 0,22 con la edad en meses). Disminuye a 0,3 a los 5 años y desaparece a los 6. Como en letras, un niño de finales de año puede parecer lento solo por ser más pequeño. Recomendación: a los 4 años, interpretar con la edad en meses (como en la ficha de letras).</li>
-<li><strong>El ISE pesa poco</strong> (d ≈ 0,2) y no tiene un sentido constante (a 4.3 es negativo).</li>
+<li><strong>La edad relativa es la variable que más pesa a los 4 años</strong> (d ≈ 0,4; ρ = 0,21–0,22 con la edad en meses). Disminuye a 0,3 a los 5 años y desaparece a los 6. Como en letras, un niño de finales de año puede parecer lento solo por ser más pequeño. Recomendación: a los 4 años, interpretar con la edad en meses (como en la ficha de letras).</li>
+<li><strong>El ISE pesa poco</strong> (d entre 0,15 y 0,32, siempre a favor de los centros de ISE alto). En el borrador, a 4.3 salía negativo; con el ISE de la base 1.0 ya no.</li>
 <li><strong>No hay diferencias entre niñas y niños.</strong></li>
-<li><strong>Preleo no cambia el RAN en 2010.</strong> En 2014, el d de 0,67 en números se basa en 47 niños SIN de pocos colegios. Puede ser un efecto de colegio y no de Preleo; no se puede interpretar.</li>
-<li><strong>El colegio explica poco</strong> (CCI 0,06–0,14): la variación está sobre todo entre niños.</li>
+<li><strong>Preleo no cambia el RAN en 2010.</strong> A los 4 años no se puede estimar: no hay grupo SIN (el d de 0,67 del borrador en 2014 se basaba en 47 niños que la base 1.0 asigna a CON).</li>
+<li><strong>El colegio explica poco</strong> (CCI 0,05–0,15): la variación está sobre todo entre niños.</li>
 </ul>
 </section>
 <section id="predicción-diferencial-números-4.1-y-5.1-juntos" class="level3">
 <h3 class="anchored" data-anchor-id="predicción-diferencial-números-4.1-y-5.1-juntos">5.3 Predicción diferencial (números, 4.1 y 5.1 juntos)</h3>
-<p>¿Predice igual de bien en todos los grupos? Se compara el intercepto y la pendiente de la regresión logística entre grupos (n = 1.207; 170 casos).</p>
+<p>¿Predice igual de bien en todos los grupos? Se compara el intercepto y la pendiente de la regresión logística entre grupos (n = 1.173; 171 casos).</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -2268,8 +2231,8 @@ Figura&nbsp;53.2: Baremo del RAN: P10–P90, P25–P75, mediana (punto) y p16 (r
 <td>Sexo</td>
 <td>Niña</td>
 <td>0,72</td>
-<td>.94</td>
-<td>.069</td>
+<td>.73</td>
+<td>.052</td>
 </tr>
 <tr class="even">
 <td>Sexo</td>
@@ -2281,14 +2244,14 @@ Figura&nbsp;53.2: Baremo del RAN: P10–P90, P25–P75, mediana (punto) y p16 (r
 <tr class="odd">
 <td>ISE</td>
 <td>Bajo (1–3)</td>
-<td>0,74</td>
-<td>.17</td>
-<td>.39</td>
+<td>0,73</td>
+<td><strong>.018</strong></td>
+<td>.33</td>
 </tr>
 <tr class="even">
 <td>ISE</td>
 <td>Medio (4–6)</td>
-<td>0,72</td>
+<td>0,74</td>
 <td></td>
 <td></td>
 </tr>
@@ -2301,7 +2264,10 @@ Figura&nbsp;53.2: Baremo del RAN: P10–P90, P25–P75, mediana (punto) y p16 (r
 </tr>
 </tbody>
 </table>
-<p>No hay sesgo de predicción por ISE ni por sexo: los mismos puntos de corte valen para todos los grupos. En los niños el AUC es algo mayor (p = .069): hay que vigilarlo en otras cohortes.</p>
+<ul>
+<li><strong>Por sexo no hay sesgo de intercepto.</strong> En los niños el AUC es algo mayor (pendiente, p = .052): hay que vigilarlo en otras cohortes.</li>
+<li><strong>Por ISE, la pendiente es la misma pero el intercepto difiere (p = .018).</strong> Con el mismo RAN, el riesgo de dificultad lectora no es igual en los tres tramos de ISE: un punto de corte común clasificaría peor en algún tramo. En el borrador, con el ISE anterior, no salía (p = .17). Hay que mirar en qué sentido va antes de proponer cortes por ISE (§ 7).</li>
+</ul>
 </section>
 </section>
 <section id="estudios-que-abre" class="level2">
@@ -2330,7 +2296,7 @@ Figura&nbsp;53.2: Baremo del RAN: P10–P90, P25–P75, mediana (punto) y p16 (r
 <td><strong>L2 con el RAN depurado</strong></td>
 <td>Prueba de hipótesis</td>
 <td>¿Mejora el modelo de 4 años de L2 si el compuesto RAN se sustituye por el RAN de números depurado?</td>
-<td>AUC 0,76 frente a 0,65 del compuesto (§ 4.3). Falta repetir el modelo completo.</td>
+<td>AUC 0,76 frente a 0,63 del compuesto (§ 4.3). Falta repetir el modelo completo.</td>
 </tr>
 <tr class="even">
 <td>E2</td>
@@ -2427,11 +2393,14 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <li><label><input type="checkbox">Calcular α/ω con los tiempos ítem a ítem de 2014 (E6).</label></li>
 <li><label><input type="checkbox">Separar aciertos y tiempo por acierto en números a 4.1 (E2).</label></li>
 <li><label><input type="checkbox">Baremo de 4.1 con un grupo SIN suficiente (nuevas cohortes).</label></li>
+<li><label><input type="checkbox">Predicción diferencial por ISE: ver el sentido de la diferencia de intercepto (p = .018) antes de proponer cortes por ISE.</label></li>
+<li><label><input type="checkbox">Comprobar en la base 1.0 (construida desde el bruto) si el RAN de objetos de las sesiones 153 y 154 sigue siendo constante; si no, recuperarlo.</label></li>
+<li><label><input type="checkbox">Rehacer el criterio de lectura posterior (etiquetas de certeza) con la base 1.0.</label></li>
 <li><label><input type="checkbox">Comprobar si hay RAN en cohortes posteriores a 2014 y en las aplicaciones en papel o con tabletas (2020–2022).</label></li>
 <li><label><input type="checkbox">Preguntar al ingeniero qué registran las versiones en lámina y las sesiones 153/154.</label></li>
 <li><label><input type="checkbox">Comprobar volúmenes y páginas de las referencias.</label></li>
 </ul>
-<p><strong>Reproducibilidad.</strong> Todo sale de <code>scripts/R/ficha_RAN.R</code> (salida <code>DIAGNOSTICO/R/ficha_RAN_R_v1.xlsx</code> y figuras <code>Ficha_RAN_F1</code> y <code>F2</code>). Solo datos agregados; el <code>.rds</code> intermedio contiene NIE y no sale de la carpeta.</p>
+<p><strong>Reproducibilidad.</strong> Todo sale de <code>scripts/R/ficha_RAN.R</code>, ejecutado sobre la base 1.0 con <code>scripts/BASE_1_0/puente_base10_v4.R</code> y <code>scripts/R_base10/ejecutar_base10_v2.R</code> (salida en <code>DIAGNOSTICO/R_base10/</code>). Solo datos agregados; el <code>.rds</code> intermedio contiene seudónimos de niños y no sale de la carpeta.</p>
 </section>
 <section id="tablas-completas" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="tablas-completas">Tablas completas</h2>
@@ -2462,80 +2431,73 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: right;">2011</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">1922</td>
-<td style="text-align: right;">901</td>
+<td style="text-align: right;">858</td>
 <td style="text-align: left;">sesiones 153/154: valores constantes (error de exportación)</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">2012</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: right;">1922</td>
-<td style="text-align: right;">388</td>
+<td style="text-align: right;">364</td>
 <td style="text-align: left;">sesiones 153/154: valores constantes (error de exportación)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">2012</td>
-<td style="text-align: right;">4.1</td>
-<td style="text-align: right;">528</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: left;">sesiones 153/154: valores constantes (error de exportación)</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">2010</td>
-<td style="text-align: right;">5.1</td>
-<td style="text-align: right;">1053</td>
-<td style="text-align: right;">21</td>
-<td style="text-align: left;">tiempo ausente o &lt; 5 s, o sin aciertos</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">528</td>
-<td style="text-align: right;">26</td>
+<td style="text-align: right;">1054</td>
+<td style="text-align: right;">18</td>
 <td style="text-align: left;">tiempo ausente o &lt; 5 s, o sin aciertos</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">2010</td>
+<td style="text-align: right;">5.1</td>
+<td style="text-align: right;">528</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: left;">tiempo ausente o &lt; 5 s, o sin aciertos</td>
+</tr>
+<tr class="odd">
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: right;">1922</td>
 <td style="text-align: right;">10</td>
 <td style="text-align: left;">tiempo ausente o &lt; 5 s, o sin aciertos</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: right;">2011</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: right;">1054</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">tiempo ausente o &lt; 5 s, o sin aciertos</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2011</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">528</td>
 <td style="text-align: right;">28</td>
 <td style="text-align: left;">tiempo ausente o &lt; 5 s, o sin aciertos</td>
 </tr>
 <tr class="even">
-<td style="text-align: right;">2011</td>
-<td style="text-align: right;">4.1</td>
-<td style="text-align: right;">528</td>
-<td style="text-align: right;">32</td>
-<td style="text-align: left;">tiempo ausente o &lt; 5 s, o sin aciertos</td>
-</tr>
-<tr class="odd">
 <td style="text-align: right;">2012</td>
 <td style="text-align: right;">4.3</td>
 <td style="text-align: right;">528</td>
 <td style="text-align: right;">2</td>
 <td style="text-align: left;">tiempo ausente o &lt; 5 s, o sin aciertos</td>
 </tr>
-<tr class="even">
-<td style="text-align: right;">2014</td>
-<td style="text-align: right;">4.1</td>
-<td style="text-align: right;">1054</td>
-<td style="text-align: right;">10</td>
-<td style="text-align: left;">tiempo ausente o &lt; 5 s, o sin aciertos</td>
-</tr>
 <tr class="odd">
 <td style="text-align: right;">2014</td>
 <td style="text-align: right;">4.1</td>
-<td style="text-align: right;">528</td>
-<td style="text-align: right;">6</td>
+<td style="text-align: right;">1054</td>
+<td style="text-align: right;">7</td>
 <td style="text-align: left;">tiempo ausente o &lt; 5 s, o sin aciertos</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">2014</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">528</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">tiempo ausente o &lt; 5 s, o sin aciertos</td>
+</tr>
+<tr class="odd">
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: right;">1922</td>
@@ -2555,14 +2517,14 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <col style="width: 4%">
 <col style="width: 3%">
 <col style="width: 7%">
-<col style="width: 6%">
+<col style="width: 7%">
 <col style="width: 10%">
 <col style="width: 3%">
 <col style="width: 3%">
 <col style="width: 3%">
 <col style="width: 8%">
 <col style="width: 8%">
-<col style="width: 11%">
+<col style="width: 10%">
 <col style="width: 11%">
 <col style="width: 9%">
 </colgroup>
@@ -2572,7 +2534,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <th style="text-align: right;">cod</th>
 <th style="text-align: right;">mom</th>
 <th style="text-align: right;">cohorte</th>
-<th style="text-align: right;">sesion</th>
+<th style="text-align: left;">sesion</th>
 <th style="text-align: left;">plataforma</th>
 <th style="text-align: right;">N</th>
 <th style="text-align: right;">SIN</th>
@@ -2590,128 +2552,192 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: right;">528</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: right;">2011</td>
-<td style="text-align: right;">67</td>
+<td style="text-align: left;">66</td>
 <td style="text-align: left;">antigua</td>
-<td style="text-align: right;">900</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">900</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">34</td>
+<td style="text-align: right;">2</td>
 <td style="text-align: right;">100</td>
-<td style="text-align: right;">91</td>
-<td style="text-align: right;">48</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">33</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">528</td>
 <td style="text-align: right;">4.1</td>
-<td style="text-align: right;">2014</td>
-<td style="text-align: right;">625</td>
-<td style="text-align: left;">nueva</td>
-<td style="text-align: right;">441</td>
-<td style="text-align: right;">47</td>
-<td style="text-align: right;">394</td>
+<td style="text-align: right;">2011</td>
+<td style="text-align: left;">67</td>
+<td style="text-align: left;">antigua</td>
+<td style="text-align: right;">763</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">760</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">82</td>
-<td style="text-align: right;">84</td>
-<td style="text-align: right;">51</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">47</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">528</td>
-<td style="text-align: right;">4.3</td>
-<td style="text-align: right;">2012</td>
-<td style="text-align: right;">158</td>
-<td style="text-align: left;">antigua</td>
-<td style="text-align: right;">382</td>
-<td style="text-align: right;">378</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">2014</td>
+<td style="text-align: left;">625</td>
+<td style="text-align: left;">nueva</td>
+<td style="text-align: right;">384</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">17</td>
-<td style="text-align: right;">70</td>
-<td style="text-align: right;">99</td>
-<td style="text-align: right;">48</td>
+<td style="text-align: right;">384</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">95</td>
+<td style="text-align: right;">51</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">528</td>
+<td style="text-align: right;">4.3</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: left;">158</td>
+<td style="text-align: left;">antigua</td>
+<td style="text-align: right;">370</td>
+<td style="text-align: right;">366</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">81</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">48</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Colores</td>
+<td style="text-align: right;">528</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">66</td>
+<td style="text-align: left;">66</td>
 <td style="text-align: left;">antigua</td>
-<td style="text-align: right;">929</td>
-<td style="text-align: right;">259</td>
-<td style="text-align: right;">668</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">36</td>
+<td style="text-align: right;">776</td>
+<td style="text-align: right;">226</td>
+<td style="text-align: right;">550</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">33</td>
 <td style="text-align: right;">100</td>
-<td style="text-align: right;">91</td>
-<td style="text-align: right;">47</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">46</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Números</td>
+<td style="text-align: right;">1054</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">2011</td>
+<td style="text-align: left;">66</td>
+<td style="text-align: left;">antigua</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">33</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">1054</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: right;">2011</td>
-<td style="text-align: right;">67</td>
+<td style="text-align: left;">67</td>
 <td style="text-align: left;">antigua</td>
-<td style="text-align: right;">898</td>
+<td style="text-align: right;">762</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">759</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">898</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">34</td>
+<td style="text-align: right;">33</td>
 <td style="text-align: right;">100</td>
-<td style="text-align: right;">91</td>
-<td style="text-align: right;">48</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">47</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">1054</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: right;">2014</td>
-<td style="text-align: right;">625</td>
+<td style="text-align: left;">625</td>
 <td style="text-align: left;">nueva</td>
-<td style="text-align: right;">436</td>
-<td style="text-align: right;">47</td>
-<td style="text-align: right;">389</td>
+<td style="text-align: right;">380</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">82</td>
-<td style="text-align: right;">84</td>
+<td style="text-align: right;">380</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">94</td>
+<td style="text-align: right;">94</td>
 <td style="text-align: right;">51</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Números</td>
-<td style="text-align: right;">1053</td>
+<td style="text-align: right;">1054</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">66</td>
+<td style="text-align: left;">66</td>
 <td style="text-align: left;">antigua</td>
-<td style="text-align: right;">934</td>
-<td style="text-align: right;">260</td>
-<td style="text-align: right;">672</td>
-<td style="text-align: right;">2</td>
-<td style="text-align: right;">36</td>
+<td style="text-align: right;">779</td>
+<td style="text-align: right;">227</td>
+<td style="text-align: right;">552</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">33</td>
 <td style="text-align: right;">100</td>
-<td style="text-align: right;">91</td>
-<td style="text-align: right;">47</td>
+<td style="text-align: right;">99</td>
+<td style="text-align: right;">46</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Objetos</td>
+<td style="text-align: right;">1922</td>
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: left;">154_4.2</td>
+<td style="text-align: left;">antigua</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Objetos</td>
+<td style="text-align: right;">1922</td>
+<td style="text-align: right;">5.1</td>
+<td style="text-align: right;">2011</td>
+<td style="text-align: left;">152</td>
+<td style="text-align: left;">antigua</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">0</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">1922</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">152</td>
+<td style="text-align: left;">152</td>
 <td style="text-align: left;">antigua</td>
-<td style="text-align: right;">906</td>
-<td style="text-align: right;">262</td>
-<td style="text-align: right;">643</td>
-<td style="text-align: right;">1</td>
-<td style="text-align: right;">34</td>
+<td style="text-align: right;">799</td>
+<td style="text-align: right;">248</td>
+<td style="text-align: right;">550</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">31</td>
 <td style="text-align: right;">100</td>
 <td style="text-align: right;">100</td>
-<td style="text-align: right;">46</td>
+<td style="text-align: right;">45</td>
 </tr>
 </tbody>
 </table>
@@ -2757,92 +2783,122 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <tr class="odd">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">4.1</td>
-<td style="text-align: right;">47</td>
-<td style="text-align: right;">2014</td>
-<td style="text-align: right;">31,65</td>
-<td style="text-align: right;">11,83</td>
-<td style="text-align: right;">31,77</td>
-<td style="text-align: right;">14,59</td>
-<td style="text-align: right;">45,66</td>
-<td style="text-align: right;">-0,16</td>
-<td style="text-align: right;">37,30</td>
-<td style="text-align: right;">1,13</td>
-<td style="text-align: right;">76,60</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2011</td>
+<td style="text-align: right;">29,77</td>
+<td style="text-align: right;">9,63</td>
+<td style="text-align: right;">28,31</td>
+<td style="text-align: right;">21,52</td>
+<td style="text-align: right;">39,20</td>
+<td style="text-align: right;">0,36</td>
+<td style="text-align: right;">40,20</td>
+<td style="text-align: right;">1,25</td>
+<td style="text-align: right;">75,00</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">4.3</td>
-<td style="text-align: right;">378</td>
+<td style="text-align: right;">366</td>
 <td style="text-align: right;">2012</td>
-<td style="text-align: right;">37,59</td>
-<td style="text-align: right;">10,52</td>
-<td style="text-align: right;">38,65</td>
-<td style="text-align: right;">23,74</td>
-<td style="text-align: right;">50,18</td>
-<td style="text-align: right;">-0,48</td>
-<td style="text-align: right;">30,68</td>
-<td style="text-align: right;">0,80</td>
-<td style="text-align: right;">75,93</td>
+<td style="text-align: right;">37,66</td>
+<td style="text-align: right;">10,53</td>
+<td style="text-align: right;">38,68</td>
+<td style="text-align: right;">23,71</td>
+<td style="text-align: right;">50,19</td>
+<td style="text-align: right;">-0,49</td>
+<td style="text-align: right;">30,63</td>
+<td style="text-align: right;">0,78</td>
+<td style="text-align: right;">76,50</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">259</td>
+<td style="text-align: right;">226</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">42,80</td>
-<td style="text-align: right;">9,84</td>
-<td style="text-align: right;">44,30</td>
-<td style="text-align: right;">29,27</td>
-<td style="text-align: right;">54,62</td>
-<td style="text-align: right;">-0,33</td>
-<td style="text-align: right;">27,09</td>
-<td style="text-align: right;">0,26</td>
-<td style="text-align: right;">88,80</td>
+<td style="text-align: right;">43,08</td>
+<td style="text-align: right;">9,72</td>
+<td style="text-align: right;">44,49</td>
+<td style="text-align: right;">29,61</td>
+<td style="text-align: right;">54,09</td>
+<td style="text-align: right;">-0,34</td>
+<td style="text-align: right;">26,89</td>
+<td style="text-align: right;">0,23</td>
+<td style="text-align: right;">88,94</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">4.1</td>
-<td style="text-align: right;">47</td>
-<td style="text-align: right;">2014</td>
-<td style="text-align: right;">26,57</td>
-<td style="text-align: right;">16,36</td>
-<td style="text-align: right;">27,05</td>
-<td style="text-align: right;">3,15</td>
-<td style="text-align: right;">48,28</td>
-<td style="text-align: right;">-0,14</td>
-<td style="text-align: right;">41,66</td>
-<td style="text-align: right;">4,36</td>
-<td style="text-align: right;">51,06</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2011</td>
+<td style="text-align: right;">25,51</td>
+<td style="text-align: right;">11,47</td>
+<td style="text-align: right;">22,32</td>
+<td style="text-align: right;">17,09</td>
+<td style="text-align: right;">36,49</td>
+<td style="text-align: right;">0,84</td>
+<td style="text-align: right;">42,14</td>
+<td style="text-align: right;">3,25</td>
+<td style="text-align: right;">50,00</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">260</td>
+<td style="text-align: right;">227</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">44,21</td>
-<td style="text-align: right;">11,26</td>
-<td style="text-align: right;">45,56</td>
-<td style="text-align: right;">30,64</td>
-<td style="text-align: right;">56,49</td>
-<td style="text-align: right;">-0,75</td>
-<td style="text-align: right;">25,96</td>
-<td style="text-align: right;">0,77</td>
-<td style="text-align: right;">73,85</td>
+<td style="text-align: right;">44,70</td>
+<td style="text-align: right;">10,63</td>
+<td style="text-align: right;">45,55</td>
+<td style="text-align: right;">31,64</td>
+<td style="text-align: right;">56,72</td>
+<td style="text-align: right;">-0,56</td>
+<td style="text-align: right;">25,93</td>
+<td style="text-align: right;">0,63</td>
+<td style="text-align: right;">74,89</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Objetos</td>
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: right;">38,40</td>
+<td style="text-align: right;">9,86</td>
+<td style="text-align: right;">38,81</td>
+<td style="text-align: right;">27,75</td>
+<td style="text-align: right;">48,01</td>
+<td style="text-align: right;">0,38</td>
+<td style="text-align: right;">39,06</td>
+<td style="text-align: right;">0,30</td>
+<td style="text-align: right;">80,00</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Objetos</td>
+<td style="text-align: right;">5.1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2011</td>
+<td style="text-align: right;">50,31</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">50,31</td>
+<td style="text-align: right;">50,31</td>
+<td style="text-align: right;">50,31</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">29,82</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">100,00</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
-<td style="text-align: right;">262</td>
+<td style="text-align: right;">248</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">42,19</td>
-<td style="text-align: right;">9,43</td>
-<td style="text-align: right;">42,49</td>
-<td style="text-align: right;">29,06</td>
-<td style="text-align: right;">54,31</td>
-<td style="text-align: right;">0,04</td>
-<td style="text-align: right;">34,86</td>
-<td style="text-align: right;">0,26</td>
-<td style="text-align: right;">87,40</td>
+<td style="text-align: right;">42,06</td>
+<td style="text-align: right;">9,46</td>
+<td style="text-align: right;">42,26</td>
+<td style="text-align: right;">28,89</td>
+<td style="text-align: right;">53,90</td>
+<td style="text-align: right;">0,06</td>
+<td style="text-align: right;">35,00</td>
+<td style="text-align: right;">0,27</td>
+<td style="text-align: right;">87,10</td>
 </tr>
 </tbody>
 </table>
@@ -2888,92 +2944,122 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <tr class="odd">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">4.1</td>
-<td style="text-align: right;">1.341</td>
+<td style="text-align: right;">1.150</td>
 <td style="text-align: right;">2011, 2014</td>
-<td style="text-align: right;">32,84</td>
-<td style="text-align: right;">10,54</td>
-<td style="text-align: right;">34,09</td>
-<td style="text-align: right;">18,19</td>
-<td style="text-align: right;">45,16</td>
-<td style="text-align: right;">-0,45</td>
-<td style="text-align: right;">34,63</td>
-<td style="text-align: right;">1,18</td>
-<td style="text-align: right;">71,07</td>
+<td style="text-align: right;">32,74</td>
+<td style="text-align: right;">10,42</td>
+<td style="text-align: right;">34,12</td>
+<td style="text-align: right;">18,94</td>
+<td style="text-align: right;">44,55</td>
+<td style="text-align: right;">-0,42</td>
+<td style="text-align: right;">34,72</td>
+<td style="text-align: right;">1,19</td>
+<td style="text-align: right;">70,35</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">4.3</td>
-<td style="text-align: right;">382</td>
+<td style="text-align: right;">370</td>
 <td style="text-align: right;">2012</td>
-<td style="text-align: right;">37,67</td>
+<td style="text-align: right;">37,74</td>
 <td style="text-align: right;">10,55</td>
-<td style="text-align: right;">38,68</td>
-<td style="text-align: right;">23,79</td>
-<td style="text-align: right;">50,20</td>
-<td style="text-align: right;">-0,47</td>
-<td style="text-align: right;">30,63</td>
-<td style="text-align: right;">0,79</td>
-<td style="text-align: right;">76,18</td>
+<td style="text-align: right;">38,73</td>
+<td style="text-align: right;">23,77</td>
+<td style="text-align: right;">50,22</td>
+<td style="text-align: right;">-0,48</td>
+<td style="text-align: right;">30,59</td>
+<td style="text-align: right;">0,78</td>
+<td style="text-align: right;">76,76</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">929</td>
+<td style="text-align: right;">776</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">43,02</td>
-<td style="text-align: right;">9,79</td>
-<td style="text-align: right;">44,14</td>
-<td style="text-align: right;">30,88</td>
-<td style="text-align: right;">54,62</td>
+<td style="text-align: right;">43,22</td>
+<td style="text-align: right;">9,83</td>
+<td style="text-align: right;">44,38</td>
+<td style="text-align: right;">31,12</td>
+<td style="text-align: right;">55,11</td>
 <td style="text-align: right;">-0,57</td>
-<td style="text-align: right;">27,07</td>
-<td style="text-align: right;">0,37</td>
-<td style="text-align: right;">86,01</td>
+<td style="text-align: right;">26,96</td>
+<td style="text-align: right;">0,35</td>
+<td style="text-align: right;">85,82</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">4.1</td>
-<td style="text-align: right;">1.334</td>
+<td style="text-align: right;">1.145</td>
 <td style="text-align: right;">2011, 2014</td>
 <td style="text-align: right;">32,73</td>
-<td style="text-align: right;">12,81</td>
+<td style="text-align: right;">12,67</td>
 <td style="text-align: right;">35,53</td>
-<td style="text-align: right;">12,44</td>
-<td style="text-align: right;">46,72</td>
+<td style="text-align: right;">12,90</td>
+<td style="text-align: right;">46,47</td>
 <td style="text-align: right;">-0,72</td>
-<td style="text-align: right;">32,73</td>
-<td style="text-align: right;">2,25</td>
-<td style="text-align: right;">58,62</td>
+<td style="text-align: right;">32,75</td>
+<td style="text-align: right;">2,24</td>
+<td style="text-align: right;">57,99</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">934</td>
+<td style="text-align: right;">779</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">44,57</td>
-<td style="text-align: right;">10,70</td>
-<td style="text-align: right;">45,38</td>
-<td style="text-align: right;">31,56</td>
-<td style="text-align: right;">56,79</td>
-<td style="text-align: right;">-0,73</td>
-<td style="text-align: right;">26,14</td>
-<td style="text-align: right;">0,57</td>
-<td style="text-align: right;">76,87</td>
+<td style="text-align: right;">45,09</td>
+<td style="text-align: right;">10,39</td>
+<td style="text-align: right;">45,70</td>
+<td style="text-align: right;">32,50</td>
+<td style="text-align: right;">57,17</td>
+<td style="text-align: right;">-0,75</td>
+<td style="text-align: right;">25,90</td>
+<td style="text-align: right;">0,53</td>
+<td style="text-align: right;">77,66</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Objetos</td>
+<td style="text-align: right;">4.2</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">2012</td>
+<td style="text-align: right;">38,40</td>
+<td style="text-align: right;">9,86</td>
+<td style="text-align: right;">38,81</td>
+<td style="text-align: right;">27,75</td>
+<td style="text-align: right;">48,01</td>
+<td style="text-align: right;">0,38</td>
+<td style="text-align: right;">39,06</td>
+<td style="text-align: right;">0,30</td>
+<td style="text-align: right;">80,00</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Objetos</td>
+<td style="text-align: right;">5.1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2011</td>
+<td style="text-align: right;">45,46</td>
+<td style="text-align: right;">6,86</td>
+<td style="text-align: right;">45,46</td>
+<td style="text-align: right;">41,58</td>
+<td style="text-align: right;">49,34</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">33,38</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">100,00</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
-<td style="text-align: right;">906</td>
+<td style="text-align: right;">799</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">42,54</td>
-<td style="text-align: right;">9,32</td>
-<td style="text-align: right;">42,59</td>
-<td style="text-align: right;">30,63</td>
-<td style="text-align: right;">53,79</td>
-<td style="text-align: right;">0,34</td>
-<td style="text-align: right;">34,87</td>
-<td style="text-align: right;">0,19</td>
-<td style="text-align: right;">89,51</td>
+<td style="text-align: right;">42,48</td>
+<td style="text-align: right;">9,40</td>
+<td style="text-align: right;">42,61</td>
+<td style="text-align: right;">30,58</td>
+<td style="text-align: right;">53,78</td>
+<td style="text-align: right;">0,42</td>
+<td style="text-align: right;">34,84</td>
+<td style="text-align: right;">0,20</td>
+<td style="text-align: right;">88,99</td>
 </tr>
 </tbody>
 </table>
@@ -3011,7 +3097,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: right;">2011</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: right;">4.1</td>
-<td style="text-align: right;">883</td>
+<td style="text-align: right;">751</td>
 <td style="text-align: right;">0,58</td>
 <td style="text-align: right;">0,59</td>
 <td style="text-align: right;">0,74</td>
@@ -3021,29 +3107,29 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: right;">2014</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: right;">4.1</td>
-<td style="text-align: right;">432</td>
-<td style="text-align: right;">0,58</td>
-<td style="text-align: right;">0,57</td>
-<td style="text-align: right;">0,73</td>
+<td style="text-align: right;">378</td>
+<td style="text-align: right;">0,54</td>
+<td style="text-align: right;">0,55</td>
+<td style="text-align: right;">0,70</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Formas alternativas en la misma sesión (números y colores)</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">923</td>
-<td style="text-align: right;">0,59</td>
+<td style="text-align: right;">770</td>
+<td style="text-align: right;">0,58</td>
 <td style="text-align: right;">0,60</td>
-<td style="text-align: right;">0,75</td>
+<td style="text-align: right;">0,74</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Estabilidad: Colores → Objetos</td>
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">6.1</td>
-<td style="text-align: right;">772</td>
-<td style="text-align: right;">0,29</td>
-<td style="text-align: right;">0,31</td>
+<td style="text-align: right;">681</td>
+<td style="text-align: right;">0,30</td>
+<td style="text-align: right;">0,32</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="odd">
@@ -3051,8 +3137,8 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">6.1</td>
-<td style="text-align: right;">775</td>
-<td style="text-align: right;">0,29</td>
+<td style="text-align: right;">684</td>
+<td style="text-align: right;">0,30</td>
 <td style="text-align: right;">0,29</td>
 <td style="text-align: right;"></td>
 </tr>
@@ -3079,7 +3165,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: left;">Conciencia fonológica</td>
-<td style="text-align: right;">1.340</td>
+<td style="text-align: right;">1.150</td>
 <td style="text-align: right;">0,32</td>
 <td style="text-align: right;">0,32</td>
 </tr>
@@ -3087,39 +3173,39 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">4.3</td>
 <td style="text-align: left;">Conciencia fonológica</td>
-<td style="text-align: right;">381</td>
-<td style="text-align: right;">0,23</td>
-<td style="text-align: right;">0,25</td>
+<td style="text-align: right;">369</td>
+<td style="text-align: right;">0,24</td>
+<td style="text-align: right;">0,27</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: left;">Conciencia fonológica</td>
-<td style="text-align: right;">928</td>
-<td style="text-align: right;">0,31</td>
+<td style="text-align: right;">776</td>
+<td style="text-align: right;">0,30</td>
 <td style="text-align: right;">0,31</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: left;">Conciencia fonológica</td>
-<td style="text-align: right;">1.333</td>
-<td style="text-align: right;">0,37</td>
-<td style="text-align: right;">0,37</td>
+<td style="text-align: right;">1.145</td>
+<td style="text-align: right;">0,39</td>
+<td style="text-align: right;">0,39</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: left;">RAN colores (misma sesión)</td>
-<td style="text-align: right;">1.315</td>
-<td style="text-align: right;">0,58</td>
-<td style="text-align: right;">0,58</td>
+<td style="text-align: right;">1.129</td>
+<td style="text-align: right;">0,57</td>
+<td style="text-align: right;">0,57</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: left;">Conciencia fonológica</td>
-<td style="text-align: right;">933</td>
+<td style="text-align: right;">779</td>
 <td style="text-align: right;">0,43</td>
 <td style="text-align: right;">0,41</td>
 </tr>
@@ -3127,39 +3213,39 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: left;">RAN colores (misma sesión)</td>
-<td style="text-align: right;">923</td>
-<td style="text-align: right;">0,59</td>
+<td style="text-align: right;">770</td>
+<td style="text-align: right;">0,58</td>
 <td style="text-align: right;">0,60</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: left;">Conciencia fonológica</td>
-<td style="text-align: right;">906</td>
-<td style="text-align: right;">0,30</td>
-<td style="text-align: right;">0,32</td>
+<td style="text-align: right;">799</td>
+<td style="text-align: right;">0,31</td>
+<td style="text-align: right;">0,34</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: left;">Conocimiento de letras</td>
-<td style="text-align: right;">906</td>
-<td style="text-align: right;">0,40</td>
-<td style="text-align: right;">0,42</td>
+<td style="text-align: right;">797</td>
+<td style="text-align: right;">0,41</td>
+<td style="text-align: right;">0,44</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: left;">Lectura de sílabas y palabras</td>
-<td style="text-align: right;">906</td>
+<td style="text-align: right;">798</td>
 <td style="text-align: right;">0,37</td>
-<td style="text-align: right;">0,38</td>
+<td style="text-align: right;">0,39</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: left;">Vocabulario</td>
-<td style="text-align: right;">906</td>
+<td style="text-align: right;">799</td>
 <td style="text-align: right;">0,16</td>
 <td style="text-align: right;">0,17</td>
 </tr>
@@ -3208,31 +3294,31 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: right;">2011</td>
-<td style="text-align: right;">497</td>
-<td style="text-align: right;">83</td>
+<td style="text-align: right;">491</td>
+<td style="text-align: right;">85</td>
 <td style="text-align: right;">0,17</td>
-<td style="text-align: right;">0,70</td>
-<td style="text-align: right;">0,64</td>
-<td style="text-align: right;">0,77</td>
-<td style="text-align: right;">0,37</td>
+<td style="text-align: right;">0,69</td>
+<td style="text-align: right;">0,63</td>
+<td style="text-align: right;">0,76</td>
+<td style="text-align: right;">0,36</td>
 <td style="text-align: right;">0,87</td>
-<td style="text-align: right;">0,53</td>
-<td style="text-align: right;">0,80</td>
+<td style="text-align: right;">0,51</td>
+<td style="text-align: right;">0,81</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: right;">2011</td>
-<td style="text-align: right;">491</td>
-<td style="text-align: right;">81</td>
+<td style="text-align: right;">484</td>
+<td style="text-align: right;">83</td>
 <td style="text-align: right;">0,17</td>
 <td style="text-align: right;">0,76</td>
 <td style="text-align: right;">0,70</td>
 <td style="text-align: right;">0,81</td>
-<td style="text-align: right;">0,38</td>
+<td style="text-align: right;">0,39</td>
 <td style="text-align: right;">0,89</td>
-<td style="text-align: right;">0,59</td>
-<td style="text-align: right;">0,82</td>
+<td style="text-align: right;">0,60</td>
+<td style="text-align: right;">0,81</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Colores</td>
@@ -3243,9 +3329,9 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: right;">0,17</td>
 <td style="text-align: right;">0,61</td>
 <td style="text-align: right;">0,52</td>
-<td style="text-align: right;">0,69</td>
+<td style="text-align: right;">0,70</td>
 <td style="text-align: right;">0,18</td>
-<td style="text-align: right;">0,84</td>
+<td style="text-align: right;">0,85</td>
 <td style="text-align: right;">0,32</td>
 <td style="text-align: right;">0,79</td>
 </tr>
@@ -3253,29 +3339,29 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">711</td>
-<td style="text-align: right;">88</td>
-<td style="text-align: right;">0,12</td>
+<td style="text-align: right;">684</td>
+<td style="text-align: right;">87</td>
+<td style="text-align: right;">0,13</td>
 <td style="text-align: right;">0,66</td>
 <td style="text-align: right;">0,61</td>
-<td style="text-align: right;">0,72</td>
-<td style="text-align: right;">0,19</td>
-<td style="text-align: right;">0,89</td>
-<td style="text-align: right;">0,29</td>
-<td style="text-align: right;">0,82</td>
+<td style="text-align: right;">0,71</td>
+<td style="text-align: right;">0,21</td>
+<td style="text-align: right;">0,88</td>
+<td style="text-align: right;">0,32</td>
+<td style="text-align: right;">0,80</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">716</td>
-<td style="text-align: right;">89</td>
-<td style="text-align: right;">0,12</td>
+<td style="text-align: right;">689</td>
+<td style="text-align: right;">88</td>
+<td style="text-align: right;">0,13</td>
 <td style="text-align: right;">0,74</td>
 <td style="text-align: right;">0,68</td>
 <td style="text-align: right;">0,79</td>
-<td style="text-align: right;">0,27</td>
-<td style="text-align: right;">0,92</td>
+<td style="text-align: right;">0,31</td>
+<td style="text-align: right;">0,91</td>
 <td style="text-align: right;">0,44</td>
 <td style="text-align: right;">0,84</td>
 </tr>
@@ -3283,15 +3369,15 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">795</td>
-<td style="text-align: right;">114</td>
-<td style="text-align: right;">0,14</td>
-<td style="text-align: right;">0,65</td>
-<td style="text-align: right;">0,59</td>
-<td style="text-align: right;">0,71</td>
-<td style="text-align: right;">0,32</td>
+<td style="text-align: right;">718</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">0,15</td>
+<td style="text-align: right;">0,66</td>
+<td style="text-align: right;">0,60</td>
+<td style="text-align: right;">0,72</td>
+<td style="text-align: right;">0,33</td>
 <td style="text-align: right;">0,88</td>
-<td style="text-align: right;">0,43</td>
+<td style="text-align: right;">0,45</td>
 <td style="text-align: right;">0,79</td>
 </tr>
 </tbody>
@@ -3332,26 +3418,26 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <tr class="odd">
 <td style="text-align: right;">2011</td>
 <td style="text-align: right;">4.1</td>
-<td style="text-align: right;">489</td>
-<td style="text-align: right;">80</td>
+<td style="text-align: right;">482</td>
+<td style="text-align: right;">82</td>
 <td style="text-align: right;">0,76</td>
-<td style="text-align: right;">0,70</td>
-<td style="text-align: right;">0,06</td>
-<td style="text-align: right;">0,05</td>
-<td style="text-align: right;">0,65</td>
-<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0,69</td>
+<td style="text-align: right;">0,07</td>
+<td style="text-align: right;">0,02</td>
+<td style="text-align: right;">0,63</td>
+<td style="text-align: right;">0</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">2010</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">708</td>
-<td style="text-align: right;">88</td>
+<td style="text-align: right;">681</td>
+<td style="text-align: right;">87</td>
 <td style="text-align: right;">0,74</td>
-<td style="text-align: right;">0,67</td>
-<td style="text-align: right;">0,07</td>
+<td style="text-align: right;">0,66</td>
+<td style="text-align: right;">0,08</td>
 <td style="text-align: right;">0,01</td>
 <td style="text-align: right;">0,62</td>
-<td style="text-align: right;">0,00</td>
+<td style="text-align: right;">0</td>
 </tr>
 </tbody>
 </table>
@@ -3389,20 +3475,20 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <tr class="odd">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">4.1</td>
-<td style="text-align: right;">435</td>
+<td style="text-align: right;">429</td>
 <td style="text-align: right;">76</td>
-<td style="text-align: right;">1,38</td>
-<td style="text-align: right;">0,02</td>
+<td style="text-align: right;">1,32</td>
+<td style="text-align: right;">0,04</td>
+<td style="text-align: right;">0,75</td>
 <td style="text-align: right;">0,76</td>
-<td style="text-align: right;">0,77</td>
-<td style="text-align: right;">0,01</td>
+<td style="text-align: right;">0,00</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">4.1</td>
-<td style="text-align: right;">431</td>
+<td style="text-align: right;">424</td>
 <td style="text-align: right;">75</td>
-<td style="text-align: right;">1,97</td>
+<td style="text-align: right;">1,93</td>
 <td style="text-align: right;">0,00</td>
 <td style="text-align: right;">0,75</td>
 <td style="text-align: right;">0,78</td>
@@ -3411,22 +3497,22 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <tr class="odd">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">640</td>
-<td style="text-align: right;">72</td>
-<td style="text-align: right;">1,01</td>
-<td style="text-align: right;">0,94</td>
-<td style="text-align: right;">0,81</td>
+<td style="text-align: right;">625</td>
+<td style="text-align: right;">71</td>
+<td style="text-align: right;">1,02</td>
+<td style="text-align: right;">0,91</td>
+<td style="text-align: right;">0,82</td>
 <td style="text-align: right;">0,81</td>
 <td style="text-align: right;">-0,00</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">645</td>
-<td style="text-align: right;">73</td>
+<td style="text-align: right;">630</td>
+<td style="text-align: right;">72</td>
 <td style="text-align: right;">1,16</td>
-<td style="text-align: right;">0,42</td>
-<td style="text-align: right;">0,81</td>
+<td style="text-align: right;">0,41</td>
+<td style="text-align: right;">0,82</td>
 <td style="text-align: right;">0,81</td>
 <td style="text-align: right;">-0,00</td>
 </tr>
@@ -3477,97 +3563,97 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: left;">todos (sin SIN suficiente)</td>
-<td style="text-align: right;">1.341</td>
+<td style="text-align: right;">1.150</td>
 <td style="text-align: right;">2011, 2014</td>
-<td style="text-align: right;">13,60</td>
-<td style="text-align: right;">18,20</td>
+<td style="text-align: right;">14,00</td>
+<td style="text-align: right;">18,90</td>
 <td style="text-align: right;">22,70</td>
-<td style="text-align: right;">26,80</td>
+<td style="text-align: right;">26,60</td>
 <td style="text-align: right;">34,10</td>
-<td style="text-align: right;">39,80</td>
-<td style="text-align: right;">45,20</td>
-<td style="text-align: right;">47,90</td>
-<td style="text-align: right;">34,60</td>
+<td style="text-align: right;">39,60</td>
+<td style="text-align: right;">44,50</td>
+<td style="text-align: right;">47,70</td>
+<td style="text-align: right;">34,70</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">4.3</td>
 <td style="text-align: left;">SIN Preleo</td>
-<td style="text-align: right;">378</td>
+<td style="text-align: right;">366</td>
 <td style="text-align: right;">2012</td>
-<td style="text-align: right;">18,50</td>
+<td style="text-align: right;">18,70</td>
 <td style="text-align: right;">23,70</td>
-<td style="text-align: right;">27,60</td>
-<td style="text-align: right;">31,30</td>
-<td style="text-align: right;">38,60</td>
+<td style="text-align: right;">27,50</td>
+<td style="text-align: right;">31,50</td>
+<td style="text-align: right;">38,70</td>
 <td style="text-align: right;">44,90</td>
 <td style="text-align: right;">50,20</td>
-<td style="text-align: right;">53,30</td>
-<td style="text-align: right;">30,70</td>
+<td style="text-align: right;">53,60</td>
+<td style="text-align: right;">30,60</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: left;">SIN Preleo</td>
-<td style="text-align: right;">259</td>
+<td style="text-align: right;">226</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">26,20</td>
-<td style="text-align: right;">29,30</td>
-<td style="text-align: right;">32,60</td>
-<td style="text-align: right;">35,90</td>
-<td style="text-align: right;">44,30</td>
-<td style="text-align: right;">49,90</td>
-<td style="text-align: right;">54,60</td>
-<td style="text-align: right;">58,20</td>
-<td style="text-align: right;">27,10</td>
+<td style="text-align: right;">26,80</td>
+<td style="text-align: right;">29,60</td>
+<td style="text-align: right;">33,10</td>
+<td style="text-align: right;">36,60</td>
+<td style="text-align: right;">44,50</td>
+<td style="text-align: right;">50,00</td>
+<td style="text-align: right;">54,10</td>
+<td style="text-align: right;">58,30</td>
+<td style="text-align: right;">26,90</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">4.1</td>
 <td style="text-align: left;">todos (sin SIN suficiente)</td>
-<td style="text-align: right;">1.334</td>
+<td style="text-align: right;">1.145</td>
 <td style="text-align: right;">2011, 2014</td>
-<td style="text-align: right;">6,80</td>
-<td style="text-align: right;">12,40</td>
-<td style="text-align: right;">18,10</td>
+<td style="text-align: right;">7,20</td>
+<td style="text-align: right;">12,90</td>
+<td style="text-align: right;">18,40</td>
 <td style="text-align: right;">25,50</td>
 <td style="text-align: right;">35,50</td>
-<td style="text-align: right;">42,00</td>
-<td style="text-align: right;">46,70</td>
-<td style="text-align: right;">49,80</td>
-<td style="text-align: right;">32,70</td>
+<td style="text-align: right;">41,90</td>
+<td style="text-align: right;">46,50</td>
+<td style="text-align: right;">49,70</td>
+<td style="text-align: right;">32,80</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">5.1</td>
 <td style="text-align: left;">SIN Preleo</td>
-<td style="text-align: right;">260</td>
+<td style="text-align: right;">227</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">25,70</td>
-<td style="text-align: right;">30,60</td>
-<td style="text-align: right;">33,80</td>
-<td style="text-align: right;">38,40</td>
-<td style="text-align: right;">45,60</td>
+<td style="text-align: right;">27,40</td>
+<td style="text-align: right;">31,60</td>
+<td style="text-align: right;">35,10</td>
+<td style="text-align: right;">38,50</td>
+<td style="text-align: right;">45,50</td>
 <td style="text-align: right;">51,00</td>
-<td style="text-align: right;">56,50</td>
-<td style="text-align: right;">60,40</td>
-<td style="text-align: right;">26,00</td>
+<td style="text-align: right;">56,70</td>
+<td style="text-align: right;">60,80</td>
+<td style="text-align: right;">25,90</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
 <td style="text-align: left;">SIN Preleo</td>
-<td style="text-align: right;">262</td>
+<td style="text-align: right;">248</td>
 <td style="text-align: right;">2010</td>
-<td style="text-align: right;">25,70</td>
-<td style="text-align: right;">29,10</td>
+<td style="text-align: right;">25,50</td>
+<td style="text-align: right;">28,90</td>
 <td style="text-align: right;">33,30</td>
-<td style="text-align: right;">36,60</td>
-<td style="text-align: right;">42,50</td>
+<td style="text-align: right;">36,50</td>
+<td style="text-align: right;">42,30</td>
 <td style="text-align: right;">47,70</td>
-<td style="text-align: right;">54,30</td>
-<td style="text-align: right;">56,40</td>
-<td style="text-align: right;">34,90</td>
+<td style="text-align: right;">53,90</td>
+<td style="text-align: right;">56,70</td>
+<td style="text-align: right;">35,00</td>
 </tr>
 </tbody>
 </table>
@@ -3604,169 +3690,149 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: left;">ISE del centro (ρ; d alto − bajo)</td>
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">4.1</td>
-<td style="text-align: right;">1.263</td>
-<td style="text-align: right;">0,09</td>
-<td style="text-align: right;">0,24</td>
-<td style="text-align: right;">0,00</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Sexo (niña − niño)</td>
-<td style="text-align: left;">Colores</td>
-<td style="text-align: right;">4.1</td>
-<td style="text-align: right;">1.167</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">0,03</td>
-<td style="text-align: right;">0,64</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Edad relativa (ρ con edad en meses; d ene–jun − jul–dic)</td>
-<td style="text-align: left;">Colores</td>
-<td style="text-align: right;">4.1</td>
-<td style="text-align: right;">1.188</td>
-<td style="text-align: right;">0,22</td>
-<td style="text-align: right;">0,42</td>
-<td style="text-align: right;">0,00</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Preleo (CON − SIN), cohorte 2014</td>
-<td style="text-align: left;">Colores</td>
-<td style="text-align: right;">4.1</td>
-<td style="text-align: right;">441</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">0,21</td>
-<td style="text-align: right;">0,25</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Colegio (CCI)</td>
-<td style="text-align: left;">Colores</td>
-<td style="text-align: right;">4.1</td>
-<td style="text-align: right;">1.341</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">0,14</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">ISE del centro (ρ; d alto − bajo)</td>
-<td style="text-align: left;">Números</td>
-<td style="text-align: right;">4.1</td>
-<td style="text-align: right;">1.256</td>
+<td style="text-align: right;">1.126</td>
 <td style="text-align: right;">0,07</td>
-<td style="text-align: right;">0,25</td>
-<td style="text-align: right;">0,01</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Sexo (niña − niño)</td>
-<td style="text-align: left;">Números</td>
-<td style="text-align: right;">4.1</td>
-<td style="text-align: right;">1.163</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">0,01</td>
-<td style="text-align: right;">0,89</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Edad relativa (ρ con edad en meses; d ene–jun − jul–dic)</td>
-<td style="text-align: left;">Números</td>
-<td style="text-align: right;">4.1</td>
-<td style="text-align: right;">1.182</td>
-<td style="text-align: right;">0,22</td>
-<td style="text-align: right;">0,41</td>
-<td style="text-align: right;">0,00</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Preleo (CON − SIN), cohorte 2014</td>
-<td style="text-align: left;">Números</td>
-<td style="text-align: right;">4.1</td>
-<td style="text-align: right;">436</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">0,67</td>
-<td style="text-align: right;">0,00</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Colegio (CCI)</td>
-<td style="text-align: left;">Números</td>
-<td style="text-align: right;">4.1</td>
-<td style="text-align: right;">1.334</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">0,09</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">ISE del centro (ρ; d alto − bajo)</td>
-<td style="text-align: left;">Colores</td>
-<td style="text-align: right;">4.3</td>
-<td style="text-align: right;">267</td>
-<td style="text-align: right;">-0,14</td>
-<td style="text-align: right;">-0,24</td>
-<td style="text-align: right;">0,02</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Sexo (niña − niño)</td>
-<td style="text-align: left;">Colores</td>
-<td style="text-align: right;">4.3</td>
-<td style="text-align: right;">382</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">0,00</td>
-<td style="text-align: right;">1,00</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Edad relativa (ρ con edad en meses; d ene–jun − jul–dic)</td>
-<td style="text-align: left;">Colores</td>
-<td style="text-align: right;">4.3</td>
-<td style="text-align: right;">378</td>
 <td style="text-align: right;">0,16</td>
-<td style="text-align: right;">0,35</td>
-<td style="text-align: right;">0,00</td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Colegio (CCI)</td>
-<td style="text-align: left;">Colores</td>
-<td style="text-align: right;">4.3</td>
-<td style="text-align: right;">382</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">0,09</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">ISE del centro (ρ; d alto − bajo)</td>
-<td style="text-align: left;">Colores</td>
-<td style="text-align: right;">5.1</td>
-<td style="text-align: right;">929</td>
 <td style="text-align: right;">0,03</td>
-<td style="text-align: right;">0,19</td>
-<td style="text-align: right;">0,31</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sexo (niña − niño)</td>
+<td style="text-align: left;">Colores</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">1.102</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">0,04</td>
+<td style="text-align: right;">0,51</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Edad relativa (ρ con edad en meses; d ene–jun − jul–dic)</td>
+<td style="text-align: left;">Colores</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">1.123</td>
+<td style="text-align: right;">0,22</td>
+<td style="text-align: right;">0,40</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Colegio (CCI)</td>
+<td style="text-align: left;">Colores</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">1.150</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">0,15</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ISE del centro (ρ; d alto − bajo)</td>
+<td style="text-align: left;">Números</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">1.122</td>
+<td style="text-align: right;">0,04</td>
+<td style="text-align: right;">0,16</td>
+<td style="text-align: right;">0,17</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sexo (niña − niño)</td>
+<td style="text-align: left;">Números</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">1.098</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">0,02</td>
+<td style="text-align: right;">0,75</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Edad relativa (ρ con edad en meses; d ene–jun − jul–dic)</td>
+<td style="text-align: left;">Números</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">1.118</td>
+<td style="text-align: right;">0,21</td>
+<td style="text-align: right;">0,37</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Colegio (CCI)</td>
+<td style="text-align: left;">Números</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">1.145</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">0,07</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ISE del centro (ρ; d alto − bajo)</td>
+<td style="text-align: left;">Colores</td>
+<td style="text-align: right;">4.3</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">0,07</td>
+<td style="text-align: right;">0,23</td>
+<td style="text-align: right;">0,25</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Sexo (niña − niño)</td>
+<td style="text-align: left;">Colores</td>
+<td style="text-align: right;">4.3</td>
+<td style="text-align: right;">370</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">0,01</td>
+<td style="text-align: right;">0,93</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Edad relativa (ρ con edad en meses; d ene–jun − jul–dic)</td>
+<td style="text-align: left;">Colores</td>
+<td style="text-align: right;">4.3</td>
+<td style="text-align: right;">366</td>
+<td style="text-align: right;">0,17</td>
+<td style="text-align: right;">0,38</td>
+<td style="text-align: right;">0,00</td>
+<td style="text-align: right;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Colegio (CCI)</td>
+<td style="text-align: left;">Colores</td>
+<td style="text-align: right;">4.3</td>
+<td style="text-align: right;">370</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">0,09</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ISE del centro (ρ; d alto − bajo)</td>
+<td style="text-align: left;">Colores</td>
+<td style="text-align: right;">5.1</td>
+<td style="text-align: right;">776</td>
+<td style="text-align: right;">0,04</td>
+<td style="text-align: right;">0,15</td>
+<td style="text-align: right;">0,24</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Sexo (niña − niño)</td>
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">847</td>
+<td style="text-align: right;">771</td>
 <td style="text-align: right;"></td>
-<td style="text-align: right;">-0,10</td>
-<td style="text-align: right;">0,16</td>
+<td style="text-align: right;">-0,08</td>
+<td style="text-align: right;">0,26</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Edad relativa (ρ con edad en meses; d ene–jun − jul–dic)</td>
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">847</td>
+<td style="text-align: right;">771</td>
 <td style="text-align: right;">0,15</td>
-<td style="text-align: right;">0,29</td>
+<td style="text-align: right;">0,31</td>
 <td style="text-align: right;">0,00</td>
 <td style="text-align: right;"></td>
 </tr>
@@ -3774,47 +3840,47 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: left;">Preleo (CON − SIN), cohorte 2010</td>
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">927</td>
+<td style="text-align: right;">776</td>
 <td style="text-align: right;"></td>
-<td style="text-align: right;">0,03</td>
-<td style="text-align: right;">0,65</td>
+<td style="text-align: right;">0,02</td>
+<td style="text-align: right;">0,81</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Colegio (CCI)</td>
 <td style="text-align: left;">Colores</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">929</td>
+<td style="text-align: right;">776</td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
-<td style="text-align: right;">0,08</td>
+<td style="text-align: right;">0,09</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">ISE del centro (ρ; d alto − bajo)</td>
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">934</td>
-<td style="text-align: right;">0,05</td>
-<td style="text-align: right;">0,27</td>
-<td style="text-align: right;">0,14</td>
+<td style="text-align: right;">779</td>
+<td style="text-align: right;">0,08</td>
+<td style="text-align: right;">0,32</td>
+<td style="text-align: right;">0,03</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Sexo (niña − niño)</td>
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">851</td>
+<td style="text-align: right;">774</td>
 <td style="text-align: right;"></td>
-<td style="text-align: right;">-0,00</td>
-<td style="text-align: right;">0,97</td>
+<td style="text-align: right;">0,01</td>
+<td style="text-align: right;">0,93</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Edad relativa (ρ con edad en meses; d ene–jun − jul–dic)</td>
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">850</td>
+<td style="text-align: right;">774</td>
 <td style="text-align: right;">0,17</td>
 <td style="text-align: right;">0,28</td>
 <td style="text-align: right;">0,00</td>
@@ -3824,71 +3890,71 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: left;">Preleo (CON − SIN), cohorte 2010</td>
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">932</td>
+<td style="text-align: right;">779</td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;">0,05</td>
-<td style="text-align: right;">0,53</td>
+<td style="text-align: right;">0,50</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Colegio (CCI)</td>
 <td style="text-align: left;">Números</td>
 <td style="text-align: right;">5.1</td>
-<td style="text-align: right;">934</td>
+<td style="text-align: right;">779</td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
-<td style="text-align: right;">0,11</td>
+<td style="text-align: right;">0,14</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">ISE del centro (ρ; d alto − bajo)</td>
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
-<td style="text-align: right;">906</td>
-<td style="text-align: right;">0,06</td>
-<td style="text-align: right;">0,13</td>
-<td style="text-align: right;">0,07</td>
+<td style="text-align: right;">799</td>
+<td style="text-align: right;">0,11</td>
+<td style="text-align: right;">0,17</td>
+<td style="text-align: right;">0,00</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Sexo (niña − niño)</td>
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
-<td style="text-align: right;">904</td>
+<td style="text-align: right;">799</td>
 <td style="text-align: right;"></td>
-<td style="text-align: right;">-0,01</td>
-<td style="text-align: right;">0,90</td>
+<td style="text-align: right;">0,02</td>
+<td style="text-align: right;">0,75</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Edad relativa (ρ con edad en meses; d ene–jun − jul–dic)</td>
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
-<td style="text-align: right;">903</td>
-<td style="text-align: right;">0,04</td>
-<td style="text-align: right;">0,04</td>
-<td style="text-align: right;">0,22</td>
+<td style="text-align: right;">798</td>
+<td style="text-align: right;">0,02</td>
+<td style="text-align: right;">-0,01</td>
+<td style="text-align: right;">0,53</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Preleo (CON − SIN), cohorte 2010</td>
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
-<td style="text-align: right;">905</td>
+<td style="text-align: right;">798</td>
 <td style="text-align: right;"></td>
-<td style="text-align: right;">0,06</td>
-<td style="text-align: right;">0,46</td>
+<td style="text-align: right;">0,07</td>
+<td style="text-align: right;">0,39</td>
 <td style="text-align: right;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Colegio (CCI)</td>
 <td style="text-align: left;">Objetos</td>
 <td style="text-align: right;">6.1</td>
-<td style="text-align: right;">906</td>
+<td style="text-align: right;">799</td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;"></td>
-<td style="text-align: right;">0,06</td>
+<td style="text-align: right;">0,05</td>
 </tr>
 </tbody>
 </table>
@@ -3927,56 +3993,56 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <td style="text-align: left;">sexo</td>
 <td style="text-align: left;">niña</td>
 <td style="text-align: right;">0,72</td>
-<td style="text-align: right;">1.207</td>
-<td style="text-align: right;">170</td>
-<td style="text-align: right;">0,01</td>
-<td style="text-align: right;">0,94</td>
-<td style="text-align: right;">3,31</td>
-<td style="text-align: right;">0,07</td>
+<td style="text-align: right;">1.173</td>
+<td style="text-align: right;">171</td>
+<td style="text-align: right;">0,12</td>
+<td style="text-align: right;">0,73</td>
+<td style="text-align: right;">3,76</td>
+<td style="text-align: right;">0,05</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">sexo</td>
 <td style="text-align: left;">niño</td>
 <td style="text-align: right;">0,78</td>
-<td style="text-align: right;">1.207</td>
-<td style="text-align: right;">170</td>
-<td style="text-align: right;">0,01</td>
-<td style="text-align: right;">0,94</td>
-<td style="text-align: right;">3,31</td>
-<td style="text-align: right;">0,07</td>
+<td style="text-align: right;">1.173</td>
+<td style="text-align: right;">171</td>
+<td style="text-align: right;">0,12</td>
+<td style="text-align: right;">0,73</td>
+<td style="text-align: right;">3,76</td>
+<td style="text-align: right;">0,05</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">ISE_3</td>
 <td style="text-align: left;">alto (7–10)</td>
 <td style="text-align: right;">0,78</td>
-<td style="text-align: right;">1.207</td>
-<td style="text-align: right;">170</td>
-<td style="text-align: right;">3,59</td>
-<td style="text-align: right;">0,17</td>
-<td style="text-align: right;">1,88</td>
-<td style="text-align: right;">0,39</td>
+<td style="text-align: right;">1.173</td>
+<td style="text-align: right;">171</td>
+<td style="text-align: right;">7,99</td>
+<td style="text-align: right;">0,02</td>
+<td style="text-align: right;">2,23</td>
+<td style="text-align: right;">0,33</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">ISE_3</td>
 <td style="text-align: left;">bajo (1–3)</td>
 <td style="text-align: right;">0,73</td>
-<td style="text-align: right;">1.207</td>
-<td style="text-align: right;">170</td>
-<td style="text-align: right;">3,59</td>
-<td style="text-align: right;">0,17</td>
-<td style="text-align: right;">1,88</td>
-<td style="text-align: right;">0,39</td>
+<td style="text-align: right;">1.173</td>
+<td style="text-align: right;">171</td>
+<td style="text-align: right;">7,99</td>
+<td style="text-align: right;">0,02</td>
+<td style="text-align: right;">2,23</td>
+<td style="text-align: right;">0,33</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">ISE_3</td>
 <td style="text-align: left;">medio (4–6)</td>
-<td style="text-align: right;">0,72</td>
-<td style="text-align: right;">1.207</td>
-<td style="text-align: right;">170</td>
-<td style="text-align: right;">3,59</td>
-<td style="text-align: right;">0,17</td>
-<td style="text-align: right;">1,88</td>
-<td style="text-align: right;">0,39</td>
+<td style="text-align: right;">0,73</td>
+<td style="text-align: right;">1.173</td>
+<td style="text-align: right;">171</td>
+<td style="text-align: right;">7,99</td>
+<td style="text-align: right;">0,02</td>
+<td style="text-align: right;">2,23</td>
+<td style="text-align: right;">0,33</td>
 </tr>
 </tbody>
 </table>
