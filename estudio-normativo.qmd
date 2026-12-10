@@ -5,20 +5,20 @@
 source(file.path(dirname(knitr::current_input(dir = TRUE)), "R", "libro.R"))
 d4 <- file.path(raiz_libro(), "datos", "agregados", "CAP4")
 lee <- function(f) utils::read.csv(file.path(d4, f), encoding = "UTF-8", check.names = FALSE, stringsAsFactors = FALSE)
-N0 <- lee("N0.csv"); N1 <- lee("N1.csv"); N2 <- lee("N2.csv"); N4 <- lee("N4.csv"); N5 <- lee("N5.csv"); N6 <- lee("N6.csv")
-names(N0)[1] <- names(N1)[1] <- names(N2)[1] <- names(N4)[1] <- names(N5)[1] <- names(N6)[1] <- "cohorte"
+N0 <- lee("N0.csv"); N1 <- lee("N1.csv"); N2 <- lee("N2.csv"); N4 <- lee("N4.csv"); N5 <- lee("N5.csv"); N6 <- lee("N6.csv"); FL <- lee("flujo.csv")
+names(N0)[1] <- names(N1)[1] <- names(N2)[1] <- names(N4)[1] <- names(N5)[1] <- names(N6)[1] <- "cohorte"; names(FL)[1] <- "paso"
 N1$ed <- floor(N1$mom); N1$tr <- round((N1$mom - N1$ed) * 10)
 N1$curso <- N1$cohorte + N1$ed                      # año de inicio del curso escolar
-N1$pandemia <- N1$curso >= 2020
+N1$pandemia <- N1$curso >= 2020                      # 2020/21, 2021/22 y evaluaciones sueltas posteriores
 tot <- sum(N0$ninos)
 miles <- function(x) format(x, big.mark = ".", decimal.mark = ",", trim = TRUE)
 ```
 
 ::: {.callout-note appearance="minimal"}
-**Estado:** primer borrador (02/11/2026) del capítulo 4 del manual, calculado con `cap4_estudio_normativo_v1.R` sobre la tabla larga v2 (cohortes 2010–2015). Solo usa tablas agregadas, con las celdas de menos de 10 niños suprimidas y los colegios seudonimizados. Hay **tres asuntos por resolver** antes de dar por buena la muestra: se explican al final.
+**Estado:** segundo borrador (10/12/2026), calculado con `cap4_estudio_normativo_v6.R` sobre la **base 1.3** (ejecución del 09/12/2026, FV-010 a FV-012), cohortes 2010–2015. Sustituye al primero (02/11/2026, tabla larga v2). Ya no lee ninguna tabla con datos personales: el sexo, la edad en meses, el colegio, el ISE y la condición Preleo salen de la base. Solo usa tablas agregadas, con las celdas de menos de 10 niños suprimidas y los colegios seudonimizados. Los asuntos abiertos están al final.
 :::
 
-**En una frase.** La muestra normativa reúne `r miles(tot)` registros de niño y cohorte de seis cohortes (nacidos de 2010 a 2015), evaluados en colegios de la provincia de Málaga desde los 4 o 5 años; hasta el curso 2019/20 se siguió a los niños tres veces por curso, y en 2020/21 y 2021/22 hubo una sola evaluación por curso, mucho más amplia.
+**En una frase.** La muestra normativa reúne `r miles(tot)` niños de seis cohortes (nacidos de 2010 a 2015), evaluados en colegios de la provincia de Málaga desde los 4 o 5 años; hasta el curso 2019/20 se siguió a los niños tres veces por curso, y en 2020/21 y 2021/22 hubo una sola evaluación por curso, mucho más amplia.
 
 ## Mapa del capítulo
 
@@ -28,18 +28,18 @@ miles <- function(x) format(x, big.mark = ".", decimal.mark = ",", trim = TRUE)
 | 4.2 Niños por momento | Cuántos niños hay en cada evaluación | Mapa de cohortes y momentos |
 | 4.3 Seguimiento y pérdida | Cuántos niños se siguen de un curso a otro | Flujo por edad |
 | 4.4 Condición Preleo y nivel socioeconómico | En qué colegios se aplicó el programa | Tabla provisional |
-| 4.5 Limpieza y datos perdidos | Qué se descarta y por qué | Recuento de registros |
-| Diagrama de flujo | De los registros a la muestra de referencia | Hecho (08/11/2026) |
+| 4.5 Limpieza y datos perdidos | Qué anula la base y por qué | Recuento de aplicaciones |
+| Diagrama de flujo | De la base 1.3 a la muestra de referencia | Base 1.3 (10/12/2026) |
 
 ## Diagrama de flujo de la muestra {#sec-flujo-muestra}
 
 ```{r}
 #| label: fig-diagrama-flujo
-#| fig-cap: "Diagrama de flujo de la muestra: de los registros exportados a la muestra de referencia de los baremos (seis cohortes, 2010–2015). Los recuentos de niños suman las cohortes; un mismo colegio puede estar en varias."
-#| fig-alt: "Diagrama de flujo con cuatro niveles: registros de la tabla larga y registros que se descartan; niños evaluados; niños del seguimiento trimestral frente a niños solo de las evaluaciones amplias; y, dentro del seguimiento, centros con y sin Preleo. Los niños de centros sin Preleo forman la muestra de referencia de los baremos."
+#| fig-cap: "Diagrama de flujo de la muestra: de la base 1.3 a la muestra de referencia de los baremos (seis cohortes, 2010–2015). Cada niño cuenta en una sola cohorte; un mismo colegio puede estar en varias."
+#| fig-alt: "Diagrama de flujo con cuatro niveles: aplicaciones de evaluación de la base 1.3 y valores que se anulan; niños evaluados; niños del seguimiento trimestral frente a niños solo de las evaluaciones amplias; y, dentro del seguimiento, centros con y sin Preleo. Los niños de centros sin Preleo forman la muestra de referencia de los baremos."
 #| fig-width: 9
 #| fig-height: 5.6
-reg <- sum(N5$registros); nonum <- sum(N5$no_numericos); t0 <- sum(N5$tiempos_cero, na.rm = TRUE); sined <- sum(N5$sin_edad)
+reg <- sum(N5$aplicaciones); pap <- sum(N5$en_papel); anac <- sum(N5$aciertos_anulados); ant <- sum(N5$tiempos_anulados); fb <- sum(N5$fuera_muestra_b)
 nin <- sum(N0$ninos); amp <- sum(N4$ninos_desconocida); con <- sum(N4$ninos_CON); sin <- sum(N4$ninos_SIN); seg <- con + sin
 caja <- function(x, y, w, h, titulo, texto, col) list(
   annotate("rect", xmin = x - w / 2, xmax = x + w / 2, ymin = y - h / 2, ymax = y + h / 2, fill = "white", colour = col, linewidth = 1),
@@ -48,13 +48,13 @@ caja <- function(x, y, w, h, titulo, texto, col) list(
 flecha <- function(x1, y1, x2, y2) annotate("segment", x = x1, y = y1, xend = x2, yend = y2, colour = PAL_GRUPO[["gris"]],
                                              arrow = grid::arrow(length = grid::unit(.18, "cm"), type = "closed"))
 ggplot() + xlim(0, 12) + ylim(1.5, 12.4) + theme_void() +
-  caja(4, 11.4, 6, 1.7, "Tabla larga verificada (v2)", paste0(miles(reg), " registros de niño, sesión y medida\n6 cohortes (nacidos de 2010 a 2015)"), PAL_GRUPO[["azul"]]) +
-  caja(9.6, 11.4, 4.4, 1.9, "Se tratan como perdidos", paste0(miles(nonum), " no numéricos (tareas no aplicadas)\n", miles(t0), " o más con tiempo 0\n", miles(sined), " sin edad asignada"), PAL_GRUPO[["gris"]]) +
+  caja(4, 11.4, 6, 1.7, "Base 1.3: aplicaciones de evaluación", paste0(miles(reg), " aplicaciones (", miles(pap), " en papel)\n6 cohortes (nacidos de 2010 a 2015)"), PAL_GRUPO[["azul"]]) +
+  caja(9.6, 11.4, 4.4, 1.9, "Se anulan (reglas KR)", paste0(miles(anac), " aciertos\n", miles(ant), " tiempos\n", miles(fb), " fuera de la muestra b"), PAL_GRUPO[["gris"]]) +
   flecha(7, 11.4, 7.4, 11.4) +
-  caja(4, 8.7, 6, 1.5, "Niños evaluados", paste0(miles(nin), " niños de 31 a 72 colegios por cohorte"), PAL_GRUPO[["azul"]]) +
+  caja(4, 8.7, 6, 1.5, "Niños evaluados", paste0(miles(nin), " niños de ", min(N0$colegios), " a ", max(N0$colegios), " colegios por cohorte"), PAL_GRUPO[["azul"]]) +
   flecha(4, 10.55, 4, 9.45) +
-  caja(2.6, 5.9, 4.6, 1.7, "Seguimiento trimestral (hasta 2019/20)", paste0(miles(seg), " niños\ncon condición Preleo conocida"), PAL_GRUPO[["azul"]]) +
-  caja(8.9, 5.9, 5.2, 1.7, "Solo evaluaciones amplias", paste0(miles(amp), " niños (2020/21 y 2021/22)\ncondición Preleo desconocida;\nbaremo aparte por decidir"), PAL_GRUPO[["naranja"]]) +
+  caja(2.6, 5.9, 4.6, 1.7, "Seguimiento trimestral (hasta 2019/20)", paste0(miles(seg), " niños\ncon condición Preleo en la base"), PAL_GRUPO[["azul"]]) +
+  caja(8.9, 5.9, 5.2, 1.7, "Condición Preleo desconocida", paste0(miles(amp), " niños: ", miles(sum(N2$solo_evaluaciones_amplias)), " solo en las\nevaluaciones amplias (desde 2020/21);\nbaremo aparte por decidir"), PAL_GRUPO[["naranja"]]) +
   flecha(3.2, 7.95, 2.6, 6.75) + flecha(4.8, 7.95, 8.6, 6.75) +
   caja(1.7, 2.6, 3.2, 1.6, "Centros con Preleo", paste0(miles(con), " niños\ntablas aparte y\nanálisis de efectos"), PAL_GRUPO[["verde_osc"]]) +
   caja(5.4, 2.6, 3.6, 1.6, "Centros sin Preleo", paste0(miles(sin), " niños\nmuestra de referencia\nde los baremos"), PAL_GRUPO[["verde_osc"]]) +
@@ -68,13 +68,24 @@ ggplot() + xlim(0, 12) + ylim(1.5, 12.4) + theme_void() +
 #| tbl-cap: "Recuentos del diagrama de flujo por cohorte."
 tf <- data.frame(Cohorte = N0$cohorte, `Niños evaluados` = miles(N0$ninos),
                  `Seguimiento trimestral` = miles(N4$ninos_CON + N4$ninos_SIN), `Con Preleo` = miles(N4$ninos_CON),
-                 `Sin Preleo (referencia)` = miles(N4$ninos_SIN), `Solo evaluaciones amplias` = miles(N4$ninos_desconocida), check.names = FALSE)
-knitr::kable(tf, align = c("l", rep("r", 5)))
+                 `Sin Preleo (referencia)` = miles(N4$ninos_SIN), `Condición desconocida` = miles(N4$ninos_desconocida), `Solo evaluaciones amplias` = miles(N2$solo_evaluaciones_amplias), check.names = FALSE)
+knitr::kable(tf, align = c("l", rep("r", 6)))
 ```
 
-El diagrama resume los apartados siguientes. Los registros perdidos se describen en 4.5; el seguimiento por edad, en 4.3; la condición Preleo, en 4.4. La muestra de referencia de los baremos es la de los centros sin Preleo (ver [Decisiones metodológicas](decisiones.qmd)). En las cohortes 2011 y 2015 todos los centros del seguimiento aplicaron Preleo, así que no aportan niños de referencia.
+El diagrama resume los apartados siguientes. La limpieza se describe en 4.5; el seguimiento por edad, en 4.3; la condición Preleo, en 4.4. La muestra de referencia de los baremos es la de los centros sin Preleo (ver [Decisiones metodológicas](decisiones.qmd)). En las cohortes 2011 y 2015 todos los centros del seguimiento aplicaron Preleo, así que no aportan niños de referencia.
 
-**Cautela.** La condición de 299 niños de 2013 que figuran con Preleo y de 68 de 2014 que figuran sin él está por revisar (ver 4.4). Hasta entonces, el diagrama los cuenta como figuran en la asignación v6.
+**Cautela.** La condición de `r miles(N4$ninos_CON[N4$cohorte == 2013])` niños de 2013 que figuran con Preleo y de `r miles(N4$ninos_SIN[N4$cohorte == 2014])` de 2014 que figuran sin él está por revisar (ver 4.4). Hasta entonces, el diagrama los cuenta como figuran en la base.
+
+**De la muestra del capítulo a la muestra estándar del grupo.** Los análisis del grupo (los M) no usan todos estos niños, sino la muestra estándar de la base (@tbl-flujo-base): sin el papel de 2020/21, con las marcas KR aplicadas, con al menos la mitad de los momentos esperados (DEC-011) y solo los colegios y sesiones de la muestra b del control de calidad (DEC-013).
+
+```{r}
+#| label: tbl-flujo-base
+#| tbl-cap: "Flujo de la base 1.3 (cohortes 2010–2015): de todas las filas a la muestra del capítulo y a la muestra estándar del grupo."
+tfb <- data.frame(Paso = FL$paso, Criterio = FL$criterio, Aplicaciones = miles(FL$aplicaciones), `Niños` = miles(FL$ninos), check.names = FALSE)
+knitr::kable(tfb, align = c("r", "l", "r", "r"))
+```
+
+El salto de `r miles(FL$ninos[3])` a `r miles(FL$ninos[4])` niños se debe casi entero al papel de 2020/21: muchos niños solo se evaluaron entonces.
 
 ## 4.1 Cohortes y colegios
 
@@ -90,9 +101,9 @@ t0 <- data.frame(Cohorte = N0$cohorte, `Niños` = miles(N0$ninos), Colegios = N0
 knitr::kable(t0, align = c("l", rep("r", 9)))
 ```
 
-Cada cohorte se evaluó en entre `r min(N0$colegios)` y `r max(N0$colegios)` colegios. Las cohortes 2010 a 2013 son las grandes (unos 2.000 niños cada una); las de 2014 y 2015, con menos de 800, solo llegan a infantil y 1.º. La proporción de niñas está entre el `r num_es(min(N0$pct_ninas), 0)` y el `r num_es(max(N0$pct_ninas), 0)` %, y el sexo consta para el `r num_es(100 * sum(N0$sexo_conocido) / tot, 0)` % de los niños.
+Cada niño cuenta en una sola cohorte: `r miles(sum(N5$ninos_en_dos_cohortes))` niños con aplicaciones en dos cohortes (KR-60, quizá repetidores) se asignan a la de más aplicaciones. Cada cohorte se evaluó en entre `r min(N0$colegios)` y `r max(N0$colegios)` colegios. Las cohortes 2010 a 2013 son las grandes (unos 2.000 niños cada una); las de 2014 y 2015, con menos de 800, solo llegan a infantil y 1.º. La proporción de niñas está entre el `r num_es(min(N0$pct_ninas), 0)` y el `r num_es(max(N0$pct_ninas), 0)` %, y el sexo consta para el `r num_es(100 * sum(N0$sexo_conocido) / tot, 0)` % de los niños.
 
-La edad media en la primera evaluación varía mucho entre cohortes porque **no todos los niños entran a la vez**: muchos aparecen por primera vez en las evaluaciones amplias de 2020/21 y 2021/22 (ver 4.2). Para describir la edad conviene darla en un momento fijo (por ejemplo, 6.1) y no en la primera evaluación.
+La edad media en la primera evaluación varía mucho entre cohortes porque **no todos los niños entran a la vez**: muchos aparecen por primera vez en las evaluaciones amplias de 2020/21 y 2021/22 (ver 4.2). Es lo que ocurre en la cohorte 2012, cuya primera evaluación es, para la mayoría, la de papel de 2021 a los 8 años. La edad sale de la edad en meses de la base, sin fecha de nacimiento (DEC-017). Para describir la edad conviene darla en un momento fijo (por ejemplo, 6.1) y no en la primera evaluación.
 
 ## 4.2 Niños por momento
 
@@ -100,7 +111,7 @@ La edad media en la primera evaluación varía mucho entre cohortes porque **no 
 
 ```{r}
 #| label: fig-mapa-momentos
-#| fig-cap: "Niños evaluados en cada momento (edad.trimestre) por cohorte. Los momentos con borde naranja son de los cursos 2020/21 y 2021/22: una sola evaluación por curso, en papel y sobre todo con pruebas de eficiencia, con muchos niños que no se habían evaluado antes."
+#| fig-cap: "Niños evaluados en cada momento (edad.trimestre) por cohorte. Los momentos con borde naranja son del curso 2020/21 o posteriores: una sola evaluación por curso (papel en 2020/21, tabletas en 2021/22), con muchos niños que no se habían evaluado antes, y algunas evaluaciones sueltas desde 2022/23."
 #| fig-width: 9
 #| fig-height: 3.8
 N1$mom_f <- factor(sprintf("%.1f", N1$mom), levels = sprintf("%.1f", sort(unique(N1$mom))))
@@ -117,16 +128,16 @@ ggplot(N1, aes(mom_f, factor(cohorte, levels = rev(sort(unique(cohorte)))))) +
 
 El mapa muestra dos diseños distintos dentro de la misma base:
 
-- **Seguimiento trimestral (hasta 2019/20).** Tres evaluaciones por curso desde los 4 años (cohortes 2011–2015) o los 5 (cohorte 2010), con entre 300 y 950 niños por momento y una pérdida gradual con la edad.
-- **Evaluaciones amplias de 2020/21 y 2021/22** (borde naranja). Una sola evaluación por curso, en febrero, con muchos niños nuevos. Tras la llegada de la pandemia se aplicaron **versiones en papel**, sobre todo de pruebas de eficiencia, de 2.º a 6.º de primaria (datos tabulados en `03_PAPEL_TABLETS_PANDEMIA`; los cuadernillos de TECLE, PEALE y sintaxis están en la carpeta del proyecto con Colombia). Son dos baterías distintas (@tbl-amplias):
-  - **Febrero de 2021**, con unos 1.300–1.560 niños por cohorte: la batería TECLE completa (TECLE, relaciones semánticas, sintaxis y vocabulario lector).
-  - **Curso 2021/22**, con unos 260–470 niños por cohorte: comprensión de textos, Woodcock, decisión léxica, homógrafos, lectura comprensiva, velocidad lectora y matemáticas (y, en las cohortes 2014 y 2015, segmentación fonémica y letra inicial).
+- **Seguimiento trimestral (hasta 2019/20).** Tres evaluaciones por curso desde los 4 años (cohortes 2011–2015) o los 5 (cohorte 2010), con entre unos 300 y 950 niños por momento y una pérdida gradual con la edad.
+- **Evaluaciones amplias de 2020/21 y 2021/22** (borde naranja). Una sola evaluación por curso, en febrero, con muchos niños nuevos. Tras la llegada de la pandemia se aplicaron **versiones en papel**, sobre todo de pruebas de eficiencia, de 2.º a 6.º de primaria (datos tabulados en `03_PAPEL_TABLETS_PANDEMIA`; los cuadernillos de TECLE, PEALE y sintaxis están en la carpeta del proyecto con Colombia). Son dos baterías distintas (@tbl-amplias). Además, desde 2022/23 hay evaluaciones sueltas de pocos niños (de 12 a 280 por cohorte y momento), que no forman parte de ningún diseño de la muestra:
+  - **Febrero de 2021**, con unos 1.300–1.570 niños por cohorte (cohortes 2010–2013): la batería TECLE completa (TECLE, relaciones semánticas, sintaxis y vocabulario lector).
+  - **Curso 2021/22**, con unos 170–630 niños por cohorte: comprensión de textos, Woodcock, decisión léxica, homógrafos, lectura comprensiva, velocidad lectora y matemáticas (y, en las cohortes 2014 y 2015, segmentación fonémica y letra inicial).
 
 **¿Papel o plataforma?** La estructura de la salida lo aclara (`cap4_estructura_sesiones_v1.R`). La evaluación de 2021 (sesión 2021) solo trae número de respuestas, aciertos y errores por prueba, sin tiempos: es la **tabulación de los cuadernillos en papel**. La de 2021/22 (sesiones 948–950) tiene la huella de la **plataforma nueva**, con aciertos, fallos, tiempo total y eficiencia por tarea y códigos de instancia, y se aplicó **en tabletas** (en `03_PAPEL_TABLETS_PANDEMIA` está la exportación «SESION 948 TABLETS»). Sus tareas tienen **tiempo límite**: las listas de palabras y pseudopalabras se cortan a los 45 s y Woodcock y homógrafos a los 180 s, de modo que la puntuación es cuántos ítems se leen en ese tiempo, no cuánto se tarda en leer la lista.
 
 ```{r}
 #| label: tbl-amplias
-#| tbl-cap: "Tareas de las evaluaciones amplias de 2020/21 y 2021/22 por cohorte y momento (niños evaluados; solo tareas con 10 niños o más)."
+#| tbl-cap: "Tareas de las evaluaciones de 2020/21 en adelante por cohorte y momento (niños evaluados; solo tareas con 10 niños o más)."
 N7 <- lee("N7.csv"); names(N7)[1] <- "cohorte"
 nom <- c(LEC_TECLE = "TECLE", LECTURA_DECODIFIC_SEMANTICA = "Relaciones semánticas", LECTURA_DECODIFIC_SINTAXIS = "Sintaxis",
          LECTURA_DECODIFIC_VOCABULARIO = "Vocabulario lector", LEC_COMPR_TEXTO = "Comprensión de textos", LEC_COMPR_WOODCOCK = "Woodcock",
@@ -135,7 +146,7 @@ nom <- c(LEC_TECLE = "TECLE", LECTURA_DECODIFIC_SEMANTICA = "Relaciones semánti
 N7$t <- ifelse(N7$tarea_canonica %in% names(nom), nom[N7$tarea_canonica],
           ifelse(grepl("^LEC_DECLEX", N7$tarea_canonica), "Decisión léxica", ifelse(grepl("^MATE_", N7$tarea_canonica), "Matemáticas", N7$tarea_canonica)))
 ag <- aggregate(ninos ~ cohorte + mom + t, N7, max)
-ag$curso <- ifelse(ag$cohorte + floor(ag$mom) == 2020, "2020/21", "2021/22")
+ag$curso <- paste0(ag$cohorte + floor(ag$mom), "/", (ag$cohorte + floor(ag$mom) + 1) %% 100)
 tb <- aggregate(cbind(Tareas = t) ~ cohorte + mom + curso, ag, function(x) paste(unique(x), collapse = ", "))
 tb$`Niños (máx.)` <- miles(aggregate(ninos ~ cohorte + mom, ag, max)$ninos[match(paste(tb$cohorte, tb$mom), paste(aggregate(ninos ~ cohorte + mom, ag, max)$cohorte, aggregate(ninos ~ cohorte + mom, ag, max)$mom))])
 tb <- tb[order(tb$curso, tb$cohorte), c("curso", "cohorte", "mom", "Niños (máx.)", "Tareas")]
@@ -143,7 +154,7 @@ names(tb)[1:3] <- c("Curso", "Cohorte", "Momento"); tb$Momento <- num_es(tb$Mome
 knitr::kable(tb, row.names = FALSE, align = c("l", "l", "r", "r", "l"))
 ```
 
-Esto tiene una consecuencia práctica: el **momento 8.2 de la cohorte 2012 es la evaluación de 2020/21**, y lo mismo ocurre con el 7.2 de 2013, el 9.2 de 2011 y el 10.2 de 2010. La caída de exactitud en 8.2 que se había tratado como incidencia se explica probablemente por este cambio de formato (papel) y de muestra, y no por un cambio de lista. Las dos evaluaciones se tratan como un **diseño transversal aparte**, cada una con su formato: no se mezclan con el seguimiento trimestral en los análisis longitudinales y, si se bareman, se bareman por separado.
+Esto tiene una consecuencia práctica: el **momento 8.2 de la cohorte 2012 es la evaluación de 2020/21**, y lo mismo ocurre con el 7.2 de 2013, el 9.2 de 2011 y el 10.2 de 2010. En la base 1.3, las aplicaciones en papel no traían momento y aquí se les asigna el de febrero (edad.2; INC-GEN-46). La caída de exactitud en 8.2 que se había tratado como incidencia se explica probablemente por este cambio de formato (papel) y de muestra, y no por un cambio de lista. Las dos evaluaciones se tratan como un **diseño transversal aparte**, cada una con su formato: no se mezclan con el seguimiento trimestral en los análisis longitudinales y, si se bareman, se bareman por separado.
 
 ## 4.3 Seguimiento y pérdida de la muestra
 
@@ -181,7 +192,7 @@ La mediana de momentos por niño es baja (1 o 2) porque las evaluaciones amplias
 
 ```{r}
 #| label: tbl-preleo-n
-#| tbl-cap: "Condición Preleo por cohorte según la asignación v6 (información de Auxiliadora Sánchez; solo para los niños del seguimiento trimestral): niños y colegios canónicos. «Desconocida»: niños que solo están en las evaluaciones de 2020/21 y 2021/22. Un colegio puede contar en más de una columna."
+#| tbl-cap: "Condición Preleo por cohorte según la base 1.3 (DEC-001, DEC-003, DEC-004; solo para los niños del seguimiento trimestral): niños y colegios. «Desconocida»: niños que solo están en las evaluaciones de 2020/21 en adelante o sin condición en la base. Un colegio puede contar en más de una columna."
 nm <- function(x) if (x %in% names(N4)) N4[[x]] else rep(0, nrow(N4))
 t4 <- data.frame(Cohorte = N4$cohorte, `Niños CON` = miles(nm("ninos_CON")), `Niños SIN` = miles(nm("ninos_SIN")),
                  `Niños: desconocida` = miles(nm("ninos_desconocida")), `Colegios CON` = nm("colegios_CON"), `Colegios SIN` = nm("colegios_SIN"),
@@ -189,27 +200,31 @@ t4 <- data.frame(Cohorte = N4$cohorte, `Niños CON` = miles(nm("ninos_CON")), `N
 knitr::kable(t4, align = c("l", rep("r", 6)))
 ```
 
-Con la condición restringida al seguimiento trimestral, la tabla se parece a lo que describe el equipo: en 2010, 843 niños de 23 colegios con programa y 320 de 12 sin él (la tesis cuenta 19 y 11 colegios); en 2011, toda la cohorte del seguimiento con Preleo (1.227 niños); 2012, sin programa. Unos 1.000–1.500 niños por cohorte quedan con condición desconocida porque solo están en las evaluaciones de 2020/21 y 2021/22.
+Con la condición restringida al seguimiento trimestral, la tabla se parece a lo que describe el equipo: en 2010, `r miles(N4$ninos_CON[N4$cohorte == 2010])` niños de `r N4$colegios_CON[N4$cohorte == 2010]` colegios con programa y `r miles(N4$ninos_SIN[N4$cohorte == 2010])` de `r N4$colegios_SIN[N4$cohorte == 2010]` sin él (la tesis cuenta 19 y 11 colegios); en 2011, casi toda la cohorte del seguimiento con Preleo (`r miles(N4$ninos_CON[N4$cohorte == 2011])` niños; los `r N4$ninos_SIN[N4$cohorte == 2011]` sin él están en INC-GEN-45); 2012, sin programa. Entre `r miles(min(N4$ninos_desconocida[N4$cohorte <= 2013]))` y `r miles(max(N4$ninos_desconocida[N4$cohorte <= 2013]))` niños por cohorte (2010–2013) quedan con condición desconocida, sobre todo porque solo están en las evaluaciones amplias.
 
-El contraste más limpio sigue siendo el de las cohortes 2013 (sin programa) y 2014 (con programa) en los mismos colegios. En los datos, sin embargo, 299 niños de 2013 (14 colegios) figuran como CON y 68 de 2014 como SIN, lo que hay que revisar con Auxi.
+El contraste más limpio sigue siendo el de las cohortes 2013 (sin programa) y 2014 (con programa) en los mismos colegios. En los datos, sin embargo, `r miles(N4$ninos_CON[N4$cohorte == 2013])` niños de 2013 (`r N4$colegios_CON[N4$cohorte == 2013]` colegios) figuran como CON y `r N4$ninos_SIN[N4$cohorte == 2014]` de 2014 como SIN (antes eran 68), lo que hay que revisar con Auxi.
 
-El índice socioeconómico medio de los colegios va de `r num_es(min(N6$ISE_media[N6$colegios >= 5]), 1)` a `r num_es(max(N6$ISE_media[N6$colegios >= 5]), 1)` según la cohorte y la condición, con DT de unos 2,4 puntos. En 2010, los 5 colegios sin programa con ISE conocido tienen un índice algo más alto que los 18 con programa (`r num_es(N6$ISE_media[N6$cohorte == 2010 & N6$cond == "SIN"], 1)` frente a `r num_es(N6$ISE_media[N6$cohorte == 2010 & N6$cond == "CON"], 1)`), lo que hay que controlar al estimar efectos. *[Completar: escala del ISE y su fuente.]*
+El índice socioeconómico medio de los colegios va de `r num_es(min(N6$ISE_media[N6$colegios >= 5]), 1)` a `r num_es(max(N6$ISE_media[N6$colegios >= 5]), 1)` según la cohorte y la condición, con DT de unos 2,4 puntos. En 2010, los `r N6$colegios[N6$cohorte == 2010 & N6$cond == "SIN"]` colegios sin programa con ISE conocido y los `r N6$colegios[N6$cohorte == 2010 & N6$cond == "CON"]` con programa tienen un índice parecido (`r num_es(N6$ISE_media[N6$cohorte == 2010 & N6$cond == "SIN"], 1)` frente a `r num_es(N6$ISE_media[N6$cohorte == 2010 & N6$cond == "CON"], 1)`), pero conviene controlarlo al estimar efectos. El ISE es el grupo ISC del colegio (escala de 1 a 10) que trae la base; nunca se usa el índice continuo. *[Completar: fuente del grupo ISC.]*
 
 ## 4.5 Limpieza y datos perdidos
 
 ```{r}
 #| label: tbl-limpieza
-#| tbl-cap: "Registros de la tabla larga y motivos de pérdida por cohorte. Los registros de 8.2 se conservan y se marcan."
-t5 <- data.frame(Cohorte = N5$cohorte, Registros = miles(N5$registros), `No numéricos` = miles(N5$no_numericos),
-                 `Tiempos 0 (perdidos)` = ifelse(is.na(N5$tiempos_cero), "<10", miles(N5$tiempos_cero)),
-                 `Sin edad` = miles(N5$sin_edad), `En 8.2` = miles(N5$en_8.2), check.names = FALSE)
-knitr::kable(t5, align = c("l", rep("r", 5)))
+#| tbl-cap: "Aplicaciones de evaluación de la base 1.3 y limpieza por cohorte. Valores anulados: los que las marcas KR ponen a NA según su efecto (DEC-014). «Fuera de la muestra b»: aplicaciones de colegios y sesiones que el control de calidad deja fuera (DEC-013); se conservan en la base."
+t5 <- data.frame(Cohorte = N5$cohorte, Aplicaciones = miles(N5$aplicaciones), `En papel` = miles(N5$en_papel),
+                 `Aciertos anulados` = miles(N5$aciertos_anulados), `Tiempos anulados` = miles(N5$tiempos_anulados),
+                 `Velocidades anuladas` = miles(N5$velocidades_anuladas), `Fuera de la muestra b` = miles(N5$fuera_muestra_b),
+                 `En 8.2` = miles(N5$en_8.2), check.names = FALSE)
+knitr::kable(t5, align = c("l", rep("r", 7)))
 ```
 
-Los valores no numéricos (entre el `r num_es(100 * min(N5$no_numericos / N5$registros), 1)` y el `r num_es(100 * max(N5$no_numericos / N5$registros), 1)` % según la cohorte) son sobre todo celdas vacías de tareas no aplicadas. Los tiempos registrados como 0 se tratan como perdidos. En la cohorte 2010 hay `r miles(N5$sin_edad[N5$cohorte == 2010])` registros sin edad asignada, que hay que revisar en el diccionario de sesiones.
+La limpieza ya no se hace en este capítulo: la hace la base con sus reglas (KR), y aquí solo se cuenta. Las marcas anulan el `r num_es(100 * sum(N5$tiempos_anulados) / reg, 1)` % de los tiempos y el `r num_es(100 * sum(N5$aciertos_anulados) / reg, 1)` % de los aciertos, sobre todo en la cohorte 2010 (tiempos que no son reales en RAN y letras, KR-01 a KR-03 y KR-17). Las aplicaciones con marca de registro (listas o claves repetidas) son `r sum(N5$con_marca_registro)`. El papel de 2020/21 (`r miles(pap)` aplicaciones) no trae tiempos y se cuenta en la muestra del capítulo, pero no en la muestra estándar del grupo (@tbl-flujo-base).
 
 ## Decisiones y pendientes
 
-1. **Condición Preleo (decidido el 02/11/2026).** La fuente preferente es la información de Auxiliadora Sánchez: en la cohorte 2010, la clasificación de su tesis (19 colegios con Preleo y 11 sin él, con el rigor de aplicación); en la cohorte 2011, todos los niños son de Preleo. Implementado en la asignación v5. **Decidido también (02/11/2026):** la condición solo se aplica a los niños del seguimiento trimestral; la de quienes solo están en las evaluaciones amplias queda como «desconocida», porque sus colegios no figuran en el seguimiento de Preleo para su cohorte (asignación v6, `asignar_preleo_v6.R`; la tabla de 4.4 ya la usa). Revisar con Auxi también 2012 y las excepciones de 2013 y 2014.
-2. **Nombres de colegio (hecho).** La v5 usa el emparejamiento de la v2 (por parecido y con comprobación manual) como colegio canónico: 65–72 colegios en las cohortes grandes y 31 en las pequeñas, frente a 79–96 nombres en la plataforma. Quedan entre 209 y 346 niños por cohorte sin colegio emparejado, sobre todo de colegios que solo están en las evaluaciones amplias.
-3. **Evaluaciones de 2020/21 y 2021/22 (hecho).** 2021: batería TECLE en papel, sin tiempos. 2021/22: plataforma en tabletas, con tiempo límite. Falta decidir si se baremarán aparte y cómo se citan en los artículos que usan la lectura a los 8 años o más.
+0. **Base 1.3 (10/12/2026).** El capítulo se calcula sobre la base 1.3 con `cap4_estudio_normativo_v6.R`. Las versiones v4 y v5 del script quedan superadas. La v4 dejaba fuera el papel de 2020/21, que en la base no trae momento (INC-GEN-46). La v5 contaba dos veces a los niños con aplicaciones en dos cohortes (KR-60). Esos niños se asignan ahora a la cohorte de más aplicaciones. **Propuesta, por confirmar.**
+
+1. **Condición Preleo (decidido el 02/11/2026).** La fuente preferente es la información de Auxiliadora Sánchez: en la cohorte 2010, la clasificación de su tesis (19 colegios con Preleo y 11 sin él, con el rigor de aplicación); en la cohorte 2011, todos los niños son de Preleo. Hoy está en la base (DEC-001, DEC-003, DEC-004). **Decidido también (02/11/2026):** la condición solo se aplica a los niños del seguimiento trimestral; la de quienes solo están en las evaluaciones amplias queda como «desconocida», porque sus colegios no figuran en el seguimiento de Preleo para su cohorte. Revisar con Auxi también 2012 y las excepciones de 2013 y 2014.
+2. **Colegios (hecho).** El colegio es el identificador seudonimizado de la base (`centro_id`): de `r min(N0$colegios)` a `r max(N0$colegios)` colegios por cohorte.
+3. **Evaluaciones de 2020/21 y 2021/22 (hecho).** 2021: batería TECLE en papel, sin tiempos. 2021/22: plataforma en tabletas, con tiempo límite. Falta decidir si se baremarán aparte y cómo se citan en los artículos que usan la lectura a los 8 años o más. En la base 1.4 conviene dar trimestre al papel (INC-GEN-46).
+4. **Niños en dos cohortes (KR-60, abierta).** Son `r miles(sum(N5$ninos_en_dos_cohortes))` niños, posiblemente repetidores. Falta confirmar si lo son y, en ese caso, qué cohorte conservar.
