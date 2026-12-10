@@ -40,7 +40,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-549806ee2085284f45b00abea8c6df48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e01e92ab3eea49296e7f9c1c28bd1566.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-b35e2f089e5baf6715ee8b9a0ea3c71b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
 <link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
 <link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
@@ -991,11 +991,11 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<p><strong>Estado:</strong> primer borrador (02/11/2026) del capítulo 4 del manual, calculado con <code>cap4_estudio_normativo_v1.R</code> sobre la tabla larga v2 (cohortes 2010–2015). Solo usa tablas agregadas, con las celdas de menos de 10 niños suprimidas y los colegios seudonimizados. Hay <strong>tres asuntos por resolver</strong> antes de dar por buena la muestra: se explican al final.</p>
+<p><strong>Estado:</strong> segundo borrador (10/12/2026), calculado con <code>cap4_estudio_normativo_v6.R</code> sobre la <strong>base 1.3</strong> (ejecución del 09/12/2026, FV-010 a FV-012), cohortes 2010–2015. Sustituye al primero (02/11/2026, tabla larga v2). Ya no lee ninguna tabla con datos personales: el sexo, la edad en meses, el colegio, el ISE y la condición Preleo salen de la base. Solo usa tablas agregadas, con las celdas de menos de 10 niños suprimidas y los colegios seudonimizados. Los asuntos abiertos están al final.</p>
 </div>
 </div>
 </div>
-<p><strong>En una frase.</strong> La muestra normativa reúne 10.278 registros de niño y cohorte de seis cohortes (nacidos de 2010 a 2015), evaluados en colegios de la provincia de Málaga desde los 4 o 5 años; hasta el curso 2019/20 se siguió a los niños tres veces por curso, y en 2020/21 y 2021/22 hubo una sola evaluación por curso, mucho más amplia.</p>
+<p><strong>En una frase.</strong> La muestra normativa reúne 10.575 niños de seis cohortes (nacidos de 2010 a 2015), evaluados en colegios de la provincia de Málaga desde los 4 o 5 años; hasta el curso 2019/20 se siguió a los niños tres veces por curso, y en 2020/21 y 2021/22 hubo una sola evaluación por curso, mucho más amplia.</p>
 <section id="mapa-del-capítulo" class="level2">
 <h2 class="anchored" data-anchor-id="mapa-del-capítulo">Mapa del capítulo</h2>
 <table class="caption-top table">
@@ -1034,13 +1034,13 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>4.5 Limpieza y datos perdidos</td>
-<td>Qué se descarta y por qué</td>
-<td>Recuento de registros</td>
+<td>Qué anula la base y por qué</td>
+<td>Recuento de aplicaciones</td>
 </tr>
 <tr class="even">
 <td>Diagrama de flujo</td>
-<td>De los registros a la muestra de referencia</td>
-<td>Hecho (08/11/2026)</td>
+<td>De la base 1.3 a la muestra de referencia</td>
+<td>Base 1.3 (10/12/2026)</td>
 </tr>
 </tbody>
 </table>
@@ -1049,13 +1049,13 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="sec-flujo-muestra">Diagrama de flujo de la muestra</h2>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-diagrama-flujo" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagrama de flujo con cuatro niveles: registros de la tabla larga y registros que se descartan; niños evaluados; niños del seguimiento trimestral frente a niños solo de las evaluaciones amplias; y, dentro del seguimiento, centros con y sin Preleo. Los niños de centros sin Preleo forman la muestra de referencia de los baremos.">
+<div id="fig-diagrama-flujo" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagrama de flujo con cuatro niveles: aplicaciones de evaluación de la base 1.3 y valores que se anulan; niños evaluados; niños del seguimiento trimestral frente a niños solo de las evaluaciones amplias; y, dentro del seguimiento, centros con y sin Preleo. Los niños de centros sin Preleo forman la muestra de referencia de los baremos.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-diagrama-flujo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="estudio-normativo_files/figure-html/fig-diagrama-flujo-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figura&nbsp;7.1: Diagrama de flujo de la muestra: de los registros exportados a la muestra de referencia de los baremos (seis cohortes, 2010–2015). Los recuentos de niños suman las cohortes; un mismo colegio puede estar en varias."><img src="estudio-normativo_files/figure-html/fig-diagrama-flujo-1.png" class="img-fluid figure-img" alt="Diagrama de flujo con cuatro niveles: registros de la tabla larga y registros que se descartan; niños evaluados; niños del seguimiento trimestral frente a niños solo de las evaluaciones amplias; y, dentro del seguimiento, centros con y sin Preleo. Los niños de centros sin Preleo forman la muestra de referencia de los baremos." width="864"></a>
+<a href="estudio-normativo_files/figure-html/fig-diagrama-flujo-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figura&nbsp;7.1: Diagrama de flujo de la muestra: de la base 1.3 a la muestra de referencia de los baremos (seis cohortes, 2010–2015). Cada niño cuenta en una sola cohorte; un mismo colegio puede estar en varias."><img src="estudio-normativo_files/figure-html/fig-diagrama-flujo-1.png" class="img-fluid figure-img" alt="Diagrama de flujo con cuatro niveles: aplicaciones de evaluación de la base 1.3 y valores que se anulan; niños evaluados; niños del seguimiento trimestral frente a niños solo de las evaluaciones amplias; y, dentro del seguimiento, centros con y sin Preleo. Los niños de centros sin Preleo forman la muestra de referencia de los baremos." width="864"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-diagrama-flujo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;7.1: Diagrama de flujo de la muestra: de los registros exportados a la muestra de referencia de los baremos (seis cohortes, 2010–2015). Los recuentos de niños suman las cohortes; un mismo colegio puede estar en varias.
+Figura&nbsp;7.1: Diagrama de flujo de la muestra: de la base 1.3 a la muestra de referencia de los baremos (seis cohortes, 2010–2015). Cada niño cuenta en una sola cohorte; un mismo colegio puede estar en varias.
 </figcaption>
 </figure>
 </div>
@@ -1071,12 +1071,13 @@ Tabla&nbsp;7.1: Recuentos del diagrama de flujo por cohorte.
 <div class="cell-output-display">
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 7%">
-<col style="width: 14%">
-<col style="width: 21%">
-<col style="width: 10%">
-<col style="width: 22%">
-<col style="width: 24%">
+<col style="width: 6%">
+<col style="width: 12%">
+<col style="width: 17%">
+<col style="width: 8%">
+<col style="width: 18%">
+<col style="width: 16%">
+<col style="width: 20%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1085,57 +1086,64 @@ Tabla&nbsp;7.1: Recuentos del diagrama de flujo por cohorte.
 <th style="text-align: right;">Seguimiento trimestral</th>
 <th style="text-align: right;">Con Preleo</th>
 <th style="text-align: right;">Sin Preleo (referencia)</th>
+<th style="text-align: right;">Condición desconocida</th>
 <th style="text-align: right;">Solo evaluaciones amplias</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">2010</td>
-<td style="text-align: right;">2.386</td>
-<td style="text-align: right;">1.163</td>
-<td style="text-align: right;">843</td>
-<td style="text-align: right;">320</td>
-<td style="text-align: right;">1.223</td>
+<td style="text-align: right;">2.388</td>
+<td style="text-align: right;">1.154</td>
+<td style="text-align: right;">837</td>
+<td style="text-align: right;">317</td>
+<td style="text-align: right;">1.234</td>
+<td style="text-align: right;">1.225</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2011</td>
-<td style="text-align: right;">2.321</td>
-<td style="text-align: right;">1.227</td>
-<td style="text-align: right;">1.227</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">1.094</td>
+<td style="text-align: right;">2.364</td>
+<td style="text-align: right;">1.175</td>
+<td style="text-align: right;">1.172</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1.189</td>
+<td style="text-align: right;">1.178</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2012</td>
-<td style="text-align: right;">1.937</td>
-<td style="text-align: right;">461</td>
+<td style="text-align: right;">2.075</td>
+<td style="text-align: right;">453</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">461</td>
-<td style="text-align: right;">1.476</td>
+<td style="text-align: right;">453</td>
+<td style="text-align: right;">1.622</td>
+<td style="text-align: right;">1.615</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2013</td>
-<td style="text-align: right;">2.091</td>
-<td style="text-align: right;">1.078</td>
-<td style="text-align: right;">299</td>
-<td style="text-align: right;">779</td>
-<td style="text-align: right;">1.013</td>
+<td style="text-align: right;">2.170</td>
+<td style="text-align: right;">999</td>
+<td style="text-align: right;">290</td>
+<td style="text-align: right;">709</td>
+<td style="text-align: right;">1.171</td>
+<td style="text-align: right;">1.167</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2014</td>
-<td style="text-align: right;">781</td>
-<td style="text-align: right;">512</td>
+<td style="text-align: right;">743</td>
+<td style="text-align: right;">463</td>
 <td style="text-align: right;">444</td>
-<td style="text-align: right;">68</td>
-<td style="text-align: right;">269</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">280</td>
+<td style="text-align: right;">280</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2015</td>
-<td style="text-align: right;">762</td>
+<td style="text-align: right;">835</td>
 <td style="text-align: right;">511</td>
 <td style="text-align: right;">511</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">251</td>
+<td style="text-align: right;">324</td>
+<td style="text-align: right;">323</td>
 </tr>
 </tbody>
 </table>
@@ -1144,8 +1152,89 @@ Tabla&nbsp;7.1: Recuentos del diagrama de flujo por cohorte.
 </figure>
 </div>
 </div>
-<p>El diagrama resume los apartados siguientes. Los registros perdidos se describen en 4.5; el seguimiento por edad, en 4.3; la condición Preleo, en 4.4. La muestra de referencia de los baremos es la de los centros sin Preleo (ver <a href="./decisiones.html">Decisiones metodológicas</a>). En las cohortes 2011 y 2015 todos los centros del seguimiento aplicaron Preleo, así que no aportan niños de referencia.</p>
-<p><strong>Cautela.</strong> La condición de 299 niños de 2013 que figuran con Preleo y de 68 de 2014 que figuran sin él está por revisar (ver 4.4). Hasta entonces, el diagrama los cuenta como figuran en la asignación v6.</p>
+<p>El diagrama resume los apartados siguientes. La limpieza se describe en 4.5; el seguimiento por edad, en 4.3; la condición Preleo, en 4.4. La muestra de referencia de los baremos es la de los centros sin Preleo (ver <a href="./decisiones.html">Decisiones metodológicas</a>). En las cohortes 2011 y 2015 todos los centros del seguimiento aplicaron Preleo, así que no aportan niños de referencia.</p>
+<p><strong>Cautela.</strong> La condición de 290 niños de 2013 que figuran con Preleo y de 19 de 2014 que figuran sin él está por revisar (ver 4.4). Hasta entonces, el diagrama los cuenta como figuran en la base.</p>
+<p><strong>De la muestra del capítulo a la muestra estándar del grupo.</strong> Los análisis del grupo (los M) no usan todos estos niños, sino la muestra estándar de la base (<a href="#tbl-flujo-base" class="quarto-xref">Tabla&nbsp;<span>7.2</span></a>): sin el papel de 2020/21, con las marcas KR aplicadas, con al menos la mitad de los momentos esperados (DEC-011) y solo los colegios y sesiones de la muestra b del control de calidad (DEC-013).</p>
+<div class="cell">
+<div id="tbl-flujo-base" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-flujo-base-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;7.2: Flujo de la base 1.3 (cohortes 2010–2015): de todas las filas a la muestra del capítulo y a la muestra estándar del grupo.
+</figcaption>
+<div aria-describedby="tbl-flujo-base-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="cell-output-display">
+<table class="do-not-create-environment cell caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 3%">
+<col style="width: 83%">
+<col style="width: 8%">
+<col style="width: 4%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Paso</th>
+<th style="text-align: left;">Criterio</th>
+<th style="text-align: right;">Aplicaciones</th>
+<th style="text-align: right;">Niños</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">Base 1.3, cohortes 2010–2015: todas las filas</td>
+<td style="text-align: right;">563.138</td>
+<td style="text-align: right;">12.103</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">Aplicaciones principales del núcleo escolar, con niño y momento (papel de 2020/21: momento edad.2, INC-GEN-46)</td>
+<td style="text-align: right;">501.589</td>
+<td style="text-align: right;">10.591</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">Solo actividades de evaluación (INC-GEN-37): muestra del capítulo, papel incluido</td>
+<td style="text-align: right;">489.425</td>
+<td style="text-align: right;">10.575</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">Muestra estándar: solo plataforma y tabletas (fuente F1, sin el papel de 2020/21)</td>
+<td style="text-align: right;">465.806</td>
+<td style="text-align: right;">6.879</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">Muestra estándar: Sin marca de registro (listas o claves repetidas)</td>
+<td style="text-align: right;">465.798</td>
+<td style="text-align: right;">6.879</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td style="text-align: left;">Muestra estándar: Marcas aplicadas con su efecto (DEC-014): 16532 aciertos, 22038 tiempos y 23791 velocidades a NA (INC-GEN-43)</td>
+<td style="text-align: right;">465.798</td>
+<td style="text-align: right;">6.879</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td style="text-align: left;">Muestra estándar: Niños con ≥ 50 % de los momentos esperados (DEC-011)</td>
+<td style="text-align: right;">447.641</td>
+<td style="text-align: right;">6.374</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">Muestra estándar: Muestra b del control de calidad por centro × sesión (DEC-013)</td>
+<td style="text-align: right;">430.215</td>
+<td style="text-align: right;">6.340</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+</div>
+<p>El salto de 10.575 a 6.879 niños se debe casi entero al papel de 2020/21: muchos niños solo se evaluaron entonces.</p>
 </section>
 <section id="cohortes-y-colegios" class="level2">
 <h2 class="anchored" data-anchor-id="cohortes-y-colegios">4.1 Cohortes y colegios</h2>
@@ -1153,7 +1242,7 @@ Tabla&nbsp;7.1: Recuentos del diagrama de flujo por cohorte.
 <div id="tbl-cohortes-n" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cohortes-n-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;7.2: Muestra por cohorte (año de nacimiento). Edad en meses en la primera evaluación de cada niño; ISE: índice socioeconómico del colegio, media de los niños.
+Tabla&nbsp;7.3: Muestra por cohorte (año de nacimiento). Edad en meses en la primera evaluación de cada niño; ISE: índice socioeconómico del colegio, media de los niños.
 </figcaption>
 <div aria-describedby="tbl-cohortes-n-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -1187,75 +1276,75 @@ Tabla&nbsp;7.2: Muestra por cohorte (año de nacimiento). Edad en meses en la pr
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">2010</td>
-<td style="text-align: right;">2.386</td>
-<td style="text-align: right;">66</td>
-<td style="text-align: right;">48,1</td>
-<td style="text-align: right;">2.224</td>
-<td style="text-align: right;">14</td>
-<td style="text-align: right;">98</td>
-<td style="text-align: right;">5,1–11,2</td>
-<td style="text-align: right;">100,1</td>
-<td style="text-align: right;">5,67</td>
+<td style="text-align: right;">2.388</td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">48,2</td>
+<td style="text-align: right;">2.223</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">126</td>
+<td style="text-align: right;">4,2–12,2</td>
+<td style="text-align: right;">70,5</td>
+<td style="text-align: right;">5,55</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2011</td>
-<td style="text-align: right;">2.321</td>
-<td style="text-align: right;">72</td>
-<td style="text-align: right;">46,1</td>
-<td style="text-align: right;">2.183</td>
-<td style="text-align: right;">16</td>
-<td style="text-align: right;">105</td>
-<td style="text-align: right;">4,1–10,2</td>
-<td style="text-align: right;">87,6</td>
-<td style="text-align: right;">5,67</td>
+<td style="text-align: right;">2.364</td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">46,5</td>
+<td style="text-align: right;">2.151</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">132</td>
+<td style="text-align: right;">4,1–13,2</td>
+<td style="text-align: right;">66,3</td>
+<td style="text-align: right;">5,71</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2012</td>
-<td style="text-align: right;">1.937</td>
-<td style="text-align: right;">66</td>
-<td style="text-align: right;">47,8</td>
-<td style="text-align: right;">1.860</td>
-<td style="text-align: right;">13</td>
-<td style="text-align: right;">92</td>
-<td style="text-align: right;">4,1–9,2</td>
-<td style="text-align: right;">93,2</td>
-<td style="text-align: right;">5,42</td>
+<td style="text-align: right;">2.075</td>
+<td style="text-align: right;">79</td>
+<td style="text-align: right;">48,3</td>
+<td style="text-align: right;">1.832</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">122</td>
+<td style="text-align: right;">4,1–12,2</td>
+<td style="text-align: right;">86,2</td>
+<td style="text-align: right;">5,77</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2013</td>
-<td style="text-align: right;">2.091</td>
-<td style="text-align: right;">70</td>
+<td style="text-align: right;">2.170</td>
+<td style="text-align: right;">87</td>
 <td style="text-align: right;">47,6</td>
-<td style="text-align: right;">1.953</td>
-<td style="text-align: right;">10</td>
-<td style="text-align: right;">59</td>
-<td style="text-align: right;">4,1–8,2</td>
-<td style="text-align: right;">75,9</td>
-<td style="text-align: right;">5,32</td>
+<td style="text-align: right;">2.064</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">91</td>
+<td style="text-align: right;">4,1–11,2</td>
+<td style="text-align: right;">66,9</td>
+<td style="text-align: right;">5,39</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2014</td>
-<td style="text-align: right;">781</td>
-<td style="text-align: right;">31</td>
-<td style="text-align: right;">49,4</td>
-<td style="text-align: right;">674</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">39</td>
-<td style="text-align: right;">4,1–7,1</td>
-<td style="text-align: right;">67,1</td>
-<td style="text-align: right;">5,52</td>
+<td style="text-align: right;">743</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">50,1</td>
+<td style="text-align: right;">627</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">4,1–11,2</td>
+<td style="text-align: right;">68,0</td>
+<td style="text-align: right;">5,55</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2015</td>
-<td style="text-align: right;">762</td>
-<td style="text-align: right;">31</td>
-<td style="text-align: right;">50,8</td>
-<td style="text-align: right;">714</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">28</td>
-<td style="text-align: right;">4,1–6,2</td>
-<td style="text-align: right;">61,5</td>
-<td style="text-align: right;">3,94</td>
+<td style="text-align: right;">835</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">50,9</td>
+<td style="text-align: right;">636</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">4,1–11,2</td>
+<td style="text-align: right;">69,2</td>
+<td style="text-align: right;">4,58</td>
 </tr>
 </tbody>
 </table>
@@ -1264,8 +1353,8 @@ Tabla&nbsp;7.2: Muestra por cohorte (año de nacimiento). Edad en meses en la pr
 </figure>
 </div>
 </div>
-<p>Cada cohorte se evaluó en entre 31 y 72 colegios. Las cohortes 2010 a 2013 son las grandes (unos 2.000 niños cada una); las de 2014 y 2015, con menos de 800, solo llegan a infantil y 1.º. La proporción de niñas está entre el 46 y el 51 %, y el sexo consta para el 93 % de los niños.</p>
-<p>La edad media en la primera evaluación varía mucho entre cohortes porque <strong>no todos los niños entran a la vez</strong>: muchos aparecen por primera vez en las evaluaciones amplias de 2020/21 y 2021/22 (ver 4.2). Para describir la edad conviene darla en un momento fijo (por ejemplo, 6.1) y no en la primera evaluación.</p>
+<p>Cada niño cuenta en una sola cohorte: 92 niños con aplicaciones en dos cohortes (KR-60, quizá repetidores) se asignan a la de más aplicaciones. Cada cohorte se evaluó en entre 40 y 87 colegios. Las cohortes 2010 a 2013 son las grandes (unos 2.000 niños cada una); las de 2014 y 2015, con menos de 800, solo llegan a infantil y 1.º. La proporción de niñas está entre el 46 y el 51 %, y el sexo consta para el 90 % de los niños.</p>
+<p>La edad media en la primera evaluación varía mucho entre cohortes porque <strong>no todos los niños entran a la vez</strong>: muchos aparecen por primera vez en las evaluaciones amplias de 2020/21 y 2021/22 (ver 4.2). Es lo que ocurre en la cohorte 2012, cuya primera evaluación es, para la mayoría, la de papel de 2021 a los 8 años. La edad sale de la edad en meses de la base, sin fecha de nacimiento (DEC-017). Para describir la edad conviene darla en un momento fijo (por ejemplo, 6.1) y no en la primera evaluación.</p>
 </section>
 <section id="niños-por-momento" class="level2">
 <h2 class="anchored" data-anchor-id="niños-por-momento">4.2 Niños por momento</h2>
@@ -1284,10 +1373,10 @@ Figura&nbsp;7.2: Línea temporal de la base LEEDUCA: cuándo se evaluó a cada c
 <div id="fig-mapa-momentos" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-mapa-momentos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="estudio-normativo_files/figure-html/fig-mapa-momentos-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figura&nbsp;7.3: Niños evaluados en cada momento (edad.trimestre) por cohorte. Los momentos con borde naranja son de los cursos 2020/21 y 2021/22: una sola evaluación por curso, en papel y sobre todo con pruebas de eficiencia, con muchos niños que no se habían evaluado antes."><img src="estudio-normativo_files/figure-html/fig-mapa-momentos-1.png" class="img-fluid figure-img" width="864"></a>
+<a href="estudio-normativo_files/figure-html/fig-mapa-momentos-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Figura&nbsp;7.3: Niños evaluados en cada momento (edad.trimestre) por cohorte. Los momentos con borde naranja son del curso 2020/21 o posteriores: una sola evaluación por curso (papel en 2020/21, tabletas en 2021/22), con muchos niños que no se habían evaluado antes, y algunas evaluaciones sueltas desde 2022/23."><img src="estudio-normativo_files/figure-html/fig-mapa-momentos-1.png" class="img-fluid figure-img" width="864"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-mapa-momentos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;7.3: Niños evaluados en cada momento (edad.trimestre) por cohorte. Los momentos con borde naranja son de los cursos 2020/21 y 2021/22: una sola evaluación por curso, en papel y sobre todo con pruebas de eficiencia, con muchos niños que no se habían evaluado antes.
+Figura&nbsp;7.3: Niños evaluados en cada momento (edad.trimestre) por cohorte. Los momentos con borde naranja son del curso 2020/21 o posteriores: una sola evaluación por curso (papel en 2020/21, tabletas en 2021/22), con muchos niños que no se habían evaluado antes, y algunas evaluaciones sueltas desde 2022/23.
 </figcaption>
 </figure>
 </div>
@@ -1295,11 +1384,11 @@ Figura&nbsp;7.3: Niños evaluados en cada momento (edad.trimestre) por cohorte. 
 </div>
 <p>El mapa muestra dos diseños distintos dentro de la misma base:</p>
 <ul>
-<li><strong>Seguimiento trimestral (hasta 2019/20).</strong> Tres evaluaciones por curso desde los 4 años (cohortes 2011–2015) o los 5 (cohorte 2010), con entre 300 y 950 niños por momento y una pérdida gradual con la edad.</li>
-<li><strong>Evaluaciones amplias de 2020/21 y 2021/22</strong> (borde naranja). Una sola evaluación por curso, en febrero, con muchos niños nuevos. Tras la llegada de la pandemia se aplicaron <strong>versiones en papel</strong>, sobre todo de pruebas de eficiencia, de 2.º a 6.º de primaria (datos tabulados en <code>03_PAPEL_TABLETS_PANDEMIA</code>; los cuadernillos de TECLE, PEALE y sintaxis están en la carpeta del proyecto con Colombia). Son dos baterías distintas (<a href="#tbl-amplias" class="quarto-xref">Tabla&nbsp;<span>7.3</span></a>):
+<li><strong>Seguimiento trimestral (hasta 2019/20).</strong> Tres evaluaciones por curso desde los 4 años (cohortes 2011–2015) o los 5 (cohorte 2010), con entre unos 300 y 950 niños por momento y una pérdida gradual con la edad.</li>
+<li><strong>Evaluaciones amplias de 2020/21 y 2021/22</strong> (borde naranja). Una sola evaluación por curso, en febrero, con muchos niños nuevos. Tras la llegada de la pandemia se aplicaron <strong>versiones en papel</strong>, sobre todo de pruebas de eficiencia, de 2.º a 6.º de primaria (datos tabulados en <code>03_PAPEL_TABLETS_PANDEMIA</code>; los cuadernillos de TECLE, PEALE y sintaxis están en la carpeta del proyecto con Colombia). Son dos baterías distintas (<a href="#tbl-amplias" class="quarto-xref">Tabla&nbsp;<span>7.4</span></a>). Además, desde 2022/23 hay evaluaciones sueltas de pocos niños (de 12 a 280 por cohorte y momento), que no forman parte de ningún diseño de la muestra:
 <ul>
-<li><strong>Febrero de 2021</strong>, con unos 1.300–1.560 niños por cohorte: la batería TECLE completa (TECLE, relaciones semánticas, sintaxis y vocabulario lector).</li>
-<li><strong>Curso 2021/22</strong>, con unos 260–470 niños por cohorte: comprensión de textos, Woodcock, decisión léxica, homógrafos, lectura comprensiva, velocidad lectora y matemáticas (y, en las cohortes 2014 y 2015, segmentación fonémica y letra inicial).</li>
+<li><strong>Febrero de 2021</strong>, con unos 1.300–1.570 niños por cohorte (cohortes 2010–2013): la batería TECLE completa (TECLE, relaciones semánticas, sintaxis y vocabulario lector).</li>
+<li><strong>Curso 2021/22</strong>, con unos 170–630 niños por cohorte: comprensión de textos, Woodcock, decisión léxica, homógrafos, lectura comprensiva, velocidad lectora y matemáticas (y, en las cohortes 2014 y 2015, segmentación fonémica y letra inicial).</li>
 </ul></li>
 </ul>
 <p><strong>¿Papel o plataforma?</strong> La estructura de la salida lo aclara (<code>cap4_estructura_sesiones_v1.R</code>). La evaluación de 2021 (sesión 2021) solo trae número de respuestas, aciertos y errores por prueba, sin tiempos: es la <strong>tabulación de los cuadernillos en papel</strong>. La de 2021/22 (sesiones 948–950) tiene la huella de la <strong>plataforma nueva</strong>, con aciertos, fallos, tiempo total y eficiencia por tarea y códigos de instancia, y se aplicó <strong>en tabletas</strong> (en <code>03_PAPEL_TABLETS_PANDEMIA</code> está la exportación «SESION 948 TABLETS»). Sus tareas tienen <strong>tiempo límite</strong>: las listas de palabras y pseudopalabras se cortan a los 45 s y Woodcock y homógrafos a los 180 s, de modo que la puntuación es cuántos ítems se leen en ese tiempo, no cuánto se tarda en leer la lista.</p>
@@ -1307,17 +1396,17 @@ Figura&nbsp;7.3: Niños evaluados en cada momento (edad.trimestre) por cohorte. 
 <div id="tbl-amplias" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-amplias-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;7.3: Tareas de las evaluaciones amplias de 2020/21 y 2021/22 por cohorte y momento (niños evaluados; solo tareas con 10 niños o más).
+Tabla&nbsp;7.4: Tareas de las evaluaciones de 2020/21 en adelante por cohorte y momento (niños evaluados; solo tareas con 10 niños o más).
 </figcaption>
 <div aria-describedby="tbl-amplias-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 4%">
-<col style="width: 4%">
-<col style="width: 4%">
-<col style="width: 7%">
-<col style="width: 79%">
+<col style="width: 3%">
+<col style="width: 3%">
+<col style="width: 3%">
+<col style="width: 5%">
+<col style="width: 84%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1333,21 +1422,21 @@ Tabla&nbsp;7.3: Tareas de las evaluaciones amplias de 2020/21 y 2021/22 por coho
 <td style="text-align: left;">2020/21</td>
 <td style="text-align: left;">2010</td>
 <td style="text-align: right;">10,2</td>
-<td style="text-align: right;">1.565</td>
+<td style="text-align: right;">1.563</td>
 <td style="text-align: left;">Relaciones semánticas, Sintaxis, TECLE, Vocabulario lector</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2020/21</td>
 <td style="text-align: left;">2011</td>
 <td style="text-align: right;">9,2</td>
-<td style="text-align: right;">1.546</td>
+<td style="text-align: right;">1.505</td>
 <td style="text-align: left;">Relaciones semánticas, Sintaxis, TECLE, Vocabulario lector</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2020/21</td>
 <td style="text-align: left;">2012</td>
 <td style="text-align: right;">8,2</td>
-<td style="text-align: right;">1.513</td>
+<td style="text-align: right;">1.478</td>
 <td style="text-align: left;">Relaciones semánticas, Sintaxis, TECLE, Vocabulario lector</td>
 </tr>
 <tr class="even">
@@ -1361,43 +1450,169 @@ Tabla&nbsp;7.3: Tareas de las evaluaciones amplias de 2020/21 y 2021/22 por coho
 <td style="text-align: left;">2021/22</td>
 <td style="text-align: left;">2010</td>
 <td style="text-align: right;">11,2</td>
-<td style="text-align: right;">472</td>
+<td style="text-align: right;">599</td>
 <td style="text-align: left;">Comprensión de textos, Decisión léxica, Homógrafos, Lectura comprensiva, Matemáticas, Velocidad lectora, Woodcock</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2021/22</td>
 <td style="text-align: left;">2011</td>
 <td style="text-align: right;">10,2</td>
-<td style="text-align: right;">468</td>
+<td style="text-align: right;">544</td>
 <td style="text-align: left;">Comprensión de textos, Decisión léxica, Homógrafos, Lectura comprensiva, Matemáticas, Velocidad lectora, Woodcock</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2021/22</td>
 <td style="text-align: left;">2012</td>
 <td style="text-align: right;">9,2</td>
-<td style="text-align: right;">395</td>
-<td style="text-align: left;">Comprensión de textos, Decisión léxica, Homógrafos, Lectura comprensiva, Matemáticas, Velocidad lectora, Woodcock</td>
+<td style="text-align: right;">621</td>
+<td style="text-align: left;">Comprensión de textos, Decisión léxica, Homógrafos, Lectura comprensiva, Matemáticas, MATEMATICAS_SENTIDO_DEL_NUMERO_LINEA_MENTAL, Velocidad lectora, Woodcock</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2021/22</td>
 <td style="text-align: left;">2013</td>
 <td style="text-align: right;">8,2</td>
-<td style="text-align: right;">393</td>
-<td style="text-align: left;">Comprensión de textos, Decisión léxica, Homógrafos, Lectura comprensiva, Matemáticas, Velocidad lectora, Woodcock</td>
+<td style="text-align: right;">532</td>
+<td style="text-align: left;">Comprensión de textos, Decisión léxica, Homógrafos, Lectura comprensiva, Matemáticas, MATEMATICAS_SENTIDO_DEL_NUMERO_LINEA_MENTAL, Segmentación fonémica, Velocidad lectora, Woodcock</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2021/22</td>
+<td style="text-align: left;">2013</td>
+<td style="text-align: right;">8,3</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: left;">Comprensión de textos, Decisión léxica, Lectura comprensiva, Letra inicial, Matemáticas, Segmentación fonémica, Velocidad lectora, Woodcock</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2021/22</td>
+<td style="text-align: left;">2014</td>
+<td style="text-align: right;">7,2</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: left;">Decisión léxica, Matemáticas, Segmentación fonémica, Woodcock</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2021/22</td>
 <td style="text-align: left;">2014</td>
-<td style="text-align: right;">7,1</td>
-<td style="text-align: right;">268</td>
+<td style="text-align: right;">7,3</td>
+<td style="text-align: right;">242</td>
 <td style="text-align: left;">Comprensión de textos, Decisión léxica, Lectura comprensiva, Letra inicial, Matemáticas, Segmentación fonémica, Velocidad lectora, Woodcock</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2021/22</td>
 <td style="text-align: left;">2015</td>
 <td style="text-align: right;">6,2</td>
-<td style="text-align: right;">269</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: left;">Decisión léxica, Matemáticas, Segmentación fonémica, Woodcock</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2021/22</td>
+<td style="text-align: left;">2015</td>
+<td style="text-align: right;">6,3</td>
+<td style="text-align: right;">169</td>
 <td style="text-align: left;">Comprensión de textos, Decisión léxica, Lectura comprensiva, Letra inicial, Matemáticas, Segmentación fonémica, Velocidad lectora, Woodcock</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2022/23</td>
+<td style="text-align: left;">2010</td>
+<td style="text-align: right;">12,1</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: left;">Comprensión de textos, Decisión léxica, Homógrafos, Lectura comprensiva, Matemáticas, MATEMATICAS_ARITMETICA_SUMA_Y_RESTA_2_DIGITOS, MATEMATICAS_SENTIDO_DEL_NUMERO_LINEA_MENTAL, Velocidad lectora, Woodcock</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2022/23</td>
+<td style="text-align: left;">2011</td>
+<td style="text-align: right;">11,1</td>
+<td style="text-align: right;">277</td>
+<td style="text-align: left;">Comprensión de textos, Decisión léxica, Homógrafos, Lectura comprensiva, Matemáticas, MATEMATICAS_ARITMETICA_SUMA_Y_RESTA_2_DIGITOS, MATEMATICAS_SENTIDO_DEL_NUMERO_LINEA_MENTAL, Velocidad lectora, Woodcock</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2022/23</td>
+<td style="text-align: left;">2011</td>
+<td style="text-align: right;">11,2</td>
+<td style="text-align: right;">219</td>
+<td style="text-align: left;">Comprensión de textos, Decisión léxica, Homógrafos, Lectura comprensiva, Matemáticas, MATEMATICAS_ARITMETICA_SUMA_Y_RESTA_2_DIGITOS, MATEMATICAS_SENTIDO_DEL_NUMERO_LINEA_MENTAL, Velocidad lectora, Woodcock</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2023/24</td>
+<td style="text-align: left;">2012</td>
+<td style="text-align: right;">11,2</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">Comprensión de textos, Homógrafos, LEC_PAL_2sil, LEC_PAL_3sil, LEC_PAL_4sil, LEC_PSEUDO_2sil, LEC_PSEUDO_3sil, LEC_PSEUDO_4sil, Lectura comprensiva, Matemáticas, Velocidad lectora, Woodcock</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2023/24</td>
+<td style="text-align: left;">2012</td>
+<td style="text-align: right;">11,3</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: left;">MATEMATICAS_SENTIDO_DEL_NUMERO_LINEA_MENTAL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2023/24</td>
+<td style="text-align: left;">2013</td>
+<td style="text-align: right;">10,2</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: left;">Comprensión de textos, Homógrafos, LEC_PAL_2sil, LEC_PAL_3sil, LEC_PAL_4sil, LEC_PSEUDO_2sil, LEC_PSEUDO_3sil, LEC_PSEUDO_4sil, Lectura comprensiva, Matemáticas, Velocidad lectora, Woodcock</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2023/24</td>
+<td style="text-align: left;">2013</td>
+<td style="text-align: right;">10,3</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: left;">MATEMATICAS_SENTIDO_DEL_NUMERO_LINEA_MENTAL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2023/24</td>
+<td style="text-align: left;">2014</td>
+<td style="text-align: right;">9,2</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">Comprensión de textos, Homógrafos, Lectura comprensiva, Matemáticas, Velocidad lectora, Woodcock</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2023/24</td>
+<td style="text-align: left;">2014</td>
+<td style="text-align: right;">9,3</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">MATEMATICAS_SENTIDO_DEL_NUMERO_LINEA_MENTAL</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2023/24</td>
+<td style="text-align: left;">2015</td>
+<td style="text-align: right;">8,2</td>
+<td style="text-align: right;">102</td>
+<td style="text-align: left;">Comprensión de textos, LEC_DECISION_ORTOGRAFICA, LEC_PAL_2sil, LEC_PAL_3sil, LEC_PAL_4sil, LEC_PSEUDO_2sil, LEC_PSEUDO_3sil, LEC_PSEUDO_4sil, LEC_SILABAS_COMPLEJA, Velocidad lectora, Woodcock</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2024/25</td>
+<td style="text-align: left;">2011</td>
+<td style="text-align: right;">13,2</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: left;">Homógrafos, LECTURA_COMPRENSION_TEXTO_DE_COMPRENSION_MARTA_Y_EMILIO, LECTURA_CRIBADO_TECLE, LECTURA_RUTA_VISUAL_DECISION_ORTOGRAFICA, Matemáticas, MATEMATICAS_SENTIDO_DEL_NUMERO_LINEA_MENTAL, Woodcock</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2024/25</td>
+<td style="text-align: left;">2012</td>
+<td style="text-align: right;">12,2</td>
+<td style="text-align: right;">144</td>
+<td style="text-align: left;">Homógrafos, LECTURA_COMPRENSION_TEXTO_DE_COMPRENSION_MARTA_Y_EMILIO, LECTURA_CRIBADO_TECLE, LECTURA_RUTA_VISUAL_DECISION_ORTOGRAFICA, Matemáticas, MATEMATICAS_SENTIDO_DEL_NUMERO_LINEA_MENTAL, Woodcock</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2024/25</td>
+<td style="text-align: left;">2015</td>
+<td style="text-align: right;">9,2</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: left;">Comprensión de textos, Decisión léxica, Homógrafos, Lectura comprensiva, Matemáticas, MATEMATICAS_SENTIDO_DEL_NUMERO_LINEA_MENTAL, Velocidad lectora, Woodcock</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">2025/26</td>
+<td style="text-align: left;">2015</td>
+<td style="text-align: right;">10,2</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: left;">Comprensión de textos, Decisión léxica, Homógrafos, Lectura comprensiva, Velocidad lectora, Woodcock</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2026/27</td>
+<td style="text-align: left;">2015</td>
+<td style="text-align: right;">11,2</td>
+<td style="text-align: right;">18</td>
+<td style="text-align: left;">Comprensión de textos, Decisión léxica, Homógrafos, Lectura comprensiva, Velocidad lectora, Woodcock</td>
 </tr>
 </tbody>
 </table>
@@ -1406,7 +1621,7 @@ Tabla&nbsp;7.3: Tareas de las evaluaciones amplias de 2020/21 y 2021/22 por coho
 </figure>
 </div>
 </div>
-<p>Esto tiene una consecuencia práctica: el <strong>momento 8.2 de la cohorte 2012 es la evaluación de 2020/21</strong>, y lo mismo ocurre con el 7.2 de 2013, el 9.2 de 2011 y el 10.2 de 2010. La caída de exactitud en 8.2 que se había tratado como incidencia se explica probablemente por este cambio de formato (papel) y de muestra, y no por un cambio de lista. Las dos evaluaciones se tratan como un <strong>diseño transversal aparte</strong>, cada una con su formato: no se mezclan con el seguimiento trimestral en los análisis longitudinales y, si se bareman, se bareman por separado.</p>
+<p>Esto tiene una consecuencia práctica: el <strong>momento 8.2 de la cohorte 2012 es la evaluación de 2020/21</strong>, y lo mismo ocurre con el 7.2 de 2013, el 9.2 de 2011 y el 10.2 de 2010. En la base 1.3, las aplicaciones en papel no traían momento y aquí se les asigna el de febrero (edad.2; INC-GEN-46). La caída de exactitud en 8.2 que se había tratado como incidencia se explica probablemente por este cambio de formato (papel) y de muestra, y no por un cambio de lista. Las dos evaluaciones se tratan como un <strong>diseño transversal aparte</strong>, cada una con su formato: no se mezclan con el seguimiento trimestral en los análisis longitudinales y, si se bareman, se bareman por separado.</p>
 </section>
 <section id="seguimiento-y-pérdida-de-la-muestra" class="level2">
 <h2 class="anchored" data-anchor-id="seguimiento-y-pérdida-de-la-muestra">4.3 Seguimiento y pérdida de la muestra</h2>
@@ -1428,7 +1643,7 @@ Figura&nbsp;7.4: Niños con al menos una evaluación a cada edad, por cohorte. L
 <div id="tbl-flujo" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-flujo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;7.4: Seguimiento por cohorte: niños evaluados a los 5 años y a los 8 o más, a los 6 y a los 8 o más, y número de momentos por niño (mediana y rango intercuartílico).
+Tabla&nbsp;7.5: Seguimiento por cohorte: niños evaluados a los 5 años y a los 8 o más, a los 6 y a los 8 o más, y número de momentos por niño (mediana y rango intercuartílico).
 </figcaption>
 <div aria-describedby="tbl-flujo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -1445,42 +1660,42 @@ Tabla&nbsp;7.4: Seguimiento por cohorte: niños evaluados a los 5 años y a los 
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">2010</td>
-<td style="text-align: right;">2.386</td>
-<td style="text-align: right;">536</td>
-<td style="text-align: right;">584</td>
+<td style="text-align: right;">2.388</td>
+<td style="text-align: right;">557</td>
+<td style="text-align: right;">605</td>
 <td style="text-align: right;">2 (1–9)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2011</td>
-<td style="text-align: right;">2.321</td>
-<td style="text-align: right;">409</td>
-<td style="text-align: right;">413</td>
+<td style="text-align: right;">2.364</td>
+<td style="text-align: right;">435</td>
+<td style="text-align: right;">426</td>
 <td style="text-align: right;">2 (1–9)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2012</td>
-<td style="text-align: right;">1.937</td>
-<td style="text-align: right;">136</td>
-<td style="text-align: right;">150</td>
+<td style="text-align: right;">2.075</td>
+<td style="text-align: right;">142</td>
+<td style="text-align: right;">153</td>
 <td style="text-align: right;">1 (1–2)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2013</td>
-<td style="text-align: right;">2.091</td>
-<td style="text-align: right;">191</td>
-<td style="text-align: right;">208</td>
+<td style="text-align: right;">2.170</td>
+<td style="text-align: right;">270</td>
+<td style="text-align: right;">268</td>
 <td style="text-align: right;">2 (1–5)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2014</td>
-<td style="text-align: right;">781</td>
+<td style="text-align: right;">743</td>
 <td style="text-align: right;">—</td>
 <td style="text-align: right;">—</td>
 <td style="text-align: right;">3 (1–5)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2015</td>
-<td style="text-align: right;">762</td>
+<td style="text-align: right;">835</td>
 <td style="text-align: right;">—</td>
 <td style="text-align: right;">—</td>
 <td style="text-align: right;">2 (1–2)</td>
@@ -1492,7 +1707,7 @@ Tabla&nbsp;7.4: Seguimiento por cohorte: niños evaluados a los 5 años y a los 
 </figure>
 </div>
 </div>
-<p>La mediana de momentos por niño es baja (1 o 2) porque las evaluaciones amplias añaden muchos niños con una sola evaluación. <strong>La mitad de los niños o más solo está en las evaluaciones amplias</strong>: 1.220 de 2.386 en la cohorte 2010, 1.094 de 2.321 en 2011 y 1.469 de 1.937 en 2012. El núcleo longitudinal es, por tanto, mucho más pequeño: en la cohorte 2010, 536 niños tienen datos a los 5 años y a los 8 o más, y en la 2011, 409; si solo se cuentan las evaluaciones del seguimiento trimestral (sin las amplias), quedan 481 y 379. Los análisis longitudinales trabajan con ese núcleo, y cada uno debe comprobar si los que siguen se parecen a los que salen: en los análisis longitudinales, la lectura a los 6 años de quienes llegan a los 8 no difiere de la de quienes salen antes.</p>
+<p>La mediana de momentos por niño es baja (1 o 2) porque las evaluaciones amplias añaden muchos niños con una sola evaluación. <strong>La mitad de los niños o más solo está en las evaluaciones amplias</strong>: 1.225 de 2.388 en la cohorte 2010, 1.178 de 2.364 en 2011 y 1.615 de 2.075 en 2012. El núcleo longitudinal es, por tanto, mucho más pequeño: en la cohorte 2010, 557 niños tienen datos a los 5 años y a los 8 o más, y en la 2011, 435; si solo se cuentan las evaluaciones del seguimiento trimestral (sin las amplias), quedan 501 y 403. Los análisis longitudinales trabajan con ese núcleo, y cada uno debe comprobar si los que siguen se parecen a los que salen: en los análisis longitudinales, la lectura a los 6 años de quienes llegan a los 8 no difiere de la de quienes salen antes.</p>
 </section>
 <section id="condición-preleo-y-nivel-socioeconómico" class="level2">
 <h2 class="anchored" data-anchor-id="condición-preleo-y-nivel-socioeconómico">4.4 Condición Preleo y nivel socioeconómico</h2>
@@ -1500,7 +1715,7 @@ Tabla&nbsp;7.4: Seguimiento por cohorte: niños evaluados a los 5 años y a los 
 <div id="tbl-preleo-n" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-preleo-n-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;7.5: Condición Preleo por cohorte según la asignación v6 (información de Auxiliadora Sánchez; solo para los niños del seguimiento trimestral): niños y colegios canónicos. «Desconocida»: niños que solo están en las evaluaciones de 2020/21 y 2021/22. Un colegio puede contar en más de una columna.
+Tabla&nbsp;7.6: Condición Preleo por cohorte según la base 1.3 (DEC-001, DEC-003, DEC-004; solo para los niños del seguimiento trimestral): niños y colegios. «Desconocida»: niños que solo están en las evaluaciones de 2020/21 en adelante o sin condición en la base. Un colegio puede contar en más de una columna.
 </figcaption>
 <div aria-describedby="tbl-preleo-n-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -1528,57 +1743,57 @@ Tabla&nbsp;7.5: Condición Preleo por cohorte según la asignación v6 (informac
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">2010</td>
-<td style="text-align: right;">843</td>
-<td style="text-align: right;">320</td>
-<td style="text-align: right;">1.223</td>
+<td style="text-align: right;">837</td>
+<td style="text-align: right;">317</td>
+<td style="text-align: right;">1.234</td>
 <td style="text-align: right;">23</td>
 <td style="text-align: right;">12</td>
-<td style="text-align: right;">53</td>
+<td style="text-align: right;">60</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2011</td>
-<td style="text-align: right;">1.227</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">1.094</td>
-<td style="text-align: right;">42</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">47</td>
+<td style="text-align: right;">1.172</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1.189</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">52</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2012</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">461</td>
-<td style="text-align: right;">1.476</td>
+<td style="text-align: right;">453</td>
+<td style="text-align: right;">1.622</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">22</td>
-<td style="text-align: right;">54</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">73</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2013</td>
-<td style="text-align: right;">299</td>
-<td style="text-align: right;">779</td>
-<td style="text-align: right;">1.013</td>
-<td style="text-align: right;">14</td>
-<td style="text-align: right;">28</td>
-<td style="text-align: right;">44</td>
+<td style="text-align: right;">290</td>
+<td style="text-align: right;">709</td>
+<td style="text-align: right;">1.171</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">65</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2014</td>
 <td style="text-align: right;">444</td>
-<td style="text-align: right;">68</td>
-<td style="text-align: right;">269</td>
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">8</td>
+<td style="text-align: right;">19</td>
+<td style="text-align: right;">280</td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">18</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2015</td>
 <td style="text-align: right;">511</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">251</td>
-<td style="text-align: right;">24</td>
+<td style="text-align: right;">324</td>
+<td style="text-align: right;">27</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">8</td>
+<td style="text-align: right;">23</td>
 </tr>
 </tbody>
 </table>
@@ -1587,9 +1802,9 @@ Tabla&nbsp;7.5: Condición Preleo por cohorte según la asignación v6 (informac
 </figure>
 </div>
 </div>
-<p>Con la condición restringida al seguimiento trimestral, la tabla se parece a lo que describe el equipo: en 2010, 843 niños de 23 colegios con programa y 320 de 12 sin él (la tesis cuenta 19 y 11 colegios); en 2011, toda la cohorte del seguimiento con Preleo (1.227 niños); 2012, sin programa. Unos 1.000–1.500 niños por cohorte quedan con condición desconocida porque solo están en las evaluaciones de 2020/21 y 2021/22.</p>
-<p>El contraste más limpio sigue siendo el de las cohortes 2013 (sin programa) y 2014 (con programa) en los mismos colegios. En los datos, sin embargo, 299 niños de 2013 (14 colegios) figuran como CON y 68 de 2014 como SIN, lo que hay que revisar con Auxi.</p>
-<p>El índice socioeconómico medio de los colegios va de 4,0 a 5,5 según la cohorte y la condición, con DT de unos 2,4 puntos. En 2010, los 5 colegios sin programa con ISE conocido tienen un índice algo más alto que los 18 con programa (5,4 frente a 4,7), lo que hay que controlar al estimar efectos. <em>[Completar: escala del ISE y su fuente.]</em></p>
+<p>Con la condición restringida al seguimiento trimestral, la tabla se parece a lo que describe el equipo: en 2010, 837 niños de 23 colegios con programa y 317 de 12 sin él (la tesis cuenta 19 y 11 colegios); en 2011, casi toda la cohorte del seguimiento con Preleo (1.172 niños; los 3 sin él están en INC-GEN-45); 2012, sin programa. Entre 1.171 y 1.622 niños por cohorte (2010–2013) quedan con condición desconocida, sobre todo porque solo están en las evaluaciones amplias.</p>
+<p>El contraste más limpio sigue siendo el de las cohortes 2013 (sin programa) y 2014 (con programa) en los mismos colegios. En los datos, sin embargo, 290 niños de 2013 (17 colegios) figuran como CON y 19 de 2014 como SIN (antes eran 68), lo que hay que revisar con Auxi.</p>
+<p>El índice socioeconómico medio de los colegios va de 4,0 a 5,1 según la cohorte y la condición, con DT de unos 2,4 puntos. En 2010, los 10 colegios sin programa con ISE conocido y los 22 con programa tienen un índice parecido (4,5 frente a 4,8), pero conviene controlarlo al estimar efectos. El ISE es el grupo ISC del colegio (escala de 1 a 10) que trae la base; nunca se usa el índice continuo. <em>[Completar: fuente del grupo ISC.]</em></p>
 </section>
 <section id="limpieza-y-datos-perdidos" class="level2">
 <h2 class="anchored" data-anchor-id="limpieza-y-datos-perdidos">4.5 Limpieza y datos perdidos</h2>
@@ -1597,77 +1812,93 @@ Tabla&nbsp;7.5: Condición Preleo por cohorte según la asignación v6 (informac
 <div id="tbl-limpieza" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-limpieza-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;7.6: Registros de la tabla larga y motivos de pérdida por cohorte. Los registros de 8.2 se conservan y se marcan.
+Tabla&nbsp;7.7: Aplicaciones de evaluación de la base 1.3 y limpieza por cohorte. Valores anulados: los que las marcas KR ponen a NA según su efecto (DEC-014). «Fuera de la muestra b»: aplicaciones de colegios y sesiones que el control de calidad deja fuera (DEC-013); se conservan en la base.
 </figcaption>
 <div aria-describedby="tbl-limpieza-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <colgroup>
+<col style="width: 6%">
 <col style="width: 11%">
+<col style="width: 7%">
+<col style="width: 15%">
 <col style="width: 14%">
+<col style="width: 18%">
 <col style="width: 19%">
-<col style="width: 30%">
-<col style="width: 13%">
-<col style="width: 10%">
+<col style="width: 6%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Cohorte</th>
-<th style="text-align: right;">Registros</th>
-<th style="text-align: right;">No numéricos</th>
-<th style="text-align: right;">Tiempos 0 (perdidos)</th>
-<th style="text-align: right;">Sin edad</th>
+<th style="text-align: right;">Aplicaciones</th>
+<th style="text-align: right;">En papel</th>
+<th style="text-align: right;">Aciertos anulados</th>
+<th style="text-align: right;">Tiempos anulados</th>
+<th style="text-align: right;">Velocidades anuladas</th>
+<th style="text-align: right;">Fuera de la muestra b</th>
 <th style="text-align: right;">En 8.2</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">2010</td>
-<td style="text-align: right;">753.781</td>
-<td style="text-align: right;">43.631</td>
-<td style="text-align: right;">&lt;10</td>
-<td style="text-align: right;">20.025</td>
-<td style="text-align: right;">12.156</td>
+<td style="text-align: right;">176.622</td>
+<td style="text-align: right;">6.398</td>
+<td style="text-align: right;">9.019</td>
+<td style="text-align: right;">7.840</td>
+<td style="text-align: right;">8.780</td>
+<td style="text-align: right;">8.001</td>
+<td style="text-align: right;">3.248</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2011</td>
-<td style="text-align: right;">712.702</td>
-<td style="text-align: right;">84.475</td>
-<td style="text-align: right;">3.031</td>
-<td style="text-align: right;">728</td>
-<td style="text-align: right;">24.332</td>
+<td style="text-align: right;">159.802</td>
+<td style="text-align: right;">6.112</td>
+<td style="text-align: right;">3.342</td>
+<td style="text-align: right;">3.943</td>
+<td style="text-align: right;">4.363</td>
+<td style="text-align: right;">2.438</td>
+<td style="text-align: right;">4.070</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2012</td>
-<td style="text-align: right;">260.670</td>
-<td style="text-align: right;">11.460</td>
-<td style="text-align: right;">1.267</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">23.988</td>
+<td style="text-align: right;">63.807</td>
+<td style="text-align: right;">5.897</td>
+<td style="text-align: right;">693</td>
+<td style="text-align: right;">4.447</td>
+<td style="text-align: right;">4.488</td>
+<td style="text-align: right;">1.643</td>
+<td style="text-align: right;">5.906</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2013</td>
-<td style="text-align: right;">233.812</td>
-<td style="text-align: right;">10.480</td>
-<td style="text-align: right;">&lt;10</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">28.047</td>
+<td style="text-align: right;">60.781</td>
+<td style="text-align: right;">5.212</td>
+<td style="text-align: right;">3.578</td>
+<td style="text-align: right;">3.126</td>
+<td style="text-align: right;">3.141</td>
+<td style="text-align: right;">1.824</td>
+<td style="text-align: right;">9.941</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">2014</td>
-<td style="text-align: right;">69.196</td>
-<td style="text-align: right;">2.362</td>
-<td style="text-align: right;">&lt;10</td>
+<td style="text-align: right;">17.315</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">1.299</td>
+<td style="text-align: right;">1.448</td>
+<td style="text-align: right;">3.679</td>
+<td style="text-align: right;">28</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2015</td>
-<td style="text-align: right;">40.128</td>
-<td style="text-align: right;">143</td>
-<td style="text-align: right;">422</td>
+<td style="text-align: right;">11.098</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">0</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: right;">1.525</td>
+<td style="text-align: right;">1.645</td>
+<td style="text-align: right;">182</td>
+<td style="text-align: right;">1.128</td>
 </tr>
 </tbody>
 </table>
@@ -1676,14 +1907,16 @@ Tabla&nbsp;7.6: Registros de la tabla larga y motivos de pérdida por cohorte. L
 </figure>
 </div>
 </div>
-<p>Los valores no numéricos (entre el 0,4 y el 11,9 % según la cohorte) son sobre todo celdas vacías de tareas no aplicadas. Los tiempos registrados como 0 se tratan como perdidos. En la cohorte 2010 hay 20.025 registros sin edad asignada, que hay que revisar en el diccionario de sesiones.</p>
+<p>La limpieza ya no se hace en este capítulo: la hace la base con sus reglas (KR), y aquí solo se cuenta. Las marcas anulan el 4,5 % de los tiempos y el 3,4 % de los aciertos, sobre todo en la cohorte 2010 (tiempos que no son reales en RAN y letras, KR-01 a KR-03 y KR-17). Las aplicaciones con marca de registro (listas o claves repetidas) son 8. El papel de 2020/21 (23.619 aplicaciones) no trae tiempos y se cuenta en la muestra del capítulo, pero no en la muestra estándar del grupo (<a href="#tbl-flujo-base" class="quarto-xref">Tabla&nbsp;<span>7.2</span></a>).</p>
 </section>
 <section id="decisiones-y-pendientes" class="level2">
 <h2 class="anchored" data-anchor-id="decisiones-y-pendientes">Decisiones y pendientes</h2>
-<ol type="1">
-<li><strong>Condición Preleo (decidido el 02/11/2026).</strong> La fuente preferente es la información de Auxiliadora Sánchez: en la cohorte 2010, la clasificación de su tesis (19 colegios con Preleo y 11 sin él, con el rigor de aplicación); en la cohorte 2011, todos los niños son de Preleo. Implementado en la asignación v5. <strong>Decidido también (02/11/2026):</strong> la condición solo se aplica a los niños del seguimiento trimestral; la de quienes solo están en las evaluaciones amplias queda como «desconocida», porque sus colegios no figuran en el seguimiento de Preleo para su cohorte (asignación v6, <code>asignar_preleo_v6.R</code>; la tabla de 4.4 ya la usa). Revisar con Auxi también 2012 y las excepciones de 2013 y 2014.</li>
-<li><strong>Nombres de colegio (hecho).</strong> La v5 usa el emparejamiento de la v2 (por parecido y con comprobación manual) como colegio canónico: 65–72 colegios en las cohortes grandes y 31 en las pequeñas, frente a 79–96 nombres en la plataforma. Quedan entre 209 y 346 niños por cohorte sin colegio emparejado, sobre todo de colegios que solo están en las evaluaciones amplias.</li>
-<li><strong>Evaluaciones de 2020/21 y 2021/22 (hecho).</strong> 2021: batería TECLE en papel, sin tiempos. 2021/22: plataforma en tabletas, con tiempo límite. Falta decidir si se baremarán aparte y cómo se citan en los artículos que usan la lectura a los 8 años o más.</li>
+<ol start="0" type="1">
+<li><p><strong>Base 1.3 (10/12/2026).</strong> El capítulo se calcula sobre la base 1.3 con <code>cap4_estudio_normativo_v6.R</code>. Las versiones v4 y v5 del script quedan superadas. La v4 dejaba fuera el papel de 2020/21, que en la base no trae momento (INC-GEN-46). La v5 contaba dos veces a los niños con aplicaciones en dos cohortes (KR-60). Esos niños se asignan ahora a la cohorte de más aplicaciones. <strong>Propuesta, por confirmar.</strong></p></li>
+<li><p><strong>Condición Preleo (decidido el 02/11/2026).</strong> La fuente preferente es la información de Auxiliadora Sánchez: en la cohorte 2010, la clasificación de su tesis (19 colegios con Preleo y 11 sin él, con el rigor de aplicación); en la cohorte 2011, todos los niños son de Preleo. Hoy está en la base (DEC-001, DEC-003, DEC-004). <strong>Decidido también (02/11/2026):</strong> la condición solo se aplica a los niños del seguimiento trimestral; la de quienes solo están en las evaluaciones amplias queda como «desconocida», porque sus colegios no figuran en el seguimiento de Preleo para su cohorte. Revisar con Auxi también 2012 y las excepciones de 2013 y 2014.</p></li>
+<li><p><strong>Colegios (hecho).</strong> El colegio es el identificador seudonimizado de la base (<code>centro_id</code>): de 40 a 87 colegios por cohorte.</p></li>
+<li><p><strong>Evaluaciones de 2020/21 y 2021/22 (hecho).</strong> 2021: batería TECLE en papel, sin tiempos. 2021/22: plataforma en tabletas, con tiempo límite. Falta decidir si se baremarán aparte y cómo se citan en los artículos que usan la lectura a los 8 años o más. En la base 1.4 conviene dar trimestre al papel (INC-GEN-46).</p></li>
+<li><p><strong>Niños en dos cohortes (KR-60, abierta).</strong> Son 92 niños, posiblemente repetidores. Falta confirmar si lo son y, en ese caso, qué cohorte conservar.</p></li>
 </ol>
 
 
