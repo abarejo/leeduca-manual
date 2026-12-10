@@ -101,6 +101,5 @@ A fair test measures the same thing and makes the same errors in all groups. The
 - **How the manual is built:** foundations (this chapter, the [theoretical framework](marco-teorico.en.qmd) and the [new definition of dyslexia](definicion.en.qmd)), the platform and its antecedent, [the DIS-ESP battery](dis-esp.en.qmd), the normative study, the psychometric method and [how we estimate risk](riesgo.en.qmd).
 - **Task catalog and task sheets:** one task sheet per task, grouped by domain (reading, phonological processing, numerical cognition, oral language and attention), with its quality class.
 - **Research with the platform:** how to request the data and the advances coming from the group's studies.
-- **Report prototypes:** proposals for a [report by bands](informe-tramos.en.qmd), a [classroom report](https://abarejo.github.io/leeduca-manual/informe-aula.html) (*in Spanish*) and a [family report](https://abarejo.github.io/leeduca-manual/informe-familias.html) (*in Spanish*).
 - **Preleo:** the intervention program delivered in some of the schools.
 - **Technical summary:** a [summary in English](summary-en.qmd) for reviewers.

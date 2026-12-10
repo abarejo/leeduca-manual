@@ -58,9 +58,6 @@ book:
         - baremo-nivel-lector.en.qmd
         - criterio-woodcock.en.qmd
         - limites.en.qmd
-    - part: "Report prototypes"
-      chapters:
-        - informe-tramos.en.qmd
     - part: "Intervention programs"
       chapters:
         - preleo/programa.en.qmd
