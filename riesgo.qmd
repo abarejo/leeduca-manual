@@ -139,7 +139,7 @@ La guía del grupo para maestras de audición y lenguaje, Infantil y Primaria [@
 
 Para valorar el riesgo propone cuatro criterios, cada uno con un juicio de riesgo leve, moderado o grave: el **riesgo familiar** (con anamnesis y el cuestionario ATLAS), el **lenguaje oral** (primero la tríada fonológica: conciencia fonológica, denominación rápida y memoria verbal; después los componentes semántico, gramatical y prosódico), las **hipótesis visuales** y la **comorbilidad** con otros trastornos del neurodesarrollo (TDL, TDAH, discalculia y trastorno de la coordinación). Para la detección precoz, la evaluación directa de la lectura (ruta fonológica, ruta visual, velocidad y comprensión) **prevalece** como criterio para intensificar la enseñanza, aunque los demás criterios no confirmen el riesgo, y se gradúa con cortes en P10, P20 y P30.
 
-La plataforma y este manual recogen esa lógica: evaluación universal y repetida, varios indicadores en lugar de uno, la lectura directa como criterio principal desde 1.º y juicios graduados (ver [Tramos del informe](informe-tramos.qmd)). Lo que el manual añade es la estimación con datos: probabilidades calibradas, niveles de certeza y una zona «a vigilar».
+La plataforma y este manual recogen esa lógica: evaluación universal y repetida, varios indicadores en lugar de uno, la lectura directa como criterio principal desde 1.º y juicios graduados (ver [La zona «a vigilar»](avances.qmd#sec-vigilar)). Lo que el manual añade es la estimación con datos: probabilidades calibradas, niveles de certeza y una zona «a vigilar».
 
 ### Dónde encaja la plataforma
 

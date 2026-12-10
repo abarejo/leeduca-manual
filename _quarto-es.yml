@@ -187,11 +187,6 @@ book:
         - investigacion.qmd
         - avances.qmd
         - agenda.qmd
-    - part: "Prototipos de informe"
-      chapters:
-        - informe-tramos.qmd
-        - informe-aula.qmd
-        - informe-familias.qmd
     - part: "Programas de intervención"
       chapters:
         - preleo/programa.qmd

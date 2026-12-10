@@ -101,7 +101,6 @@ Una prueba justa mide lo mismo en todos los grupos y comete los mismos errores e
 - **Cómo está hecho el manual:** fundamentos (este capítulo, el [marco teórico](marco-teorico.qmd) y la [nueva definición de la dislexia](definicion.qmd)), la plataforma y su antecedente, [la batería DIS-ESP](dis-esp.qmd), el estudio normativo, el método psicométrico y [cómo estimamos el riesgo](riesgo.qmd).
 - **Catálogo y fichas de tareas:** una ficha por tarea, agrupadas por dominio (lectura, procesamiento fonológico, cognición numérica, lenguaje oral y atención), con su clase de calidad.
 - **Investigar con la plataforma:** cómo pedir los datos y los avances que vienen de los estudios del grupo.
-- **Prototipos de informe:** propuestas de [informe por tramos](informe-tramos.qmd), [de aula](informe-aula.qmd) y [para familias](informe-familias.qmd).
 - **Preleo:** el programa de intervención que se aplicó en parte de los colegios.
 - **Technical summary:** un [resumen en inglés](summary-en.qmd) para revisores.
 

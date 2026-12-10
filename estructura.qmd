@@ -117,7 +117,7 @@ Las mismas fichas, ordenadas por edad y con un núcleo mínimo propuesto para ca
 - **C.** Ítems y materiales de ejemplo.
 - **D.** Tareas de clase B y C: descripción y datos disponibles.
 - **E.** Diccionario de códigos de tarea y de sesión.
-- **F.** Modelo de informe para centros y familias (ver la parte «Prototipos de informe»: [tramos](informe-tramos.qmd), [informe de aula](informe-aula.qmd) e [informe para familias](informe-familias.qmd)).
+- **F.** Modelo de informe para centros y familias (los prototipos están en desarrollo interno del grupo y no se publican en el manual).
 - **G.** Fórmulas y código reproducible (R).
 - **H.** Glosario y referencias.
 
@@ -187,7 +187,7 @@ Lo que sigue son propuestas desde la psicometría para que el manual aporte algo
 11. **Argumento de validez explícito.** Para cada tarea, qué interpretaciones y usos están respaldados y cuáles no (cribar, seguir, diagnosticar, investigar). Con el semáforo CET-R, el usuario lo vería de un vistazo.
 12. **Transparencia y reutilización.** Código abierto, datos agregados descargables, un catálogo de tareas con textos para artículos en español e inglés (ver el [Catálogo de tareas](catalogo.qmd)), versiones del manual con DOI y un plan de análisis registrado antes de los estudios confirmatorios.
 
-**Avance a 08/11/2026.** Ya están en marcha en el manual: la propuesta 1 (probabilidades y [embudo de dos puertas](avances.qmd#sec-embudo)), la 2 (bandas de error, con la animación del [percentil que baila](avances.qmd#sec-baila) y la [zona «a vigilar»](avances.qmd#sec-vigilar)), la 7 (informes en lenguaje de aula, con el [prototipo de informe](informe-aula.qmd)), la 9 en parte (equivalencia e igualación entre formas en las fichas automáticas) y la 12 (código abierto y textos para artículos en el [catálogo](catalogo.qmd)).
+**Avance a 08/11/2026.** Ya están en marcha en el manual: la propuesta 1 (probabilidades y [embudo de dos puertas](avances.qmd#sec-embudo)), la 2 (bandas de error, con la animación del [percentil que baila](avances.qmd#sec-baila) y la [zona «a vigilar»](avances.qmd#sec-vigilar)), la 7 (informes en lenguaje de aula, con un prototipo de informe en desarrollo interno), la 9 en parte (equivalencia e igualación entre formas en las fichas automáticas) y la 12 (código abierto y textos para artículos en el [catálogo](catalogo.qmd)).
 
 ## Preguntas para el grupo
 
