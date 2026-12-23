@@ -59,13 +59,15 @@ Comprehension: correct responses to the EDICOLE questions (A: 2041, 10742, 4097;
 
 2,200 records with missing or negative times or times under 3 s were excluded, together with 646 with impossible speeds: more than 250 WCPM in lists or 300 WCPM in texts.
 
-**Update of October 19 (J. L. Luque): the two EDICOLE readings have different instructions.** In the first, children are asked to read quickly ("text read aloud"). In the second, they are asked to read slowly to answer questions ("reading for comprehension"). It is the same text: it has the same number of words and lines in both measures, in both form A and form B. This changes how reading for comprehension is interpreted:
+**Update of October 19 (J. L. Luque): the two EDICOLE readings have different instructions.** In the first, children are asked to read quickly ("text read aloud"). In the second, they are asked to read for understanding and answer questions ("reading for comprehension"). It is the same text: it has the same number of words and lines in both measures, in both form A and form B. This changes how reading for comprehension is interpreted:
 
-- **It is a rereading.** It comes out 15–30 WCPM faster even though children are asked to go slowly. Most likely familiarity with the text (a rereading effect) plays a role, and perhaps also silent reading.
+- **It is a rereading.** It comes out 15–30 WCPM faster even though children are not asked for speed. Most likely familiarity with the text (a rereading effect) plays a role, and perhaps also silent reading.
 - **It is not comparable with the silent reading of published norms**, which is always a first reading (§ 4 bis).
-- **The difference between the two readings is an implicit experiment.** It measures the gain from rereading and whether the child adjusts their speed to the task (E8, § 4 sexies).
+- **The difference between the two readings is an implicit experiment.** It measures how much speed changes on rereading. Whether that change reflects the child adjusting their reading to the task is a hypothesis to be tested (E8, § 4 sexies).
 
-It remains to be confirmed whether the second reading is silent and whether the child sees the questions before reading.
+**Correction of December 23, 2026.** This task sheet used to say that children are asked to read *slowly* in the second reading, following J. L. Luque's description of October 19. The written instruction on the platform (2044 and 2045) does not say so: it asks children to read the same story again, trying to understand it well. Both instructions announce questions; only the first asks for speed. What was said aloud in the schools remains to be confirmed.
+
+The order is always the same (first quickly, then for understanding), so the difference between the two readings mixes instruction with repetition. It remains to be confirmed whether the second reading is silent and whether the child sees the questions before reading.
 
 ## 1 bis. Sample
 
@@ -184,7 +186,7 @@ What it shows:
 - **Reading aloud, Grades 1, 2 and 4 match the meta-analysis.** In Grade 3 we are about 20 WCPM faster. There are three explanations, not mutually exclusive: the Grade 3 figure comes from a single cohort (2010, N = 140); our text is short (62–68 words) and simple; and our WCPM counts correct lines, not correct words, and Ripoll finds that measures in words per minute give higher values than those in words correct in Grades 1–3.
 - **Reading for comprehension is 15–25 WCPM faster than the silent reading in the meta-analysis, but the comparison is not valid.** According to J. L. Luque, it is the second reading of the same text (§ 1), whereas the meta-analysis covers first readings. Moreover, there are only 2–4 studies per grade there, and in our data the time ends when the child presses the key. For comparison with the literature, text read aloud (first reading) is used.
 - **PROLEC-R fits our lists.** In Grade 2, its "slow" category in word reading is equivalent to 26–33 WCPM; in our norms for 7.2, P10 is 25 and P25 is 37. For pseudowords, its Grade 2 "slow" is equivalent to 18–22 WCPM, between our P10 (16) and P25 (24). They are different tasks (40 words of varying length vs. 12 two-syllable words), but PROLEC-R "slowness" falls roughly at our P10–P20.
-- **The original EDICOLE is a silent reading test** administered in groups, according to the material in the test folder. On the platform, the same text is read twice with different instructions (quickly, and slowly to answer questions). It remains to be confirmed with the engineer whether the second reading is silent.
+- **The original EDICOLE is a silent reading test** administered in groups, according to the material in the test folder. On the platform, the same text is read twice with different instructions (quickly, and for understanding). It remains to be confirmed with the engineer whether the second reading is silent.
 
 The most relevant point for publication: Ripoll et al. (2020) point to the scarcity of speed data referring to a specific term as a major gap, and they find differences between terms in Grades 1 and 2. LEEDUCA has three measurements per school year, with Ns in the hundreds per time point. WCPM norms by term from Grade 1 to Grade 3 fill exactly that gap.
 
@@ -379,8 +381,8 @@ First measure at ages 6–7 against later poor comprehension. 2010 cohort.
 | E4 | "Too fast" reading in reading for comprehension as a sign that the child does not read the text (483 cases) | Implicit experiment | Times and comprehension accuracy |
 | E5 | α/ω and item-by-item time curve of the lists | Methodological | \_res and \_di data from the new platform |
 | E6 | Equate EDICOLE forms A and B and recover the new-platform times | Methodological | § 3; question to the engineer |
-| E7 | Words vs. pseudowords: lexical and sublexical routes in a transparent language | Theoretical | Both lists in the same children from age 5 to 8 |
-| E8 | Rereading and instruction: speed gain from the first reading ("quickly") to the second ("slowly, to understand") of the same text. Who adjusts speed to the task? Does that ability predict comprehension? | Implicit experiment | Both readings, with their times and comprehension accuracy, in the same children (2010, 2011) |
+| E7 | Words vs. pseudowords: lexical and sublexical routes in a transparent language (within study M49) | Theoretical | Both lists in the same children from age 6 to 8; at age 5 the lists are different |
+| E8 | Rereading (study M78): change in speed from the first reading ("quickly") to the second ("for understanding") of the same text. Is that change stable within each child? If so, is it related to comprehension? | Implicit experiment | Both readings, with their times and comprehension accuracy, in the same children (2010, 2011) |
 
 ::: {.callout-note}
 ## Continuous norms and floor effect (study M3, November 3, 2026)
@@ -397,7 +399,7 @@ Details in study M3 (group's internal workspace).
 **Pending:**
 
 - [ ] Confirm with the engineer how EDICOLE time is measured on the new platform (10737–10741).
-- [ ] Confirm with the engineer the procedure for the second EDICOLE reading: it is already known to be the same text with the instruction to read slowly (J. L. Luque, October 19). It remains to know whether it is silent and whether the child sees the questions first. Also the count for reading aloud: correct lines or words.
+- [ ] Confirm with the engineer the procedure for the second EDICOLE reading: it is the same text and the written instruction asks for reading for understanding. It remains to know whether children were also told to read slowly in the schools (J. L. Luque, October 19), whether it is silent and whether the child sees the questions first. Also the count for reading aloud: correct lines or words.
 - [ ] Equate forms A and B, or give norms by form.
 - [ ] Move the norms to age in months and include SES, as in the letters task sheet.
 - [ ] Predictive validity against comprehension and TECLE in later school years.

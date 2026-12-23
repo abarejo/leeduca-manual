@@ -57,13 +57,15 @@ Comprensión: aciertos en las preguntas de EDICOLE (A: 2041, 10742, 4097; B: 204
 
 Además de lo que ya deja fuera la base (marcas de datos, niños con menos de la mitad de las evaluaciones y centros con alertas de calidad), se excluyeron 8.026 registros sin tiempo válido: casi todos son textos EDICOLE de la plataforma nueva, cuyo tiempo la base marca como no fiable (KR-12). Ya no aparecen velocidades imposibles.
 
-**Actualización del 19/10 (Juan Luis): las dos lecturas de EDICOLE tienen instrucciones distintas.** En la primera se pide leer rápido («texto en voz alta»). En la segunda se pide leer despacio para contestar preguntas («lectura para comprender»). Es el mismo texto: tiene el mismo número de palabras y de líneas en las dos medidas, tanto en la forma A como en la B. Esto cambia cómo se interpreta la lectura para comprender:
+**Actualización del 19/10 (Juan Luis): las dos lecturas de EDICOLE tienen instrucciones distintas.** En la primera se pide leer rápido («texto en voz alta»). En la segunda se pide leer para comprender y contestar preguntas («lectura para comprender»). Es el mismo texto: tiene el mismo número de palabras y de líneas en las dos medidas, tanto en la forma A como en la B. Esto cambia cómo se interpreta la lectura para comprender:
 
-- **Es una relectura.** Sale 15–30 ppm más rápida aunque se pide ir despacio. Lo más probable es que pese la familiaridad con el texto (efecto de relectura), y quizá también que se lea en silencio.
+- **Es una relectura.** Sale 15–30 ppm más rápida aunque no se pide rapidez. Lo más probable es que pese la familiaridad con el texto (efecto de relectura), y quizá también que se lea en silencio.
 - **No es comparable con la lectura silenciosa de los baremos publicados**, que es siempre una primera lectura (§ 4 bis).
-- **La diferencia entre las dos lecturas es un experimento implícito.** Mide la ganancia por relectura y si el niño ajusta su velocidad a la tarea (E8, § 4 sexies).
+- **La diferencia entre las dos lecturas es un experimento implícito.** Mide cuánto cambia la velocidad al releer. Si ese cambio refleja que el niño ajusta su lectura a la tarea es una hipótesis por comprobar (E8, § 4 sexies).
 
-Queda por confirmar si la segunda lectura es en silencio y si el niño ve las preguntas antes de leer.
+**Corrección del 23/12/2026.** Esta ficha decía que en la segunda lectura se pide leer *despacio*, según la descripción de Juan Luis del 19/10. La instrucción escrita en la plataforma (2044 y 2045) no lo dice: pide volver a leer el mismo cuento tratando de comprenderlo bien. Las dos instrucciones avisan de que habrá preguntas; solo la primera pide rapidez. Queda por confirmar qué se decía de viva voz en los colegios.
+
+El orden es siempre el mismo (primero rápido, después para comprender), así que la diferencia entre las dos lecturas mezcla la instrucción con la repetición. Queda por confirmar si la segunda lectura es en silencio y si el niño ve las preguntas antes de leer.
 
 ## 1 bis. Muestra
 
@@ -182,7 +184,7 @@ Qué se ve:
 - **En voz alta, 1.º y 2.º coinciden con el metaanálisis.** En 3.º somos unas 20 ppm más rápidos. Hay tres explicaciones que no se excluyen: el dato de 3.º sale de una sola cohorte (2010, N = 149); nuestro texto es corto (62–68 palabras) y sencillo; y nuestra ppm cuenta líneas correctas, no palabras correctas, y Ripoll encuentra que las medidas en palabras por minuto dan valores más altos que las de palabras correctas en 1.º–3.º.
 - **La lectura para comprender es 15–25 ppm más rápida que la silenciosa del metaanálisis, pero la comparación no es válida.** Según Juan Luis, es la segunda lectura del mismo texto (§ 1), mientras que el metaanálisis recoge primeras lecturas. Además, allí solo hay 2–4 estudios por curso, y en nuestro dato el tiempo acaba cuando el niño pulsa. Para comparar con la literatura se usa el texto en voz alta (primera lectura).
 - **PROLEC-R encaja con nuestras listas.** En 2.º, su categoría «lento» en lectura de palabras equivale a 26–33 ppm; en nuestro baremo de 7.2, el P10 es 22 y el P25 es 33. En pseudopalabras, su «lento» de 2.º equivale a 18–22 ppm, entre nuestro P10 (13) y P25 (22). Son tareas distintas (40 palabras de longitud variable frente a 12 bisílabas), pero la «lentitud» de PROLEC-R cae más o menos en nuestro P10–P20.
-- **El original de EDICOLE es una prueba de lectura silenciosa** y de aplicación colectiva, según el material de la carpeta de pruebas. En la plataforma, el mismo texto se lee dos veces con instrucciones distintas (rápido y despacio para contestar). Queda confirmar con el ingeniero si la segunda lectura es en silencio.
+- **El original de EDICOLE es una prueba de lectura silenciosa** y de aplicación colectiva, según el material de la carpeta de pruebas. En la plataforma, el mismo texto se lee dos veces con instrucciones distintas (rápido y para comprender). Queda confirmar con el ingeniero si la segunda lectura es en silencio.
 
 Lo más relevante para publicar: Ripoll et al. (2020) señalan como «gran carencia» la escasez de datos de velocidad referidos a un trimestre concreto, y encuentran diferencias entre trimestres en 1.º y 2.º. LEEDUCA tiene tres mediciones por curso, con N de cientos por momento. Un baremo de ppm por trimestre de 1.º a 3.º cubre exactamente ese hueco.
 
@@ -380,8 +382,8 @@ Primera medida a 6–7 años frente a baja comprensión posterior. Cohorte 2010.
 | E4 | Lectura «demasiado rápida» en la lectura para comprender como señal de que el niño no lee el texto (483 casos) | Experimento implícito | Tiempos y aciertos de comprensión |
 | E5 | α/ω y curva de tiempos ítem a ítem de las listas | Metodológico | Datos \_res y \_di de la plataforma nueva |
 | E6 | Equiparar las formas A y B de EDICOLE y recuperar los tiempos de la plataforma nueva | Metodológico | § 3; pregunta al ingeniero |
-| E7 | Palabras frente a pseudopalabras: ruta léxica y subléxica en una lengua transparente | Teórico | Las dos listas en los mismos niños de 5 a 8 años |
-| E8 | Relectura e instrucción: ganancia de velocidad de la primera lectura («rápido») a la segunda («despacio para comprender») del mismo texto. ¿Quién ajusta la velocidad a la tarea? ¿Predice esa capacidad la comprensión? | Experimento implícito | Las dos lecturas, con sus tiempos y aciertos de comprensión, en los mismos niños (2010, 2011) |
+| E7 | Palabras frente a pseudopalabras: ruta léxica y subléxica en una lengua transparente (dentro del estudio M49) | Teórico | Las dos listas en los mismos niños de 6 a 8 años; a los 5 años las listas son otras |
+| E8 | Relectura (estudio M78): cambio de velocidad de la primera lectura («rápido») a la segunda («para comprender») del mismo texto. ¿Es estable ese cambio en cada niño? Si lo es, ¿se relaciona con la comprensión? | Experimento implícito | Las dos lecturas, con sus tiempos y aciertos de comprensión, en los mismos niños (2010, 2011) |
 
 ::: {.callout-note}
 ## Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
@@ -398,7 +400,7 @@ Detalle en el estudio M3.
 **Pendientes:**
 
 - [ ] Confirmar con el ingeniero cómo se mide el tiempo de EDICOLE en la plataforma nueva (10737–10741).
-- [ ] Confirmar con el ingeniero el procedimiento de la segunda lectura de EDICOLE: ya se sabe que es el mismo texto con instrucción de leer despacio (Juan Luis, 19/10). Falta saber si es en silencio y si el niño ve las preguntas antes. También el recuento de la lectura en voz alta: líneas correctas o palabras.
+- [ ] Confirmar con el ingeniero el procedimiento de la segunda lectura de EDICOLE: es el mismo texto y la instrucción escrita pide leer para comprender. Falta saber si en los colegios se pedía además leer despacio (Juan Luis, 19/10), si es en silencio y si el niño ve las preguntas antes. También el recuento de la lectura en voz alta: líneas correctas o palabras.
 - [ ] Equiparar las formas A y B, o dar un baremo por forma.
 - [ ] Pasar el baremo a edad en meses e incluir el ISE, como en la ficha de letras.
 - [ ] Validez predictiva frente a comprensión y TECLE de cursos posteriores.
