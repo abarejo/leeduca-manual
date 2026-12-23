@@ -2145,7 +2145,7 @@
     "href": "fichas/auto/LECTURA_RF_ESCRIBIR_LETRA_INICIAL.en.html#description",
     "title": "Initial letter identification",
     "section": "",
-    "text": "Codes\n1884 4047\n\n\nBattery\nLEEDUCA\n\n\nFormat\npictures on screen\n\n\nItems\n20 (1884) according to the platform\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child selects from 4 options the beginning letter of the name of the object presented on the screen.\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n1884 4047\n\n\nBattery\nLEEDUCA\n\n\nFormat\npictures on screen\n\n\nItems\n20 (1884) according to the platform\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child selects from 4 options the beginning letter of the name of the object presented on the screen.",
     "crumbs": [
       "Task sheets · Reading",
       "<span class='chapter-number'>26</span>  <span class='chapter-title'>Initial letter identification</span>"
@@ -2156,7 +2156,7 @@
     "href": "fichas/auto/LECTURA_RF_ESCRIBIR_LETRA_INICIAL.en.html#how-it-is-programmed-on-the-platform",
     "title": "Initial letter identification",
     "section": "How it is programmed on the platform",
-    "text": "How it is programmed on the platform\nThe platform is the reference: what the activity actually presents is what is measured. Configuration read from the activity itself on 23/10/2026 (without modifying it). Cell contents are in Spanish.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nName on the platform\nPresentation\nTest items\nPractice items\nExample items\nTime limit\nOrder\nScoring\nAge.term (label 3)\n\n\n\n\n1884\nEscribir Letra Inicial\nUn dibujo por pantalla\n20\n4\n—\n—\nfijo\nAciertos\n—\n\n\n\nDifferences from the dictionary or the instructions (in Spanish):\n\n1884. 4 de práctica + 20 de prueba; las instrucciones hablan de 5 opciones, pero la pantalla muestra 4.\n\nAge.term: provisional reading of the activity’s label 3 (3rd digit = age, 4th = term; 0 = annual), to be confirmed with the engineer.",
+    "text": "How it is programmed on the platform\nThe platform is the reference: what the activity actually presents is what is measured. Configuration read from the activity itself on 23/10/2026 (without modifying it). Cell contents are in Spanish.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nName on the platform\nPresentation\nTest items\nPractice items\nExample items\nTime limit\nOrder\nScoring\nAge.term (label 3)\n\n\n\n\n1884\nEscribir Letra Inicial\nUn dibujo por pantalla\n20\n4\n—\n—\nfijo\nAciertos\n—\n\n\n\nDifferences from the dictionary or the instructions (in Spanish):\n\n1884. 4 de práctica + 20 de prueba; las instrucciones hablan de 5 opciones, pero la pantalla muestra 4.\n\nAge.term: provisional reading of the activity’s label 3 (3rd digit = age, 4th = term; 0 = annual), to be confirmed with the engineer.\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1884 · Escribir Letra Inicial",
     "crumbs": [
       "Task sheets · Reading",
       "<span class='chapter-number'>26</span>  <span class='chapter-title'>Initial letter identification</span>"
@@ -3982,7 +3982,18 @@
     "href": "fichas/auto/LEC_DECLEX_PAL_1sil.en.html#description",
     "title": "Lexical decision, word-biased (monosyllabic)",
     "section": "",
-    "text": "Codes\n10757\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n10757\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)",
+    "crumbs": [
+      "Task sheets · Reading",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lexical decision, word-biased (monosyllabic)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PAL_1sil.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/LEC_DECLEX_PAL_1sil.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Lexical decision, word-biased (monosyllabic)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n10757",
     "crumbs": [
       "Task sheets · Reading",
       "<span class='chapter-number'>41</span>  <span class='chapter-title'>Lexical decision, word-biased (monosyllabic)</span>"
@@ -4092,7 +4103,18 @@
     "href": "fichas/auto/LEC_DECLEX_PAL_2sil.en.html#description",
     "title": "Lexical decision, word-biased (disyllabic)",
     "section": "",
-    "text": "Codes\n10680\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n10680\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)",
+    "crumbs": [
+      "Task sheets · Reading",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lexical decision, word-biased (disyllabic)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PAL_2sil.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/LEC_DECLEX_PAL_2sil.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Lexical decision, word-biased (disyllabic)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n10680",
     "crumbs": [
       "Task sheets · Reading",
       "<span class='chapter-number'>42</span>  <span class='chapter-title'>Lexical decision, word-biased (disyllabic)</span>"
@@ -4202,7 +4224,18 @@
     "href": "fichas/auto/LEC_DECLEX_PAL_3sil.en.html#description",
     "title": "Lexical decision, word-biased (trisyllabic)",
     "section": "",
-    "text": "Codes\n10683\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n10683\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)",
+    "crumbs": [
+      "Task sheets · Reading",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lexical decision, word-biased (trisyllabic)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PAL_3sil.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/LEC_DECLEX_PAL_3sil.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Lexical decision, word-biased (trisyllabic)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n10683",
     "crumbs": [
       "Task sheets · Reading",
       "<span class='chapter-number'>43</span>  <span class='chapter-title'>Lexical decision, word-biased (trisyllabic)</span>"
@@ -4312,7 +4345,18 @@
     "href": "fichas/auto/LEC_DECLEX_PAL_4sil.en.html#description",
     "title": "Lexical decision, word-biased (four-syllable)",
     "section": "",
-    "text": "Codes\n10685\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n10685\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)",
+    "crumbs": [
+      "Task sheets · Reading",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lexical decision, word-biased (four-syllable)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PAL_4sil.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/LEC_DECLEX_PAL_4sil.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Lexical decision, word-biased (four-syllable)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n10685",
     "crumbs": [
       "Task sheets · Reading",
       "<span class='chapter-number'>44</span>  <span class='chapter-title'>Lexical decision, word-biased (four-syllable)</span>"
@@ -4422,7 +4466,18 @@
     "href": "fichas/auto/LEC_DECLEX_PSEUDO_1sil.en.html#description",
     "title": "Lexical decision, pseudoword-biased (monosyllabic)",
     "section": "",
-    "text": "Codes\n10758\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n10758\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)",
+    "crumbs": [
+      "Task sheets · Reading",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>Lexical decision, pseudoword-biased (monosyllabic)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PSEUDO_1sil.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/LEC_DECLEX_PSEUDO_1sil.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Lexical decision, pseudoword-biased (monosyllabic)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n10758",
     "crumbs": [
       "Task sheets · Reading",
       "<span class='chapter-number'>45</span>  <span class='chapter-title'>Lexical decision, pseudoword-biased (monosyllabic)</span>"
@@ -4532,7 +4587,18 @@
     "href": "fichas/auto/LEC_DECLEX_PSEUDO_2sil.en.html#description",
     "title": "Lexical decision, pseudoword-biased (disyllabic)",
     "section": "",
-    "text": "Codes\n10681\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n10681\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)",
+    "crumbs": [
+      "Task sheets · Reading",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Lexical decision, pseudoword-biased (disyllabic)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PSEUDO_2sil.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/LEC_DECLEX_PSEUDO_2sil.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Lexical decision, pseudoword-biased (disyllabic)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n10681",
     "crumbs": [
       "Task sheets · Reading",
       "<span class='chapter-number'>46</span>  <span class='chapter-title'>Lexical decision, pseudoword-biased (disyllabic)</span>"
@@ -4642,7 +4708,18 @@
     "href": "fichas/auto/LEC_DECLEX_PSEUDO_3sil.en.html#description",
     "title": "Lexical decision, pseudoword-biased (trisyllabic)",
     "section": "",
-    "text": "Codes\n10684\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n10684\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)",
+    "crumbs": [
+      "Task sheets · Reading",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Lexical decision, pseudoword-biased (trisyllabic)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PSEUDO_3sil.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/LEC_DECLEX_PSEUDO_3sil.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Lexical decision, pseudoword-biased (trisyllabic)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n10684",
     "crumbs": [
       "Task sheets · Reading",
       "<span class='chapter-number'>47</span>  <span class='chapter-title'>Lexical decision, pseudoword-biased (trisyllabic)</span>"
@@ -4752,7 +4829,18 @@
     "href": "fichas/auto/LEC_DECLEX_PSEUDO_4sil.en.html#description",
     "title": "Lexical decision, pseudoword-biased (four-syllable)",
     "section": "",
-    "text": "Codes\n10686\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n10686\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n45\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI. (Spanish)",
+    "crumbs": [
+      "Task sheets · Reading",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>Lexical decision, pseudoword-biased (four-syllable)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PSEUDO_4sil.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/LEC_DECLEX_PSEUDO_4sil.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Lexical decision, pseudoword-biased (four-syllable)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n10686",
     "crumbs": [
       "Task sheets · Reading",
       "<span class='chapter-number'>48</span>  <span class='chapter-title'>Lexical decision, pseudoword-biased (four-syllable)</span>"
@@ -4862,7 +4950,18 @@
     "href": "fichas/auto/LEC_HOMOGRAFOS.en.html#description",
     "title": "Homographs",
     "section": "",
-    "text": "Codes\n10746\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n180\n\n\nTask family\nG · Comprehension\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nEn esta tarea, vas a leer oraciones. Cuando termines de leer una oración, clica sobre ella. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n10746\n\n\nBattery\n—\n\n\nFormat\nforced choice\n\n\nItems\n180\n\n\nTask family\nG · Comprehension\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nEn esta tarea, vas a leer oraciones. Cuando termines de leer una oración, clica sobre ella. (Spanish)",
+    "crumbs": [
+      "Task sheets · Reading",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Homographs</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_HOMOGRAFOS.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/LEC_HOMOGRAFOS.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Homographs",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n10746",
     "crumbs": [
       "Task sheets · Reading",
       "<span class='chapter-number'>49</span>  <span class='chapter-title'>Homographs</span>"
@@ -4979,6 +5078,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/LEC_PSEUDO_1sil.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/LEC_PSEUDO_1sil.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Pseudoword reading: one syllable",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n70",
+    "crumbs": [
+      "Task sheets · Reading",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Pseudoword reading: one syllable</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/LEC_PSEUDO_1sil.en.html#theoretical-framework",
     "href": "fichas/auto/LEC_PSEUDO_1sil.en.html#theoretical-framework",
     "title": "Pseudoword reading: one syllable",
@@ -5083,6 +5193,17 @@
     "title": "Medium-complexity syllable reading",
     "section": "",
     "text": "Codes\n89\n\n\nBattery\nLEEDUCA\n\n\nFormat\nreading aloud\n\n\nItems\n30\n\n\nTask family\nC · Oral reading fluency\n\n\nScore\nCorrect responses per minute\n\n\nInstructions (platform)\nThe child reads the syllables presented one by one on the screen. If the child mistakes or delays more than 5ss, the answer is scored as error.",
+    "crumbs": [
+      "Task sheets · Reading",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>Medium-complexity syllable reading</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_SILABAS_MEDIA.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/LEC_SILABAS_MEDIA.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Medium-complexity syllable reading",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n89",
     "crumbs": [
       "Task sheets · Reading",
       "<span class='chapter-number'>51</span>  <span class='chapter-title'>Medium-complexity syllable reading</span>"
@@ -5808,7 +5929,7 @@
     "href": "fichas/auto/CF_SEGMENTACION_FONEMICA.en.html#description",
     "title": "Phoneme segmentation",
     "section": "",
-    "text": "Codes\n1890 2017\n\n\nBattery\nLEEDUCA\n\n\nFormat\npictures on screen\n\n\nItems\n10 (1890) according to the platform\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child selects from different options (2, 3, 4, 5 or 6) the number of sounds in monosyllabic and disyllabic words pronounced by the experimenter when the picture appears on the screen. luna (moon), ratón (mouse), sol (sun).\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n1890 2017\n\n\nBattery\nLEEDUCA\n\n\nFormat\npictures on screen\n\n\nItems\n10 (1890) according to the platform\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child selects from different options (2, 3, 4, 5 or 6) the number of sounds in monosyllabic and disyllabic words pronounced by the experimenter when the picture appears on the screen. luna (moon), ratón (mouse), sol (sun).",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>58</span>  <span class='chapter-title'>Phoneme segmentation</span>"
@@ -5819,7 +5940,7 @@
     "href": "fichas/auto/CF_SEGMENTACION_FONEMICA.en.html#how-it-is-programmed-on-the-platform",
     "title": "Phoneme segmentation",
     "section": "How it is programmed on the platform",
-    "text": "How it is programmed on the platform\nThe platform is the reference: what the activity actually presents is what is measured. Configuration read from the activity itself on 23/10/2026 (without modifying it). Cell contents are in Spanish.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nName on the platform\nPresentation\nTest items\nPractice items\nExample items\nTime limit\nOrder\nScoring\nAge.term (label 3)\n\n\n\n\n1890\nSegmentar en fonemas\nUn dibujo por pantalla\n10\n4\n—\n—\nfijo\nAciertos\n5, 5.3, 6, 6.1, 6.2, 7.2\n\n\n\nDifferences from the dictionary or the instructions (in Spanish):\n\n1890. 4 de entrenamiento + 10 de prueba (3–5 fonemas).\n\nAge.term: provisional reading of the activity’s label 3 (3rd digit = age, 4th = term; 0 = annual), to be confirmed with the engineer.",
+    "text": "How it is programmed on the platform\nThe platform is the reference: what the activity actually presents is what is measured. Configuration read from the activity itself on 23/10/2026 (without modifying it). Cell contents are in Spanish.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nName on the platform\nPresentation\nTest items\nPractice items\nExample items\nTime limit\nOrder\nScoring\nAge.term (label 3)\n\n\n\n\n1890\nSegmentar en fonemas\nUn dibujo por pantalla\n10\n4\n—\n—\nfijo\nAciertos\n5, 5.3, 6, 6.1, 6.2, 7.2\n\n\n\nDifferences from the dictionary or the instructions (in Spanish):\n\n1890. 4 de entrenamiento + 10 de prueba (3–5 fonemas).\n\nAge.term: provisional reading of the activity’s label 3 (3rd digit = age, 4th = term; 0 = annual), to be confirmed with the engineer.\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1890 · Segmentar en fonemas",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>58</span>  <span class='chapter-title'>Phoneme segmentation</span>"
@@ -6534,7 +6655,7 @@
     "href": "fichas/auto/CF_SUPRESION_SILABA_INICIAL.en.html#description",
     "title": "Initial syllable deletion",
     "section": "",
-    "text": "Codes\n1551\n\n\nBattery\nLEEDUCA\n\n\nFormat\npictures on screen\n\n\nItems\n9 (1551) according to the platform\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child was instructed to delete a speech sound and to provide the remaining word or pseudoword. Correct responses, errors and time were recorded.\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n1551\n\n\nBattery\nLEEDUCA\n\n\nFormat\npictures on screen\n\n\nItems\n9 (1551) according to the platform\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child was instructed to delete a speech sound and to provide the remaining word or pseudoword. Correct responses, errors and time were recorded.",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>64</span>  <span class='chapter-title'>Initial syllable deletion</span>"
@@ -6545,7 +6666,7 @@
     "href": "fichas/auto/CF_SUPRESION_SILABA_INICIAL.en.html#how-it-is-programmed-on-the-platform",
     "title": "Initial syllable deletion",
     "section": "How it is programmed on the platform",
-    "text": "How it is programmed on the platform\nThe platform is the reference: what the activity actually presents is what is measured. Configuration read from the activity itself on 22/10/2026 (without modifying it). Cell contents are in Spanish.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nName on the platform\nPresentation\nTest items\nPractice items\nExample items\nTime limit\nOrder\nScoring\nAge.term (label 3)\n\n\n\n\n1551\nSupresión sílaba inicial\nImagen; el evaluador marca acierto/error\n9\n1\npráctica: pepino → pino; prueba: zapato\nsin límite\nfijo\nAciertos\n4, 4.2, 4.3, 5, 5.1\n\n\n\nDifferences from the dictionary or the instructions (in Spanish):\n\n1551. Las instrucciones anuncian 10 ítems, pero la actividad tiene 9 de prueba y 1 de práctica (falta un ítem y otro cambia de nombre). El diccionario registraba 10 y el máximo observado es 11 porque la plataforma suma la práctica: hay que restarla.\n\nAge.term: provisional reading of the activity’s label 3 (3rd digit = age, 4th = term; 0 = annual), to be confirmed with the engineer.",
+    "text": "How it is programmed on the platform\nThe platform is the reference: what the activity actually presents is what is measured. Configuration read from the activity itself on 22/10/2026 (without modifying it). Cell contents are in Spanish.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nName on the platform\nPresentation\nTest items\nPractice items\nExample items\nTime limit\nOrder\nScoring\nAge.term (label 3)\n\n\n\n\n1551\nSupresión sílaba inicial\nImagen; el evaluador marca acierto/error\n9\n1\npráctica: pepino → pino; prueba: zapato\nsin límite\nfijo\nAciertos\n4, 4.2, 4.3, 5, 5.1\n\n\n\nDifferences from the dictionary or the instructions (in Spanish):\n\n1551. Las instrucciones anuncian 10 ítems, pero la actividad tiene 9 de prueba y 1 de práctica (falta un ítem y otro cambia de nombre). El diccionario registraba 10 y el máximo observado es 11 porque la plataforma suma la práctica: hay que restarla.\n\nAge.term: provisional reading of the activity’s label 3 (3rd digit = age, 4th = term; 0 = annual), to be confirmed with the engineer.\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1551 · Supresión sílaba inicial",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>64</span>  <span class='chapter-title'>Initial syllable deletion</span>"
@@ -6655,7 +6776,7 @@
     "href": "fichas/auto/CF_SUPRESION_SILABA_JA_TODAS_POSIC.en.html#description",
     "title": "Deletion of the syllable /xa/",
     "section": "",
-    "text": "Codes\n1886\n\n\nBattery\nLEEDUCA\n\n\nFormat\npictures on screen\n\n\nItems\n9 (1886) according to the platform\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child was instructed to delete a speech sound and to provide the remaining word or pseudoword. Correct responses, errors and time were recorded.\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n1886\n\n\nBattery\nLEEDUCA\n\n\nFormat\npictures on screen\n\n\nItems\n9 (1886) according to the platform\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child was instructed to delete a speech sound and to provide the remaining word or pseudoword. Correct responses, errors and time were recorded.",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>65</span>  <span class='chapter-title'>Deletion of the syllable /xa/</span>"
@@ -6666,7 +6787,7 @@
     "href": "fichas/auto/CF_SUPRESION_SILABA_JA_TODAS_POSIC.en.html#how-it-is-programmed-on-the-platform",
     "title": "Deletion of the syllable /xa/",
     "section": "How it is programmed on the platform",
-    "text": "How it is programmed on the platform\nThe platform is the reference: what the activity actually presents is what is measured. Configuration read from the activity itself on 23/10/2026 (without modifying it). Cell contents are in Spanish.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nName on the platform\nPresentation\nTest items\nPractice items\nExample items\nTime limit\nOrder\nScoring\nAge.term (label 3)\n\n\n\n\n1886\nOmitir sílabas\nUn dibujo por pantalla\n9\n3\n—\n—\nfijo\nAciertos\n6\n\n\n\nDifferences from the dictionary or the instructions (in Spanish):\n\n1886. 3 de entrenamiento + 9 de prueba.\n\nAge.term: provisional reading of the activity’s label 3 (3rd digit = age, 4th = term; 0 = annual), to be confirmed with the engineer.",
+    "text": "How it is programmed on the platform\nThe platform is the reference: what the activity actually presents is what is measured. Configuration read from the activity itself on 23/10/2026 (without modifying it). Cell contents are in Spanish.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nName on the platform\nPresentation\nTest items\nPractice items\nExample items\nTime limit\nOrder\nScoring\nAge.term (label 3)\n\n\n\n\n1886\nOmitir sílabas\nUn dibujo por pantalla\n9\n3\n—\n—\nfijo\nAciertos\n6\n\n\n\nDifferences from the dictionary or the instructions (in Spanish):\n\n1886. 3 de entrenamiento + 9 de prueba.\n\nAge.term: provisional reading of the activity’s label 3 (3rd digit = age, 4th = term; 0 = annual), to be confirmed with the engineer.\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1886 · Omitir sílabas",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>65</span>  <span class='chapter-title'>Deletion of the syllable /xa/</span>"
@@ -7392,7 +7513,7 @@
     "href": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_1_4_CV.en.html#how-it-is-programmed-on-the-platform",
     "title": "Verbal short-term memory (1<U+2013>4 CV syllables)",
     "section": "How it is programmed on the platform",
-    "text": "How it is programmed on the platform\nThe platform is the reference: what the activity actually presents is what is measured. Configuration read from the activity itself on 28/10/2026 (without modifying it). Cell contents are in Spanish.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nName on the platform\nPresentation\nTest items\nPractice items\nExample items\nTime limit\nOrder\nScoring\nAge.term (label 3)\n\n\n\n\n2095\nMemoria Verbal\nEstímulos grabados con auriculares; el niño no ve la pantalla\n12\n0\n—\n—\nfijo\nAciertos\n4.1, 4.2, 4.3, 5.1, 5.2, 5.3\n\n\n\nDifferences from the dictionary or the instructions (in Spanish):\n\n2095. 12 secuencias grabadas (1–4 sílabas), con auriculares.\n\nAge.term: provisional reading of the activity’s label 3 (3rd digit = age, 4th = term; 0 = annual), to be confirmed with the engineer.",
+    "text": "How it is programmed on the platform\nThe platform is the reference: what the activity actually presents is what is measured. Configuration read from the activity itself on 28/10/2026 (without modifying it). Cell contents are in Spanish.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nName on the platform\nPresentation\nTest items\nPractice items\nExample items\nTime limit\nOrder\nScoring\nAge.term (label 3)\n\n\n\n\n2095\nMemoria Verbal\nEstímulos grabados con auriculares; el niño no ve la pantalla\n12\n0\n—\n—\nfijo\nAciertos\n4.1, 4.2, 4.3, 5.1, 5.2, 5.3\n\n\n\nDifferences from the dictionary or the instructions (in Spanish):\n\n2095. 12 secuencias grabadas (1–4 sílabas), con auriculares.\n\nAge.term: provisional reading of the activity’s label 3 (3rd digit = age, 4th = term; 0 = annual), to be confirmed with the engineer.\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n2095 · Memoria Verbal",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>71</span>  <span class='chapter-title'>Verbal short-term memory (1<U+2013>4 CV syllables)</span>"
@@ -7509,6 +7630,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_CORTO_PLAZO_COMPLETA.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_CORTO_PLAZO_COMPLETA.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Verbal short-term memory (full)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n3889",
+    "crumbs": [
+      "Task sheets · Phonological skills",
+      "<span class='chapter-number'>72</span>  <span class='chapter-title'>Verbal short-term memory (full)</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_CORTO_PLAZO_COMPLETA.en.html#theoretical-framework",
     "href": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_CORTO_PLAZO_COMPLETA.en.html#theoretical-framework",
     "title": "Verbal short-term memory (full)",
@@ -7613,6 +7745,17 @@
     "title": "Verbal short-term memory (1<U+2013>5 CVC syllables)",
     "section": "",
     "text": "Codes\n2261\n\n\nBattery\nDIS-ESP\n\n\nFormat\nauditory stimuli\n\n\nItems\n—\n\n\nTask family\nF · Span and memory\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nINSTRUCCIONES: El alumno/a no puede ver la pantalla del ordenador Con auriculares La prueba consta de 15 ítems. Los tres primeros ítems son una sola sílaba cada uno, los tres siguientes son series de dos sílabas, los tres que siguen tienen tres sílabas, las siguientes cuatro sílabas y los tres últimos constan de cinco silabas cada uno. (Spanish)",
+    "crumbs": [
+      "Task sheets · Phonological skills",
+      "<span class='chapter-number'>73</span>  <span class='chapter-title'>Verbal short-term memory (1<U+2013>5 CVC syllables)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_CVC_1_5.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_CVC_1_5.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Verbal short-term memory (1<U+2013>5 CVC syllables)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n2261",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>73</span>  <span class='chapter-title'>Verbal short-term memory (1<U+2013>5 CVC syllables)</span>"
@@ -7843,7 +7986,18 @@
     "href": "fichas/auto/RAN_OBJETOS_FONEMA.en.html#description",
     "title": "Rapid automatized naming: objects sharing a phoneme",
     "section": "",
-    "text": "Codes\n1866 1868 1925 1926\n\n\nBattery\nLEEDUCA\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nB · Rapid naming\n\n\nScore\nTime (s; lower is better)\n\n\nInstructions (platform)\nEn la pantalla aparece una plantilla con 5 filas que contienen 5 imágenes que se van repitiendo en cada fila, aunque variando el orden. La tarea consiste en nombrar las imágenes tan rápido como se pueda de izquierda a derecha, fila tras fila sin interrupción, tratando de no equivocarse. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n1866 1868 1925 1926\n\n\nBattery\nLEEDUCA\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nB · Rapid naming\n\n\nScore\nTime (s; lower is better)\n\n\nInstructions (platform)\nEn la pantalla aparece una plantilla con 5 filas que contienen 5 imágenes que se van repitiendo en cada fila, aunque variando el orden. La tarea consiste en nombrar las imágenes tan rápido como se pueda de izquierda a derecha, fila tras fila sin interrupción, tratando de no equivocarse. (Spanish)",
+    "crumbs": [
+      "Task sheets · Phonological skills",
+      "<span class='chapter-number'>75</span>  <span class='chapter-title'>Rapid automatized naming: objects sharing a phoneme</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/RAN_OBJETOS_FONEMA.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/RAN_OBJETOS_FONEMA.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Rapid automatized naming: objects sharing a phoneme",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1925",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>75</span>  <span class='chapter-title'>Rapid automatized naming: objects sharing a phoneme</span>"
@@ -7953,7 +8107,18 @@
     "href": "fichas/auto/RAN_OBJETOS_REPETIDOS_CORTOS.en.html#description",
     "title": "Rapid automatized naming: repeated short objects",
     "section": "",
-    "text": "Codes\n1893 2094 530\n\n\nBattery\nLEEDUCA and DIS-ESP\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nB · Rapid naming\n\n\nScore\nTime (s; lower is better)\n\n\nInstructions (platform)\nEn la pantalla van a aparecer dibujos que el sujeto debe nombrar lo más rápido que pueda. Cuando la respuesta sea correcta, debes marcarlo con el botón izquierdo del ratón, cuando sea incorrecta con el derecho. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n1893 2094 530\n\n\nBattery\nLEEDUCA and DIS-ESP\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nB · Rapid naming\n\n\nScore\nTime (s; lower is better)\n\n\nInstructions (platform)\nEn la pantalla van a aparecer dibujos que el sujeto debe nombrar lo más rápido que pueda. Cuando la respuesta sea correcta, debes marcarlo con el botón izquierdo del ratón, cuando sea incorrecta con el derecho. (Spanish)",
+    "crumbs": [
+      "Task sheets · Phonological skills",
+      "<span class='chapter-number'>76</span>  <span class='chapter-title'>Rapid automatized naming: repeated short objects</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/RAN_OBJETOS_REPETIDOS_CORTOS.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/RAN_OBJETOS_REPETIDOS_CORTOS.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Rapid automatized naming: repeated short objects",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1893",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>76</span>  <span class='chapter-title'>Rapid automatized naming: repeated short objects</span>"
@@ -8063,7 +8228,18 @@
     "href": "fichas/auto/RAN_OBJETOS_REPETIDOS_LARGOS.en.html#description",
     "title": "Rapid automatized naming: repeated long objects",
     "section": "",
-    "text": "Codes\n1945\n\n\nBattery\nDIS-ESP\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nB · Rapid naming\n\n\nScore\nTime (s; lower is better)\n\n\nInstructions (platform)\nLa tarea consiste en nombrar los objetos que aparecen en la pantalla lo más rápido que se pueda, tratando de no equivocarse. Se presenta una plantilla con 3 filas de 6 imágenes. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n1945\n\n\nBattery\nDIS-ESP\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nB · Rapid naming\n\n\nScore\nTime (s; lower is better)\n\n\nInstructions (platform)\nLa tarea consiste en nombrar los objetos que aparecen en la pantalla lo más rápido que se pueda, tratando de no equivocarse. Se presenta una plantilla con 3 filas de 6 imágenes. (Spanish)",
+    "crumbs": [
+      "Task sheets · Phonological skills",
+      "<span class='chapter-number'>77</span>  <span class='chapter-title'>Rapid automatized naming: repeated long objects</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/RAN_OBJETOS_REPETIDOS_LARGOS.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/RAN_OBJETOS_REPETIDOS_LARGOS.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Rapid automatized naming: repeated long objects",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1945",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>77</span>  <span class='chapter-title'>Rapid automatized naming: repeated long objects</span>"
@@ -8173,7 +8349,18 @@
     "href": "fichas/auto/RAN_OBJETOS_SILABA.en.html#description",
     "title": "Rapid automatized naming: objects sharing a syllable",
     "section": "",
-    "text": "Codes\n1923 1924\n\n\nBattery\nLEEDUCA\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nB · Rapid naming\n\n\nScore\nTime (s; lower is better)\n\n\nInstructions (platform)\nLa tarea consiste en nombrar los objetos que aparecen en la pantalla lo más rápido que se pueda, pero tratando de no equivocarse. Se presenta una plantilla con 5 filas de 5 imágenes. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n1923 1924\n\n\nBattery\nLEEDUCA\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nB · Rapid naming\n\n\nScore\nTime (s; lower is better)\n\n\nInstructions (platform)\nLa tarea consiste en nombrar los objetos que aparecen en la pantalla lo más rápido que se pueda, pero tratando de no equivocarse. Se presenta una plantilla con 5 filas de 5 imágenes. (Spanish)",
+    "crumbs": [
+      "Task sheets · Phonological skills",
+      "<span class='chapter-number'>78</span>  <span class='chapter-title'>Rapid automatized naming: objects sharing a syllable</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/RAN_OBJETOS_SILABA.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/RAN_OBJETOS_SILABA.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Rapid automatized naming: objects sharing a syllable",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1923",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>78</span>  <span class='chapter-title'>Rapid automatized naming: objects sharing a syllable</span>"
@@ -8283,7 +8470,18 @@
     "href": "fichas/auto/RAN_OBJETOS_VARIADOS_CORTOS.en.html#description",
     "title": "Rapid automatized naming: varied short objects",
     "section": "",
-    "text": "Codes\n1891 529\n\n\nBattery\nLEEDUCA and DIS-ESP\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nB · Rapid naming\n\n\nScore\nTime (s; lower is better)\n\n\nInstructions (platform)\nEn la pantalla van a aparecer dibujos que los sujetos deben nombrar lo más rápido que puedan. Cuando la respuesta sea correcta, debes marcarlo con el botón izquierdo del ratón, cuando sea incorrecta con el derecho. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n1891 529\n\n\nBattery\nLEEDUCA and DIS-ESP\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nB · Rapid naming\n\n\nScore\nTime (s; lower is better)\n\n\nInstructions (platform)\nEn la pantalla van a aparecer dibujos que los sujetos deben nombrar lo más rápido que puedan. Cuando la respuesta sea correcta, debes marcarlo con el botón izquierdo del ratón, cuando sea incorrecta con el derecho. (Spanish)",
+    "crumbs": [
+      "Task sheets · Phonological skills",
+      "<span class='chapter-number'>79</span>  <span class='chapter-title'>Rapid automatized naming: varied short objects</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/RAN_OBJETOS_VARIADOS_CORTOS.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/RAN_OBJETOS_VARIADOS_CORTOS.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Rapid automatized naming: varied short objects",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1891",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>79</span>  <span class='chapter-title'>Rapid automatized naming: varied short objects</span>"
@@ -8393,7 +8591,18 @@
     "href": "fichas/auto/RAN_OBJETOS_VARIADOS_LARGOS.en.html#description",
     "title": "Rapid automatized naming: varied long objects",
     "section": "",
-    "text": "Codes\n1946 531\n\n\nBattery\nLEEDUCA and DIS-ESP\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nB · Rapid naming\n\n\nScore\nTime (s; lower is better)\n\n\nInstructions (platform)\nEn la pantalla van a aparecer dibujos que el niño debe nombrar lo más rápido que pueda. Cuando la respuesta sea correcta, debes marcarlo con el botón izquierdo del ratón, cuando sea incorrecta con el derecho. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n1946 531\n\n\nBattery\nLEEDUCA and DIS-ESP\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nB · Rapid naming\n\n\nScore\nTime (s; lower is better)\n\n\nInstructions (platform)\nEn la pantalla van a aparecer dibujos que el niño debe nombrar lo más rápido que pueda. Cuando la respuesta sea correcta, debes marcarlo con el botón izquierdo del ratón, cuando sea incorrecta con el derecho. (Spanish)",
+    "crumbs": [
+      "Task sheets · Phonological skills",
+      "<span class='chapter-number'>80</span>  <span class='chapter-title'>Rapid automatized naming: varied long objects</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/RAN_OBJETOS_VARIADOS_LARGOS.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/RAN_OBJETOS_VARIADOS_LARGOS.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Rapid automatized naming: varied long objects",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1946",
     "crumbs": [
       "Task sheets · Phonological skills",
       "<span class='chapter-number'>80</span>  <span class='chapter-title'>Rapid automatized naming: varied long objects</span>"
@@ -8624,7 +8833,18 @@
     "href": "fichas/auto/L_ORAL_FON_FLUIDEZ_FONOLOGICA.en.html#description",
     "title": "Phonemic verbal fluency",
     "section": "",
-    "text": "Codes\n2028\n\n\nBattery\nDIS-ESP\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nINSTRUCCIONES: La prueba consiste en medir cuántas palabras que comience por el mismo fonema puede decir el niño o la niña en 30 segundos. Para ello, colocaremos al sujeto de forma que no vea la pantalla del ordenador. (Spanish)\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n2028\n\n\nBattery\nDIS-ESP\n\n\nFormat\nrapid naming of a series\n\n\nItems\n—\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nINSTRUCCIONES: La prueba consiste en medir cuántas palabras que comience por el mismo fonema puede decir el niño o la niña en 30 segundos. Para ello, colocaremos al sujeto de forma que no vea la pantalla del ordenador. (Spanish)",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>82</span>  <span class='chapter-title'>Phonemic verbal fluency</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_FON_FLUIDEZ_FONOLOGICA.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_FON_FLUIDEZ_FONOLOGICA.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Phonemic verbal fluency",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n2028",
     "crumbs": [
       "Task sheets · Oral language",
       "<span class='chapter-number'>82</span>  <span class='chapter-title'>Phonemic verbal fluency</span>"
@@ -8851,6 +9071,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/L_ORAL_FON_PC_DISCRIMINA.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_FON_PC_DISCRIMINA.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Speech perception: discrimination",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n2008",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>84</span>  <span class='chapter-title'>Speech perception: discrimination</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/L_ORAL_FON_PC_DISCRIMINA.en.html#theoretical-framework",
     "href": "fichas/auto/L_ORAL_FON_PC_DISCRIMINA.en.html#theoretical-framework",
     "title": "Speech perception: discrimination",
@@ -8955,6 +9186,17 @@
     "title": "Speech perception: discrimination II",
     "section": "",
     "text": "Codes\n2046\n\n\nBattery\nSERNICLAES\n\n\nFormat\nauditory stimuli\n\n\nItems\n—\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nINSTRUCCIONES Ahora tenemos a dos marcianos amigos llamando a sus mascotas: un pato y una vaca. Recuerda que estos marcianos sólo pueden decir el primer trocito de la palabra, así que oirás BA o PA. (Spanish)",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>85</span>  <span class='chapter-title'>Speech perception: discrimination II</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_FON_PC_DISCRIMINA_II.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_FON_PC_DISCRIMINA_II.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Speech perception: discrimination II",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n2046",
     "crumbs": [
       "Task sheets · Oral language",
       "<span class='chapter-number'>85</span>  <span class='chapter-title'>Speech perception: discrimination II</span>"
@@ -9071,6 +9313,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/L_ORAL_FON_PC_IDENTIFICA.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_FON_PC_IDENTIFICA.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Speech perception: identification",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n2007",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>86</span>  <span class='chapter-title'>Speech perception: identification</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/L_ORAL_FON_PC_IDENTIFICA.en.html#theoretical-framework",
     "href": "fichas/auto/L_ORAL_FON_PC_IDENTIFICA.en.html#theoretical-framework",
     "title": "Speech perception: identification",
@@ -9175,6 +9428,17 @@
     "title": "Speech perception: identification II",
     "section": "",
     "text": "Codes\n2026\n\n\nBattery\n—\n\n\nFormat\nauditory stimuli\n\n\nItems\n—\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nINSTRUCCIONES Tenemos un amigo extraterrestre que está aprendiendo a hablar nuestro idioma. Al pobre le está costando muchísimo y sólo puede decir la primera sílaba (trocito) de cada palabra. (Spanish)",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>87</span>  <span class='chapter-title'>Speech perception: identification II</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_FON_PC_IDENTIFICA_II.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_FON_PC_IDENTIFICA_II.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Speech perception: identification II",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n2026",
     "crumbs": [
       "Task sheets · Oral language",
       "<span class='chapter-number'>87</span>  <span class='chapter-title'>Speech perception: identification II</span>"
@@ -9394,7 +9658,18 @@
     "href": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_GENERO_PSEUDOPAL.en.html#description",
     "title": "Gender morphology (pseudowords)",
     "section": "",
-    "text": "Codes\n194\n\n\nBattery\nLEEDUCA\n\n\nFormat\nforced choice\n\n\nItems\n5\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child finishes a sentence pronounced by the experimenter using a word/pseudoword in the right gender.\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n194\n\n\nBattery\nLEEDUCA\n\n\nFormat\nforced choice\n\n\nItems\n5\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child finishes a sentence pronounced by the experimenter using a word/pseudoword in the right gender.",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>89</span>  <span class='chapter-title'>Gender morphology (pseudowords)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_GENERO_PSEUDOPAL.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_GENERO_PSEUDOPAL.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Gender morphology (pseudowords)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n194",
     "crumbs": [
       "Task sheets · Oral language",
       "<span class='chapter-number'>89</span>  <span class='chapter-title'>Gender morphology (pseudowords)</span>"
@@ -9511,6 +9786,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Number morphology (words)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n2092",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>90</span>  <span class='chapter-title'>Number morphology (words)</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL.en.html#theoretical-framework",
     "href": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL.en.html#theoretical-framework",
     "title": "Number morphology (words)",
@@ -9614,7 +9900,18 @@
     "href": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PSEUDOPAL.en.html#description",
     "title": "Number morphology (pseudowords)",
     "section": "",
-    "text": "Codes\n196\n\n\nBattery\nLEEDUCA\n\n\nFormat\nforced choice\n\n\nItems\n5\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe experimenter says a verb name, then child makes the verb agree in number with the person(s) performing an action in the picture presented on the screen.\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n196\n\n\nBattery\nLEEDUCA\n\n\nFormat\nforced choice\n\n\nItems\n5\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe experimenter says a verb name, then child makes the verb agree in number with the person(s) performing an action in the picture presented on the screen.",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>91</span>  <span class='chapter-title'>Number morphology (pseudowords)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PSEUDOPAL.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PSEUDOPAL.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Number morphology (pseudowords)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n196",
     "crumbs": [
       "Task sheets · Oral language",
       "<span class='chapter-number'>91</span>  <span class='chapter-title'>Number morphology (pseudowords)</span>"
@@ -9834,7 +10131,18 @@
     "href": "fichas/auto/L_ORAL_MF_STX_ORDENAR_FRASES.en.html#description",
     "title": "Sentence ordering",
     "section": "",
-    "text": "Codes\n193\n\n\nBattery\nLEEDUCA\n\n\nFormat\nforced choice\n\n\nItems\n5\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child builds a sentence from 2, 3 o 4 words pronounced by the experimenter in a random order.\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n193\n\n\nBattery\nLEEDUCA\n\n\nFormat\nforced choice\n\n\nItems\n5\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child builds a sentence from 2, 3 o 4 words pronounced by the experimenter in a random order.",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>93</span>  <span class='chapter-title'>Sentence ordering</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_MF_STX_ORDENAR_FRASES.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_MF_STX_ORDENAR_FRASES.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Sentence ordering",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n193",
     "crumbs": [
       "Task sheets · Oral language",
       "<span class='chapter-number'>93</span>  <span class='chapter-title'>Sentence ordering</span>"
@@ -9951,6 +10259,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/L_ORAL_MF_STX_RECEPCION_GRAMATICAL.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_MF_STX_RECEPCION_GRAMATICAL.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Receptive grammar",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1542",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>94</span>  <span class='chapter-title'>Receptive grammar</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/L_ORAL_MF_STX_RECEPCION_GRAMATICAL.en.html#theoretical-framework",
     "href": "fichas/auto/L_ORAL_MF_STX_RECEPCION_GRAMATICAL.en.html#theoretical-framework",
     "title": "Receptive grammar",
@@ -10055,6 +10374,17 @@
     "title": "Minimal pairs (perception)",
     "section": "",
     "text": "Codes\n2129\n\n\nBattery\nDIS-ESP\n\n\nFormat\nauditory stimuli\n\n\nItems\n—\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nEn esta prueba, se presentan de forma auditiva uno por uno 15 pares de sílabas. Las dos sílabas de cada par podrán ser iguales o diferentes. (Spanish)",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>95</span>  <span class='chapter-title'>Minimal pairs (perception)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_PERCEP_PARES_MINIMOS.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_PERCEP_PARES_MINIMOS.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Minimal pairs (perception)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n2129",
     "crumbs": [
       "Task sheets · Oral language",
       "<span class='chapter-number'>95</span>  <span class='chapter-title'>Minimal pairs (perception)</span>"
@@ -10281,6 +10611,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/L_ORAL_PROSODIA_ACENTO_PSEUDOP.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_PROSODIA_ACENTO_PSEUDOP.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Pseudoword stress",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n2154",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>97</span>  <span class='chapter-title'>Pseudoword stress</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/L_ORAL_PROSODIA_ACENTO_PSEUDOP.en.html#theoretical-framework",
     "href": "fichas/auto/L_ORAL_PROSODIA_ACENTO_PSEUDOP.en.html#theoretical-framework",
     "title": "Pseudoword stress",
@@ -10384,7 +10725,18 @@
     "href": "fichas/auto/L_ORAL_SEM_COMPRENSION_NCP.en.html#description",
     "title": "Listening comprehension (uncued)",
     "section": "",
-    "text": "Codes\n91\n\n\nBattery\nLEEDUCA\n\n\nFormat\nforced choice\n\n\nItems\n10\n\n\nTask family\nG · Comprehension\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nQuestions based on the text content.\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n91\n\n\nBattery\nLEEDUCA\n\n\nFormat\nforced choice\n\n\nItems\n10\n\n\nTask family\nG · Comprehension\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nQuestions based on the text content.",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>98</span>  <span class='chapter-title'>Listening comprehension (uncued)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_SEM_COMPRENSION_NCP.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_SEM_COMPRENSION_NCP.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Listening comprehension (uncued)",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n91",
     "crumbs": [
       "Task sheets · Oral language",
       "<span class='chapter-number'>98</span>  <span class='chapter-title'>Listening comprehension (uncued)</span>"
@@ -10495,6 +10847,17 @@
     "title": "Vocabulary: multiple choice",
     "section": "",
     "text": "Codes\n124\n\n\nBattery\nLEEDUCA\n\n\nFormat\nreading and picture selection\n\n\nItems\n17\n\n\nTask family\nA · Accuracy\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child selects among four options the picture corresponding to the word given by the experimenter.",
+    "crumbs": [
+      "Task sheets · Oral language",
+      "<span class='chapter-number'>99</span>  <span class='chapter-title'>Vocabulary: multiple choice</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_SEM_VOCABULARIO_OPCIONES.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/L_ORAL_SEM_VOCABULARIO_OPCIONES.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Vocabulary: multiple choice",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n124",
     "crumbs": [
       "Task sheets · Oral language",
       "<span class='chapter-number'>99</span>  <span class='chapter-title'>Vocabulary: multiple choice</span>"
@@ -12474,7 +12837,7 @@
     "href": "fichas/auto/F_EJEC_INH_INHIBICION.en.html#description",
     "title": "Inhibition",
     "section": "",
-    "text": "Codes\n1863\n\n\nBattery\nUNED\n\n\nFormat\nrapid naming of a series\n\n\nItems\n— (1863) according to the platform\n\n\nTask family\nE · Decision with response time\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nA group of numbers is shown on the screen. In the center there is a number in black that could be one, two, three or four times repeated. On each side of this number there is a number in grey. One of the gray numbers corresponds with the number of times the central (black) number is repeated. The child clicks the mouse button (right or left) situated on the same side that the number pointing the times the central number is repeated. In the example above, the right mouse button should be clicked.\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n1863\n\n\nBattery\nUNED\n\n\nFormat\nrapid naming of a series\n\n\nItems\n— (1863) according to the platform\n\n\nTask family\nE · Decision with response time\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nA group of numbers is shown on the screen. In the center there is a number in black that could be one, two, three or four times repeated. On each side of this number there is a number in grey. One of the gray numbers corresponds with the number of times the central (black) number is repeated. The child clicks the mouse button (right or left) situated on the same side that the number pointing the times the central number is repeated. In the example above, the right mouse button should be clicked.",
     "crumbs": [
       "Task sheets · Executive functions",
       "<span class='chapter-number'>116</span>  <span class='chapter-title'>Inhibition</span>"
@@ -12485,7 +12848,7 @@
     "href": "fichas/auto/F_EJEC_INH_INHIBICION.en.html#how-it-is-programmed-on-the-platform",
     "title": "Inhibition",
     "section": "How it is programmed on the platform",
-    "text": "How it is programmed on the platform\nThe platform is the reference: what the activity actually presents is what is measured. Configuration read from the activity itself on 23/10/2026 (without modifying it). Cell contents are in Spanish.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nName on the platform\nPresentation\nTest items\nPractice items\nExample items\nTime limit\nOrder\nScoring\nAge.term (label 3)\n\n\n\n\n1863\nInhibición\nEvaluador marca cada paso\n\n4\n—\n—\nfijo\nEficiencia\n4, 5, 6, 7, 8, 9\n\n\n\nDifferences from the dictionary or the instructions (in Spanish):\n\n1863. Tarea CANUM (UNED), 4 de práctica: no es una tarea de inhibición clásica. Pospuesta.\n\nAge.term: provisional reading of the activity’s label 3 (3rd digit = age, 4th = term; 0 = annual), to be confirmed with the engineer.",
+    "text": "How it is programmed on the platform\nThe platform is the reference: what the activity actually presents is what is measured. Configuration read from the activity itself on 23/10/2026 (without modifying it). Cell contents are in Spanish.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCode\nName on the platform\nPresentation\nTest items\nPractice items\nExample items\nTime limit\nOrder\nScoring\nAge.term (label 3)\n\n\n\n\n1863\nInhibición\nEvaluador marca cada paso\n\n4\n—\n—\nfijo\nEficiencia\n4, 5, 6, 7, 8, 9\n\n\n\nDifferences from the dictionary or the instructions (in Spanish):\n\n1863. Tarea CANUM (UNED), 4 de práctica: no es una tarea de inhibición clásica. Pospuesta.\n\nAge.term: provisional reading of the activity’s label 3 (3rd digit = age, 4th = term; 0 = annual), to be confirmed with the engineer.\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1863 · Inhibición",
     "crumbs": [
       "Task sheets · Executive functions",
       "<span class='chapter-number'>116</span>  <span class='chapter-title'>Inhibition</span>"
@@ -12585,6 +12948,17 @@
     "title": "Visual attention span: letters 1",
     "section": "",
     "text": "Codes\n1904\n\n\nBattery\nLEEDUCA\n\n\nFormat\nbrief visual presentation\n\n\nItems\n—\n\n\nTask family\nF · Span and memory\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nPrimero aparecerá un asterisco para asegurarse que el alumno o la alumna está mirando al centro de la pantalla. En seguida aparecerá en la pantalla una secuencia de letras/signos durante un tiempo tan breve que apenas se ve. (Spanish)",
+    "crumbs": [
+      "Task sheets · Visual-attentional skills",
+      "<span class='chapter-number'>117</span>  <span class='chapter-title'>Visual attention span: letters 1</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_LETRAS_1.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HVIS_CAP_VAten_LETRAS_1.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Visual attention span: letters 1",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1904",
     "crumbs": [
       "Task sheets · Visual-attentional skills",
       "<span class='chapter-number'>117</span>  <span class='chapter-title'>Visual attention span: letters 1</span>"
@@ -12701,6 +13075,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_LETRAS_2.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HVIS_CAP_VAten_LETRAS_2.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Visual attention span: letters 2",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1905",
+    "crumbs": [
+      "Task sheets · Visual-attentional skills",
+      "<span class='chapter-number'>118</span>  <span class='chapter-title'>Visual attention span: letters 2</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/HVIS_CAP_VAten_LETRAS_2.en.html#theoretical-framework",
     "href": "fichas/auto/HVIS_CAP_VAten_LETRAS_2.en.html#theoretical-framework",
     "title": "Visual attention span: letters 2",
@@ -12805,6 +13190,17 @@
     "title": "Visual attention span: letters 3",
     "section": "",
     "text": "Codes\n1907\n\n\nBattery\nLEEDUCA\n\n\nFormat\nbrief visual presentation\n\n\nItems\n—\n\n\nTask family\nF · Span and memory\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nEstos son los ejemplos de las pruebas que evalúan la capacidad de reconocimiento visual. Primero aparecerá un asterisco para dirigir la atención al centro de la pantalla. (Spanish)",
+    "crumbs": [
+      "Task sheets · Visual-attentional skills",
+      "<span class='chapter-number'>119</span>  <span class='chapter-title'>Visual attention span: letters 3</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_LETRAS_3.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HVIS_CAP_VAten_LETRAS_3.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Visual attention span: letters 3",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1907",
     "crumbs": [
       "Task sheets · Visual-attentional skills",
       "<span class='chapter-number'>119</span>  <span class='chapter-title'>Visual attention span: letters 3</span>"
@@ -12921,6 +13317,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_LETRAS_4.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HVIS_CAP_VAten_LETRAS_4.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Visual attention span: letters 4",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1994",
+    "crumbs": [
+      "Task sheets · Visual-attentional skills",
+      "<span class='chapter-number'>120</span>  <span class='chapter-title'>Visual attention span: letters 4</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/HVIS_CAP_VAten_LETRAS_4.en.html#theoretical-framework",
     "href": "fichas/auto/HVIS_CAP_VAten_LETRAS_4.en.html#theoretical-framework",
     "title": "Visual attention span: letters 4",
@@ -13025,6 +13432,17 @@
     "title": "Visual attention span: digits",
     "section": "",
     "text": "Codes\n2002\n\n\nBattery\nLEEDUCA\n\n\nFormat\nbrief visual presentation\n\n\nItems\n16\n\n\nTask family\nF · Span and memory\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nAfter the presentation of a fixation point for 200ms, a four-digit number appears on the center of the screen for 50/200 ss. The child is instructed to remember this number and to point which among three options corresponds to the given number.",
+    "crumbs": [
+      "Task sheets · Visual-attentional skills",
+      "<span class='chapter-number'>121</span>  <span class='chapter-title'>Visual attention span: digits</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_NUMEROS_5.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HVIS_CAP_VAten_NUMEROS_5.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Visual attention span: digits",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n2002",
     "crumbs": [
       "Task sheets · Visual-attentional skills",
       "<span class='chapter-number'>121</span>  <span class='chapter-title'>Visual attention span: digits</span>"
@@ -13141,6 +13559,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_NUMEROS_LETRAS_2_3.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HVIS_CAP_VAten_NUMEROS_LETRAS_2_3.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Visual attention span: digits and letters",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n2259",
+    "crumbs": [
+      "Task sheets · Visual-attentional skills",
+      "<span class='chapter-number'>122</span>  <span class='chapter-title'>Visual attention span: digits and letters</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/HVIS_CAP_VAten_NUMEROS_LETRAS_2_3.en.html#theoretical-framework",
     "href": "fichas/auto/HVIS_CAP_VAten_NUMEROS_LETRAS_2_3.en.html#theoretical-framework",
     "title": "Visual attention span: digits and letters",
@@ -13245,6 +13674,17 @@
     "title": "Visual attention span: symbols 1",
     "section": "",
     "text": "Codes\n1911\n\n\nBattery\nLEEDUCA\n\n\nFormat\nbrief visual presentation\n\n\nItems\n—\n\n\nTask family\nF · Span and memory\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nPrimero aparecerá un asterisco para asegurarse que el alumno o la alumna está mirando al centro de la pantalla. En seguida aparecerá en la pantalla una secuencia de letras/signos durante un tiempo tan breve que apenas se ve. (Spanish)",
+    "crumbs": [
+      "Task sheets · Visual-attentional skills",
+      "<span class='chapter-number'>123</span>  <span class='chapter-title'>Visual attention span: symbols 1</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_1.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_1.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Visual attention span: symbols 1",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1911",
     "crumbs": [
       "Task sheets · Visual-attentional skills",
       "<span class='chapter-number'>123</span>  <span class='chapter-title'>Visual attention span: symbols 1</span>"
@@ -13361,6 +13801,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_2.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_2.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Visual attention span: symbols 2",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1913",
+    "crumbs": [
+      "Task sheets · Visual-attentional skills",
+      "<span class='chapter-number'>124</span>  <span class='chapter-title'>Visual attention span: symbols 2</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_2.en.html#theoretical-framework",
     "href": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_2.en.html#theoretical-framework",
     "title": "Visual attention span: symbols 2",
@@ -13465,6 +13916,17 @@
     "title": "Visual attention span: symbols 3",
     "section": "",
     "text": "Codes\n1915\n\n\nBattery\nLEEDUCA\n\n\nFormat\nbrief visual presentation\n\n\nItems\n—\n\n\nTask family\nF · Span and memory\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nPrimero aparecerá un asterisco para dirigir la atención al centro de la pantalla. Seguidamente, aparece una secuencia de 2 símbolos durante un tiempo tan breve que apenas se ve. (Spanish)",
+    "crumbs": [
+      "Task sheets · Visual-attentional skills",
+      "<span class='chapter-number'>125</span>  <span class='chapter-title'>Visual attention span: symbols 3</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_3.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_3.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Visual attention span: symbols 3",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1915",
     "crumbs": [
       "Task sheets · Visual-attentional skills",
       "<span class='chapter-number'>125</span>  <span class='chapter-title'>Visual attention span: symbols 3</span>"
@@ -13581,6 +14043,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_4.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_4.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Visual attention span: symbols 4",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1917",
+    "crumbs": [
+      "Task sheets · Visual-attentional skills",
+      "<span class='chapter-number'>126</span>  <span class='chapter-title'>Visual attention span: symbols 4</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_4.en.html#theoretical-framework",
     "href": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_4.en.html#theoretical-framework",
     "title": "Visual attention span: symbols 4",
@@ -13684,7 +14157,18 @@
     "href": "fichas/auto/HVIS_OR_ESP_BUSQUEDA_SERIAL.en.html#description",
     "title": "Serial visual search",
     "section": "",
-    "text": "Codes\n1987\n\n\nBattery\nLEEDUCA\n\n\nFormat\npictures on screen\n\n\nItems\n24\n\n\nTask family\nE · Decision with response time\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child is instructed to say if the letter O is present, or not, among different size groups of Qs.\n\n\n\n\n\n\nExample of the screen format (2018 screenshot; not necessarily an item from this task).",
+    "text": "Codes\n1987\n\n\nBattery\nLEEDUCA\n\n\nFormat\npictures on screen\n\n\nItems\n24\n\n\nTask family\nE · Decision with response time\n\n\nScore\nCorrect responses\n\n\nInstructions (platform)\nThe child is instructed to say if the letter O is present, or not, among different size groups of Qs.",
+    "crumbs": [
+      "Task sheets · Visual-attentional skills",
+      "<span class='chapter-number'>127</span>  <span class='chapter-title'>Serial visual search</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HVIS_OR_ESP_BUSQUEDA_SERIAL.en.html#how-it-is-programmed-on-the-platform",
+    "href": "fichas/auto/HVIS_OR_ESP_BUSQUEDA_SERIAL.en.html#how-it-is-programmed-on-the-platform",
+    "title": "Serial visual search",
+    "section": "How it is programmed on the platform",
+    "text": "How it is programmed on the platform\nHow it looks on the platform (first item or example; 2026 screenshot; the interface is in Spanish).\n\n\n\n\n\n\n\n\n\n1987",
     "crumbs": [
       "Task sheets · Visual-attentional skills",
       "<span class='chapter-number'>127</span>  <span class='chapter-title'>Serial visual search</span>"

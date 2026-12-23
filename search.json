@@ -2252,7 +2252,7 @@
     "href": "fichas/auto/LECTURA_RF_ESCRIBIR_LETRA_INICIAL.html#descripción",
     "title": "Identificar la letra inicial",
     "section": "",
-    "text": "Códigos\n1884 4047\n\n\nBatería\nLEEDUCA\n\n\nFormato\nimágenes en pantalla\n\n\nÍtems\n20 (1884) según la plataforma\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nSe presentan uno por uno los 20 dibujos que forman la prueba (y 4 de ejemplo). La tarea consiste en identificar el fonema inicial del nombre y elegir entre 4 opciones la letra que lo representa.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n1884 4047\n\n\nBatería\nLEEDUCA\n\n\nFormato\nimágenes en pantalla\n\n\nÍtems\n20 (1884) según la plataforma\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nSe presentan uno por uno los 20 dibujos que forman la prueba (y 4 de ejemplo). La tarea consiste en identificar el fonema inicial del nombre y elegir entre 4 opciones la letra que lo representa.",
     "crumbs": [
       "Fichas · Lectura",
       "<span class='chapter-number'>27</span>  <span class='chapter-title'>Identificar la letra inicial</span>"
@@ -2263,7 +2263,7 @@
     "href": "fichas/auto/LECTURA_RF_ESCRIBIR_LETRA_INICIAL.html#cómo-está-programada-en-la-plataforma",
     "title": "Identificar la letra inicial",
     "section": "Cómo está programada en la plataforma",
-    "text": "Cómo está programada en la plataforma\nLa plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 23/10/2026 (sin modificarla).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCódigo\nNombre en la plataforma\nPresentación\nÍtems de prueba\nÍtems de práctica\nEjemplos de ítems\nLímite de tiempo\nOrden\nPuntuación\nEdad.trimestre (etiqueta 3)\n\n\n\n\n1884\nEscribir Letra Inicial\nUn dibujo por pantalla\n20\n4\n—\n—\nfijo\nAciertos\n—\n\n\n\nDiferencias con el diccionario o las instrucciones:\n\n1884. 4 de práctica + 20 de prueba; las instrucciones hablan de 5 opciones, pero la pantalla muestra 4.\n\nEdad.trimestre: lectura provisional de la etiqueta 3 de la actividad (3.ª cifra = edad, 4.ª = trimestre; 0 = anual), pendiente de confirmar con el ingeniero.",
+    "text": "Cómo está programada en la plataforma\nLa plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 23/10/2026 (sin modificarla).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCódigo\nNombre en la plataforma\nPresentación\nÍtems de prueba\nÍtems de práctica\nEjemplos de ítems\nLímite de tiempo\nOrden\nPuntuación\nEdad.trimestre (etiqueta 3)\n\n\n\n\n1884\nEscribir Letra Inicial\nUn dibujo por pantalla\n20\n4\n—\n—\nfijo\nAciertos\n—\n\n\n\nDiferencias con el diccionario o las instrucciones:\n\n1884. 4 de práctica + 20 de prueba; las instrucciones hablan de 5 opciones, pero la pantalla muestra 4.\n\nEdad.trimestre: lectura provisional de la etiqueta 3 de la actividad (3.ª cifra = edad, 4.ª = trimestre; 0 = anual), pendiente de confirmar con el ingeniero.\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1884 · Escribir Letra Inicial",
     "crumbs": [
       "Fichas · Lectura",
       "<span class='chapter-number'>27</span>  <span class='chapter-title'>Identificar la letra inicial</span>"
@@ -3968,7 +3968,18 @@
     "href": "fichas/auto/LEC_DECLEX_PAL_2sil.html#descripción",
     "title": "Decisión léxica con sesgo a palabras (bisílabas)",
     "section": "",
-    "text": "Códigos\n10680\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n10680\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.",
+    "crumbs": [
+      "Fichas · Lectura",
+      "<span class='chapter-number'>41</span>  <span class='chapter-title'>Decisión léxica con sesgo a palabras (bisílabas)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PAL_2sil.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/LEC_DECLEX_PAL_2sil.html#cómo-está-programada-en-la-plataforma",
+    "title": "Decisión léxica con sesgo a palabras (bisílabas)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n10680",
     "crumbs": [
       "Fichas · Lectura",
       "<span class='chapter-number'>41</span>  <span class='chapter-title'>Decisión léxica con sesgo a palabras (bisílabas)</span>"
@@ -4078,7 +4089,18 @@
     "href": "fichas/auto/LEC_DECLEX_PAL_4sil.html#descripción",
     "title": "Decisión léxica con sesgo a palabras (cuatrisílabas)",
     "section": "",
-    "text": "Códigos\n10685\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n10685\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.",
+    "crumbs": [
+      "Fichas · Lectura",
+      "<span class='chapter-number'>42</span>  <span class='chapter-title'>Decisión léxica con sesgo a palabras (cuatrisílabas)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PAL_4sil.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/LEC_DECLEX_PAL_4sil.html#cómo-está-programada-en-la-plataforma",
+    "title": "Decisión léxica con sesgo a palabras (cuatrisílabas)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n10685",
     "crumbs": [
       "Fichas · Lectura",
       "<span class='chapter-number'>42</span>  <span class='chapter-title'>Decisión léxica con sesgo a palabras (cuatrisílabas)</span>"
@@ -4188,7 +4210,18 @@
     "href": "fichas/auto/LEC_DECLEX_PAL_1sil.html#descripción",
     "title": "Decisión léxica con sesgo a palabras (monosílabas)",
     "section": "",
-    "text": "Códigos\n10757\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n10757\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.",
+    "crumbs": [
+      "Fichas · Lectura",
+      "<span class='chapter-number'>43</span>  <span class='chapter-title'>Decisión léxica con sesgo a palabras (monosílabas)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PAL_1sil.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/LEC_DECLEX_PAL_1sil.html#cómo-está-programada-en-la-plataforma",
+    "title": "Decisión léxica con sesgo a palabras (monosílabas)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n10757",
     "crumbs": [
       "Fichas · Lectura",
       "<span class='chapter-number'>43</span>  <span class='chapter-title'>Decisión léxica con sesgo a palabras (monosílabas)</span>"
@@ -4298,7 +4331,18 @@
     "href": "fichas/auto/LEC_DECLEX_PAL_3sil.html#descripción",
     "title": "Decisión léxica con sesgo a palabras (trisílabas)",
     "section": "",
-    "text": "Códigos\n10683\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n10683\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.",
+    "crumbs": [
+      "Fichas · Lectura",
+      "<span class='chapter-number'>44</span>  <span class='chapter-title'>Decisión léxica con sesgo a palabras (trisílabas)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PAL_3sil.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/LEC_DECLEX_PAL_3sil.html#cómo-está-programada-en-la-plataforma",
+    "title": "Decisión léxica con sesgo a palabras (trisílabas)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n10683",
     "crumbs": [
       "Fichas · Lectura",
       "<span class='chapter-number'>44</span>  <span class='chapter-title'>Decisión léxica con sesgo a palabras (trisílabas)</span>"
@@ -4408,7 +4452,18 @@
     "href": "fichas/auto/LEC_DECLEX_PSEUDO_2sil.html#descripción",
     "title": "Decisión léxica con sesgo a pseudopalabras (bisílabas)",
     "section": "",
-    "text": "Códigos\n10681\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n10681\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.",
+    "crumbs": [
+      "Fichas · Lectura",
+      "<span class='chapter-number'>45</span>  <span class='chapter-title'>Decisión léxica con sesgo a pseudopalabras (bisílabas)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PSEUDO_2sil.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/LEC_DECLEX_PSEUDO_2sil.html#cómo-está-programada-en-la-plataforma",
+    "title": "Decisión léxica con sesgo a pseudopalabras (bisílabas)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n10681",
     "crumbs": [
       "Fichas · Lectura",
       "<span class='chapter-number'>45</span>  <span class='chapter-title'>Decisión léxica con sesgo a pseudopalabras (bisílabas)</span>"
@@ -4518,7 +4573,18 @@
     "href": "fichas/auto/LEC_DECLEX_PSEUDO_4sil.html#descripción",
     "title": "Decisión léxica con sesgo a pseudopalabras (cuatrisílabas)",
     "section": "",
-    "text": "Códigos\n10686\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n10686\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.",
+    "crumbs": [
+      "Fichas · Lectura",
+      "<span class='chapter-number'>46</span>  <span class='chapter-title'>Decisión léxica con sesgo a pseudopalabras (cuatrisílabas)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PSEUDO_4sil.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/LEC_DECLEX_PSEUDO_4sil.html#cómo-está-programada-en-la-plataforma",
+    "title": "Decisión léxica con sesgo a pseudopalabras (cuatrisílabas)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n10686",
     "crumbs": [
       "Fichas · Lectura",
       "<span class='chapter-number'>46</span>  <span class='chapter-title'>Decisión léxica con sesgo a pseudopalabras (cuatrisílabas)</span>"
@@ -4628,7 +4694,18 @@
     "href": "fichas/auto/LEC_DECLEX_PSEUDO_1sil.html#descripción",
     "title": "Decisión léxica con sesgo a pseudopalabras (monosílabas)",
     "section": "",
-    "text": "Códigos\n10758\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n10758\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.",
+    "crumbs": [
+      "Fichas · Lectura",
+      "<span class='chapter-number'>47</span>  <span class='chapter-title'>Decisión léxica con sesgo a pseudopalabras (monosílabas)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PSEUDO_1sil.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/LEC_DECLEX_PSEUDO_1sil.html#cómo-está-programada-en-la-plataforma",
+    "title": "Decisión léxica con sesgo a pseudopalabras (monosílabas)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n10758",
     "crumbs": [
       "Fichas · Lectura",
       "<span class='chapter-number'>47</span>  <span class='chapter-title'>Decisión léxica con sesgo a pseudopalabras (monosílabas)</span>"
@@ -4738,7 +4815,18 @@
     "href": "fichas/auto/LEC_DECLEX_PSEUDO_3sil.html#descripción",
     "title": "Decisión léxica con sesgo a pseudopalabras (trisílabas)",
     "section": "",
-    "text": "Códigos\n10684\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n10684\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n45\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn esta tarea tienes que responder a ¿?. Si es una palabra, debes pulsar en SI.",
+    "crumbs": [
+      "Fichas · Lectura",
+      "<span class='chapter-number'>48</span>  <span class='chapter-title'>Decisión léxica con sesgo a pseudopalabras (trisílabas)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_DECLEX_PSEUDO_3sil.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/LEC_DECLEX_PSEUDO_3sil.html#cómo-está-programada-en-la-plataforma",
+    "title": "Decisión léxica con sesgo a pseudopalabras (trisílabas)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n10684",
     "crumbs": [
       "Fichas · Lectura",
       "<span class='chapter-number'>48</span>  <span class='chapter-title'>Decisión léxica con sesgo a pseudopalabras (trisílabas)</span>"
@@ -4855,6 +4943,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/LEC_PSEUDO_1sil.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/LEC_PSEUDO_1sil.html#cómo-está-programada-en-la-plataforma",
+    "title": "Lectura de pseudopalabras monosílabas",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n70",
+    "crumbs": [
+      "Fichas · Lectura",
+      "<span class='chapter-number'>49</span>  <span class='chapter-title'>Lectura de pseudopalabras monosílabas</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/LEC_PSEUDO_1sil.html#marco-teórico",
     "href": "fichas/auto/LEC_PSEUDO_1sil.html#marco-teórico",
     "title": "Lectura de pseudopalabras monosílabas",
@@ -4958,7 +5057,18 @@
     "href": "fichas/auto/LEC_HOMOGRAFOS.html#descripción",
     "title": "Homógrafos",
     "section": "",
-    "text": "Códigos\n10746\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n180\n\n\nFamilia de ficha\nG · Comprensión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEn esta tarea, vas a leer oraciones. Cuando termines de leer una oración, clica sobre ella.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n10746\n\n\nBatería\n—\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n180\n\n\nFamilia de ficha\nG · Comprensión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEn esta tarea, vas a leer oraciones. Cuando termines de leer una oración, clica sobre ella.",
+    "crumbs": [
+      "Fichas · Lectura",
+      "<span class='chapter-number'>50</span>  <span class='chapter-title'>Homógrafos</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_HOMOGRAFOS.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/LEC_HOMOGRAFOS.html#cómo-está-programada-en-la-plataforma",
+    "title": "Homógrafos",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n10746",
     "crumbs": [
       "Fichas · Lectura",
       "<span class='chapter-number'>50</span>  <span class='chapter-title'>Homógrafos</span>"
@@ -5069,6 +5179,17 @@
     "title": "Lectura de sílabas de complejidad media",
     "section": "",
     "text": "Códigos\n89\n\n\nBatería\nLEEDUCA\n\n\nFormato\nlectura en voz alta\n\n\nÍtems\n30\n\n\nFamilia de ficha\nC · Fluidez lectora oral\n\n\nPuntuación\nAciertos por minuto\n\n\nConsigna (plataforma)\nEn la pantalla irán apareciendo sílabas una a una en un orden al azar. Cada vez que el niño responda, el evaluador o evaluadora marcará ACIERTO (botón izquierdo del ratón) o ERROR (botón derecho del ratón).",
+    "crumbs": [
+      "Fichas · Lectura",
+      "<span class='chapter-number'>51</span>  <span class='chapter-title'>Lectura de sílabas de complejidad media</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/LEC_SILABAS_MEDIA.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/LEC_SILABAS_MEDIA.html#cómo-está-programada-en-la-plataforma",
+    "title": "Lectura de sílabas de complejidad media",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n89",
     "crumbs": [
       "Fichas · Lectura",
       "<span class='chapter-number'>51</span>  <span class='chapter-title'>Lectura de sílabas de complejidad media</span>"
@@ -5970,7 +6091,7 @@
     "href": "fichas/auto/CF_SEGMENTACION_FONEMICA.html#descripción",
     "title": "Segmentación fonémica",
     "section": "",
-    "text": "Códigos\n1890 2017\n\n\nBatería\nLEEDUCA\n\n\nFormato\nimágenes en pantalla\n\n\nÍtems\n10 (1890) según la plataforma\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEsta tarea consiste en decir el número de fonemas de las palabras correspondientes a dibujos fácilmente reconocibles que se presentan en la pantalla. Los nombres tienen entre 3 y 5 fonemas.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n1890 2017\n\n\nBatería\nLEEDUCA\n\n\nFormato\nimágenes en pantalla\n\n\nÍtems\n10 (1890) según la plataforma\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEsta tarea consiste en decir el número de fonemas de las palabras correspondientes a dibujos fácilmente reconocibles que se presentan en la pantalla. Los nombres tienen entre 3 y 5 fonemas.",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>60</span>  <span class='chapter-title'>Segmentación fonémica</span>"
@@ -5981,7 +6102,7 @@
     "href": "fichas/auto/CF_SEGMENTACION_FONEMICA.html#cómo-está-programada-en-la-plataforma",
     "title": "Segmentación fonémica",
     "section": "Cómo está programada en la plataforma",
-    "text": "Cómo está programada en la plataforma\nLa plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 23/10/2026 (sin modificarla).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCódigo\nNombre en la plataforma\nPresentación\nÍtems de prueba\nÍtems de práctica\nEjemplos de ítems\nLímite de tiempo\nOrden\nPuntuación\nEdad.trimestre (etiqueta 3)\n\n\n\n\n1890\nSegmentar en fonemas\nUn dibujo por pantalla\n10\n4\n—\n—\nfijo\nAciertos\n5, 5.3, 6, 6.1, 6.2, 7.2\n\n\n\nDiferencias con el diccionario o las instrucciones:\n\n1890. 4 de entrenamiento + 10 de prueba (3–5 fonemas).\n\nEdad.trimestre: lectura provisional de la etiqueta 3 de la actividad (3.ª cifra = edad, 4.ª = trimestre; 0 = anual), pendiente de confirmar con el ingeniero.",
+    "text": "Cómo está programada en la plataforma\nLa plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 23/10/2026 (sin modificarla).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCódigo\nNombre en la plataforma\nPresentación\nÍtems de prueba\nÍtems de práctica\nEjemplos de ítems\nLímite de tiempo\nOrden\nPuntuación\nEdad.trimestre (etiqueta 3)\n\n\n\n\n1890\nSegmentar en fonemas\nUn dibujo por pantalla\n10\n4\n—\n—\nfijo\nAciertos\n5, 5.3, 6, 6.1, 6.2, 7.2\n\n\n\nDiferencias con el diccionario o las instrucciones:\n\n1890. 4 de entrenamiento + 10 de prueba (3–5 fonemas).\n\nEdad.trimestre: lectura provisional de la etiqueta 3 de la actividad (3.ª cifra = edad, 4.ª = trimestre; 0 = anual), pendiente de confirmar con el ingeniero.\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1890 · Segmentar en fonemas",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>60</span>  <span class='chapter-title'>Segmentación fonémica</span>"
@@ -6091,7 +6212,7 @@
     "href": "fichas/auto/CF_SUPRESION_SILABA_INICIAL.html#descripción",
     "title": "Supresión de la sílaba inicial",
     "section": "",
-    "text": "Códigos\n1551\n\n\nBatería\nLEEDUCA\n\n\nFormato\nimágenes en pantalla\n\n\nÍtems\n9 (1551) según la plataforma\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nLa tarea consiste en suprimir la sílaba inicial de nombres conocidos por el alumnado y decir el resto de la palabra. El examinador juzga si la respuesta es correcta o errónea y marca con el ratón la casilla correspondiente.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n1551\n\n\nBatería\nLEEDUCA\n\n\nFormato\nimágenes en pantalla\n\n\nÍtems\n9 (1551) según la plataforma\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nLa tarea consiste en suprimir la sílaba inicial de nombres conocidos por el alumnado y decir el resto de la palabra. El examinador juzga si la respuesta es correcta o errónea y marca con el ratón la casilla correspondiente.",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>61</span>  <span class='chapter-title'>Supresión de la sílaba inicial</span>"
@@ -6102,7 +6223,7 @@
     "href": "fichas/auto/CF_SUPRESION_SILABA_INICIAL.html#cómo-está-programada-en-la-plataforma",
     "title": "Supresión de la sílaba inicial",
     "section": "Cómo está programada en la plataforma",
-    "text": "Cómo está programada en la plataforma\nLa plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 22/10/2026 (sin modificarla).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCódigo\nNombre en la plataforma\nPresentación\nÍtems de prueba\nÍtems de práctica\nEjemplos de ítems\nLímite de tiempo\nOrden\nPuntuación\nEdad.trimestre (etiqueta 3)\n\n\n\n\n1551\nSupresión sílaba inicial\nImagen; el evaluador marca acierto/error\n9\n1\npráctica: pepino → pino; prueba: zapato\nsin límite\nfijo\nAciertos\n4, 4.2, 4.3, 5, 5.1\n\n\n\nDiferencias con el diccionario o las instrucciones:\n\n1551. Las instrucciones anuncian 10 ítems, pero la actividad tiene 9 de prueba y 1 de práctica (falta un ítem y otro cambia de nombre). El diccionario registraba 10 y el máximo observado es 11 porque la plataforma suma la práctica: hay que restarla.\n\nEdad.trimestre: lectura provisional de la etiqueta 3 de la actividad (3.ª cifra = edad, 4.ª = trimestre; 0 = anual), pendiente de confirmar con el ingeniero.",
+    "text": "Cómo está programada en la plataforma\nLa plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 22/10/2026 (sin modificarla).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCódigo\nNombre en la plataforma\nPresentación\nÍtems de prueba\nÍtems de práctica\nEjemplos de ítems\nLímite de tiempo\nOrden\nPuntuación\nEdad.trimestre (etiqueta 3)\n\n\n\n\n1551\nSupresión sílaba inicial\nImagen; el evaluador marca acierto/error\n9\n1\npráctica: pepino → pino; prueba: zapato\nsin límite\nfijo\nAciertos\n4, 4.2, 4.3, 5, 5.1\n\n\n\nDiferencias con el diccionario o las instrucciones:\n\n1551. Las instrucciones anuncian 10 ítems, pero la actividad tiene 9 de prueba y 1 de práctica (falta un ítem y otro cambia de nombre). El diccionario registraba 10 y el máximo observado es 11 porque la plataforma suma la práctica: hay que restarla.\n\nEdad.trimestre: lectura provisional de la etiqueta 3 de la actividad (3.ª cifra = edad, 4.ª = trimestre; 0 = anual), pendiente de confirmar con el ingeniero.\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1551 · Supresión sílaba inicial",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>61</span>  <span class='chapter-title'>Supresión de la sílaba inicial</span>"
@@ -6454,7 +6575,7 @@
     "href": "fichas/auto/CF_SUPRESION_SILABA_JA_TODAS_POSIC.html#descripción",
     "title": "Supresión de la sílaba «ja»",
     "section": "",
-    "text": "Códigos\n1886\n\n\nBatería\nLEEDUCA\n\n\nFormato\nimágenes en pantalla\n\n\nÍtems\n9 (1886) según la plataforma\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nLa tarea consiste en decir qué queda si a la palabra nombrada por el evaluador o evaluadora se le quita la sílaba ““JA”“. En la pantalla aparecerán uno a uno los 3 estímulos de ensayo más los 9 dibujos de los que consta la prueba.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n1886\n\n\nBatería\nLEEDUCA\n\n\nFormato\nimágenes en pantalla\n\n\nÍtems\n9 (1886) según la plataforma\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nLa tarea consiste en decir qué queda si a la palabra nombrada por el evaluador o evaluadora se le quita la sílaba ““JA”“. En la pantalla aparecerán uno a uno los 3 estímulos de ensayo más los 9 dibujos de los que consta la prueba.",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>64</span>  <span class='chapter-title'>Supresión de la sílaba «ja»</span>"
@@ -6465,7 +6586,7 @@
     "href": "fichas/auto/CF_SUPRESION_SILABA_JA_TODAS_POSIC.html#cómo-está-programada-en-la-plataforma",
     "title": "Supresión de la sílaba «ja»",
     "section": "Cómo está programada en la plataforma",
-    "text": "Cómo está programada en la plataforma\nLa plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 23/10/2026 (sin modificarla).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCódigo\nNombre en la plataforma\nPresentación\nÍtems de prueba\nÍtems de práctica\nEjemplos de ítems\nLímite de tiempo\nOrden\nPuntuación\nEdad.trimestre (etiqueta 3)\n\n\n\n\n1886\nOmitir sílabas\nUn dibujo por pantalla\n9\n3\n—\n—\nfijo\nAciertos\n6\n\n\n\nDiferencias con el diccionario o las instrucciones:\n\n1886. 3 de entrenamiento + 9 de prueba.\n\nEdad.trimestre: lectura provisional de la etiqueta 3 de la actividad (3.ª cifra = edad, 4.ª = trimestre; 0 = anual), pendiente de confirmar con el ingeniero.",
+    "text": "Cómo está programada en la plataforma\nLa plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 23/10/2026 (sin modificarla).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCódigo\nNombre en la plataforma\nPresentación\nÍtems de prueba\nÍtems de práctica\nEjemplos de ítems\nLímite de tiempo\nOrden\nPuntuación\nEdad.trimestre (etiqueta 3)\n\n\n\n\n1886\nOmitir sílabas\nUn dibujo por pantalla\n9\n3\n—\n—\nfijo\nAciertos\n6\n\n\n\nDiferencias con el diccionario o las instrucciones:\n\n1886. 3 de entrenamiento + 9 de prueba.\n\nEdad.trimestre: lectura provisional de la etiqueta 3 de la actividad (3.ª cifra = edad, 4.ª = trimestre; 0 = anual), pendiente de confirmar con el ingeniero.\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1886 · Omitir sílabas",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>64</span>  <span class='chapter-title'>Supresión de la sílaba «ja»</span>"
@@ -6938,7 +7059,18 @@
     "href": "fichas/auto/RAN_OBJETOS_SILABA.html#descripción",
     "title": "Denominación rápida de objetos (misma sílaba)",
     "section": "",
-    "text": "Códigos\n1923 1924\n\n\nBatería\nLEEDUCA\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nB · Denominación rápida\n\n\nPuntuación\nTiempo (s; menos es mejor)\n\n\nConsigna (plataforma)\nLa tarea consiste en nombrar los objetos que aparecen en la pantalla lo más rápido que se pueda, pero tratando de no equivocarse. Se presenta una plantilla con 5 filas de 5 imágenes.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n1923 1924\n\n\nBatería\nLEEDUCA\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nB · Denominación rápida\n\n\nPuntuación\nTiempo (s; menos es mejor)\n\n\nConsigna (plataforma)\nLa tarea consiste en nombrar los objetos que aparecen en la pantalla lo más rápido que se pueda, pero tratando de no equivocarse. Se presenta una plantilla con 5 filas de 5 imágenes.",
+    "crumbs": [
+      "Fichas · Procesamiento fonológico",
+      "<span class='chapter-number'>68</span>  <span class='chapter-title'>Denominación rápida de objetos (misma sílaba)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/RAN_OBJETOS_SILABA.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/RAN_OBJETOS_SILABA.html#cómo-está-programada-en-la-plataforma",
+    "title": "Denominación rápida de objetos (misma sílaba)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1923",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>68</span>  <span class='chapter-title'>Denominación rápida de objetos (misma sílaba)</span>"
@@ -7048,7 +7180,18 @@
     "href": "fichas/auto/RAN_OBJETOS_FONEMA.html#descripción",
     "title": "Denominación rápida de objetos (mismo fonema)",
     "section": "",
-    "text": "Códigos\n1866 1868 1925 1926\n\n\nBatería\nLEEDUCA\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nB · Denominación rápida\n\n\nPuntuación\nTiempo (s; menos es mejor)\n\n\nConsigna (plataforma)\nEn la pantalla aparece una plantilla con 5 filas que contienen 5 imágenes que se van repitiendo en cada fila, aunque variando el orden. La tarea consiste en nombrar las imágenes tan rápido como se pueda de izquierda a derecha, fila tras fila sin interrupción, tratando de no equivocarse.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n1866 1868 1925 1926\n\n\nBatería\nLEEDUCA\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nB · Denominación rápida\n\n\nPuntuación\nTiempo (s; menos es mejor)\n\n\nConsigna (plataforma)\nEn la pantalla aparece una plantilla con 5 filas que contienen 5 imágenes que se van repitiendo en cada fila, aunque variando el orden. La tarea consiste en nombrar las imágenes tan rápido como se pueda de izquierda a derecha, fila tras fila sin interrupción, tratando de no equivocarse.",
+    "crumbs": [
+      "Fichas · Procesamiento fonológico",
+      "<span class='chapter-number'>69</span>  <span class='chapter-title'>Denominación rápida de objetos (mismo fonema)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/RAN_OBJETOS_FONEMA.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/RAN_OBJETOS_FONEMA.html#cómo-está-programada-en-la-plataforma",
+    "title": "Denominación rápida de objetos (mismo fonema)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1925",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>69</span>  <span class='chapter-title'>Denominación rápida de objetos (mismo fonema)</span>"
@@ -7521,7 +7664,18 @@
     "href": "fichas/auto/RAN_OBJETOS_REPETIDOS_CORTOS.html#descripción",
     "title": "Denominación rápida de objetos repetidos (cortos)",
     "section": "",
-    "text": "Códigos\n1893 2094 530\n\n\nBatería\nLEEDUCA y DIS-ESP\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nB · Denominación rápida\n\n\nPuntuación\nTiempo (s; menos es mejor)\n\n\nConsigna (plataforma)\nEn la pantalla van a aparecer dibujos que el sujeto debe nombrar lo más rápido que pueda. Cuando la respuesta sea correcta, debes marcarlo con el botón izquierdo del ratón, cuando sea incorrecta con el derecho.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n1893 2094 530\n\n\nBatería\nLEEDUCA y DIS-ESP\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nB · Denominación rápida\n\n\nPuntuación\nTiempo (s; menos es mejor)\n\n\nConsigna (plataforma)\nEn la pantalla van a aparecer dibujos que el sujeto debe nombrar lo más rápido que pueda. Cuando la respuesta sea correcta, debes marcarlo con el botón izquierdo del ratón, cuando sea incorrecta con el derecho.",
+    "crumbs": [
+      "Fichas · Procesamiento fonológico",
+      "<span class='chapter-number'>73</span>  <span class='chapter-title'>Denominación rápida de objetos repetidos (cortos)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/RAN_OBJETOS_REPETIDOS_CORTOS.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/RAN_OBJETOS_REPETIDOS_CORTOS.html#cómo-está-programada-en-la-plataforma",
+    "title": "Denominación rápida de objetos repetidos (cortos)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1893",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>73</span>  <span class='chapter-title'>Denominación rápida de objetos repetidos (cortos)</span>"
@@ -7631,7 +7785,18 @@
     "href": "fichas/auto/RAN_OBJETOS_REPETIDOS_LARGOS.html#descripción",
     "title": "Denominación rápida de objetos repetidos (largos)",
     "section": "",
-    "text": "Códigos\n1945\n\n\nBatería\nDIS-ESP\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nB · Denominación rápida\n\n\nPuntuación\nTiempo (s; menos es mejor)\n\n\nConsigna (plataforma)\nLa tarea consiste en nombrar los objetos que aparecen en la pantalla lo más rápido que se pueda, tratando de no equivocarse. Se presenta una plantilla con 3 filas de 6 imágenes.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n1945\n\n\nBatería\nDIS-ESP\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nB · Denominación rápida\n\n\nPuntuación\nTiempo (s; menos es mejor)\n\n\nConsigna (plataforma)\nLa tarea consiste en nombrar los objetos que aparecen en la pantalla lo más rápido que se pueda, tratando de no equivocarse. Se presenta una plantilla con 3 filas de 6 imágenes.",
+    "crumbs": [
+      "Fichas · Procesamiento fonológico",
+      "<span class='chapter-number'>74</span>  <span class='chapter-title'>Denominación rápida de objetos repetidos (largos)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/RAN_OBJETOS_REPETIDOS_LARGOS.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/RAN_OBJETOS_REPETIDOS_LARGOS.html#cómo-está-programada-en-la-plataforma",
+    "title": "Denominación rápida de objetos repetidos (largos)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1945",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>74</span>  <span class='chapter-title'>Denominación rápida de objetos repetidos (largos)</span>"
@@ -7741,7 +7906,18 @@
     "href": "fichas/auto/RAN_OBJETOS_VARIADOS_CORTOS.html#descripción",
     "title": "Denominación rápida de objetos variados (cortos)",
     "section": "",
-    "text": "Códigos\n1891 529\n\n\nBatería\nLEEDUCA y DIS-ESP\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nB · Denominación rápida\n\n\nPuntuación\nTiempo (s; menos es mejor)\n\n\nConsigna (plataforma)\nEn la pantalla van a aparecer dibujos que los sujetos deben nombrar lo más rápido que puedan. Cuando la respuesta sea correcta, debes marcarlo con el botón izquierdo del ratón, cuando sea incorrecta con el derecho.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n1891 529\n\n\nBatería\nLEEDUCA y DIS-ESP\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nB · Denominación rápida\n\n\nPuntuación\nTiempo (s; menos es mejor)\n\n\nConsigna (plataforma)\nEn la pantalla van a aparecer dibujos que los sujetos deben nombrar lo más rápido que puedan. Cuando la respuesta sea correcta, debes marcarlo con el botón izquierdo del ratón, cuando sea incorrecta con el derecho.",
+    "crumbs": [
+      "Fichas · Procesamiento fonológico",
+      "<span class='chapter-number'>75</span>  <span class='chapter-title'>Denominación rápida de objetos variados (cortos)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/RAN_OBJETOS_VARIADOS_CORTOS.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/RAN_OBJETOS_VARIADOS_CORTOS.html#cómo-está-programada-en-la-plataforma",
+    "title": "Denominación rápida de objetos variados (cortos)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1891",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>75</span>  <span class='chapter-title'>Denominación rápida de objetos variados (cortos)</span>"
@@ -7851,7 +8027,18 @@
     "href": "fichas/auto/RAN_OBJETOS_VARIADOS_LARGOS.html#descripción",
     "title": "Denominación rápida de objetos variados (largos)",
     "section": "",
-    "text": "Códigos\n1946 531\n\n\nBatería\nLEEDUCA y DIS-ESP\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nB · Denominación rápida\n\n\nPuntuación\nTiempo (s; menos es mejor)\n\n\nConsigna (plataforma)\nEn la pantalla van a aparecer dibujos que el niño debe nombrar lo más rápido que pueda. Cuando la respuesta sea correcta, debes marcarlo con el botón izquierdo del ratón, cuando sea incorrecta con el derecho.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n1946 531\n\n\nBatería\nLEEDUCA y DIS-ESP\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nB · Denominación rápida\n\n\nPuntuación\nTiempo (s; menos es mejor)\n\n\nConsigna (plataforma)\nEn la pantalla van a aparecer dibujos que el niño debe nombrar lo más rápido que pueda. Cuando la respuesta sea correcta, debes marcarlo con el botón izquierdo del ratón, cuando sea incorrecta con el derecho.",
+    "crumbs": [
+      "Fichas · Procesamiento fonológico",
+      "<span class='chapter-number'>76</span>  <span class='chapter-title'>Denominación rápida de objetos variados (largos)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/RAN_OBJETOS_VARIADOS_LARGOS.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/RAN_OBJETOS_VARIADOS_LARGOS.html#cómo-está-programada-en-la-plataforma",
+    "title": "Denominación rápida de objetos variados (largos)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1946",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>76</span>  <span class='chapter-title'>Denominación rápida de objetos variados (largos)</span>"
@@ -8214,7 +8401,7 @@
     "href": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_1_4_CV.html#cómo-está-programada-en-la-plataforma",
     "title": "Memoria verbal (1–4 sílabas CV)",
     "section": "Cómo está programada en la plataforma",
-    "text": "Cómo está programada en la plataforma\nLa plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 28/10/2026 (sin modificarla).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCódigo\nNombre en la plataforma\nPresentación\nÍtems de prueba\nÍtems de práctica\nEjemplos de ítems\nLímite de tiempo\nOrden\nPuntuación\nEdad.trimestre (etiqueta 3)\n\n\n\n\n2095\nMemoria Verbal\nEstímulos grabados con auriculares; el niño no ve la pantalla\n12\n0\n—\n—\nfijo\nAciertos\n4.1, 4.2, 4.3, 5.1, 5.2, 5.3\n\n\n\nDiferencias con el diccionario o las instrucciones:\n\n2095. 12 secuencias grabadas (1–4 sílabas), con auriculares.\n\nEdad.trimestre: lectura provisional de la etiqueta 3 de la actividad (3.ª cifra = edad, 4.ª = trimestre; 0 = anual), pendiente de confirmar con el ingeniero.",
+    "text": "Cómo está programada en la plataforma\nLa plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 28/10/2026 (sin modificarla).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCódigo\nNombre en la plataforma\nPresentación\nÍtems de prueba\nÍtems de práctica\nEjemplos de ítems\nLímite de tiempo\nOrden\nPuntuación\nEdad.trimestre (etiqueta 3)\n\n\n\n\n2095\nMemoria Verbal\nEstímulos grabados con auriculares; el niño no ve la pantalla\n12\n0\n—\n—\nfijo\nAciertos\n4.1, 4.2, 4.3, 5.1, 5.2, 5.3\n\n\n\nDiferencias con el diccionario o las instrucciones:\n\n2095. 12 secuencias grabadas (1–4 sílabas), con auriculares.\n\nEdad.trimestre: lectura provisional de la etiqueta 3 de la actividad (3.ª cifra = edad, 4.ª = trimestre; 0 = anual), pendiente de confirmar con el ingeniero.\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n2095 · Memoria Verbal",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>79</span>  <span class='chapter-title'>Memoria verbal (1–4 sílabas CV)</span>"
@@ -8331,6 +8518,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_CVC_1_5.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_CVC_1_5.html#cómo-está-programada-en-la-plataforma",
+    "title": "Memoria verbal (1–5 sílabas CVC)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n2261",
+    "crumbs": [
+      "Fichas · Procesamiento fonológico",
+      "<span class='chapter-number'>80</span>  <span class='chapter-title'>Memoria verbal (1–5 sílabas CVC)</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_CVC_1_5.html#marco-teórico",
     "href": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_CVC_1_5.html#marco-teórico",
     "title": "Memoria verbal (1–5 sílabas CVC)",
@@ -8435,6 +8633,17 @@
     "title": "Memoria verbal a corto plazo (completa)",
     "section": "",
     "text": "Códigos\n3889\n\n\nBatería\nDIS-ESP\n\n\nFormato\nestímulos auditivos\n\n\nÍtems\n—\n\n\nFamilia de ficha\nF · Amplitud y memoria\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nINSTRUCCIONES En esta actividad el alumno/a no puede ver la pantalla del ordenador y se le colocarón los auriculares a travós de los cuales escucharó, uno por uno, los 12 ítems de que consta la prueba. Los tres primeros ítems constan de una sola sílaba cada uno, los tres siguientes son series de dos sílabas, los tres que siguen tienen tres sílabas, y los …",
+    "crumbs": [
+      "Fichas · Procesamiento fonológico",
+      "<span class='chapter-number'>81</span>  <span class='chapter-title'>Memoria verbal a corto plazo (completa)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_CORTO_PLAZO_COMPLETA.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HFON_MEMVERB_MEMORIA_VERBAL_CORTO_PLAZO_COMPLETA.html#cómo-está-programada-en-la-plataforma",
+    "title": "Memoria verbal a corto plazo (completa)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n3889",
     "crumbs": [
       "Fichas · Procesamiento fonológico",
       "<span class='chapter-number'>81</span>  <span class='chapter-title'>Memoria verbal a corto plazo (completa)</span>"
@@ -10663,6 +10872,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL.html#cómo-está-programada-en-la-plataforma",
+    "title": "Morfología de número (palabras)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n2092",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>100</span>  <span class='chapter-title'>Morfología de número (palabras)</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL.html#marco-teórico",
     "href": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PAL.html#marco-teórico",
     "title": "Morfología de número (palabras)",
@@ -10766,7 +10986,18 @@
     "href": "fichas/auto/L_ORAL_MF_STX_ORDENAR_FRASES.html#descripción",
     "title": "Ordenar frases",
     "section": "",
-    "text": "Códigos\n193\n\n\nBatería\nLEEDUCA\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n5\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nColoca al alumno de forma que no pueda ver ni leer lo que aparece en la pantalla del ordenador. Cuenta a tu alumna o alumno la siguiente historia: ““A la tierra ha llegado un extraterreste que está aprendiendo a hablar.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n193\n\n\nBatería\nLEEDUCA\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n5\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nColoca al alumno de forma que no pueda ver ni leer lo que aparece en la pantalla del ordenador. Cuenta a tu alumna o alumno la siguiente historia: ““A la tierra ha llegado un extraterreste que está aprendiendo a hablar.",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>101</span>  <span class='chapter-title'>Ordenar frases</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_MF_STX_ORDENAR_FRASES.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_MF_STX_ORDENAR_FRASES.html#cómo-está-programada-en-la-plataforma",
+    "title": "Ordenar frases",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n193",
     "crumbs": [
       "Fichas · Lenguaje oral",
       "<span class='chapter-number'>101</span>  <span class='chapter-title'>Ordenar frases</span>"
@@ -10883,6 +11114,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/L_ORAL_SEM_VOCABULARIO_OPCIONES.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_SEM_VOCABULARIO_OPCIONES.html#cómo-está-programada-en-la-plataforma",
+    "title": "Vocabulario: elección entre opciones",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n124",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>102</span>  <span class='chapter-title'>Vocabulario: elección entre opciones</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/L_ORAL_SEM_VOCABULARIO_OPCIONES.html#marco-teórico",
     "href": "fichas/auto/L_ORAL_SEM_VOCABULARIO_OPCIONES.html#marco-teórico",
     "title": "Vocabulario: elección entre opciones",
@@ -10993,6 +11235,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/L_ORAL_PROSODIA_ACENTO_PSEUDOP.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_PROSODIA_ACENTO_PSEUDOP.html#cómo-está-programada-en-la-plataforma",
+    "title": "Acento de pseudopalabras",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n2154",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>103</span>  <span class='chapter-title'>Acento de pseudopalabras</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/L_ORAL_PROSODIA_ACENTO_PSEUDOP.html#marco-teórico",
     "href": "fichas/auto/L_ORAL_PROSODIA_ACENTO_PSEUDOP.html#marco-teórico",
     "title": "Acento de pseudopalabras",
@@ -11096,7 +11349,18 @@
     "href": "fichas/auto/L_ORAL_SEM_COMPRENSION_NCP.html#descripción",
     "title": "Comprensión oral (sin pistas)",
     "section": "",
-    "text": "Códigos\n91\n\n\nBatería\nLEEDUCA\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n10\n\n\nFamilia de ficha\nG · Comprensión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEsta es una tarea de comprensión oral. Antes de empezar, es muy importante asegurarse de que el alumno/a no puede leer el texto en la pantalla.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n91\n\n\nBatería\nLEEDUCA\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n10\n\n\nFamilia de ficha\nG · Comprensión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEsta es una tarea de comprensión oral. Antes de empezar, es muy importante asegurarse de que el alumno/a no puede leer el texto en la pantalla.",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>104</span>  <span class='chapter-title'>Comprensión oral (sin pistas)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_SEM_COMPRENSION_NCP.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_SEM_COMPRENSION_NCP.html#cómo-está-programada-en-la-plataforma",
+    "title": "Comprensión oral (sin pistas)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n91",
     "crumbs": [
       "Fichas · Lenguaje oral",
       "<span class='chapter-number'>104</span>  <span class='chapter-title'>Comprensión oral (sin pistas)</span>"
@@ -11206,7 +11470,18 @@
     "href": "fichas/auto/L_ORAL_FON_FLUIDEZ_FONOLOGICA.html#descripción",
     "title": "Fluidez fonológica",
     "section": "",
-    "text": "Códigos\n2028\n\n\nBatería\nDIS-ESP\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nINSTRUCCIONES: La prueba consiste en medir cuántas palabras que comience por el mismo fonema puede decir el niño o la niña en 30 segundos. Para ello, colocaremos al sujeto de forma que no vea la pantalla del ordenador.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n2028\n\n\nBatería\nDIS-ESP\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n—\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nINSTRUCCIONES: La prueba consiste en medir cuántas palabras que comience por el mismo fonema puede decir el niño o la niña en 30 segundos. Para ello, colocaremos al sujeto de forma que no vea la pantalla del ordenador.",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>105</span>  <span class='chapter-title'>Fluidez fonológica</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_FON_FLUIDEZ_FONOLOGICA.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_FON_FLUIDEZ_FONOLOGICA.html#cómo-está-programada-en-la-plataforma",
+    "title": "Fluidez fonológica",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n2028",
     "crumbs": [
       "Fichas · Lenguaje oral",
       "<span class='chapter-number'>105</span>  <span class='chapter-title'>Fluidez fonológica</span>"
@@ -11426,7 +11701,18 @@
     "href": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_GENERO_PSEUDOPAL.html#descripción",
     "title": "Morfología de género (pseudopalabras)",
     "section": "",
-    "text": "Códigos\n194\n\n\nBatería\nLEEDUCA\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n5\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEl examinador va leyendo frases incompletas que el alumno/a tendrá que terminar utilizando la pseudopalabra con el género adecuado. INSTRUCCIONES para aplicar la tarea: Se sitúa al alumno/a de modo que no pueda ver la pantalla ¡Has conseguido guiar a los extraterrestres a la tierra! Ahora ellos, como regalo, quieren enseñarte a hablar en marciano y como s…\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n194\n\n\nBatería\nLEEDUCA\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n5\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEl examinador va leyendo frases incompletas que el alumno/a tendrá que terminar utilizando la pseudopalabra con el género adecuado. INSTRUCCIONES para aplicar la tarea: Se sitúa al alumno/a de modo que no pueda ver la pantalla ¡Has conseguido guiar a los extraterrestres a la tierra! Ahora ellos, como regalo, quieren enseñarte a hablar en marciano y como s…",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>107</span>  <span class='chapter-title'>Morfología de género (pseudopalabras)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_GENERO_PSEUDOPAL.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_GENERO_PSEUDOPAL.html#cómo-está-programada-en-la-plataforma",
+    "title": "Morfología de género (pseudopalabras)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n194",
     "crumbs": [
       "Fichas · Lenguaje oral",
       "<span class='chapter-number'>107</span>  <span class='chapter-title'>Morfología de género (pseudopalabras)</span>"
@@ -11536,7 +11822,18 @@
     "href": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PSEUDOPAL.html#descripción",
     "title": "Morfología de número (pseudopalabras)",
     "section": "",
-    "text": "Códigos\n196\n\n\nBatería\nLEEDUCA\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n5\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEl examinador va leyendo frases incompletas que el alumno/a tendrá que terminar utilizando la pseudopalabra con el número adecuado. INSTRUCCIONES para aplicar la tarea: Se sitúa al alumno/a de modo que no pueda ver la pantalla Tu amigo el extraterrestre piensa que aprendes muy rápido, así que vamos a aprender más palabras en lengua ““extraterrestre”“.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n196\n\n\nBatería\nLEEDUCA\n\n\nFormato\nelección entre opciones\n\n\nÍtems\n5\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEl examinador va leyendo frases incompletas que el alumno/a tendrá que terminar utilizando la pseudopalabra con el número adecuado. INSTRUCCIONES para aplicar la tarea: Se sitúa al alumno/a de modo que no pueda ver la pantalla Tu amigo el extraterrestre piensa que aprendes muy rápido, así que vamos a aprender más palabras en lengua ““extraterrestre”“.",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>108</span>  <span class='chapter-title'>Morfología de número (pseudopalabras)</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PSEUDOPAL.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PSEUDOPAL.html#cómo-está-programada-en-la-plataforma",
+    "title": "Morfología de número (pseudopalabras)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n196",
     "crumbs": [
       "Fichas · Lenguaje oral",
       "<span class='chapter-number'>108</span>  <span class='chapter-title'>Morfología de número (pseudopalabras)</span>"
@@ -11873,6 +12170,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/L_ORAL_PERCEP_PARES_MINIMOS.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_PERCEP_PARES_MINIMOS.html#cómo-está-programada-en-la-plataforma",
+    "title": "Pares mínimos (percepción)",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n2129",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>111</span>  <span class='chapter-title'>Pares mínimos (percepción)</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/L_ORAL_PERCEP_PARES_MINIMOS.html#marco-teórico",
     "href": "fichas/auto/L_ORAL_PERCEP_PARES_MINIMOS.html#marco-teórico",
     "title": "Pares mínimos (percepción)",
@@ -11977,6 +12285,17 @@
     "title": "Percepción del habla: discriminación",
     "section": "",
     "text": "Códigos\n2008\n\n\nBatería\nSERNICLAES\n\n\nFormato\nestímulos auditivos\n\n\nÍtems\n—\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nLa tarea consiste en identificar si los dos sonidos que se oyen corresponden a la misma sílaba o a dos sílabas distintas. El evaluador o evaluadora marcará la respuesta del niño o la niña pulsando con el ratón sobre la casilla Misma o Diferentes.",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>112</span>  <span class='chapter-title'>Percepción del habla: discriminación</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_FON_PC_DISCRIMINA.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_FON_PC_DISCRIMINA.html#cómo-está-programada-en-la-plataforma",
+    "title": "Percepción del habla: discriminación",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n2008",
     "crumbs": [
       "Fichas · Lenguaje oral",
       "<span class='chapter-number'>112</span>  <span class='chapter-title'>Percepción del habla: discriminación</span>"
@@ -12093,6 +12412,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/L_ORAL_FON_PC_DISCRIMINA_II.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_FON_PC_DISCRIMINA_II.html#cómo-está-programada-en-la-plataforma",
+    "title": "Percepción del habla: discriminación II",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n2046",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>113</span>  <span class='chapter-title'>Percepción del habla: discriminación II</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/L_ORAL_FON_PC_DISCRIMINA_II.html#marco-teórico",
     "href": "fichas/auto/L_ORAL_FON_PC_DISCRIMINA_II.html#marco-teórico",
     "title": "Percepción del habla: discriminación II",
@@ -12197,6 +12527,17 @@
     "title": "Percepción del habla: identificación",
     "section": "",
     "text": "Códigos\n2007\n\n\nBatería\nSERNICLAES\n\n\nFormato\nestímulos auditivos\n\n\nÍtems\n—\n\n\nFamilia de ficha\nA · Precisión\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nINSTRUCCIONES Tenemos un amigo extraterrestre que está aprendiendo a hablar nuestro idioma. Al pobre le está costando muchísimo y sólo puede decir la primera sílaba (trocito) de cada palabra.",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>114</span>  <span class='chapter-title'>Percepción del habla: identificación</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/L_ORAL_FON_PC_IDENTIFICA.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_FON_PC_IDENTIFICA.html#cómo-está-programada-en-la-plataforma",
+    "title": "Percepción del habla: identificación",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n2007",
     "crumbs": [
       "Fichas · Lenguaje oral",
       "<span class='chapter-number'>114</span>  <span class='chapter-title'>Percepción del habla: identificación</span>"
@@ -12313,6 +12654,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/L_ORAL_FON_PC_IDENTIFICA_II.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_FON_PC_IDENTIFICA_II.html#cómo-está-programada-en-la-plataforma",
+    "title": "Percepción del habla: identificación II",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n2026",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>115</span>  <span class='chapter-title'>Percepción del habla: identificación II</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/L_ORAL_FON_PC_IDENTIFICA_II.html#marco-teórico",
     "href": "fichas/auto/L_ORAL_FON_PC_IDENTIFICA_II.html#marco-teórico",
     "title": "Percepción del habla: identificación II",
@@ -12423,6 +12775,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/L_ORAL_MF_STX_RECEPCION_GRAMATICAL.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/L_ORAL_MF_STX_RECEPCION_GRAMATICAL.html#cómo-está-programada-en-la-plataforma",
+    "title": "Recepción gramatical",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1542",
+    "crumbs": [
+      "Fichas · Lenguaje oral",
+      "<span class='chapter-number'>116</span>  <span class='chapter-title'>Recepción gramatical</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/L_ORAL_MF_STX_RECEPCION_GRAMATICAL.html#marco-teórico",
     "href": "fichas/auto/L_ORAL_MF_STX_RECEPCION_GRAMATICAL.html#marco-teórico",
     "title": "Recepción gramatical",
@@ -12526,7 +12889,7 @@
     "href": "fichas/auto/F_EJEC_INH_INHIBICION.html#descripción",
     "title": "Inhibición",
     "section": "",
-    "text": "Códigos\n1863\n\n\nBatería\nUNED\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n— (1863) según la plataforma\n\n\nFamilia de ficha\nE · Decisión con tiempo de respuesta\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEn esta actividad el/la participante tiene que señalar el número de veces que se presenta repetido el número que aparece en color negro. En la pantalla aparece un número en negro repetido.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n1863\n\n\nBatería\nUNED\n\n\nFormato\ndenominación rápida de una serie\n\n\nÍtems\n— (1863) según la plataforma\n\n\nFamilia de ficha\nE · Decisión con tiempo de respuesta\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEn esta actividad el/la participante tiene que señalar el número de veces que se presenta repetido el número que aparece en color negro. En la pantalla aparece un número en negro repetido.",
     "crumbs": [
       "Fichas · Atención, funciones ejecutivas y visoatención",
       "<span class='chapter-number'>117</span>  <span class='chapter-title'>Inhibición</span>"
@@ -12537,7 +12900,7 @@
     "href": "fichas/auto/F_EJEC_INH_INHIBICION.html#cómo-está-programada-en-la-plataforma",
     "title": "Inhibición",
     "section": "Cómo está programada en la plataforma",
-    "text": "Cómo está programada en la plataforma\nLa plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 23/10/2026 (sin modificarla).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCódigo\nNombre en la plataforma\nPresentación\nÍtems de prueba\nÍtems de práctica\nEjemplos de ítems\nLímite de tiempo\nOrden\nPuntuación\nEdad.trimestre (etiqueta 3)\n\n\n\n\n1863\nInhibición\nEvaluador marca cada paso\n\n4\n—\n—\nfijo\nEficiencia\n4, 5, 6, 7, 8, 9\n\n\n\nDiferencias con el diccionario o las instrucciones:\n\n1863. Tarea CANUM (UNED), 4 de práctica: no es una tarea de inhibición clásica. Pospuesta.\n\nEdad.trimestre: lectura provisional de la etiqueta 3 de la actividad (3.ª cifra = edad, 4.ª = trimestre; 0 = anual), pendiente de confirmar con el ingeniero.",
+    "text": "Cómo está programada en la plataforma\nLa plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 23/10/2026 (sin modificarla).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCódigo\nNombre en la plataforma\nPresentación\nÍtems de prueba\nÍtems de práctica\nEjemplos de ítems\nLímite de tiempo\nOrden\nPuntuación\nEdad.trimestre (etiqueta 3)\n\n\n\n\n1863\nInhibición\nEvaluador marca cada paso\n\n4\n—\n—\nfijo\nEficiencia\n4, 5, 6, 7, 8, 9\n\n\n\nDiferencias con el diccionario o las instrucciones:\n\n1863. Tarea CANUM (UNED), 4 de práctica: no es una tarea de inhibición clásica. Pospuesta.\n\nEdad.trimestre: lectura provisional de la etiqueta 3 de la actividad (3.ª cifra = edad, 4.ª = trimestre; 0 = anual), pendiente de confirmar con el ingeniero.\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1863 · Inhibición",
     "crumbs": [
       "Fichas · Atención, funciones ejecutivas y visoatención",
       "<span class='chapter-number'>117</span>  <span class='chapter-title'>Inhibición</span>"
@@ -12637,6 +13000,17 @@
     "title": "Amplitud visoatencional: números",
     "section": "",
     "text": "Códigos\n2002\n\n\nBatería\nLEEDUCA\n\n\nFormato\npresentación breve de estímulos visuales\n\n\nÍtems\n16\n\n\nFamilia de ficha\nF · Amplitud y memoria\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nINSTRUCCIONES: ““Vamos a seguir con la tarea de los números. Pon atención a la estrella y recuerda que debes estar super-atento y ser super-rápido”“.",
+    "crumbs": [
+      "Fichas · Atención, funciones ejecutivas y visoatención",
+      "<span class='chapter-number'>118</span>  <span class='chapter-title'>Amplitud visoatencional: números</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_NUMEROS_5.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HVIS_CAP_VAten_NUMEROS_5.html#cómo-está-programada-en-la-plataforma",
+    "title": "Amplitud visoatencional: números",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n2002",
     "crumbs": [
       "Fichas · Atención, funciones ejecutivas y visoatención",
       "<span class='chapter-number'>118</span>  <span class='chapter-title'>Amplitud visoatencional: números</span>"
@@ -12856,7 +13230,18 @@
     "href": "fichas/auto/HVIS_OR_ESP_BUSQUEDA_SERIAL.html#descripción",
     "title": "Búsqueda serial",
     "section": "",
-    "text": "Códigos\n1987\n\n\nBatería\nLEEDUCA\n\n\nFormato\nimágenes en pantalla\n\n\nÍtems\n24\n\n\nFamilia de ficha\nE · Decisión con tiempo de respuesta\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nINSTRUCCIONES para el alumnado Vas a ver un grupo de letras en la pantalla. Lo único que tienes que hacer es decirme si hay una letra O entre todas ellas.\n\n\n\n\n\n\nEjemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).",
+    "text": "Códigos\n1987\n\n\nBatería\nLEEDUCA\n\n\nFormato\nimágenes en pantalla\n\n\nÍtems\n24\n\n\nFamilia de ficha\nE · Decisión con tiempo de respuesta\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nINSTRUCCIONES para el alumnado Vas a ver un grupo de letras en la pantalla. Lo único que tienes que hacer es decirme si hay una letra O entre todas ellas.",
+    "crumbs": [
+      "Fichas · Atención, funciones ejecutivas y visoatención",
+      "<span class='chapter-number'>120</span>  <span class='chapter-title'>Búsqueda serial</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HVIS_OR_ESP_BUSQUEDA_SERIAL.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HVIS_OR_ESP_BUSQUEDA_SERIAL.html#cómo-está-programada-en-la-plataforma",
+    "title": "Búsqueda serial",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1987",
     "crumbs": [
       "Fichas · Atención, funciones ejecutivas y visoatención",
       "<span class='chapter-number'>120</span>  <span class='chapter-title'>Búsqueda serial</span>"
@@ -12973,6 +13358,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_LETRAS_1.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HVIS_CAP_VAten_LETRAS_1.html#cómo-está-programada-en-la-plataforma",
+    "title": "Amplitud visoatencional: letras 1",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1904",
+    "crumbs": [
+      "Fichas · Atención, funciones ejecutivas y visoatención",
+      "<span class='chapter-number'>121</span>  <span class='chapter-title'>Amplitud visoatencional: letras 1</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/HVIS_CAP_VAten_LETRAS_1.html#marco-teórico",
     "href": "fichas/auto/HVIS_CAP_VAten_LETRAS_1.html#marco-teórico",
     "title": "Amplitud visoatencional: letras 1",
@@ -13077,6 +13473,17 @@
     "title": "Amplitud visoatencional: letras 2",
     "section": "",
     "text": "Códigos\n1905\n\n\nBatería\nLEEDUCA\n\n\nFormato\npresentación breve de estímulos visuales\n\n\nÍtems\n—\n\n\nFamilia de ficha\nF · Amplitud y memoria\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nEstos son los ejemplos de las pruebas que evalúan la capacidad de reconocimiento visual. Primero aparecerá un asterisco para dirigir la atención al centro de la pantalla.",
+    "crumbs": [
+      "Fichas · Atención, funciones ejecutivas y visoatención",
+      "<span class='chapter-number'>122</span>  <span class='chapter-title'>Amplitud visoatencional: letras 2</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_LETRAS_2.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HVIS_CAP_VAten_LETRAS_2.html#cómo-está-programada-en-la-plataforma",
+    "title": "Amplitud visoatencional: letras 2",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1905",
     "crumbs": [
       "Fichas · Atención, funciones ejecutivas y visoatención",
       "<span class='chapter-number'>122</span>  <span class='chapter-title'>Amplitud visoatencional: letras 2</span>"
@@ -13193,6 +13600,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_LETRAS_3.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HVIS_CAP_VAten_LETRAS_3.html#cómo-está-programada-en-la-plataforma",
+    "title": "Amplitud visoatencional: letras 3",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1907",
+    "crumbs": [
+      "Fichas · Atención, funciones ejecutivas y visoatención",
+      "<span class='chapter-number'>123</span>  <span class='chapter-title'>Amplitud visoatencional: letras 3</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/HVIS_CAP_VAten_LETRAS_3.html#marco-teórico",
     "href": "fichas/auto/HVIS_CAP_VAten_LETRAS_3.html#marco-teórico",
     "title": "Amplitud visoatencional: letras 3",
@@ -13297,6 +13715,17 @@
     "title": "Amplitud visoatencional: letras 4",
     "section": "",
     "text": "Códigos\n1909 1994\n\n\nBatería\nLEEDUCA\n\n\nFormato\npresentación breve de estímulos visuales\n\n\nÍtems\n—\n\n\nFamilia de ficha\nF · Amplitud y memoria\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nPrimero aparecerá un asterisco para dirigir la atención al centro de la pantalla. Seguidamente, aparece una secuencia de letras durante un tiempo tan breve que apenas se ve.",
+    "crumbs": [
+      "Fichas · Atención, funciones ejecutivas y visoatención",
+      "<span class='chapter-number'>124</span>  <span class='chapter-title'>Amplitud visoatencional: letras 4</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_LETRAS_4.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HVIS_CAP_VAten_LETRAS_4.html#cómo-está-programada-en-la-plataforma",
+    "title": "Amplitud visoatencional: letras 4",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1994",
     "crumbs": [
       "Fichas · Atención, funciones ejecutivas y visoatención",
       "<span class='chapter-number'>124</span>  <span class='chapter-title'>Amplitud visoatencional: letras 4</span>"
@@ -13413,6 +13842,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_NUMEROS_LETRAS_2_3.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HVIS_CAP_VAten_NUMEROS_LETRAS_2_3.html#cómo-está-programada-en-la-plataforma",
+    "title": "Amplitud visoatencional: números y letras",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n2259",
+    "crumbs": [
+      "Fichas · Atención, funciones ejecutivas y visoatención",
+      "<span class='chapter-number'>125</span>  <span class='chapter-title'>Amplitud visoatencional: números y letras</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/HVIS_CAP_VAten_NUMEROS_LETRAS_2_3.html#marco-teórico",
     "href": "fichas/auto/HVIS_CAP_VAten_NUMEROS_LETRAS_2_3.html#marco-teórico",
     "title": "Amplitud visoatencional: números y letras",
@@ -13517,6 +13957,17 @@
     "title": "Amplitud visoatencional: símbolos 1",
     "section": "",
     "text": "Códigos\n1911\n\n\nBatería\nLEEDUCA\n\n\nFormato\npresentación breve de estímulos visuales\n\n\nÍtems\n—\n\n\nFamilia de ficha\nF · Amplitud y memoria\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nPrimero aparecerá un asterisco para asegurarse que el alumno o la alumna está mirando al centro de la pantalla. En seguida aparecerá en la pantalla una secuencia de letras/signos durante un tiempo tan breve que apenas se ve.",
+    "crumbs": [
+      "Fichas · Atención, funciones ejecutivas y visoatención",
+      "<span class='chapter-number'>126</span>  <span class='chapter-title'>Amplitud visoatencional: símbolos 1</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_1.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_1.html#cómo-está-programada-en-la-plataforma",
+    "title": "Amplitud visoatencional: símbolos 1",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1911",
     "crumbs": [
       "Fichas · Atención, funciones ejecutivas y visoatención",
       "<span class='chapter-number'>126</span>  <span class='chapter-title'>Amplitud visoatencional: símbolos 1</span>"
@@ -13633,6 +14084,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_2.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_2.html#cómo-está-programada-en-la-plataforma",
+    "title": "Amplitud visoatencional: símbolos 2",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1913",
+    "crumbs": [
+      "Fichas · Atención, funciones ejecutivas y visoatención",
+      "<span class='chapter-number'>127</span>  <span class='chapter-title'>Amplitud visoatencional: símbolos 2</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_2.html#marco-teórico",
     "href": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_2.html#marco-teórico",
     "title": "Amplitud visoatencional: símbolos 2",
@@ -13743,6 +14205,17 @@
     ]
   },
   {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_3.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_3.html#cómo-está-programada-en-la-plataforma",
+    "title": "Amplitud visoatencional: símbolos 3",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1915",
+    "crumbs": [
+      "Fichas · Atención, funciones ejecutivas y visoatención",
+      "<span class='chapter-number'>128</span>  <span class='chapter-title'>Amplitud visoatencional: símbolos 3</span>"
+    ]
+  },
+  {
     "objectID": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_3.html#marco-teórico",
     "href": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_3.html#marco-teórico",
     "title": "Amplitud visoatencional: símbolos 3",
@@ -13847,6 +14320,17 @@
     "title": "Amplitud visoatencional: símbolos 4",
     "section": "",
     "text": "Códigos\n1917\n\n\nBatería\nLEEDUCA\n\n\nFormato\npresentación breve de estímulos visuales\n\n\nÍtems\n—\n\n\nFamilia de ficha\nF · Amplitud y memoria\n\n\nPuntuación\nAciertos\n\n\nConsigna (plataforma)\nPrimero aparecerá un asterisco para dirigir la atención al centro de la pantalla. Seguidamente, aparece una secuencia de 2 símbolos durante un tiempo tan breve que apenas se ve.",
+    "crumbs": [
+      "Fichas · Atención, funciones ejecutivas y visoatención",
+      "<span class='chapter-number'>129</span>  <span class='chapter-title'>Amplitud visoatencional: símbolos 4</span>"
+    ]
+  },
+  {
+    "objectID": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_4.html#cómo-está-programada-en-la-plataforma",
+    "href": "fichas/auto/HVIS_CAP_VAten_SIMBOLOS_4.html#cómo-está-programada-en-la-plataforma",
+    "title": "Amplitud visoatencional: símbolos 4",
+    "section": "Cómo está programada en la plataforma",
+    "text": "Cómo está programada en la plataforma\nAsí se ve en la plataforma (primer ítem o ejemplo; captura de 2026).\n\n\n\n\n\n\n\n\n\n1917",
     "crumbs": [
       "Fichas · Atención, funciones ejecutivas y visoatención",
       "<span class='chapter-number'>129</span>  <span class='chapter-title'>Amplitud visoatencional: símbolos 4</span>"
@@ -14352,7 +14836,7 @@
     "href": "novedades.html",
     "title": "Novedades",
     "section": "",
-    "text": "Una línea por cambio, de lo más reciente a lo más antiguo. El historial completo de cada archivo está en el repositorio.\n\n\n\nFecha\nPieza\nCambio\n\n\n\n\n23/12/2026\nFicha de velocidad lectora\nNuevo apartado La velocidad lectora, explicada en sencillo para docentes y familias: «lo que a ti te lleva diez minutos», «una palabra, un metro» en un campo de fútbol (idea de P. J. López-Pérez), cuánto duran los mismos deberes para cada niño, qué dicen los modelos (automatización, doble ruta, E-Z Reader, SWIFT y doble vía del habla) y cómo se calculan los números, paso a paso. Usa la base 1.4, con los dos textos de EDICOLE igualados. En las tablas completas, min_1000_palabras_P50 pasa a llamarse «Minutos para leer 1.000 palabras (P50)» y no se muestra cuando la mediana es menor de 10 palabras por minuto.\n\n\n23/12/2026\nImagen del libro\nEl manual lleva el logo y la paleta LEEDUCA (azul, verde, naranja, amarillo y crema), también en las figuras (analisis/figuras_paleta_leeduca.py). Diseño propuesto por J. L. Luque: portada con los iconos de la plataforma, bandas de color en los títulos y letra Poppins.\n\n\n23/12/2026\nFichas automáticas y cuatro capítulos: cifras al día (fe de erratas)\nLa web seguía mostrando en muchas fichas automáticas las cifras de octubre, aunque las novedades del 07 y 08/12 anunciaban las de la base 1.0: las páginas ya calculadas estaban guardadas y no se habían vuelto a generar. Ahora todas salen de las tablas anunciadas. También cambian Conciencia fonológica, Baremos por nivel lector, Validez frente a la Woodcock-Muñoz y Cómo se agrupan las tareas. Quien haya tomado baremos de esas páginas entre el 07/12 y el 23/12 debe volver a mirarlos. Además, las fichas y las tablas descargables ya no incluyen celdas con menos de 10 niños.\n\n\n23/12/2026\nGrupos pequeños (corrección)\nSe han vuelto a generar todas las fichas: las tablas ya no muestran recuentos ni resultados de grupos con menos de 10 niños.\n\n\n23/12/2026\nPredicción del riesgo\nCómo estimamos el riesgo y Qué medimos pasan a las cifras de la base 1.4: AUC de .67 a los 4 años (antes .73), .83 a los 5 (antes .82) y .86 al empezar 1.º.\n\n\n10/12/2026\nPrototipos de informe\nLa parte «Prototipos de informe» (tramos, informe de aula e informe para familias) sale del manual público y pasa a desarrollo interno del grupo. Se mantienen la decisión de los cinco tramos en Decisiones y la simulación de La zona «a vigilar».\n\n\n08/12/2026\nFichas piloto reescritas y figuras de las fichas automáticas\nLetras, velocidad, TECLE y CF523 reescritas con la base 1.0, como RAN: las conclusiones se mantienen. En letras, con el ISE de la base 1.0 la diferencia de riesgo entre centros de ISE alto y bajo con la misma puntuación es más clara (prevalencia 20 % frente a 9 %; p &lt; .001); en velocidad aparece el mismo patrón (p = .005), y el TECLE anticipa todavía menos la comprensión (AUC .55). Las 118 fichas automáticas vuelven a tener figuras de baremo y de validez, ahora desde la base 1.0 (la de validez, frente a la baja comprensión posterior). En revisión: el código 67 en la sesión 638 (cohorte 2010, 8.1), que figura en el baremo de letras de la ficha automática y no parece de esta tarea.\n\n\n08/12/2026\nFichas piloto y capítulos con la base 1.0\nLas tablas de las cinco fichas piloto (RAN, letras, velocidad, TECLE y CF523) y de los capítulos de baremos por trimestre, baremo por nivel lector, estructura de la batería, criterio Woodcock y criterio matemático salen ya de la base LEEDUCA 1.0 (cohortes 2010–2015), con la misma muestra que las fichas automáticas. Las muestras son un 10–20 % menores y las conclusiones se mantienen. La ficha de RAN está reescrita: números predice mejor que colores (AUC 0,76 frente a 0,69 a los 4 años) y sigue siendo el único RAN que añade información a la conciencia fonológica y las letras. Novedad: con el ISE de la base 1.0 (grupo ISC), la misma puntuación en RAN o en letras no implica el mismo riesgo en centros de ISE alto y bajo (diferencia de intercepto, p = .018 en RAN y p &lt; .001 en letras). A los 4 años ya no hay grupo SIN Preleo. Las fichas automáticas dejan de mostrar sus figuras de baremo y validez, que eran de la tabla larga v2, hasta que se generen desde la base 1.0. En baremos por trimestre, el exceso de marcados en el primer trimestre pasa a 19–27 %. El texto de letras, velocidad, TECLE y CF523 se reescribe en los próximos días.\n\n\n08/12/2026\nVersiones de una misma tarea\nLas versiones en castellano de una tarea (formas paralelas, de tableta y de velocidad de acceso al léxico) entran en su ficha como forma aparte, con su propio baremo: 16 celdas nuevas en 9 tareas (p. ej. sílabas simples 5232 a 5.3, recepción gramatical y vocabulario a los 4 años, magnitudes no simbólicas). Las cifras de la fe de erratas del 07/12 quedan así: de 260 celdas comparables, 185 no cambian y 11 cambian mucho: las 10 de la fe de erratas más sílabas simples a 5.3, que ahora se barema con su versión 5232 (mediana de 8,2 a 20,6 sílabas por minuto; la nueva cifra encaja entre las de 5.2 y 6.1, la anterior no). Hay 303 celdas nuevas. Las versiones en catalán aplicadas en Baleares irán a un apartado propio de otras regiones y lenguas. La forma 10814 de RAN de fonema sale del catálogo: sus tiempos a 4.1 no son reales (mediana 0,02 s). Todas las fichas se han regenerado sin ella.\n\n\n07/12/2026\nFichas desde la base LEEDUCA 1.0 (fe de erratas)\nTodas las fichas automáticas se regeneran desde la base LEEDUCA 1.0, construida desde el bruto de la plataforma y verificada (133 comprobaciones). Cambian: (1) la escala es la de la plataforma, con los ítems de práctica, como se aplica en los colegios; (2) las medidas con un error conocido no entran (p. ej. tiempos de RAN de 0,015 s); (3) se excluyen los niños con menos de la mitad de las evaluaciones esperadas y los centros con alertas de calidad; (4) la sesión 950 pasa al tercer trimestre (6.3 y 7.3), su momento real; (5) la velocidad y la comprensión lectora de EDICOLE en la plataforma nueva tienen baremo de aciertos, porque su tiempo no es fiable. De 258 celdas de baremo comparables, 184 no cambian y 10 cambian mucho, todas por una corrección: conciencia fonológica (ítems de práctica), velocidad de texto 2034 a 8.2 (5,5 → 15,2 palabras por minuto), RAN de objetos de sílaba a 4.1 (0 → 51,7 s) y RAN de fonema a 4.1 (30,7 → 60,3 s). Hay 289 celdas nuevas. Quien haya usado el borrador puede ver cada cambio en datos/agregados/CAMBIOS_BASE_1_0/CAMBIOS_BAREMO.csv. Siguen pendientes de rehacer la validez frente a la etiqueta de certeza y los efectos de sexo y edad relativa (se muestran los anteriores).\n\n\n04/12/2026\nAuditoría de ítems\nLas tareas de conciencia fonológica y de vocabulario se han contrastado con su ficha en la plataforma: en 13 de 22 códigos hay discrepancias, la principal que varias tareas puntúan los ítems de práctica. Nuevo apartado en Límites y aviso al principio de cada ficha afectada; sus α, descriptivos y baremos quedan como provisionales hasta recalcularlos.\n\n\n27/11/2026\nSelector de idioma\nDos banderas arriba a la derecha (abajo en el móvil) para pasar de la versión española a la inglesa y al revés. Llevan a la misma página en el otro idioma si existe; si no, a la portada.\n\n\n27/11/2026\nEnglish edition\nEmpieza la versión en inglés, por capas (primero lo que necesitan los revisores y los colaboradores internacionales). Primera entrega: prefacio, Technical summary revisado, el capítulo de la nueva definición de la dislexia y un glosario español–inglés cerrado (traduccion/glosario_es_en.csv). Cómo se mantiene: traduccion/LEEME.md.\n\n\n10/11/2026\nCapítulos 1 y 2\nNuevo apartado Escribir palabras en el marco teórico: por qué escribir cuesta más que leer, la asimetría del español, cómo se forma el léxico ortográfico (Carrillo y Alegría), precursores comunes, disociación entre lectura y escritura, nota sobre el seseo y el ceceo y qué mide hoy la plataforma (falta un dictado de palabras y pseudopalabras). En el capítulo 1: la evaluación de la escritura pasa a los usos no respaldados, la equidad incluye la variedad dialectal y el índice del manual se actualiza. 8 referencias nuevas.\n\n\n08/11/2026\nGuía LEEDUCA (Luque, 2022)\nSe incorpora la guía del grupo para la predicción, la detección temprana y el diagnóstico: nuevo apartado en Cómo estimamos el riesgo (tres momentos de evaluación, cuatro criterios de riesgo, prioridad de la evaluación directa de la lectura y cortes graduados P10, P20 y P30), y citas en el marco teórico y en los tramos del informe.\n\n\n08/11/2026\nCognición numérica\nNuevo marco teórico a partir de los materiales docentes de la asignatura de J. L. Luque Vilaseca: qué es la discalculia (DSM-5-TR, CIE-11, prevalencia, carácter dimensional), sentido numérico y triple código, desarrollo en cuatro pasos (von Aster y Shalev), principios de conteo y estrategias de cálculo, qué falla, comorbilidad con la dislexia y tabla de la teoría a las tareas de la plataforma. 8 referencias nuevas.\n\n\n08/11/2026\nNuevo capítulo: La batería DIS-ESP\nLa batería DIS-ESP: origen, fundamento teórico (lo específico de la lectura, dos mecanismos de identificación, fonología multidimensional), las once pruebas y su correspondencia con las tareas de la plataforma (las listas de palabras y pseudopalabras 1931–1936 son las de DIS-ESP), el procedimiento en dos fases, el módulo de diagnóstico por edad y por nivel lector y los resultados de su validación (Carrillo y Alegría, 2009). Pendiente de revisar con M. S. Carrillo.\n\n\n08/11/2026\nDecisiones del grupo\nLos cinco niveles de certeza son la clasificación de referencia, con P10 para la dificultad grave (Por qué esta clasificación); se propone la misma lógica para el lenguaje oral y las matemáticas. La cognición numérica se queda en este manual; DIS-ESP tendrá un capítulo propio; habrá versión en inglés poco a poco.\n\n\n08/11/2026\nPrototipos de informe\nNueva parte con Tramos del informe (cinco tramos con la zona «a vigilar» y su relación con los niveles de certeza), el informe de aula (versión 2 con los tramos; la versión 1 se conserva) y el informe para familias, con la animación «¿Por qué un intervalo?». Retirada el 10/12/2026.\n\n\n08/11/2026\nEstudio normativo\nDiagrama de flujo de la muestra: de los 2.070.289 registros a los 10.278 niños, el seguimiento trimestral (4.952) y la muestra de referencia sin Preleo (1.628), con su tabla por cohorte.\n\n\n08/11/2026\nEnglish\nPrimera página en inglés: Technical summary, para revisores.\n\n\n08/11/2026\nCapítulos 1 y 2\nNuevos borradores: Presentación y uso responsable (para qué sirve y para qué no, tres niveles de usuario, aplicación, interpretación, familias, ética y protección de datos, seguridad de la prueba, equidad y marco normativo con ediciones exactas) y Marco teórico (aprender a leer en una ortografía transparente, visión simple, precursores, dificultad lectora en español y su traducción a la plataforma). 12 referencias nuevas. Pendiente del equipo: consentimiento, comité de ética y formación de evaluadores.\n\n\n08/11/2026\nZona «a vigilar»\nDecisión: los informes usan tres tramos (en riesgo &lt; P20; a vigilar P20–P30; sin riesgo &gt; P30) en lugar de un único corte en P25. Nuevo apartado en «Del laboratorio al manual» con la simulación (con fiabilidad .85, los cambios de etiqueta debidos solo al error bajan del 14 % al 6 %) y nota en 5.2.\n\n\n08/11/2026\nFichas de lectura de palabras\nNuevo apartado «Propiedades de los ítems» en las fichas de 2, 3 y 4 sílabas: letras, edad de adquisición (Alonso et al., 2015) y vecinas ortográficas (EsPal), resumidas por lista, sin mostrar las palabras. En «Del laboratorio al manual», las preguntas para el grupo pasan a decisiones; se retiran las palabras de ejemplo de la lista 1933 y se corrige la edad de adquisición media de la lista 1932 (4,8, no 4,9).\n\n\n08/11/2026\nNuevo capítulo: Del laboratorio al manual\nCuatro avances de los estudios internos que cambian cómo se interpreta una puntuación: el percentil que baila (animación interactiva con la fiabilidad elegida), las salidas del riesgo por regresión a la media (simulación reproducible), el embudo de dos puertas para el cribado y la edad de adquisición de los ítems de las listas de lectura de palabras. Enlazado desde 5.2, 5.5 y el cribado universal. Sin resultados de estudios en preparación.\n\n\n08/11/2026\nRevisión general\nFechas y estado actualizados en la presentación, la estructura (tabla de estado y avance de las propuestas), el método psicométrico, el capítulo de riesgo y la lista del depósito en Zenodo. La presentación remite a los capítulos 1 y 2 y describe las 98 fichas automáticas.\n\n\n05/11/2026\nCribado de dos riesgos\nNueva subpágina Cribado de dos riesgos: dislexia y lenguaje oral, con el procedimiento y sin resultados propios: lenguaje oral en todos los centros y recepción gramatical (21 ítems más uno de práctica) como tarea fija de gramática.\n\n\n05/11/2026\nAgenda\nLos estudios de la Agenda, los análisis de Preleo por colegio y los borradores pasan al espacio interno del grupo, de acceso restringido. Lo que se aprende en ellos entra en el manual cuando está revisado o publicado.\n\n\n03/11/2026\nFichas\nFichas automáticas regeneradas con ficha_generica_v3.R: cada forma (código) tiene sus descriptivos, su baremo y su panel en la figura; nueva sección «Formas: ¿se pueden unir?» con la equivalencia entre formas y la igualación lineal cuando las hicieron los mismos niños (25 tareas con varias formas; 18 con escalas distintas; 11 igualables). Validez y efectos sobre puntuaciones tipificadas dentro de forma × momento; condición Preleo v6.\n\n\n03/11/2026\nFichas\nLas fichas automáticas avisan del efecto suelo (P10 igual a la peor puntuación posible: 17 de 98 tareas) y remiten al baremo continuo sobre meses de enseñanza. Las cinco fichas piloto incluyen el resultado de M3 para su tarea.\n\n\n03/11/2026\nPresentación\nAutoría provisional ampliada: Ricardo Cruz Arándiga (ingeniero de la plataforma) y María Rodríguez pasan a ser coautores.\n\n\n03/11/2026\nPreleo: el programa (3)\nNiveles de intervención según P. J. López-Pérez: nivel 1 universal, nivel 2 en grupos reducidos y nivel 3 personalizado por el especialista con sugerencias del sistema (la intensificación de 45 semanas y el índice de actividades); el repaso como seguimiento en todos los niveles.\n\n\n03/11/2026\nPreleo: el programa (2)\nNuevo apartado «Niveles de intervención en la plataforma»: programa universal, programa de repaso como monitorización semanal individual e intensificación sugerida (45 semanas con patrón diario fijo: conciencia fonológica, RAN, memoria verbal, vocabulario o comprensión, morfosintaxis y, desde la semana 31, discriminación fonológica) y personalizable (85 bloques de conciencia léxica, silábica y fonémica). Revisado en la plataforma, sin datos de alumnos.\n\n\n03/11/2026\nPreleo: el programa\nPágina rehecha con los dossiers de 4 y 5 años y las programaciones: materiales y plantilla de las fichas, secuencia de las 29 semanas por edad (ciclos por consonante a los 4 años, sonido de la semana a los 5), dosis, bloque de fluidez corregido (fluidez verbal y denominación rápida, no lectura), morfosintaxis en vocabulario a los 5 años y nuevo apartado sobre lo que el programa entrena frente a lo que mide la plataforma.\n\n\n02/11/2026\nNuevo capítulo: Conciencia fonológica\nAbre las fichas de procesamiento fonológico. Integra el marco del manual docente de A. Sánchez Gómez sobre los trastornos de los sonidos del habla (contrastes, niveles de procesamiento, del síntoma al mecanismo), describe cinco dimensiones de dificultad con los datos de la plataforma (unidad, operación, posición, estructura y modo de respuesta) y propone cómo leer un fallo cuando intervienen el habla del niño o el dialecto.\n\n\n02/11/2026\nManual: cap. 3\nNuevo capítulo La plataforma LEEDUCA: principios de diseño, historia (DIS-ESP, plataforma antigua y nueva, pandemia, 3 años), cómo se aplica (individual con evaluador, con excepciones colectivas y autoaplicadas), actividades, sesiones y registros, motores de tarea, medidas, tareas por dominio, cohortes, versiones e incidencias conocidas. Con preguntas para el grupo.\n\n\n02/11/2026\nManual: cap. 5\nNuevo capítulo Método psicométrico: puntuaciones, fiabilidad según la familia de la tarea, validez, baremación, cuánto cambio importa y equidad, con el estado de cada apartado.\n\n\n02/11/2026\nManual: cap. 6\nNuevo capítulo Resultados globales: tabla de las 32 tareas de clase A y estabilidad longitudinal por familia y separación entre evaluaciones; estructura factorial e invarianza, pendientes.\n\n\n02/11/2026\nEstructura\nÍndice actualizado: enlaces a los capítulos 3, 5 y 6, numeración de las fichas (7–18), tabla de estado al 02/11 y corrección del número de tareas de clase A (32, no 75).\n\n\n28/10/2026\nMarcos teóricos\n13 marcos teóricos nuevos, con revisión de literatura (SciSpace), para las fichas de clase B y C: RAN de objetos, memoria verbal, decisión léxica, visoatención, percepción del habla, prosodia, morfosintaxis, comprensión oral, aritmética, magnitudes y conteo. Las tareas de conciencia fonológica y lectura que faltaban usan los marcos ya existentes. Cada marco señala lo que nuestros datos confirman y lo que no.\n\n\n28/10/2026\nFichas B y C\n66 fichas automáticas nuevas para las tareas de clase B y C: lenguaje oral, memoria verbal, RAN de objetos, amplitud visoatencional, decisión léxica, aritmética, magnitudes, conteo y otras. Llevan un aviso de su clase: documentan la tarea y sus primeros datos, pero sus cifras son descriptivas. La guía de fichas, el menú y la estructura las incluyen.\n\n\n28/10/2026\nCapturas\nLas fichas muestran cómo se ve cada tarea en la plataforma (primer ítem o ejemplo), con permiso del grupo. Las listas de lectura se recortan a dos ítems y las pruebas comerciales no llevan captura.\n\n\n28/10/2026\nPlataforma\n25 actividades más leídas en la plataforma, prioridad del artículo de conciencia fonológica y matemáticas: conciencia fonológica, memoria verbal, RAN de colores discreto, conteo, magnitudes y aritmética. El capítulo de cognición numérica muestra cómo está programada cada tarea y avisa de que las versiones de 2021/22 son de verificación y autoaplicadas, y de que la «línea mental» (1745) no es comparación de magnitudes.\n\n\n23/10/2026\nPlataforma\n26 actividades más leídas en la plataforma (clase A y cribado): palabras y pseudopalabras de 1–4 sílabas, sílabas complejas, decisión ortográfica, supresión, identificación y segmentación de fonemas, supresión de sílabas, conteo, vocabulario, velocidad y comprensión de texto. Las fichas automáticas muestran su configuración. Diferencias con las instrucciones: 1552 (11 dibujos, no 10), 1896 (11 sílabas, no 10), 1884 (4 opciones, no 5) y 2264 (orden fijo, no al azar).\n\n\n23/10/2026\nPropuesta de batería\nNuevo apartado en «Fichas de tareas»: propuesta de tareas por curso y trimestre (3 años a 3.º de Primaria) con su fundamento teórico y la evidencia del manual, para discutir en el grupo.\n\n\n23/10/2026\nTareas por edad\nNueva página de consulta: tareas disponibles a cada edad (3–11 años) y núcleo mínimo propuesto por edad, con la duración real de cada tarea en la plataforma.\n\n\n23/10/2026\nCitas\nSe retiran las citas de trabajos del grupo aún no publicados (cognición numérica y rima); se incorporarán cuando se publiquen.\n\n\n23/10/2026\nRima y 3 años\nNuevas fichas «Juicio de rima» (11795, 3–5 años, 2023–2026: discriminación con detección de señal, ítems, fiabilidad, estabilidad y percentiles provisionales) y «Batería de 3 años» (inventario y descriptivos de las tareas aplicadas a los 3 años).\n\n\n23/10/2026\nPlataforma\nLas fichas muestran cómo está programada cada tarea en la plataforma, que pasa a ser la referencia: ítems de prueba y de práctica, presentación, límite de tiempo, orden y puntuación, leídos de la propia actividad (11 actividades). Corrige el número de ítems de letras (535: 28; 67: 52), sílabas simples (18), supresión de la sílaba inicial (9 + 1 de práctica) y RAN, y aclara que el RAN de colores 2093 es una lámina que se puntúa por tiempo.\n\n\n23/10/2026\nEstructura\nLa tabla de la Parte III enlaza todas las fichas existentes (piloto y automáticas) por dominio y añade la rima como dominio pendiente.\n\n\n23/10/2026\nAutoría\nOrden provisional: J. L. Luque Vilaseca, A. Sánchez Gómez, M. Carrillo Gallego, A. Giménez de la Peña, A. Flores Marín y P. J. López-Pérez.\n\n\n21/10/2026\nOrigen DIS-ESP\nNuevo apartado «De dónde viene» en la presentación (batería DIS-ESP de M. S. Carrillo y J. Alegría). En el capítulo de riesgo, el cribado en dos fases de Molina de Segura como precedente directo de la plataforma, con su prevalencia (11,8 %) y la de Canarias (8,6 %). TECLE añade su validez como primera fase de cribado.\n\n\n21/10/2026\nFluidez y cribado\nMarco teórico de velocidad, fluidez y comprensión en la ficha de velocidad, y relación de TECLE con la concepción simple de la lectura. Nuevo apartado «El cribado universal» en el capítulo de riesgo: prevalencia en español según el criterio, precisión esperable de un cribado y cribado en dos fases. Inhibición queda pospuesta.\n\n\n21/10/2026\nMarcos teóricos\nLas 31 fichas automáticas de lectura, conciencia fonológica, vocabulario y cognición numérica tienen marco teórico, común por constructo (fichas/marcos/), con referencias localizadas con SciSpace. Cada ficha añade su validez frente a la fluidez lectora de Woodcock-Muñoz y, en matemáticas, frente a la aritmética de 10–11 años.\n\n\n21/10/2026\nMenú y fichas\nLas fichas se agrupan por dominio (lectura, procesamiento fonológico, cognición numérica, lenguaje oral y funciones ejecutivas) y el menú lateral se abre plegado. Nueva «Guía de las fichas» con todas a la vista.\n\n\n21/10/2026\nCognición numérica\nEl capítulo abre las fichas de matemáticas. Nuevo criterio provisional (aritmética de 10–11 años) y validez discriminante frente a la fluidez lectora. Cita de Loredo et al. (2025, Frontiers in Psychology).\n\n\n21/10/2026\nValidez\nNuevo capítulo «Validez frente a un criterio externo»: la fluidez lectora de Woodcock-Muñoz (2021/22, 6–11 años) valida la etiqueta de dificultad persistente y ordena la validez predictiva de todas las tareas.\n\n\n21/10/2026\nDiccionario\nLos códigos 10680–10686, 10757 y 10758 (2021/22) son decisión léxica colectiva en tableta, no lectura de listas en voz alta. Corregido; explica los valores «anómalos» de 2021/22.\n\n\n21/10/2026\nMatemáticas\nNuevo capítulo «Cognición numérica» (borrador): inventario de tareas, resultados de las dos líneas de trabajo del grupo y lo que falta para las fichas.\n\n\n21/10/2026\nBaremos\nNuevo capítulo «Baremos por nivel lector»: nivel lector equivalente de cinco tareas de lectura, baremo de pseudopalabras y palabras condicionado al nivel lector, retraso frente a alteración y su validez frente a la comprensión posterior. Pensado para el criterio de nivel lector del cuadro de síntesis DIS-ESP.\n\n\n21/10/2026\nPresentación\nNuevo apartado «Autoría» (provisional: J. L. Luque Vilaseca, A. Sánchez Gómez, R. Cruz Arándiga y A. Giménez). La parte de investigación reconoce por su nombre la aportación de María Rodríguez.\n\n\n21/10/2026\nInvestigación\nNueva parte «Investigar con la plataforma»: niveles de acceso a los datos, paquete de investigación, lista de comprobación para describir tareas, cómo citar el manual y tareas de 3 años sin datos en la tabla larga. La agenda metodológica pasa a esta parte.\n\n\n21/10/2026\nDiccionario\nEl código 1834 es supresión de la sílaba final, no «memoria de conceptos» (detectado al revisar las fichas de una tesis). El catálogo avisa cuando la puntuación máxima observada supera el número de ítems.\n\n\n21/10/2026\nFichas automáticas\nLas 32 tareas de clase A ya tienen ficha automática, agrupadas por familia, con una página de resumen (fiabilidad, validez y avisos de cada una). Generadas en el PC del proyecto. Sale del libro la ficha de prueba del RAN de objetos, que no es de clase A.\n\n\n21/10/2026\nDefinición\nEl capítulo de la definición incorpora el artículo de presentación de la IDA (Catts, Haynes y Joshi, 2026): comparación con el Delphi, efecto suelo, valor pronóstico de los precursores, ISE y corte. Nuevo estudio.\n\n\n21/10/2026\nDefinición\nNuevo capítulo «Qué medimos a la luz de la nueva definición de la dislexia» (IDA 2025 y consenso Delphi): qué cubre la plataforma, qué falta (escritura de palabras, lenguaje oral, bienestar) y qué dicen nuestros datos.\n\n\n21/10/2026\nRango de puntuaciones\nRango habitual (P1–P99) y mínimo–máximo en la ficha de velocidad y en las fichas automáticas, con figura del espectro de respuestas y aviso de valores extremos. Detecta dos incidencias: tiempos imposibles (hasta 217 ppm a los 6 años) y valores muy bajos en las sesiones de 2021/22.\n\n\n21/10/2026\nFichas automáticas\nPrimeras tres fichas generadas automáticamente por familia (supresión de fonemas, RAN de objetos y palabras bisílabas) con ficha_generica.R y la plantilla del libro.\n\n\n21/10/2026\nCalidad\nNuevo capítulo «Límites y calidad de los datos»: revisión crítica, clases de calidad A/B/C automáticas en el catálogo y recomendaciones para lo que se mida en adelante.\n\n\n21/10/2026\nRedes\nRedes de tareas por edad (modelos gráficos gaussianos) en «Cómo se agrupan las tareas».\n\n\n21/10/2026\nAgrupación\nNuevo capítulo «Cómo se agrupan las tareas»: siete familias de ficha (modelos de medida) y análisis factorial exploratorio por edad. El catálogo muestra la familia de cada tarea y ejemplos de pantalla.\n\n\n21/10/2026\nCatálogo\nNuevo catálogo de 118 tareas con buscador: códigos, sesiones, medidas, α de 2021, estabilidad y párrafo para publicaciones en español e inglés.\n\n\n21/10/2026\nEstructura\nDoce propuestas para un manual innovador (valor clínico, pedagógico y científico), para discutir en el grupo.\n\n\n20/10/2026\nLibro\nNuevo capítulo «Estructura del manual (propuesta para revisar)»: cuatro partes, índice comentado, plantilla de ficha, estado del trabajo y preguntas para el grupo.\n\n\n20/10/2026\nTECLE\nLa plataforma en la escala del papel (aciertos − errores/3) y apartado «Otras versiones» en construcción (3 minutos en Colombia, adultos, DIS-ESP en papel).\n\n\n20/10/2026\nTECLE\nComprobada la clave de la plataforma con la opción que eligió cada niño: errónea en los ítems 15, 19, 36, 37 y 51; ítem 31 por comprobar. Recorrección de la sesión 184.\n\n\n20/10/2026\nTECLE\nFicha ampliada con el TECLE en papel de 2020/21 (6.492 niños de 2.º a 6.º), análisis de ítems en papel y en la plataforma, validez frente a la dislexia diagnosticada y una incidencia: probable clave errónea en los ítems 15 y 19 de la plataforma.\n\n\n20/10/2026\nFichas piloto\nContar sílabas y TECLE: marco teórico con evidencia publicada (búsqueda con SciSpace), estudios que abre y pendientes.\n\n\n20/10/2026\nFichas piloto\nNuevas fichas: conciencia fonológica (contar sílabas, 523) y TECLE en la plataforma (1930), a petición del grupo.\n\n\n20/10/2026\nRiesgo\nNuevo capítulo «Cómo estimamos el riesgo y la dificultad lectora»: cinco niveles de certeza (DL-A a TE), estabilidad entre cursos y lenguaje del informe por edad.\n\n\n20/10/2026\nLibro\nCapítulo de decisiones metodológicas y prototipo del informe de aula (alumnos simulados).\n\n\n20/10/2026\nLibro\nPrimera versión del libro web con las tres fichas piloto.\n\n\n19/10/2026\nVelocidad\nLa «lectura para comprender» es una relectura del mismo texto con instrucción de ir despacio. Ya no se compara con la lectura silenciosa publicada.\n\n\n19/10/2026\nVelocidad\nNuevos apartados de muestra e indicadores clásicos. Validez sin circularidad: «no lee ninguna palabra» a los 5 años detecta 3 de cada 4 niños con dificultad posterior.\n\n\n19/10/2026\nRAN\nFicha completa. El RAN de números predice mejor que el de colores en los mismos niños.\n\n\n19/10/2026\nBaremos\nBaremar por curso en vez de por trimestre marca al 22–24 % de los niños del primer trimestre entre los 5 y los 7 años.\n\n\n19/10/2026\nDatos\nCorregido un error de lectura de las fechas de nacimiento (24–42 % perdidas en 2010–2014). Ficha de letras rehecha.\n\n\n19/10/2026\nReproducibilidad\nTodos los análisis de las fichas tienen su script en R.\n\n\n17/10/2026\nLetras\nBaremo por edad en meses e ISE; formato de baremos para el servidor.\n\n\n16/10/2026\nLetras\nPrimera ficha piloto.\n\n\n14/10/2026\nManual\nPropuesta de estructura e índice; muestra de referencia con todas las cohortes.",
+    "text": "Una línea por cambio, de lo más reciente a lo más antiguo. El historial completo de cada archivo está en el repositorio.\n\n\n\nFecha\nPieza\nCambio\n\n\n\n\n23/12/2026\nFicha de velocidad lectora\nNuevo apartado La velocidad lectora, explicada en sencillo para docentes y familias: «lo que a ti te lleva diez minutos», «una palabra, un metro» en un campo de fútbol (idea de P. J. López-Pérez), cuánto duran los mismos deberes para cada niño, qué dicen los modelos (automatización, doble ruta, E-Z Reader, SWIFT y doble vía del habla) y cómo se calculan los números, paso a paso. Usa la base 1.4, con los dos textos de EDICOLE igualados. En las tablas completas, min_1000_palabras_P50 pasa a llamarse «Minutos para leer 1.000 palabras (P50)» y no se muestra cuando la mediana es menor de 10 palabras por minuto.\n\n\n23/12/2026\nImagen del libro\nEl manual lleva el logo y la paleta LEEDUCA (azul, verde, naranja, amarillo y crema), también en las figuras (analisis/figuras_paleta_leeduca.py). Diseño propuesto por J. L. Luque: portada con los iconos de la plataforma, bandas de color en los títulos y letra Poppins.\n\n\n23/12/2026\nFichas automáticas y cuatro capítulos: cifras al día (fe de erratas)\nLa web seguía mostrando en muchas fichas automáticas las cifras de octubre, aunque las novedades del 07 y 08/12 anunciaban las de la base 1.0: las páginas ya calculadas estaban guardadas y no se habían vuelto a generar. Ahora todas salen de las tablas anunciadas. También cambian Conciencia fonológica, Baremos por nivel lector, Validez frente a la Woodcock-Muñoz y Cómo se agrupan las tareas. Quien haya tomado baremos de esas páginas entre el 07/12 y el 23/12 debe volver a mirarlos. Además, las fichas y las tablas descargables ya no incluyen celdas con menos de 10 niños.\n\n\n23/12/2026\nGrupos pequeños (corrección)\nSe han vuelto a generar todas las fichas: las tablas ya no muestran recuentos ni resultados de grupos con menos de 10 niños.\n\n\n23/12/2026\nImágenes de las tareas\nLas fichas de 50 tareas llevan ahora la captura del primer ítem o ejemplo tal como se ve en la plataforma (63 actividades).\n\n\n23/12/2026\nPredicción del riesgo\nCómo estimamos el riesgo y Qué medimos pasan a las cifras de la base 1.4: AUC de .67 a los 4 años (antes .73), .83 a los 5 (antes .82) y .86 al empezar 1.º.\n\n\n10/12/2026\nPrototipos de informe\nLa parte «Prototipos de informe» (tramos, informe de aula e informe para familias) sale del manual público y pasa a desarrollo interno del grupo. Se mantienen la decisión de los cinco tramos en Decisiones y la simulación de La zona «a vigilar».\n\n\n08/12/2026\nFichas piloto reescritas y figuras de las fichas automáticas\nLetras, velocidad, TECLE y CF523 reescritas con la base 1.0, como RAN: las conclusiones se mantienen. En letras, con el ISE de la base 1.0 la diferencia de riesgo entre centros de ISE alto y bajo con la misma puntuación es más clara (prevalencia 20 % frente a 9 %; p &lt; .001); en velocidad aparece el mismo patrón (p = .005), y el TECLE anticipa todavía menos la comprensión (AUC .55). Las 118 fichas automáticas vuelven a tener figuras de baremo y de validez, ahora desde la base 1.0 (la de validez, frente a la baja comprensión posterior). En revisión: el código 67 en la sesión 638 (cohorte 2010, 8.1), que figura en el baremo de letras de la ficha automática y no parece de esta tarea.\n\n\n08/12/2026\nFichas piloto y capítulos con la base 1.0\nLas tablas de las cinco fichas piloto (RAN, letras, velocidad, TECLE y CF523) y de los capítulos de baremos por trimestre, baremo por nivel lector, estructura de la batería, criterio Woodcock y criterio matemático salen ya de la base LEEDUCA 1.0 (cohortes 2010–2015), con la misma muestra que las fichas automáticas. Las muestras son un 10–20 % menores y las conclusiones se mantienen. La ficha de RAN está reescrita: números predice mejor que colores (AUC 0,76 frente a 0,69 a los 4 años) y sigue siendo el único RAN que añade información a la conciencia fonológica y las letras. Novedad: con el ISE de la base 1.0 (grupo ISC), la misma puntuación en RAN o en letras no implica el mismo riesgo en centros de ISE alto y bajo (diferencia de intercepto, p = .018 en RAN y p &lt; .001 en letras). A los 4 años ya no hay grupo SIN Preleo. Las fichas automáticas dejan de mostrar sus figuras de baremo y validez, que eran de la tabla larga v2, hasta que se generen desde la base 1.0. En baremos por trimestre, el exceso de marcados en el primer trimestre pasa a 19–27 %. El texto de letras, velocidad, TECLE y CF523 se reescribe en los próximos días.\n\n\n08/12/2026\nVersiones de una misma tarea\nLas versiones en castellano de una tarea (formas paralelas, de tableta y de velocidad de acceso al léxico) entran en su ficha como forma aparte, con su propio baremo: 16 celdas nuevas en 9 tareas (p. ej. sílabas simples 5232 a 5.3, recepción gramatical y vocabulario a los 4 años, magnitudes no simbólicas). Las cifras de la fe de erratas del 07/12 quedan así: de 260 celdas comparables, 185 no cambian y 11 cambian mucho: las 10 de la fe de erratas más sílabas simples a 5.3, que ahora se barema con su versión 5232 (mediana de 8,2 a 20,6 sílabas por minuto; la nueva cifra encaja entre las de 5.2 y 6.1, la anterior no). Hay 303 celdas nuevas. Las versiones en catalán aplicadas en Baleares irán a un apartado propio de otras regiones y lenguas. La forma 10814 de RAN de fonema sale del catálogo: sus tiempos a 4.1 no son reales (mediana 0,02 s). Todas las fichas se han regenerado sin ella.\n\n\n07/12/2026\nFichas desde la base LEEDUCA 1.0 (fe de erratas)\nTodas las fichas automáticas se regeneran desde la base LEEDUCA 1.0, construida desde el bruto de la plataforma y verificada (133 comprobaciones). Cambian: (1) la escala es la de la plataforma, con los ítems de práctica, como se aplica en los colegios; (2) las medidas con un error conocido no entran (p. ej. tiempos de RAN de 0,015 s); (3) se excluyen los niños con menos de la mitad de las evaluaciones esperadas y los centros con alertas de calidad; (4) la sesión 950 pasa al tercer trimestre (6.3 y 7.3), su momento real; (5) la velocidad y la comprensión lectora de EDICOLE en la plataforma nueva tienen baremo de aciertos, porque su tiempo no es fiable. De 258 celdas de baremo comparables, 184 no cambian y 10 cambian mucho, todas por una corrección: conciencia fonológica (ítems de práctica), velocidad de texto 2034 a 8.2 (5,5 → 15,2 palabras por minuto), RAN de objetos de sílaba a 4.1 (0 → 51,7 s) y RAN de fonema a 4.1 (30,7 → 60,3 s). Hay 289 celdas nuevas. Quien haya usado el borrador puede ver cada cambio en datos/agregados/CAMBIOS_BASE_1_0/CAMBIOS_BAREMO.csv. Siguen pendientes de rehacer la validez frente a la etiqueta de certeza y los efectos de sexo y edad relativa (se muestran los anteriores).\n\n\n04/12/2026\nAuditoría de ítems\nLas tareas de conciencia fonológica y de vocabulario se han contrastado con su ficha en la plataforma: en 13 de 22 códigos hay discrepancias, la principal que varias tareas puntúan los ítems de práctica. Nuevo apartado en Límites y aviso al principio de cada ficha afectada; sus α, descriptivos y baremos quedan como provisionales hasta recalcularlos.\n\n\n27/11/2026\nSelector de idioma\nDos banderas arriba a la derecha (abajo en el móvil) para pasar de la versión española a la inglesa y al revés. Llevan a la misma página en el otro idioma si existe; si no, a la portada.\n\n\n27/11/2026\nEnglish edition\nEmpieza la versión en inglés, por capas (primero lo que necesitan los revisores y los colaboradores internacionales). Primera entrega: prefacio, Technical summary revisado, el capítulo de la nueva definición de la dislexia y un glosario español–inglés cerrado (traduccion/glosario_es_en.csv). Cómo se mantiene: traduccion/LEEME.md.\n\n\n10/11/2026\nCapítulos 1 y 2\nNuevo apartado Escribir palabras en el marco teórico: por qué escribir cuesta más que leer, la asimetría del español, cómo se forma el léxico ortográfico (Carrillo y Alegría), precursores comunes, disociación entre lectura y escritura, nota sobre el seseo y el ceceo y qué mide hoy la plataforma (falta un dictado de palabras y pseudopalabras). En el capítulo 1: la evaluación de la escritura pasa a los usos no respaldados, la equidad incluye la variedad dialectal y el índice del manual se actualiza. 8 referencias nuevas.\n\n\n08/11/2026\nGuía LEEDUCA (Luque, 2022)\nSe incorpora la guía del grupo para la predicción, la detección temprana y el diagnóstico: nuevo apartado en Cómo estimamos el riesgo (tres momentos de evaluación, cuatro criterios de riesgo, prioridad de la evaluación directa de la lectura y cortes graduados P10, P20 y P30), y citas en el marco teórico y en los tramos del informe.\n\n\n08/11/2026\nCognición numérica\nNuevo marco teórico a partir de los materiales docentes de la asignatura de J. L. Luque Vilaseca: qué es la discalculia (DSM-5-TR, CIE-11, prevalencia, carácter dimensional), sentido numérico y triple código, desarrollo en cuatro pasos (von Aster y Shalev), principios de conteo y estrategias de cálculo, qué falla, comorbilidad con la dislexia y tabla de la teoría a las tareas de la plataforma. 8 referencias nuevas.\n\n\n08/11/2026\nNuevo capítulo: La batería DIS-ESP\nLa batería DIS-ESP: origen, fundamento teórico (lo específico de la lectura, dos mecanismos de identificación, fonología multidimensional), las once pruebas y su correspondencia con las tareas de la plataforma (las listas de palabras y pseudopalabras 1931–1936 son las de DIS-ESP), el procedimiento en dos fases, el módulo de diagnóstico por edad y por nivel lector y los resultados de su validación (Carrillo y Alegría, 2009). Pendiente de revisar con M. S. Carrillo.\n\n\n08/11/2026\nDecisiones del grupo\nLos cinco niveles de certeza son la clasificación de referencia, con P10 para la dificultad grave (Por qué esta clasificación); se propone la misma lógica para el lenguaje oral y las matemáticas. La cognición numérica se queda en este manual; DIS-ESP tendrá un capítulo propio; habrá versión en inglés poco a poco.\n\n\n08/11/2026\nPrototipos de informe\nNueva parte con Tramos del informe (cinco tramos con la zona «a vigilar» y su relación con los niveles de certeza), el informe de aula (versión 2 con los tramos; la versión 1 se conserva) y el informe para familias, con la animación «¿Por qué un intervalo?». Retirada el 10/12/2026.\n\n\n08/11/2026\nEstudio normativo\nDiagrama de flujo de la muestra: de los 2.070.289 registros a los 10.278 niños, el seguimiento trimestral (4.952) y la muestra de referencia sin Preleo (1.628), con su tabla por cohorte.\n\n\n08/11/2026\nEnglish\nPrimera página en inglés: Technical summary, para revisores.\n\n\n08/11/2026\nCapítulos 1 y 2\nNuevos borradores: Presentación y uso responsable (para qué sirve y para qué no, tres niveles de usuario, aplicación, interpretación, familias, ética y protección de datos, seguridad de la prueba, equidad y marco normativo con ediciones exactas) y Marco teórico (aprender a leer en una ortografía transparente, visión simple, precursores, dificultad lectora en español y su traducción a la plataforma). 12 referencias nuevas. Pendiente del equipo: consentimiento, comité de ética y formación de evaluadores.\n\n\n08/11/2026\nZona «a vigilar»\nDecisión: los informes usan tres tramos (en riesgo &lt; P20; a vigilar P20–P30; sin riesgo &gt; P30) en lugar de un único corte en P25. Nuevo apartado en «Del laboratorio al manual» con la simulación (con fiabilidad .85, los cambios de etiqueta debidos solo al error bajan del 14 % al 6 %) y nota en 5.2.\n\n\n08/11/2026\nFichas de lectura de palabras\nNuevo apartado «Propiedades de los ítems» en las fichas de 2, 3 y 4 sílabas: letras, edad de adquisición (Alonso et al., 2015) y vecinas ortográficas (EsPal), resumidas por lista, sin mostrar las palabras. En «Del laboratorio al manual», las preguntas para el grupo pasan a decisiones; se retiran las palabras de ejemplo de la lista 1933 y se corrige la edad de adquisición media de la lista 1932 (4,8, no 4,9).\n\n\n08/11/2026\nNuevo capítulo: Del laboratorio al manual\nCuatro avances de los estudios internos que cambian cómo se interpreta una puntuación: el percentil que baila (animación interactiva con la fiabilidad elegida), las salidas del riesgo por regresión a la media (simulación reproducible), el embudo de dos puertas para el cribado y la edad de adquisición de los ítems de las listas de lectura de palabras. Enlazado desde 5.2, 5.5 y el cribado universal. Sin resultados de estudios en preparación.\n\n\n08/11/2026\nRevisión general\nFechas y estado actualizados en la presentación, la estructura (tabla de estado y avance de las propuestas), el método psicométrico, el capítulo de riesgo y la lista del depósito en Zenodo. La presentación remite a los capítulos 1 y 2 y describe las 98 fichas automáticas.\n\n\n05/11/2026\nCribado de dos riesgos\nNueva subpágina Cribado de dos riesgos: dislexia y lenguaje oral, con el procedimiento y sin resultados propios: lenguaje oral en todos los centros y recepción gramatical (21 ítems más uno de práctica) como tarea fija de gramática.\n\n\n05/11/2026\nAgenda\nLos estudios de la Agenda, los análisis de Preleo por colegio y los borradores pasan al espacio interno del grupo, de acceso restringido. Lo que se aprende en ellos entra en el manual cuando está revisado o publicado.\n\n\n03/11/2026\nFichas\nFichas automáticas regeneradas con ficha_generica_v3.R: cada forma (código) tiene sus descriptivos, su baremo y su panel en la figura; nueva sección «Formas: ¿se pueden unir?» con la equivalencia entre formas y la igualación lineal cuando las hicieron los mismos niños (25 tareas con varias formas; 18 con escalas distintas; 11 igualables). Validez y efectos sobre puntuaciones tipificadas dentro de forma × momento; condición Preleo v6.\n\n\n03/11/2026\nFichas\nLas fichas automáticas avisan del efecto suelo (P10 igual a la peor puntuación posible: 17 de 98 tareas) y remiten al baremo continuo sobre meses de enseñanza. Las cinco fichas piloto incluyen el resultado de M3 para su tarea.\n\n\n03/11/2026\nPresentación\nAutoría provisional ampliada: Ricardo Cruz Arándiga (ingeniero de la plataforma) y María Rodríguez pasan a ser coautores.\n\n\n03/11/2026\nPreleo: el programa (3)\nNiveles de intervención según P. J. López-Pérez: nivel 1 universal, nivel 2 en grupos reducidos y nivel 3 personalizado por el especialista con sugerencias del sistema (la intensificación de 45 semanas y el índice de actividades); el repaso como seguimiento en todos los niveles.\n\n\n03/11/2026\nPreleo: el programa (2)\nNuevo apartado «Niveles de intervención en la plataforma»: programa universal, programa de repaso como monitorización semanal individual e intensificación sugerida (45 semanas con patrón diario fijo: conciencia fonológica, RAN, memoria verbal, vocabulario o comprensión, morfosintaxis y, desde la semana 31, discriminación fonológica) y personalizable (85 bloques de conciencia léxica, silábica y fonémica). Revisado en la plataforma, sin datos de alumnos.\n\n\n03/11/2026\nPreleo: el programa\nPágina rehecha con los dossiers de 4 y 5 años y las programaciones: materiales y plantilla de las fichas, secuencia de las 29 semanas por edad (ciclos por consonante a los 4 años, sonido de la semana a los 5), dosis, bloque de fluidez corregido (fluidez verbal y denominación rápida, no lectura), morfosintaxis en vocabulario a los 5 años y nuevo apartado sobre lo que el programa entrena frente a lo que mide la plataforma.\n\n\n02/11/2026\nNuevo capítulo: Conciencia fonológica\nAbre las fichas de procesamiento fonológico. Integra el marco del manual docente de A. Sánchez Gómez sobre los trastornos de los sonidos del habla (contrastes, niveles de procesamiento, del síntoma al mecanismo), describe cinco dimensiones de dificultad con los datos de la plataforma (unidad, operación, posición, estructura y modo de respuesta) y propone cómo leer un fallo cuando intervienen el habla del niño o el dialecto.\n\n\n02/11/2026\nManual: cap. 3\nNuevo capítulo La plataforma LEEDUCA: principios de diseño, historia (DIS-ESP, plataforma antigua y nueva, pandemia, 3 años), cómo se aplica (individual con evaluador, con excepciones colectivas y autoaplicadas), actividades, sesiones y registros, motores de tarea, medidas, tareas por dominio, cohortes, versiones e incidencias conocidas. Con preguntas para el grupo.\n\n\n02/11/2026\nManual: cap. 5\nNuevo capítulo Método psicométrico: puntuaciones, fiabilidad según la familia de la tarea, validez, baremación, cuánto cambio importa y equidad, con el estado de cada apartado.\n\n\n02/11/2026\nManual: cap. 6\nNuevo capítulo Resultados globales: tabla de las 32 tareas de clase A y estabilidad longitudinal por familia y separación entre evaluaciones; estructura factorial e invarianza, pendientes.\n\n\n02/11/2026\nEstructura\nÍndice actualizado: enlaces a los capítulos 3, 5 y 6, numeración de las fichas (7–18), tabla de estado al 02/11 y corrección del número de tareas de clase A (32, no 75).\n\n\n28/10/2026\nMarcos teóricos\n13 marcos teóricos nuevos, con revisión de literatura (SciSpace), para las fichas de clase B y C: RAN de objetos, memoria verbal, decisión léxica, visoatención, percepción del habla, prosodia, morfosintaxis, comprensión oral, aritmética, magnitudes y conteo. Las tareas de conciencia fonológica y lectura que faltaban usan los marcos ya existentes. Cada marco señala lo que nuestros datos confirman y lo que no.\n\n\n28/10/2026\nFichas B y C\n66 fichas automáticas nuevas para las tareas de clase B y C: lenguaje oral, memoria verbal, RAN de objetos, amplitud visoatencional, decisión léxica, aritmética, magnitudes, conteo y otras. Llevan un aviso de su clase: documentan la tarea y sus primeros datos, pero sus cifras son descriptivas. La guía de fichas, el menú y la estructura las incluyen.\n\n\n28/10/2026\nCapturas\nLas fichas muestran cómo se ve cada tarea en la plataforma (primer ítem o ejemplo), con permiso del grupo. Las listas de lectura se recortan a dos ítems y las pruebas comerciales no llevan captura.\n\n\n28/10/2026\nPlataforma\n25 actividades más leídas en la plataforma, prioridad del artículo de conciencia fonológica y matemáticas: conciencia fonológica, memoria verbal, RAN de colores discreto, conteo, magnitudes y aritmética. El capítulo de cognición numérica muestra cómo está programada cada tarea y avisa de que las versiones de 2021/22 son de verificación y autoaplicadas, y de que la «línea mental» (1745) no es comparación de magnitudes.\n\n\n23/10/2026\nPlataforma\n26 actividades más leídas en la plataforma (clase A y cribado): palabras y pseudopalabras de 1–4 sílabas, sílabas complejas, decisión ortográfica, supresión, identificación y segmentación de fonemas, supresión de sílabas, conteo, vocabulario, velocidad y comprensión de texto. Las fichas automáticas muestran su configuración. Diferencias con las instrucciones: 1552 (11 dibujos, no 10), 1896 (11 sílabas, no 10), 1884 (4 opciones, no 5) y 2264 (orden fijo, no al azar).\n\n\n23/10/2026\nPropuesta de batería\nNuevo apartado en «Fichas de tareas»: propuesta de tareas por curso y trimestre (3 años a 3.º de Primaria) con su fundamento teórico y la evidencia del manual, para discutir en el grupo.\n\n\n23/10/2026\nTareas por edad\nNueva página de consulta: tareas disponibles a cada edad (3–11 años) y núcleo mínimo propuesto por edad, con la duración real de cada tarea en la plataforma.\n\n\n23/10/2026\nCitas\nSe retiran las citas de trabajos del grupo aún no publicados (cognición numérica y rima); se incorporarán cuando se publiquen.\n\n\n23/10/2026\nRima y 3 años\nNuevas fichas «Juicio de rima» (11795, 3–5 años, 2023–2026: discriminación con detección de señal, ítems, fiabilidad, estabilidad y percentiles provisionales) y «Batería de 3 años» (inventario y descriptivos de las tareas aplicadas a los 3 años).\n\n\n23/10/2026\nPlataforma\nLas fichas muestran cómo está programada cada tarea en la plataforma, que pasa a ser la referencia: ítems de prueba y de práctica, presentación, límite de tiempo, orden y puntuación, leídos de la propia actividad (11 actividades). Corrige el número de ítems de letras (535: 28; 67: 52), sílabas simples (18), supresión de la sílaba inicial (9 + 1 de práctica) y RAN, y aclara que el RAN de colores 2093 es una lámina que se puntúa por tiempo.\n\n\n23/10/2026\nEstructura\nLa tabla de la Parte III enlaza todas las fichas existentes (piloto y automáticas) por dominio y añade la rima como dominio pendiente.\n\n\n23/10/2026\nAutoría\nOrden provisional: J. L. Luque Vilaseca, A. Sánchez Gómez, M. Carrillo Gallego, A. Giménez de la Peña, A. Flores Marín y P. J. López-Pérez.\n\n\n21/10/2026\nOrigen DIS-ESP\nNuevo apartado «De dónde viene» en la presentación (batería DIS-ESP de M. S. Carrillo y J. Alegría). En el capítulo de riesgo, el cribado en dos fases de Molina de Segura como precedente directo de la plataforma, con su prevalencia (11,8 %) y la de Canarias (8,6 %). TECLE añade su validez como primera fase de cribado.\n\n\n21/10/2026\nFluidez y cribado\nMarco teórico de velocidad, fluidez y comprensión en la ficha de velocidad, y relación de TECLE con la concepción simple de la lectura. Nuevo apartado «El cribado universal» en el capítulo de riesgo: prevalencia en español según el criterio, precisión esperable de un cribado y cribado en dos fases. Inhibición queda pospuesta.\n\n\n21/10/2026\nMarcos teóricos\nLas 31 fichas automáticas de lectura, conciencia fonológica, vocabulario y cognición numérica tienen marco teórico, común por constructo (fichas/marcos/), con referencias localizadas con SciSpace. Cada ficha añade su validez frente a la fluidez lectora de Woodcock-Muñoz y, en matemáticas, frente a la aritmética de 10–11 años.\n\n\n21/10/2026\nMenú y fichas\nLas fichas se agrupan por dominio (lectura, procesamiento fonológico, cognición numérica, lenguaje oral y funciones ejecutivas) y el menú lateral se abre plegado. Nueva «Guía de las fichas» con todas a la vista.\n\n\n21/10/2026\nCognición numérica\nEl capítulo abre las fichas de matemáticas. Nuevo criterio provisional (aritmética de 10–11 años) y validez discriminante frente a la fluidez lectora. Cita de Loredo et al. (2025, Frontiers in Psychology).\n\n\n21/10/2026\nValidez\nNuevo capítulo «Validez frente a un criterio externo»: la fluidez lectora de Woodcock-Muñoz (2021/22, 6–11 años) valida la etiqueta de dificultad persistente y ordena la validez predictiva de todas las tareas.\n\n\n21/10/2026\nDiccionario\nLos códigos 10680–10686, 10757 y 10758 (2021/22) son decisión léxica colectiva en tableta, no lectura de listas en voz alta. Corregido; explica los valores «anómalos» de 2021/22.\n\n\n21/10/2026\nMatemáticas\nNuevo capítulo «Cognición numérica» (borrador): inventario de tareas, resultados de las dos líneas de trabajo del grupo y lo que falta para las fichas.\n\n\n21/10/2026\nBaremos\nNuevo capítulo «Baremos por nivel lector»: nivel lector equivalente de cinco tareas de lectura, baremo de pseudopalabras y palabras condicionado al nivel lector, retraso frente a alteración y su validez frente a la comprensión posterior. Pensado para el criterio de nivel lector del cuadro de síntesis DIS-ESP.\n\n\n21/10/2026\nPresentación\nNuevo apartado «Autoría» (provisional: J. L. Luque Vilaseca, A. Sánchez Gómez, R. Cruz Arándiga y A. Giménez). La parte de investigación reconoce por su nombre la aportación de María Rodríguez.\n\n\n21/10/2026\nInvestigación\nNueva parte «Investigar con la plataforma»: niveles de acceso a los datos, paquete de investigación, lista de comprobación para describir tareas, cómo citar el manual y tareas de 3 años sin datos en la tabla larga. La agenda metodológica pasa a esta parte.\n\n\n21/10/2026\nDiccionario\nEl código 1834 es supresión de la sílaba final, no «memoria de conceptos» (detectado al revisar las fichas de una tesis). El catálogo avisa cuando la puntuación máxima observada supera el número de ítems.\n\n\n21/10/2026\nFichas automáticas\nLas 32 tareas de clase A ya tienen ficha automática, agrupadas por familia, con una página de resumen (fiabilidad, validez y avisos de cada una). Generadas en el PC del proyecto. Sale del libro la ficha de prueba del RAN de objetos, que no es de clase A.\n\n\n21/10/2026\nDefinición\nEl capítulo de la definición incorpora el artículo de presentación de la IDA (Catts, Haynes y Joshi, 2026): comparación con el Delphi, efecto suelo, valor pronóstico de los precursores, ISE y corte. Nuevo estudio.\n\n\n21/10/2026\nDefinición\nNuevo capítulo «Qué medimos a la luz de la nueva definición de la dislexia» (IDA 2025 y consenso Delphi): qué cubre la plataforma, qué falta (escritura de palabras, lenguaje oral, bienestar) y qué dicen nuestros datos.\n\n\n21/10/2026\nRango de puntuaciones\nRango habitual (P1–P99) y mínimo–máximo en la ficha de velocidad y en las fichas automáticas, con figura del espectro de respuestas y aviso de valores extremos. Detecta dos incidencias: tiempos imposibles (hasta 217 ppm a los 6 años) y valores muy bajos en las sesiones de 2021/22.\n\n\n21/10/2026\nFichas automáticas\nPrimeras tres fichas generadas automáticamente por familia (supresión de fonemas, RAN de objetos y palabras bisílabas) con ficha_generica.R y la plantilla del libro.\n\n\n21/10/2026\nCalidad\nNuevo capítulo «Límites y calidad de los datos»: revisión crítica, clases de calidad A/B/C automáticas en el catálogo y recomendaciones para lo que se mida en adelante.\n\n\n21/10/2026\nRedes\nRedes de tareas por edad (modelos gráficos gaussianos) en «Cómo se agrupan las tareas».\n\n\n21/10/2026\nAgrupación\nNuevo capítulo «Cómo se agrupan las tareas»: siete familias de ficha (modelos de medida) y análisis factorial exploratorio por edad. El catálogo muestra la familia de cada tarea y ejemplos de pantalla.\n\n\n21/10/2026\nCatálogo\nNuevo catálogo de 118 tareas con buscador: códigos, sesiones, medidas, α de 2021, estabilidad y párrafo para publicaciones en español e inglés.\n\n\n21/10/2026\nEstructura\nDoce propuestas para un manual innovador (valor clínico, pedagógico y científico), para discutir en el grupo.\n\n\n20/10/2026\nLibro\nNuevo capítulo «Estructura del manual (propuesta para revisar)»: cuatro partes, índice comentado, plantilla de ficha, estado del trabajo y preguntas para el grupo.\n\n\n20/10/2026\nTECLE\nLa plataforma en la escala del papel (aciertos − errores/3) y apartado «Otras versiones» en construcción (3 minutos en Colombia, adultos, DIS-ESP en papel).\n\n\n20/10/2026\nTECLE\nComprobada la clave de la plataforma con la opción que eligió cada niño: errónea en los ítems 15, 19, 36, 37 y 51; ítem 31 por comprobar. Recorrección de la sesión 184.\n\n\n20/10/2026\nTECLE\nFicha ampliada con el TECLE en papel de 2020/21 (6.492 niños de 2.º a 6.º), análisis de ítems en papel y en la plataforma, validez frente a la dislexia diagnosticada y una incidencia: probable clave errónea en los ítems 15 y 19 de la plataforma.\n\n\n20/10/2026\nFichas piloto\nContar sílabas y TECLE: marco teórico con evidencia publicada (búsqueda con SciSpace), estudios que abre y pendientes.\n\n\n20/10/2026\nFichas piloto\nNuevas fichas: conciencia fonológica (contar sílabas, 523) y TECLE en la plataforma (1930), a petición del grupo.\n\n\n20/10/2026\nRiesgo\nNuevo capítulo «Cómo estimamos el riesgo y la dificultad lectora»: cinco niveles de certeza (DL-A a TE), estabilidad entre cursos y lenguaje del informe por edad.\n\n\n20/10/2026\nLibro\nCapítulo de decisiones metodológicas y prototipo del informe de aula (alumnos simulados).\n\n\n20/10/2026\nLibro\nPrimera versión del libro web con las tres fichas piloto.\n\n\n19/10/2026\nVelocidad\nLa «lectura para comprender» es una relectura del mismo texto con instrucción de ir despacio. Ya no se compara con la lectura silenciosa publicada.\n\n\n19/10/2026\nVelocidad\nNuevos apartados de muestra e indicadores clásicos. Validez sin circularidad: «no lee ninguna palabra» a los 5 años detecta 3 de cada 4 niños con dificultad posterior.\n\n\n19/10/2026\nRAN\nFicha completa. El RAN de números predice mejor que el de colores en los mismos niños.\n\n\n19/10/2026\nBaremos\nBaremar por curso en vez de por trimestre marca al 22–24 % de los niños del primer trimestre entre los 5 y los 7 años.\n\n\n19/10/2026\nDatos\nCorregido un error de lectura de las fechas de nacimiento (24–42 % perdidas en 2010–2014). Ficha de letras rehecha.\n\n\n19/10/2026\nReproducibilidad\nTodos los análisis de las fichas tienen su script en R.\n\n\n17/10/2026\nLetras\nBaremo por edad en meses e ISE; formato de baremos para el servidor.\n\n\n16/10/2026\nLetras\nPrimera ficha piloto.\n\n\n14/10/2026\nManual\nPropuesta de estructura e índice; muestra de referencia con todas las cohortes.",
     "crumbs": [
       "Apéndices",
       "Novedades"
