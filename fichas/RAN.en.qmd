@@ -227,7 +227,7 @@ Efficiency (correct responses per minute). Reference: the non-Preleo group when 
 
 ```{r}
 #| label: fig-ran-baremos
-#| fig-cap: "RAN norms: P10–P90, P25–P75, median (dot) and P16 (red dash)."
+#| fig-cap: "RAN norms: P10–P90, P25–P75, median (dot) and P16 (orange dash)."
 #| fig-width: 8
 #| fig-height: 3.6
 fig_ran_baremos()

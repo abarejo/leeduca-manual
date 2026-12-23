@@ -4,6 +4,7 @@ project:
     - /apps/
     - /datos/agregados/CATALOGO/
     - /figuras/pantallas/
+    - /img/iconos/
 
 
 profile:
@@ -17,6 +18,7 @@ book:
   repo-url: https://github.com/abarejo/leeduca-manual
   repo-actions: [edit, issue, source]
   search: true
+  favicon: img/favicon_leeduca.svg
   page-navigation: true
 
 bibliography: referencias.bib

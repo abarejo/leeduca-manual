@@ -3,21 +3,21 @@ $primary: #2689B7;
 $body-color: #22223B;
 $body-bg: #FFFFFF;
 $link-color: #1F6F96;
-$font-family-sans-serif: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
-$headings-font-family: "Literata", Georgia, serif;
-$headings-font-weight: 650;
+$font-family-sans-serif: "Poppins", "Segoe UI", system-ui, sans-serif;
+$headings-font-family: "Poppins", "Segoe UI", system-ui, sans-serif;
+$headings-font-weight: 600;
 $code-color: #6B7410;
 
 /*-- scss:rules --*/
-@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Literata:opsz,wght@7..72,500;7..72,650&display=swap');
-body { font-size: 1.02rem; line-height: 1.6; }
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Poppins:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+body { font-size: .97rem; line-height: 1.65; }
 h1.title { letter-spacing: -0.01em; }
 table { font-variant-numeric: tabular-nums; font-size: .92rem; }
 .table > :not(caption) > * > * { padding: .35rem .5rem; }
 details { margin: .4rem 0; border: 1px solid #E4E1D6; border-radius: 8px; padding: .4rem .8rem; }
 details summary { cursor: pointer; font-weight: 700; }
 details summary code { font-weight: 400; font-size: .78rem; color: #888888; }
-.sidebar-title { font-family: "Literata", Georgia, serif; }
+.sidebar-title { font-weight: 600; font-size: 1rem; }
 
 /* tablas anchas: se desplazan dentro de su caja, sin invadir el índice lateral */
 main.content table { display: block; max-width: 100%; overflow-x: auto; }
@@ -43,3 +43,28 @@ a.enlace-discreto:hover::after, a.enlace-discreto:focus-visible::after { opacity
 
 /* Capturas de la plataforma: marco fino para que se lea como pantalla */
 img[src*="figuras/plataforma/"] { border: 1px solid #d9d4cc; border-radius: 6px; padding: 4px; background: #fff; }
+
+/* Imagen LEEDUCA (23/12/2026; paleta de J. L. Luque): franja de colores, títulos en azul y logo en el menú lateral */
+$lx-azul: #2689B7; $lx-verde: #B7BA34; $lx-naranja: #E58713; $lx-amarillo: #F1B115; $lx-crema: #F5F4EF;
+body::before { content: ""; position: fixed; inset: 0 0 auto 0; height: 5px; z-index: 1060; pointer-events: none;
+  background: linear-gradient(90deg, $lx-azul 0 55%, $lx-verde 55% 70%, $lx-naranja 70% 85%, $lx-amarillo 85% 100%); }
+/* Diseño pedido por J. L. Luque (JL-20261223-02): bandas de título del dossier; texto oscuro sobre verde y crema */
+h1.title, .quarto-title h1 { background: $lx-azul; color: #fff; padding: .55rem .9rem .6rem 1.9rem; position: relative; font-size: 1.75rem; }
+h1.title::before { content: ""; position: absolute; left: .75rem; top: .95rem; width: .55rem; height: .55rem; background: $lx-verde; }
+main.content h2 { background: $lx-verde; color: #22223B; border: 0; padding: .3rem .8rem .35rem; font-size: 1.25rem; margin-top: 2.2rem; }
+main.content h3 { background: $lx-crema; color: #1F6F96; padding: .22rem .8rem; font-size: 1.08rem; }
+main.content h2 a, main.content h2 code { color: #22223B; background: none; }
+#toc-title { font-size: .95rem; }
+/* portada */
+.lx-portada { background: $lx-crema; border-bottom: 12px solid $lx-amarillo; padding: 1.1rem 1rem 1rem; display: flex; justify-content: space-around; align-items: center; margin-top: .6rem; }
+.lx-portada img { height: 62px; width: 62px; object-fit: contain; border: 0; }
+body:has(.lx-portada) #title-block-header .quarto-title { background: $lx-verde; padding: 0 1rem 1rem; margin-bottom: 1.4rem; }
+body:has(.lx-portada) h1.title { font-family: "Merriweather", Georgia, serif; font-weight: 700; font-size: 2.1rem; padding: 1.3rem 1.4rem 1.4rem; margin: 0 auto .9rem 0; max-width: 34rem; }
+body:has(.lx-portada) h1.title::before { display: none; }
+body:has(.lx-portada) #title-block-header .subtitle { color: #22223B; margin: .7rem 0 0; }
+@media (max-width: 600px) { .lx-portada img { height: 42px; width: 42px; } body:has(.lx-portada) h1.title { font-size: 1.55rem; } }
+#quarto-sidebar { background: $lx-crema; }
+.sidebar-logo { max-height: none !important; width: 190px; max-width: 85%; margin: .3rem auto .6rem; }
+.sidebar-item .sidebar-link.active, .sidebar-item a.active { color: #1F6F96 !important; font-weight: 700; }
+.nav-footer { border-top: 3px solid $lx-verde; background: $lx-crema; }
+.table > thead { border-bottom: 2px solid $lx-azul; }

@@ -27,6 +27,8 @@ book:
   date: today
   date-format: "D [de] MMMM [de] YYYY"
   sidebar:
+    logo: img/logo_leeduca.svg
+    logo-alt: "Logo de LEEDUCA"
     collapse-level: 1
     tools:
       - icon: chat-left-text

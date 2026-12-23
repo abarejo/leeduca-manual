@@ -49,7 +49,14 @@ ficha_auto <- function(TAREA) {
   rl <- raiz_libro(); dir <- file.path(rl, "datos", "agregados", paste0("AUTO_", TAREA))
   C <- utils::read.csv(file.path(rl, "datos", "agregados", "CATALOGO", "Catalogo.csv"), encoding = "UTF-8", check.names = FALSE, stringsAsFactors = FALSE)
   ct <- C[C$tarea_canonica == TAREA, ]
-  lee <- function(h) if (file.exists(file.path(dir, paste0(h, ".csv")))) leer(paste0("AUTO_", TAREA), h) else data.frame()
+  # 23/12/2026: las celdas con menos de 10 niños no se publican (salvo los recuentos de las hojas 0_)
+  lee <- function(h) {
+    if (!file.exists(file.path(dir, paste0(h, ".csv")))) return(data.frame())
+    t <- leer(paste0("AUTO_", TAREA), h)
+    k <- intersect(c("N", "n"), names(t))[1]
+    if (!is.na(k) && !grepl("^0_", h) && nrow(t)) { v <- suppressWarnings(as.numeric(t[[k]])); t <- t[is.na(v) | v >= 10, , drop = FALSE]; rownames(t) <- NULL }
+    t
+  }
   FI <- lee("0_Ficha"); MU <- lee("1_Muestra"); DS <- lee("2_Descriptivos_SIN"); ES <- lee("3_Fiabilidad_estabilidad"); VC <- lee("4a_Validez_concurrente")
   VE <- lee("4b_Validez_frente_etiqueta"); BC <- lee("4c_Baja_comprension_posterior"); BA <- lee("5_Baremo_SIN"); EF <- lee("6_Efectos_variables"); EQ <- lee("5b_Equivalencia_formas")
   # v3 de ficha_generica (03/11/2026): descriptivos y baremo por forma (código). Si hay más de una forma, se muestran por separado.

@@ -18,7 +18,7 @@ for f in fm.findSystemFonts():
     if "Inter" in f: fm.fontManager.addfont(f)
 plt.rcParams["font.family"] = "Inter" if any("Inter" in f.name for f in fm.fontManager.ttflist) else "DejaVu Sans"
 
-AZUL, VERDE, VERDE_OSC, NARANJA, AMARILLO, CREMA, TINTA, GRIS = "#2689B7", "#ABBB10", "#7C8710", "#E57813", "#F1B115", "#F5F4EF", "#22223B", "#888888"
+AZUL, VERDE, VERDE_OSC, NARANJA, AMARILLO, CREMA, TINTA, GRIS = "#2689B7", "#B7BA34", "#7C8710", "#E58713", "#F1B115", "#F5F4EF", "#22223B", "#888888"
 N0 = pd.read_csv(os.path.join(D, "N0.csv"), encoding="utf-8-sig"); N1 = pd.read_csv(os.path.join(D, "N1.csv"), encoding="utf-8-sig")
 N1 = N1[N1.ninos.notna()]
 N1["ed"] = N1.mom.astype(float).apply(int); N1["tr"] = ((N1.mom.astype(float) - N1.ed) * 10).round().astype(int)

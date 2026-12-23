@@ -10,7 +10,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-G = dict(azul="#2689B7", verde="#ABBB10", naranja="#E57813", tinta="#22223B", gris="#888888", rejilla="#E4E1D6", crema="#F5F4EF")
+G = dict(azul="#2689B7", verde="#B7BA34", naranja="#E58713", tinta="#22223B", gris="#888888", rejilla="#E4E1D6", crema="#F5F4EF")
 plt.rcParams.update({"font.size": 10, "axes.edgecolor": G["gris"], "axes.labelcolor": G["tinta"], "xtick.color": G["gris"],
                      "ytick.color": G["gris"], "axes.titlecolor": G["tinta"], "axes.titleweight": "bold", "axes.titlelocation": "left"})
 

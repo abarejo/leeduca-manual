@@ -128,7 +128,7 @@ for (d in names(DOM)) {
 .cat-pub-t{font-size:.9rem;margin:.3rem 0 0}
 .cat-copy{font-size:.75rem;border:1px solid #2689B7;background:transparent;color:#1F6F96;border-radius:4px;padding:.1rem .5rem;cursor:pointer;text-transform:none;letter-spacing:0}
 .cat-copy:hover{background:#2689B7;color:#fff}
-.cat-aviso{font-size:.88rem;background:#FDF0E4;border-left:3px solid #E57813;padding:.3rem .6rem}
+.cat-aviso{font-size:.88rem;background:#FDF0E4;border-left:3px solid #E58713;padding:.3rem .6rem}
 .cat-ficha{font-size:.9rem;font-weight:600}
 @media (prefers-color-scheme: dark){.cat-item{border-color:#444}.cat-tab th{color:#ccc}}
 </style>

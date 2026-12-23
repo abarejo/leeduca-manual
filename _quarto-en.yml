@@ -28,6 +28,8 @@ book:
   date: today
   date-format: "MMMM D, YYYY"
   sidebar:
+    logo: img/logo_leeduca.svg
+    logo-alt: "LEEDUCA logo"
     collapse-level: 1
     tools:
       - icon: translate

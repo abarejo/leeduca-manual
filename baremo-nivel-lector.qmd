@@ -50,7 +50,7 @@ tabla(W)
 
 Para cada nivel en la tarea de referencia, se agrupa a los niños de cualquier edad con ese nivel, en bandas de al menos 80, y se calculan los percentiles de la otra tarea. Un niño por debajo del P16 de esa tarea, para su nivel lector, tiene una **alteración**. Si solo está bajo frente a su edad, tiene un **retraso**.
 
-![Pseudopalabras según el nivel lector en palabras: P16 (rojo), mediana (negro) y banda P5–P25.](figuras/Nivel_lector_F2_condicionado.png){#fig-nl-cond width=90%}
+![Pseudopalabras según el nivel lector en palabras: P16 (naranja), mediana (negro) y banda P5–P25.](figuras/Nivel_lector_F2_condicionado.png){#fig-nl-cond width=90%}
 
 ```{r}
 #| label: tbl-nl-condicionado

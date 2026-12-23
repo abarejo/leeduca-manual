@@ -101,8 +101,6 @@ On the platform, Preleo is not only the classroom program. The section "Interven
 
 At all tiers, the **review program** serves as monitoring. It contains the weeks of the universal program (18 at age 3, 32 at age 4 and 32 at age 5), and each child completes them alone, with their own user account, once a week. It is delivered the week *after* the one worked on in the group, so that time, accuracy and efficiency serve as a baseline and as a weekly measure of progress.
 
-**At CMCI** (Barranquilla, Colombia; school year 2026/27), tier 2 is being piloted: three weekly small-group sessions with the current week of the universal program and one individual review session with the following week. Specialists also have access to tier 3 to individualize the intervention.
-
 The platform also includes, with no described use yet, a "LEEDUCA palette" per classroom, and the **Leetrea** program for learning to read at ages 6 to 8 (universal and review), completed and in the testing phase (see [The Leetrea program](leetrea.en.qmd)).
 
 ### Tier 3 (1): system suggestions, 45 predesigned weeks

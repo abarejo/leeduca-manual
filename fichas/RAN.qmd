@@ -227,7 +227,7 @@ Eficiencia (aciertos por minuto). Referencia: el grupo SIN Preleo cuando tiene a
 
 ```{r}
 #| label: fig-ran-baremos
-#| fig-cap: "Baremo del RAN: P10–P90, P25–P75, mediana (punto) y p16 (raya roja)."
+#| fig-cap: "Baremo del RAN: P10–P90, P25–P75, mediana (punto) y p16 (raya naranja)."
 #| fig-width: 8
 #| fig-height: 3.6
 fig_ran_baremos()
