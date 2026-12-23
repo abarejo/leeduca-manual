@@ -42,6 +42,15 @@ tabla <- function(df, nombres = NULL, digitos = 2, pie = NULL) {
   knitr::kable(df, caption = pie, align = ifelse(vapply(df, function(x) all(grepl("^[-−0-9.,% ]*$", x)), TRUE), "r", "l"))
 }
 
+# 23/12/2026: min_1000_palabras_P50 se muestra con un nombre legible y sin valor si la mediana es < 10 ppm (el CSV no cambia)
+columna_minutos <- function(d) {
+  if (!all(c("min_1000_palabras_P50", "P50") %in% names(d))) return(d)
+  v <- num_es(d$min_1000_palabras_P50, 1)
+  d$min_1000_palabras_P50 <- ifelse(is.na(d$P50) | d$P50 < 10, "—", v)
+  names(d)[names(d) == "min_1000_palabras_P50"] <- if (libro_en_ingles()) "Minutes to read 1,000 words (P50)" else "Minutos para leer 1.000 palabras (P50)"
+  d
+}
+
 # Todas las tablas de una ficha, plegadas, para quien quiera el detalle completo
 tablas_completas <- function(ficha) {
   dir <- file.path(raiz_libro(), "datos", "agregados", ficha)
@@ -52,7 +61,7 @@ tablas_completas <- function(ficha) {
   for (f in sort(list.files(dir, pattern = "\\.csv$"))) {
     h <- sub("\\.csv$", "", f); if (!nrow(leer(ficha, h))) next
     cat("\n\n<details><summary>", gsub("_", " ", h), " <code>datos/agregados/", ficha, "/", f, "</code></summary>\n\n", sep = "")
-    print(tabla(leer(ficha, h)))
+    print(tabla(columna_minutos(leer(ficha, h))))
     cat("\n\n</details>\n")
   }
 }

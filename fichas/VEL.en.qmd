@@ -11,7 +11,7 @@ MEDIDA_EN <- c("Palabras aisladas" = "Isolated words", "Pseudopalabras" = "Pseud
 ```
 
 ::: {.callout-note appearance="minimal"}
-**Status:** pilot task sheet. Draft of October 19, 2026. Figures in the text come from the analyses of October 19; the full tables at the end are read from `datos/agregados/VEL*` and update automatically when the data are regenerated. *Translated from the Spanish version of November 27, 2026. The figures inserted as images have labels in Spanish.*
+**Status:** pilot task sheet. Draft of October 19, 2026. Figures in the text come from the analyses of October 19; the full tables at the end are read from `datos/agregados/VEL*` and update automatically when the data are regenerated. *Translated from the Spanish version of November 27, 2026. The figures inserted as images have labels in Spanish.* **The Spanish version has changed since this translation** (December 23, 2026: base 1.0 figures and a new plain-language section).
 :::
 
 **Words correct per minute (WCPM)** is a unit that teachers and families understand, and it can be computed for all reading tasks on the platform. In the 2010–2015 cohorts, the median of the non-Preleo group for text read aloud goes from 50 WCPM at the end of Grade 1 to about 100 WCPM at the end of Grade 2. With isolated words, from 36 to 69 WCPM between the end of Grade 1 and the end of Grade 3.

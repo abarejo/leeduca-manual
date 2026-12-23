@@ -14,6 +14,8 @@ source(file.path(dirname(knitr::current_input(dir = TRUE)), "..", "R", "libro.R"
 
 **Palabras correctas por minuto (ppm)** es una unidad que entienden maestros y familias, y se puede calcular para todas las tareas de lectura de la plataforma. En las cohortes 2010–2015, la mediana del grupo SIN en texto en voz alta pasa de 50 ppm a finales de 1.º a unas 95 ppm a finales de 2.º. Con palabras aisladas, de 35 a 69 ppm entre finales de 1.º y de 3.º.
 
+**¿Eres docente o familia?** Empieza por [La velocidad lectora, explicada en sencillo](#sec-vel-sencillo).
+
 Tres advertencias antes de usarlo:
 
 - **Plataforma nueva.** Los tiempos de EDICOLE en la plataforma nueva (desde 2018) son poco fiables: las formas A y B solo correlacionan .27–.40, frente a .86–.90 en la antigua.
@@ -119,6 +121,76 @@ Baremo del grupo SIN en ppm (momentos con N ≥ 100; tabla completa con P5–P95
 | Lectura para comprender | 8.1 | 171 | 71 | 88 | 110 | 130 | 144 | 9,1 |
 
 Los momentos de 9 a 11 años de los textos proceden de la plataforma nueva: en la base 1.0 sus tiempos llevan la marca KR-12 y no se bareman (apartado 3).
+
+## 2 bis. La velocidad lectora, explicada en sencillo {#sec-vel-sencillo}
+
+*Para docentes y familias. Aquí se redondea a propósito: importa la idea, no el decimal. Quien quiera el detalle lo tiene al final de este apartado y en el resto de la ficha.*
+
+### Lo que a ti te lleva diez minutos
+
+Piensa en algo que leas en diez minutos: la circular del colegio, una receta larga, las instrucciones de un mueble. Ahora imagina que lo tiene que leer un niño.
+
+**Cómo leer esta gráfica.** La barra oscura de arriba es un adulto: 10 minutos. Las demás dicen cuánto tardaría cada niño en leer **lo mismo**. El azul es el lector típico, el que queda justo en la mitad de su grupo. El naranja es un lector lento: de cada 100 niños, unos 10 leen como él o más despacio. El verde es un lector rápido: solo unos 10 de cada 100 lo superan.
+
+![Tiempo para leer en voz alta lo que un adulto lee en 10 minutos (texto en voz alta, grupo de referencia, base 1.4). El adulto es la media en inglés [@brysbaert2019reading].](../figuras/Ficha_VEL_F7_diez_minutos.png){#fig-ficha-vel-f7-diez-minutos}
+
+- **Al final de 1.º**, el lector típico necesita más de 40 minutos. El lento, casi tres horas.
+- **Al final de 2.º**, el típico ya solo tarda el doble que un adulto. El lento está donde estaba el típico un año antes: **en velocidad, los separa un curso entero**.
+- **A mitad de 3.º**, el lento todavía tarda más del triple que un adulto.
+
+Nadie pondría a un niño de 1.º a leer tres horas. La comparación solo sirve para ver el tamaño de la diferencia: «léete esto, que es un momento» no significa lo mismo para todos.
+
+### Los mismos deberes no duran lo mismo
+
+| Leer una vez en voz alta un texto de 300 palabras | Lector lento (P10) | Lector típico (P50) | Lector rápido (P90) |
+| --- | --- | --- | --- |
+| Final de 1.º | 29 min | 7 min | 4 min |
+| Final de 2.º | 7 min | 3 min y medio | 2 min y medio |
+| Mitad de 3.º | 5 min y medio | 3 min | 2 min y cuarto |
+| Adulto medio | — | 1 min y medio | — |
+
+**Qué se puede hacer con esto:**
+
+- **En el aula:** antes de mandar una lectura, contar las palabras y pensar en el que va más despacio. Pedir menos texto, dar más tiempo o repartir la lectura cambia la carga sin renunciar al contenido.
+- **En casa:** si tarda mucho, no es necesariamente desgana. Se puede leer a medias (un párrafo cada uno) o leerle en voz alta lo que haya que estudiar.
+- **Siempre:** leer despacio no equivale a entender mal. En nuestros textos, cortos y fáciles, la relación entre velocidad y comprensión es débil (§ 4); en textos largos o difíciles, leer con mucho esfuerzo sí puede estorbar. Y esto no es una carrera: el objetivo es que leer cueste poco, para que quede cabeza para entender.
+
+**Qué no dice.** No es un diagnóstico. Son textos cortos y fáciles; en uno largo aparece el cansancio, y en uno difícil se va más despacio. Si preocupa la lentitud de un niño, lo que cuenta es cómo evoluciona a lo largo del curso y qué más le cuesta, no una sola medida.
+
+### ¿Por qué unos leen más rápido? Lo que dicen los modelos
+
+Leer deprisa no consiste en mover los ojos más rápido, sino en **reconocer antes cada palabra**. Varios modelos lo explican desde ángulos distintos:
+
+| Modelo | La idea en una frase | Qué aporta para entender la velocidad |
+| --- | --- | --- |
+| **Automatización** [@laberge1974automatic] | Al practicar, reconocer palabras deja de pedir atención, como conducir. | La atención que se libera se puede dedicar a comprender. |
+| **Doble ruta, DRC** [@coltheart2001drc] | Una palabra se puede leer reconociéndola entera o convirtiendo sus letras en sonidos. | Las palabras conocidas van más rápido que las pseudopalabras, que solo se pueden convertir. Es lo que se ve en nuestro baremo (§ 2). |
+| **E-Z Reader** [@reichle2003ez] | La atención va palabra a palabra: cuando una está casi reconocida, se prepara el salto a la siguiente. | Si reconocer cada palabra cuesta más, los ojos se paran más tiempo. |
+| **SWIFT** [@engbert2005swift] | La atención se reparte entre varias palabras a la vez, más en unas que en otras. | Leer con soltura es también ir adelantando trabajo con las palabras vecinas. |
+| **Doble vía del habla** [@hickok2007cortical] | El cerebro procesa el habla por dos vías: una va del sonido al significado y otra, del sonido a la articulación. | Leer en voz alta exige, además de reconocer, pronunciar. Por eso el habla pone un techo a la velocidad (§ 4 ter). |
+
+E-Z Reader y SWIFT discuten si las palabras se procesan de una en una o varias a la vez. Para lo que aquí importa coinciden: el tiempo que cuesta reconocer las palabras gobierna buena parte del ritmo. Cuando se simuló con E-Z Reader la lectura de niños y adultos, la diferencia principal resultó ser esa: **la rapidez para reconocer palabras** [@reichle2013children].
+
+Dos cautelas. El modelo de la doble vía es una teoría **del habla**, no de la lectura; su relación con la lectura en voz alta es una interpretación nuestra. Y la plataforma mide palabras y segundos, **no movimientos oculares ni actividad cerebral**: estos modelos ayudan a entender el resultado, pero nuestros datos no los ponen a prueba.
+
+### Cómo se calculan estos números
+
+| Paso | Qué se hace | Por qué |
+| --- | --- | --- |
+| 1. Medir | El niño lee un texto corto en voz alta y se registran el tiempo y las líneas correctas. | Cuenta lo que se lee **bien**, no solo lo que se lee deprisa. |
+| 2. Pasar a palabras por minuto | Palabras del texto × proporción de líneas correctas × 60 / segundos. | Es una unidad que entiende cualquiera y permite comparar textos distintos. |
+| 3. Igualar los dos textos | Hay dos textos (A y B) y el B se lee más rápido. Sus resultados se pasan a la escala del A. | Para que nadie parezca mejor o peor por el texto que le tocó. |
+| 4. Limpiar | Se descartan los tiempos que no son fiables y las evaluaciones con errores conocidos. | Un cronómetro mal registrado inventa lectores fantásticos o desastrosos. |
+| 5. Comparar | Se ordena a los niños de referencia (colegios sin el programa Preleo) del mismo curso y trimestre. El P10 deja por debajo a 10 de cada 100; el P50, a la mitad. | Un niño se compara con los de su momento, no con los de otro curso. |
+| 6. Traducir a minutos | Número de palabras / palabras por minuto. | Convierte una puntuación en carga de trabajo. |
+
+**¿Hasta qué punto es sólido?** Entre un trimestre y el siguiente, los niños mantienen bastante su orden (correlación de .79 a .87; § 3). Pero la medida de **un** niño tiene margen: hace falta un cambio de unas 22 a 29 palabras por minuto para estar razonablemente seguros de que ha cambiado de verdad. Dos niños que se llevan 5 o 10 palabras por minuto están, en la práctica, empatados.
+
+::: {.callout-note collapse="true"}
+## Por qué estas cifras no coinciden del todo con la tabla del § 2
+
+Este apartado usa la **base 1.4** (11/12/2026), que iguala los dos textos (medida `ppm_eq`; [tabla](#tablas-completas)). La tabla del § 2 sale de la base 1.0, donde los textos A y B se mezclaban sin igualar, y por eso da velocidades algo más altas en varios momentos (mediana a 8.2: 104 frente a 93). El resto de la ficha pasará a la base 1.4 en su próxima revisión. Muestra: 543 niños a 6.3, 261 a 7.3 y 149 a 8.2; los de 3.º son de una sola cohorte (2010). Son grupos distintos en cada momento, no los mismos niños seguidos en el tiempo.
+:::
 
 ## 3. Fiabilidad
 
@@ -407,13 +479,16 @@ Detalle en el estudio M3.
 - [ ] Revisar el prototipo de informe de aula con docentes y con el ingeniero.
 - [ ] Valorar el experimento con y sin cronómetro visible.
 
-## Tablas completas {.unnumbered}
+## Tablas completas {#tablas-completas .unnumbered}
 
 Todas las tablas agregadas de esta ficha, tal como salen de los scripts de análisis. Pulsa en cada una para desplegarla.
+
+**«Minutos para leer 1.000 palabras (P50)»** es 1.000 dividido entre la velocidad mediana. No se muestra («—») cuando la mediana es menor de 10 palabras por minuto: con velocidades tan bajas, un cambio mínimo dispara los minutos y el dato confunde.
 
 ```{r}
 #| results: asis
 tablas_completas("VEL")
+tablas_completas("VEL_texto_1_4")
 tablas_completas("VEL_contexto")
 tablas_completas("VEL_indicadores")
 ```
