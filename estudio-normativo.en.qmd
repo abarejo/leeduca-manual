@@ -5,6 +5,7 @@
 source(file.path(dirname(knitr::current_input(dir = TRUE)), "R", "libro.R"))
 d4 <- file.path(raiz_libro(), "datos", "agregados", "CAP4")
 lee <- function(f) utils::read.csv(file.path(d4, f), encoding = "UTF-8", check.names = FALSE, stringsAsFactors = FALSE)
+mil10 <- function(x) ifelse(!is.na(x) & x > 0 & x < 10, "<10", miles(x))  # nada de menos de 10 niños
 N0 <- lee("N0.csv"); N1 <- lee("N1.csv"); N2 <- lee("N2.csv"); N4 <- lee("N4.csv"); N5 <- lee("N5.csv"); N6 <- lee("N6.csv"); FL <- lee("flujo.csv")
 names(N0)[1] <- names(N1)[1] <- names(N2)[1] <- names(N4)[1] <- names(N5)[1] <- names(N6)[1] <- "cohorte"; names(FL)[1] <- "paso"
 N1$ed <- floor(N1$mom); N1$tr <- round((N1$mom - N1$ed) * 10)
@@ -68,13 +69,13 @@ ggplot() + xlim(0, 12) + ylim(1.5, 12.4) + theme_void() +
 #| tbl-cap: "Flow diagram counts by cohort."
 tf <- data.frame(Cohort = N0$cohorte, `Children assessed` = miles(N0$ninos),
                  `Term-by-term follow-up` = miles(N4$ninos_CON + N4$ninos_SIN), `Preleo` = miles(N4$ninos_CON),
-                 `Non-Preleo (reference)` = miles(N4$ninos_SIN), `Condition unknown` = miles(N4$ninos_desconocida), `Broad assessments only` = miles(N2$solo_evaluaciones_amplias), check.names = FALSE)
+                 `Non-Preleo (reference)` = mil10(N4$ninos_SIN), `Condition unknown` = miles(N4$ninos_desconocida), `Broad assessments only` = miles(N2$solo_evaluaciones_amplias), check.names = FALSE)
 knitr::kable(tf, align = c("l", rep("r", 6)))
 ```
 
 The diagram summarizes the following sections. Cleaning is described in 4.5; follow-up by age in 4.3; the Preleo condition in 4.4. The reference sample for the norms is that of the non-Preleo schools (see [Methodological decisions](decisiones.en.qmd)). In the 2011 and 2015 cohorts all schools in the follow-up implemented Preleo, so they contribute no reference children.
 
-**Caution.** The condition of `r miles(N4$ninos_CON[N4$cohorte == 2013])` children from 2013 recorded as Preleo and `r miles(N4$ninos_SIN[N4$cohorte == 2014])` from 2014 recorded as non-Preleo is under review (see 4.4). Until then, the diagram counts them as recorded in the database.
+**Caution.** The condition of `r miles(N4$ninos_CON[N4$cohorte == 2013])` children from 2013 recorded as Preleo and `r mil10(N4$ninos_SIN[N4$cohorte == 2014])` from 2014 recorded as non-Preleo is under review (see 4.4). Until then, the diagram counts them as recorded in the database.
 
 **From the chapter sample to the group's standard sample.** The group's analyses (the M studies) do not use all these children but the database's standard sample (@tbl-flujo-base): without the 2020/21 paper assessment, with the KR flags applied, with at least half of the expected time points (DEC-011) and only the school × session combinations of quality-control sample b (DEC-013).
 
@@ -196,13 +197,13 @@ The median number of time points per child is low (1 or 2) because the broad ass
 #| label: tbl-preleo-n
 #| tbl-cap: "Preleo condition by cohort according to database 1.3 (DEC-001, DEC-003, DEC-004; only for children in the term-by-term follow-up): children and schools. \"Unknown\": children who appear only in the assessments from 2020/21 onwards or have no condition in the database. A school may count in more than one column."
 nm <- function(x) if (x %in% names(N4)) N4[[x]] else rep(0, nrow(N4))
-t4 <- data.frame(Cohort = N4$cohorte, `Children: Preleo` = miles(nm("ninos_CON")), `Children: non-Preleo` = miles(nm("ninos_SIN")),
+t4 <- data.frame(Cohort = N4$cohorte, `Children: Preleo` = miles(nm("ninos_CON")), `Children: non-Preleo` = mil10(nm("ninos_SIN")),
                  `Children: unknown` = miles(nm("ninos_desconocida")), `Schools: Preleo` = nm("colegios_CON"), `Schools: non-Preleo` = nm("colegios_SIN"),
                  `Schools: unknown` = nm("colegios_desconocida"), check.names = FALSE)
 knitr::kable(t4, align = c("l", rep("r", 6)))
 ```
 
-With the condition restricted to the term-by-term follow-up, the table matches what the team describes: in 2010, `r miles(N4$ninos_CON[N4$cohorte == 2010])` children from `r N4$colegios_CON[N4$cohorte == 2010]` schools with the program and `r miles(N4$ninos_SIN[N4$cohorte == 2010])` from `r N4$colegios_SIN[N4$cohorte == 2010]` without it (the thesis counts 19 and 11 schools); in 2011, almost the whole follow-up cohort with Preleo (`r miles(N4$ninos_CON[N4$cohorte == 2011])` children; the `r N4$ninos_SIN[N4$cohorte == 2011]` without it are in INC-GEN-45); 2012, without the program. Between `r miles(min(N4$ninos_desconocida[N4$cohorte <= 2013]))` and `r miles(max(N4$ninos_desconocida[N4$cohorte <= 2013]))` children per cohort (2010–2013) have an unknown condition, mostly because they appear only in the broad assessments.
+With the condition restricted to the term-by-term follow-up, the table matches what the team describes: in 2010, `r miles(N4$ninos_CON[N4$cohorte == 2010])` children from `r N4$colegios_CON[N4$cohorte == 2010]` schools with the program and `r mil10(N4$ninos_SIN[N4$cohorte == 2010])` from `r N4$colegios_SIN[N4$cohorte == 2010]` without it (the thesis counts 19 and 11 schools); in 2011, almost the whole follow-up cohort with Preleo (`r miles(N4$ninos_CON[N4$cohorte == 2011])` children; the `r N4$ninos_SIN[N4$cohorte == 2011]` without it are in INC-GEN-45); 2012, without the program. Between `r miles(min(N4$ninos_desconocida[N4$cohorte <= 2013]))` and `r miles(max(N4$ninos_desconocida[N4$cohorte <= 2013]))` children per cohort (2010–2013) have an unknown condition, mostly because they appear only in the broad assessments.
 
 The cleanest contrast is still that between the 2013 (no program) and 2014 (program) cohorts in the same schools. In the data, however, `r miles(N4$ninos_CON[N4$cohorte == 2013])` children from 2013 (`r N4$colegios_CON[N4$cohorte == 2013]` schools) are recorded as Preleo and `r N4$ninos_SIN[N4$cohorte == 2014]` from 2014 as non-Preleo (previously 68), which needs to be checked with A. Sánchez.
 
