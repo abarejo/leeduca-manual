@@ -140,6 +140,18 @@ Piensa en algo que leas en diez minutos: la circular del colegio, una receta lar
 
 Nadie pondría a un niño de 1.º a leer tres horas. La comparación solo sirve para ver el tamaño de la diferencia: «léete esto, que es un momento» no significa lo mismo para todos.
 
+::: {.callout-tip}
+## Para futboleros: si cada palabra fuera un metro
+
+La prensa mide los incendios en campos de fútbol porque nadie se imagina una hectárea. P. J. López-Pérez propone hacer lo mismo con la lectura: **cada palabra bien leída es un metro**, y el niño tiene **un minuto** para avanzar por un campo de 105 metros.
+
+**Cómo leer esta gráfica.** Cada línea sale de la portería de la izquierda, con los mismos colores que la gráfica anterior. Si la línea da la vuelta, es que ha llegado a la otra portería y le ha sobrado tiempo.
+
+![Distancia que recorrería cada lector en un minuto si cada palabra correcta fuera un metro (texto en voz alta, grupo de referencia, base 1.4). El adulto es la media en inglés [@brysbaert2019reading].](../figuras/Ficha_VEL_F8_campo_futbol.png){#fig-ficha-vel-f8-campo-futbol}
+
+Al final de 1.º, el lector típico se queda cerca del centro del campo y el lento no llega ni al punto de penalti de su propia área. Al final de 2.º, el típico ya está al borde del área contraria. El adulto cruza el campo y vuelve más de media distancia.
+:::
+
 ### Los mismos deberes no duran lo mismo
 
 | Leer una vez en voz alta un texto de 300 palabras | Lector lento (P10) | Lector típico (P50) | Lector rápido (P90) |
