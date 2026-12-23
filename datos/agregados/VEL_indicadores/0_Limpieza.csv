@@ -1,6 +1,11 @@
-"medida","n","motivo"
-"Lectura para comprender",3710,"tiempo ausente, negativo o < 3 s"
-"Palabras aisladas",339,"tiempo ausente, negativo o < 3 s"
-"Pseudopalabras",253,"tiempo ausente, negativo o < 3 s"
-"Texto continuo (60 s)",106,"tiempo ausente, negativo o < 3 s"
-"Texto en voz alta",3618,"tiempo ausente, negativo o < 3 s"
+"medida","motivo","n"
+"Palabras aisladas","marca de la base: tiempo o velocidad no fiable",1851
+"Palabras aisladas","sin tiempo o sin aciertos",347
+"Pseudopalabras","marca de la base: tiempo o velocidad no fiable",1818
+"Pseudopalabras","sin tiempo o sin aciertos",284
+"Texto en voz alta","marca de la base: tiempo o velocidad no fiable",4498
+"Texto en voz alta","sin tiempo o sin aciertos",169
+"Lectura para comprender","marca de la base: tiempo o velocidad no fiable",3895
+"Lectura para comprender","sin tiempo o sin aciertos",142
+"Texto continuo (60 s)","marca de la base: tiempo o velocidad no fiable",97
+"Texto continuo (60 s)","sin tiempo o sin aciertos",82

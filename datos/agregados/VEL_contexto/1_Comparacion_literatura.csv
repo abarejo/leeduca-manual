@@ -1,5 +1,4 @@
-"curso","Ripoll_voz_alta_M","Ripoll_voz_alta_rango","Ripoll_silenciosa_M","ORF_ingles_P50_equiv","LEEDUCA_voz_alta_P50","LEEDUCA_voz_alta_P10_P90","LEEDUCA_voz_alta_momento","LEEDUCA_voz_alta_N","LEEDUCA_comprender_P50","LEEDUCA_comprender_P10_P90","LEEDUCA_comprender_momento","LEEDUCA_comprender_N","LEEDUCA_palabras_P50","LEEDUCA_palabras_P10_P90","LEEDUCA_palabras_momento","LEEDUCA_palabras_N","LEEDUCA_pseudopalabras_P50","LEEDUCA_pseudopalabras_P10_P90","LEEDUCA_pseudopalabras_momento","LEEDUCA_pseudopalabras_N"
-"1.º EP",48.67,"25–72",30.48,30,50.1,"12–85","6.3",538,69,"34–113","6.3",217,24.7,"3–47","6.2",786,19.5,"3–33","6.2",788
-"2.º EP",72.96,"45–101",78.97,86,76.5,"38–114","7.2",443,92,"51–130","7.2",441,49.7,"22–74","7.2",232,29.9,"13–46","7.2",232
-"3.º EP",84.59,"59–111",95.16,99,103.5,"63–139","8.2",149,109.9,"71–144","8.1",171,69.1,"41–85","8.3",111,38.6,"26–53","8.3",113
-"4.º EP",104.48,"75–134",124.79,123,,,,,,,,,,,,,,,,
+"curso","momento","Ripoll_voz_alta_M","Ripoll_voz_alta_rango","ORF_ingles_P50_equiv","LEEDUCA_SIN_N","LEEDUCA_SIN_M","LEEDUCA_SIN_P50","LEEDUCA_SIN_P10_P90","LEEDUCA_todos_N","LEEDUCA_todos_M","LEEDUCA_todos_P50","LEEDUCA_todos_P10_P90"
+"1.º EP","6.3",48.7,"25–72",30,543,45.8,43.2,"10–79",1836,48.1,46.4,"16–80"
+"2.º EP","7.2",73,"45–101",86,445,69.4,69,"35–103",1486,71.9,72.3,"37–105"
+"3.º EP","8.2",84.6,"59–111",99,149,93,93,"54–130",1048,92.6,93.9,"55–128"
