@@ -1,5 +1,10 @@
 # Preface {.unnumbered}
 
+```{=html}
+<div class="lx-portada"><img src="img/iconos/preleo.png" alt="Preleo" title="Preleo"><img src="img/iconos/cribado.png" alt="Screening" title="Screening"><img src="img/iconos/bateria.png" alt="Batteries" title="Batteries"><img src="img/iconos/intervencion.png" alt="Intervention" title="Intervention"><img src="img/iconos/paleta.png" alt="Palette" title="Palette"></div>
+<script>(function(){var p=document.querySelector('.lx-portada'),h=document.getElementById('title-block-header');if(p&&h)h.parentNode.insertBefore(p,h);})();</script>
+```
+
 ::: {.callout-warning}
 ## Working draft — English edition in progress (November 27, 2026)
 This book is the LEEDUCA group's workspace for the technical manual of the platform. Its content is under review and may change. Please do not cite it yet as a final version. The **[Spanish version](https://abarejo.github.io/leeduca-manual/)** is the reference and is more complete; this English edition is being built chapter by chapter, starting with what reviewers of our articles and international colleagues need.

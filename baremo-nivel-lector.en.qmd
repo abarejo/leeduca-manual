@@ -58,7 +58,7 @@ tabla(W)
 
 For each level on the reference task, children of any age with that level are grouped, in bands of at least 80, and the percentiles of the other task are computed. A child below P16 on that task, for their reading level, shows a **deviance**. If they are low only relative to their age, they show a **delay**.
 
-![Pseudowords by reading level in words: P16 (red), median (black) and P5–P25 band (labels in Spanish).](figuras/Nivel_lector_F2_condicionado.png){#fig-nl-cond width=90%}
+![Pseudowords by reading level in words: P16 (orange), median (black) and P5–P25 band (labels in Spanish).](figuras/Nivel_lector_F2_condicionado.png){#fig-nl-cond width=90%}
 
 ```{r}
 #| label: tbl-nl-condicionado

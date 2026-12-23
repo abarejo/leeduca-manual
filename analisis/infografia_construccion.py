@@ -13,7 +13,7 @@ OUT = os.path.join(RAIZ, "figuras", "infografias"); os.makedirs(OUT, exist_ok=Tr
 for f in fm.findSystemFonts():
     if "Inter" in f: fm.fontManager.addfont(f)
 plt.rcParams["font.family"] = "Inter" if any("Inter" in f.name for f in fm.fontManager.ttflist) else "DejaVu Sans"
-AZUL, VERDE, VERDE_OSC, NARANJA, AMARILLO, CREMA, TINTA, GRIS = "#2689B7", "#ABBB10", "#7C8710", "#E57813", "#F1B115", "#F5F4EF", "#22223B", "#888888"
+AZUL, VERDE, VERDE_OSC, NARANJA, AMARILLO, CREMA, TINTA, GRIS = "#2689B7", "#B7BA34", "#7C8710", "#E58713", "#F1B115", "#F5F4EF", "#22223B", "#888888"
 
 PASOS = [
     ("1", "Evaluar", "Plataforma LEEDUCA:\ntres sesiones por curso\nde 4 a 11 años", "Cap. 3", "M2 · M6 · M13 · M15", AZUL),

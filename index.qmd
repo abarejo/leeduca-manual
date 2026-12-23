@@ -1,7 +1,12 @@
 # Presentación {.unnumbered}
 
+```{=html}
+<div class="lx-portada"><img src="img/iconos/preleo.png" alt="Preleo" title="Preleo"><img src="img/iconos/cribado.png" alt="Cribado" title="Cribado"><img src="img/iconos/bateria.png" alt="Baterías" title="Baterías"><img src="img/iconos/intervencion.png" alt="Intervención" title="Intervención"><img src="img/iconos/paleta.png" alt="Paleta" title="Paleta"></div>
+<script>(function(){var p=document.querySelector('.lx-portada'),h=document.getElementById('title-block-header');if(p&&h)h.parentNode.insertBefore(p,h);})();</script>
+```
+
 ::: {.callout-warning}
-## Borrador de trabajo (actualizado el 08/11/2026)
+## Borrador de trabajo (actualizado el 23/12/2026)
 Este libro es el espacio de trabajo del grupo LEEDUCA para preparar el manual técnico de la plataforma. Su contenido está en revisión y puede cambiar. No lo cites todavía como versión definitiva.
 :::
 
