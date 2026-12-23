@@ -5,6 +5,7 @@
 source(file.path(dirname(knitr::current_input(dir = TRUE)), "R", "libro.R"))
 d4 <- file.path(raiz_libro(), "datos", "agregados", "CAP4")
 lee <- function(f) utils::read.csv(file.path(d4, f), encoding = "UTF-8", check.names = FALSE, stringsAsFactors = FALSE)
+mil10 <- function(x) ifelse(!is.na(x) & x > 0 & x < 10, "<10", miles(x))  # nada de menos de 10 niños
 N0 <- lee("N0.csv"); N1 <- lee("N1.csv"); N2 <- lee("N2.csv"); N4 <- lee("N4.csv"); N5 <- lee("N5.csv"); N6 <- lee("N6.csv"); FL <- lee("flujo.csv")
 names(N0)[1] <- names(N1)[1] <- names(N2)[1] <- names(N4)[1] <- names(N5)[1] <- names(N6)[1] <- "cohorte"; names(FL)[1] <- "paso"
 N1$ed <- floor(N1$mom); N1$tr <- round((N1$mom - N1$ed) * 10)
@@ -68,13 +69,13 @@ ggplot() + xlim(0, 12) + ylim(1.5, 12.4) + theme_void() +
 #| tbl-cap: "Recuentos del diagrama de flujo por cohorte."
 tf <- data.frame(Cohorte = N0$cohorte, `Niños evaluados` = miles(N0$ninos),
                  `Seguimiento trimestral` = miles(N4$ninos_CON + N4$ninos_SIN), `Con Preleo` = miles(N4$ninos_CON),
-                 `Sin Preleo (referencia)` = miles(N4$ninos_SIN), `Condición desconocida` = miles(N4$ninos_desconocida), `Solo evaluaciones amplias` = miles(N2$solo_evaluaciones_amplias), check.names = FALSE)
+                 `Sin Preleo (referencia)` = mil10(N4$ninos_SIN), `Condición desconocida` = miles(N4$ninos_desconocida), `Solo evaluaciones amplias` = miles(N2$solo_evaluaciones_amplias), check.names = FALSE)
 knitr::kable(tf, align = c("l", rep("r", 6)))
 ```
 
 El diagrama resume los apartados siguientes. La limpieza se describe en 4.5; el seguimiento por edad, en 4.3; la condición Preleo, en 4.4. La muestra de referencia de los baremos es la de los centros sin Preleo (ver [Decisiones metodológicas](decisiones.qmd)). En las cohortes 2011 y 2015 todos los centros del seguimiento aplicaron Preleo, así que no aportan niños de referencia.
 
-**Cautela.** La condición de `r miles(N4$ninos_CON[N4$cohorte == 2013])` niños de 2013 que figuran con Preleo y de `r miles(N4$ninos_SIN[N4$cohorte == 2014])` de 2014 que figuran sin él está por revisar (ver 4.4). Hasta entonces, el diagrama los cuenta como figuran en la base.
+**Cautela.** La condición de `r miles(N4$ninos_CON[N4$cohorte == 2013])` niños de 2013 que figuran con Preleo y de `r mil10(N4$ninos_SIN[N4$cohorte == 2014])` de 2014 que figuran sin él está por revisar (ver 4.4). Hasta entonces, el diagrama los cuenta como figuran en la base.
 
 **De la muestra del capítulo a la muestra estándar del grupo.** Los análisis del grupo (los M) no usan todos estos niños, sino la muestra estándar de la base (@tbl-flujo-base): sin el papel de 2020/21, con las marcas KR aplicadas, con al menos la mitad de los momentos esperados (DEC-011) y solo los colegios y sesiones de la muestra b del control de calidad (DEC-013).
 
@@ -194,13 +195,13 @@ La mediana de momentos por niño es baja (1 o 2) porque las evaluaciones amplias
 #| label: tbl-preleo-n
 #| tbl-cap: "Condición Preleo por cohorte según la base 1.3 (DEC-001, DEC-003, DEC-004; solo para los niños del seguimiento trimestral): niños y colegios. «Desconocida»: niños que solo están en las evaluaciones de 2020/21 en adelante o sin condición en la base. Un colegio puede contar en más de una columna."
 nm <- function(x) if (x %in% names(N4)) N4[[x]] else rep(0, nrow(N4))
-t4 <- data.frame(Cohorte = N4$cohorte, `Niños CON` = miles(nm("ninos_CON")), `Niños SIN` = miles(nm("ninos_SIN")),
+t4 <- data.frame(Cohorte = N4$cohorte, `Niños CON` = miles(nm("ninos_CON")), `Niños SIN` = mil10(nm("ninos_SIN")),
                  `Niños: desconocida` = miles(nm("ninos_desconocida")), `Colegios CON` = nm("colegios_CON"), `Colegios SIN` = nm("colegios_SIN"),
                  `Colegios: desconocida` = nm("colegios_desconocida"), check.names = FALSE)
 knitr::kable(t4, align = c("l", rep("r", 6)))
 ```
 
-Con la condición restringida al seguimiento trimestral, la tabla se parece a lo que describe el equipo: en 2010, `r miles(N4$ninos_CON[N4$cohorte == 2010])` niños de `r N4$colegios_CON[N4$cohorte == 2010]` colegios con programa y `r miles(N4$ninos_SIN[N4$cohorte == 2010])` de `r N4$colegios_SIN[N4$cohorte == 2010]` sin él (la tesis cuenta 19 y 11 colegios); en 2011, casi toda la cohorte del seguimiento con Preleo (`r miles(N4$ninos_CON[N4$cohorte == 2011])` niños; los `r N4$ninos_SIN[N4$cohorte == 2011]` sin él están en INC-GEN-45); 2012, sin programa. Entre `r miles(min(N4$ninos_desconocida[N4$cohorte <= 2013]))` y `r miles(max(N4$ninos_desconocida[N4$cohorte <= 2013]))` niños por cohorte (2010–2013) quedan con condición desconocida, sobre todo porque solo están en las evaluaciones amplias.
+Con la condición restringida al seguimiento trimestral, la tabla se parece a lo que describe el equipo: en 2010, `r miles(N4$ninos_CON[N4$cohorte == 2010])` niños de `r N4$colegios_CON[N4$cohorte == 2010]` colegios con programa y `r mil10(N4$ninos_SIN[N4$cohorte == 2010])` de `r N4$colegios_SIN[N4$cohorte == 2010]` sin él (la tesis cuenta 19 y 11 colegios); en 2011, casi toda la cohorte del seguimiento con Preleo (`r miles(N4$ninos_CON[N4$cohorte == 2011])` niños; los `r N4$ninos_SIN[N4$cohorte == 2011]` sin él están en INC-GEN-45); 2012, sin programa. Entre `r miles(min(N4$ninos_desconocida[N4$cohorte <= 2013]))` y `r miles(max(N4$ninos_desconocida[N4$cohorte <= 2013]))` niños por cohorte (2010–2013) quedan con condición desconocida, sobre todo porque solo están en las evaluaciones amplias.
 
 El contraste más limpio sigue siendo el de las cohortes 2013 (sin programa) y 2014 (con programa) en los mismos colegios. En los datos, sin embargo, `r miles(N4$ninos_CON[N4$cohorte == 2013])` niños de 2013 (`r N4$colegios_CON[N4$cohorte == 2013]` colegios) figuran como CON y `r N4$ninos_SIN[N4$cohorte == 2014]` de 2014 como SIN (antes eran 68), lo que hay que revisar con Auxi.
 

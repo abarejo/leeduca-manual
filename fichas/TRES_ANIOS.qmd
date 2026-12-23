@@ -34,6 +34,7 @@ T1 <- I1[, c("curso_escolar", reg, "Total", "centros")]
 T1$`Otras` <- rowSums(sapply(intersect(c("Baleares", "Otras comunidades", "UMA / práctica / pruebas"), names(T1)), function(c) as.numeric(T1[[c]])))
 T1 <- T1[, c("curso_escolar", intersect(c("Málaga", "Andalucía (otras provincias)", "Cantabria", "Castilla y León"), names(T1)), "Otras", "centro sin región asignada", "sin centro", "Total", "centros")]
 T1[-1] <- lapply(T1[-1], as.numeric)
+T1[-c(1, ncol(T1))] <- lapply(T1[-c(1, ncol(T1))], function(x) ifelse(!is.na(x) & x > 0 & x < 10, "<10", format(x, big.mark = ".", decimal.mark = ",", trim = TRUE)))  # nada de menos de 10 niños
 tabla(T1, c("Curso escolar", "Málaga", "Andalucía (otras)", "Cantabria", "Castilla y León", "Otras", "Centro sin región asignada", "Sin centro", "Niños", "Centros"),
       pie = "Niños distintos del curso de 3 años con alguna tarea de evaluación en castellano, por curso escolar y región del centro. La región sale de la tabla de centros (centros_region_v2); los centros que entraron en 2024–2026 aún no la tienen asignada (la mayoría son de Cantabria y Castilla y León). «Sin centro»: registros sin centro, sobre todo de 2020 a 2022.")
 ```
