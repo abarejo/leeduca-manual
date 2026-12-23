@@ -1,9 +1,9 @@
 variante,cod,mom,cohorte,sesion,plataforma,N,SIN,CON,sin_dato,colegios,pct_con_ISE,pct_con_edad,pct_ninas
-Colores,528,4.1,2011,67,antigua,763,1,760,0,33,100,99,47
+Colores,528,4.1,2011,67,antigua,763,<10,760,0,33,100,99,47
 Colores,528,4.1,2014,625,nueva,384,0,384,0,19,94,95,51
 Colores,528,4.3,2012,158,antigua,370,366,0,0,17,81,99,48
 Colores,528,5.1,2010,66,antigua,776,226,550,0,33,100,99,46
-Números,1054,4.1,2011,67,antigua,762,1,759,0,33,100,99,47
+Números,1054,4.1,2011,67,antigua,762,<10,759,0,33,100,99,47
 Números,1054,4.1,2014,625,nueva,380,0,380,0,19,94,94,51
 Números,1054,5.1,2010,66,antigua,779,227,552,0,33,100,99,46
 Objetos,1922,4.2,2012,154_4.2,antigua,10,10,0,0,6,90,100,10
