@@ -1,9 +1,25 @@
-"medida","mom","cohortes","n","sesgo","dt_dif","loa_inf","loa_sup","pendiente_prop","p_prop","r_tt"
-"Lectura para comprender","10.2","2011",189,24.119,62.547,-98.473,146.711,0.205,0.033,0.396
-"Lectura para comprender","11.2","2010",193,4.617,72.959,-138.382,147.616,-0.051,0.642,0.274
-"Lectura para comprender","6.3","2010",774,6.526,15.915,-24.668,37.721,0.072,0,0.872
-"Lectura para comprender","7.3","2010",797,9.179,16.756,-23.662,42.02,0.054,0.007,0.855
-"Texto en voz alta","10.2","2011",208,23.758,60.03,-93.9,141.416,0.231,0.015,0.363
-"Texto en voz alta","11.2","2010",209,14.375,72.154,-127.047,155.797,0.011,0.915,0.301
-"Texto en voz alta","6.3","2010, 2012",955,5.103,13.461,-21.28,31.487,0.112,0,0.898
-"Texto en voz alta","7.3","2010, 2011",802,13.511,15.662,-17.186,44.208,0.069,0,0.887
+"medida","momento","epoca","escala","n","r","sesgo_B_menos_A","loa_inf","loa_sup","md_A","md_B"
+"Texto en voz alta","6.3","hasta 2019/20","sin equiparar",172,0.917,5.16,-19.047,29.367,39.951,45.771
+"Texto en voz alta","6.3","hasta 2019/20","equiparada",172,0.914,-1.305,-22.161,19.551,39.951,38.589
+"Texto en voz alta","7.1","hasta 2019/20","sin equiparar",75,0.912,7.176,-17.122,31.475,63.837,70.673
+"Texto en voz alta","7.1","hasta 2019/20","equiparada",75,0.913,-2.771,-24.563,19.021,63.837,59.898
+"Texto en voz alta","7.2","hasta 2019/20","sin equiparar",45,0.894,13.061,-16.421,42.542,68.595,78.71
+"Texto en voz alta","7.2","hasta 2019/20","equiparada",45,0.892,1.8,-26.068,29.669,68.595,67.17
+"Texto en voz alta","7.3","hasta 2019/20","sin equiparar",810,0.885,13.555,-17.262,44.373,86.656,101.571
+"Texto en voz alta","7.3","hasta 2019/20","equiparada",810,0.884,-0.859,-29.779,28.06,86.656,87.282
+"Texto en voz alta","8.1","hasta 2019/20","sin equiparar",56,0.807,10.012,-28.767,48.792,89.888,103.198
+"Texto en voz alta","8.1","hasta 2019/20","equiparada",56,0.803,-4.329,-41.03,32.373,89.888,89.133
+"Texto en voz alta","10.2","desde 2020/21","sin equiparar",213,0.364,22.789,-95.277,140.855,116.711,142.501
+"Texto en voz alta","10.2","desde 2020/21","equiparada",213,0.365,3.563,-106.033,113.159,116.711,122.813
+"Texto en voz alta","11.1","desde 2020/21","sin equiparar",239,0.596,27.577,-53.469,108.624,143.415,173.954
+"Texto en voz alta","11.1","desde 2020/21","equiparada",239,0.594,3.955,-72.289,80.199,143.415,148.667
+"Texto en voz alta","11.2","desde 2020/21","sin equiparar",426,0.45,20.038,-90.321,130.397,129.2,154.265
+"Texto en voz alta","11.2","desde 2020/21","equiparada",426,0.451,-0.47,-104.207,103.267,129.2,131.078
+"Lectura para comprender","6.3","hasta 2019/20","sin equiparar",804,0.872,6.704,-24.245,37.653,67.451,76.276
+"Lectura para comprender","7.1","hasta 2019/20","sin equiparar",70,0.897,3.565,-30.068,37.197,82.701,93.09
+"Lectura para comprender","7.2","hasta 2019/20","sin equiparar",41,0.852,11.545,-23.416,46.507,82.556,95.048
+"Lectura para comprender","7.3","hasta 2019/20","sin equiparar",806,0.855,9.206,-23.541,41.953,102.107,111.357
+"Lectura para comprender","8.1","hasta 2019/20","sin equiparar",54,0.759,6.527,-28.301,41.356,104.273,113.987
+"Lectura para comprender","10.2","desde 2020/21","sin equiparar",199,0.366,24.889,-102.008,151.786,143.284,164.282
+"Lectura para comprender","11.1","desde 2020/21","sin equiparar",195,0.404,3.344,-120.098,126.786,193.613,205.832
+"Lectura para comprender","11.2","desde 2020/21","sin equiparar",397,0.428,8.841,-112.629,130.312,168.56,178.949

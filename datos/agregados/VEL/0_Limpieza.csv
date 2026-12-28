@@ -1,3 +1,11 @@
-"motivo","n"
-"tiempo ausente, negativo o < 3 s",8026
-"ppm imposible (> 250 listas, > 300 textos)",0
+"medida","motivo","n"
+"Palabras aisladas","marca de la base: tiempo o velocidad no fiable",1851
+"Palabras aisladas","sin tiempo o sin aciertos",347
+"Pseudopalabras","marca de la base: tiempo o velocidad no fiable",1818
+"Pseudopalabras","sin tiempo o sin aciertos",284
+"Texto en voz alta","marca de la base: tiempo o velocidad no fiable",4498
+"Texto en voz alta","sin tiempo o sin aciertos",169
+"Lectura para comprender","marca de la base: tiempo o velocidad no fiable",3895
+"Lectura para comprender","sin tiempo o sin aciertos",142
+"Texto continuo (60 s)","marca de la base: tiempo o velocidad no fiable",97
+"Texto continuo (60 s)","sin tiempo o sin aciertos",82

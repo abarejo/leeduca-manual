@@ -1,0 +1,5 @@
+"medida","pares","n_min","n_max","r_min","r_mediana","r_max","cambio_min_90_min","cambio_min_90_max"
+"Palabras aisladas",16,185,798,0.711,0.834,0.935,7.026,21.243
+"Pseudopalabras",14,182,799,0.52,0.777,0.859,9.025,18.632
+"Texto en voz alta",8,436,731,0.754,0.844,0.868,19.639,35.195
+"Lectura para comprender",8,286,724,0.532,0.736,0.822,28.888,49.982

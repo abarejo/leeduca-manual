@@ -1,50 +1,50 @@
-medida,mom,N,cohortes
-Lectura para comprender,10.2,365,2011
-Lectura para comprender,11.2,353,2010
-Lectura para comprender,6.2,642,2011
-Lectura para comprender,6.3,1453,"2010, 2011"
-Lectura para comprender,7.1,1193,"2010, 2011"
-Lectura para comprender,7.2,1457,"2010, 2011, 2012"
-Lectura para comprender,7.3,809,2010
-Lectura para comprender,8.1,536,2010
-Lectura para comprender,8.2,312,2010
-Palabras aisladas,10.2,13,2013
-Palabras aisladas,11.2,10,2012
-Palabras aisladas,5.2,843,"2012, 2013"
-Palabras aisladas,5.3,1589,"2011, 2012, 2013"
-Palabras aisladas,6.1,1728,"2010, 2011, 2012"
-Palabras aisladas,6.2,2290,"2010, 2011, 2012, 2013"
-Palabras aisladas,6.3,1830,"2010, 2011, 2012"
-Palabras aisladas,7.1,1397,"2010, 2011, 2012"
-Palabras aisladas,7.2,731,"2010, 2012"
-Palabras aisladas,7.3,807,2010
-Palabras aisladas,8.1,533,2010
-Palabras aisladas,8.2,101,2015
-Palabras aisladas,8.3,474,2010
-Pseudopalabras,10.2,14,2013
-Pseudopalabras,11.2,10,2012
-Pseudopalabras,5.2,263,2012
-Pseudopalabras,5.3,270,2012
-Pseudopalabras,6.1,1721,"2010, 2011, 2012"
-Pseudopalabras,6.2,2289,"2010, 2011, 2012, 2013"
-Pseudopalabras,6.3,1821,"2010, 2011, 2012"
-Pseudopalabras,7.1,1418,"2010, 2011, 2012"
-Pseudopalabras,7.2,734,"2010, 2012"
-Pseudopalabras,7.3,812,2010
-Pseudopalabras,8.1,538,2010
-Pseudopalabras,8.2,101,2015
-Pseudopalabras,8.3,473,2010
-Texto continuo (60 s),5.3,1194,"2011, 2013"
-Texto continuo (60 s),6.2,1095,"2010, 2012"
-Texto continuo (60 s),7.3,482,2011
-Texto continuo (60 s),8.3,504,2010
-Texto en voz alta,10.2,365,2011
-Texto en voz alta,11.2,362,2010
-Texto en voz alta,6.2,680,2011
-Texto en voz alta,6.3,1804,"2010, 2011, 2012"
-Texto en voz alta,7.1,1201,"2010, 2011"
-Texto en voz alta,7.2,1466,"2010, 2011, 2012"
-Texto en voz alta,7.3,815,"2010, 2011"
-Texto en voz alta,8.1,537,2010
-Texto en voz alta,8.2,1041,"2010, 2011, 2015"
-Texto en voz alta,9.2,30,2010
+"medida","momento","N","cohortes"
+"Palabras aisladas","5.2",847,"2011, 2012, 2013"
+"Palabras aisladas","5.3",1624,"2011, 2012, 2013"
+"Palabras aisladas","6.1",1799,"2010, 2011, 2012, 2013"
+"Palabras aisladas","6.2",2338,"2010, 2011, 2012, 2013, 2014"
+"Palabras aisladas","6.3",1869,"2010, 2011, 2012"
+"Palabras aisladas","7.1",1406,"2010, 2011, 2012"
+"Palabras aisladas","7.2",754,"2010, 2011, 2012, 2013"
+"Palabras aisladas","7.3",823,"2010, 2011, 2012"
+"Palabras aisladas","8.1",535,"2010, 2011"
+"Palabras aisladas","8.2",106,"2010, 2012, 2015"
+"Palabras aisladas","8.3",478,"2010, 2015"
+"Palabras aisladas","10.2",15,"2010, 2012, 2013"
+"Palabras aisladas","11.2",10,"2012"
+"Pseudopalabras","5.2",266,"2011, 2012"
+"Pseudopalabras","5.3",272,"2011, 2012"
+"Pseudopalabras","6.1",1788,"2010, 2011, 2012"
+"Pseudopalabras","6.2",2338,"2010, 2011, 2012, 2013, 2014"
+"Pseudopalabras","6.3",1861,"2010, 2011, 2012"
+"Pseudopalabras","7.1",1426,"2010, 2011, 2012"
+"Pseudopalabras","7.2",757,"2010, 2011, 2012, 2013"
+"Pseudopalabras","7.3",826,"2010, 2011"
+"Pseudopalabras","8.1",540,"2010, 2011"
+"Pseudopalabras","8.2",107,"2010, 2012, 2015"
+"Pseudopalabras","8.3",477,"2010, 2015"
+"Pseudopalabras","10.2",16,"2010, 2012, 2013"
+"Pseudopalabras","11.2",10,"2012"
+"Texto en voz alta","6.2",688,"2011, 2014"
+"Texto en voz alta","6.3",1836,"2010, 2011, 2012"
+"Texto en voz alta","7.1",1210,"2010, 2011, 2012"
+"Texto en voz alta","7.2",1486,"2010, 2011, 2012, 2013"
+"Texto en voz alta","7.3",826,"2010, 2011, 2012"
+"Texto en voz alta","8.1",537,"2010"
+"Texto en voz alta","8.2",1048,"2010, 2011, 2012, 2015"
+"Texto en voz alta","9.2",30,"2010"
+"Texto en voz alta","10.2",375,"2010, 2011, 2012"
+"Texto en voz alta","11.1",268,"2011"
+"Texto en voz alta","11.2",603,"2010, 2011"
+"Texto en voz alta","12.1",19,"2010"
+"Lectura para comprender","6.2",645,"2011"
+"Lectura para comprender","6.3",1489,"2010, 2011"
+"Lectura para comprender","7.1",1200,"2010, 2011"
+"Lectura para comprender","7.2",1469,"2010, 2011, 2012"
+"Lectura para comprender","7.3",818,"2010"
+"Lectura para comprender","8.1",536,"2010"
+"Lectura para comprender","8.2",314,"2010, 2011"
+"Texto continuo (60 s)","5.3",1222,"2011, 2013"
+"Texto continuo (60 s)","6.2",1132,"2010, 2012"
+"Texto continuo (60 s)","7.3",484,"2011"
+"Texto continuo (60 s)","8.3",504,"2010"

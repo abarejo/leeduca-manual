@@ -1,56 +1,111 @@
-"medida","momento","N","percentil","ppm","min_por_1000_palabras","multiplicador_vs_adulto"
-"Texto en voz alta","6.3",538,"P10",11.6,86.2,15.8
-"Texto en voz alta","6.3",538,"P25",30.6,32.7,6
-"Texto en voz alta","6.3",538,"P50",50.1,20,3.7
-"Texto en voz alta","6.3",538,"P75",68,14.7,2.7
-"Texto en voz alta","6.3",538,"P90",85.1,11.8,2.2
-"Texto en voz alta","7.1",255,"P10",27.5,36.4,6.7
-"Texto en voz alta","7.1",255,"P25",48,20.8,3.8
-"Texto en voz alta","7.1",255,"P50",68.1,14.7,2.7
-"Texto en voz alta","7.1",255,"P75",85.7,11.7,2.1
-"Texto en voz alta","7.1",255,"P90",101.3,9.9,1.8
-"Texto en voz alta","7.2",443,"P10",38,26.3,4.8
-"Texto en voz alta","7.2",443,"P25",55.9,17.9,3.3
-"Texto en voz alta","7.2",443,"P50",76.5,13.1,2.4
-"Texto en voz alta","7.2",443,"P75",93.3,10.7,2
-"Texto en voz alta","7.2",443,"P90",114.4,8.7,1.6
-"Texto en voz alta","7.3",257,"P10",47.6,21,3.8
-"Texto en voz alta","7.3",257,"P25",69.3,14.4,2.6
-"Texto en voz alta","7.3",257,"P50",94.3,10.6,1.9
-"Texto en voz alta","7.3",257,"P75",113.3,8.8,1.6
-"Texto en voz alta","7.3",257,"P90",131.2,7.6,1.4
-"Texto en voz alta","8.1",172,"P10",48.7,20.5,3.8
-"Texto en voz alta","8.1",172,"P25",72.1,13.9,2.5
-"Texto en voz alta","8.1",172,"P50",97.4,10.3,1.9
-"Texto en voz alta","8.1",172,"P75",112.7,8.9,1.6
-"Texto en voz alta","8.1",172,"P90",129.1,7.7,1.4
-"Texto en voz alta","8.2",149,"P10",63.3,15.8,2.9
-"Texto en voz alta","8.2",149,"P25",83.1,12,2.2
-"Texto en voz alta","8.2",149,"P50",103.5,9.7,1.8
-"Texto en voz alta","8.2",149,"P75",120.9,8.3,1.5
-"Texto en voz alta","8.2",149,"P90",139.4,7.2,1.3
-"Lectura para comprender","6.3",217,"P10",34.2,29.2,7
-"Lectura para comprender","6.3",217,"P25",47.9,20.9,5
-"Lectura para comprender","6.3",217,"P50",69,14.5,3.4
-"Lectura para comprender","6.3",217,"P75",93.3,10.7,2.6
-"Lectura para comprender","6.3",217,"P90",112.9,8.9,2.1
-"Lectura para comprender","7.1",256,"P10",41.2,24.3,5.8
-"Lectura para comprender","7.1",256,"P25",63.1,15.8,3.8
-"Lectura para comprender","7.1",256,"P50",83.4,12,2.9
-"Lectura para comprender","7.1",256,"P75",103.3,9.7,2.3
-"Lectura para comprender","7.1",256,"P90",118.4,8.4,2
-"Lectura para comprender","7.2",441,"P10",51.4,19.5,4.6
-"Lectura para comprender","7.2",441,"P25",70.2,14.2,3.4
-"Lectura para comprender","7.2",441,"P50",92,10.9,2.6
-"Lectura para comprender","7.2",441,"P75",111.9,8.9,2.1
-"Lectura para comprender","7.2",441,"P90",130,7.7,1.8
-"Lectura para comprender","7.3",256,"P10",62.3,16.1,3.8
-"Lectura para comprender","7.3",256,"P25",81.9,12.2,2.9
-"Lectura para comprender","7.3",256,"P50",106.7,9.4,2.2
-"Lectura para comprender","7.3",256,"P75",123.6,8.1,1.9
-"Lectura para comprender","7.3",256,"P90",138,7.2,1.7
-"Lectura para comprender","8.1",171,"P10",70.9,14.1,3.4
-"Lectura para comprender","8.1",171,"P25",87.7,11.4,2.7
-"Lectura para comprender","8.1",171,"P50",109.9,9.1,2.2
-"Lectura para comprender","8.1",171,"P75",129.9,7.7,1.8
-"Lectura para comprender","8.1",171,"P90",143.6,7,1.7
+"medida","momento","grupo","N","percentil","ppm","min_por_1000_palabras","multiplicador_vs_adulto"
+"Texto en voz alta","6.3","SIN",543,"P10",10.3,96.8,17.7
+"Texto en voz alta","6.3","SIN",543,"P25",27.6,36.2,6.6
+"Texto en voz alta","6.3","SIN",543,"P50",43.2,23.1,4.2
+"Texto en voz alta","6.3","SIN",543,"P75",62.7,15.9,2.9
+"Texto en voz alta","6.3","SIN",543,"P90",79.1,12.6,2.3
+"Texto en voz alta","6.3","Todos",1836,"P10",15.6,64,11.7
+"Texto en voz alta","6.3","Todos",1836,"P25",31.7,31.5,5.8
+"Texto en voz alta","6.3","Todos",1836,"P50",46.4,21.6,3.9
+"Texto en voz alta","6.3","Todos",1836,"P75",64.2,15.6,2.9
+"Texto en voz alta","6.3","Todos",1836,"P90",80.2,12.5,2.3
+"Texto en voz alta","7.1","SIN",260,"P10",27.7,36.2,6.6
+"Texto en voz alta","7.1","SIN",260,"P25",48,20.8,3.8
+"Texto en voz alta","7.1","SIN",260,"P50",68.2,14.7,2.7
+"Texto en voz alta","7.1","SIN",260,"P75",84.9,11.8,2.2
+"Texto en voz alta","7.1","SIN",260,"P90",101.2,9.9,1.8
+"Texto en voz alta","7.1","Todos",1210,"P10",30.8,32.4,5.9
+"Texto en voz alta","7.1","Todos",1210,"P25",48.2,20.8,3.8
+"Texto en voz alta","7.1","Todos",1210,"P50",67.4,14.8,2.7
+"Texto en voz alta","7.1","Todos",1210,"P75",85,11.8,2.2
+"Texto en voz alta","7.1","Todos",1210,"P90",101.9,9.8,1.8
+"Texto en voz alta","7.2","SIN",445,"P10",34.5,29,5.3
+"Texto en voz alta","7.2","SIN",445,"P25",51.3,19.5,3.6
+"Texto en voz alta","7.2","SIN",445,"P50",69,14.5,2.7
+"Texto en voz alta","7.2","SIN",445,"P75",87,11.5,2.1
+"Texto en voz alta","7.2","SIN",445,"P90",103.3,9.7,1.8
+"Texto en voz alta","7.2","Todos",1486,"P10",37.5,26.7,4.9
+"Texto en voz alta","7.2","Todos",1486,"P25",54,18.5,3.4
+"Texto en voz alta","7.2","Todos",1486,"P50",72.3,13.8,2.5
+"Texto en voz alta","7.2","Todos",1486,"P75",90.2,11.1,2
+"Texto en voz alta","7.2","Todos",1486,"P90",104.7,9.5,1.7
+"Texto en voz alta","7.3","SIN",261,"P10",43.1,23.2,4.2
+"Texto en voz alta","7.3","SIN",261,"P25",63,15.9,2.9
+"Texto en voz alta","7.3","SIN",261,"P50",86.8,11.5,2.1
+"Texto en voz alta","7.3","SIN",261,"P75",104.3,9.6,1.8
+"Texto en voz alta","7.3","SIN",261,"P90",121.5,8.2,1.5
+"Texto en voz alta","7.3","Todos",826,"P10",45.9,21.8,4
+"Texto en voz alta","7.3","Todos",826,"P25",66,15.1,2.8
+"Texto en voz alta","7.3","Todos",826,"P50",85.5,11.7,2.1
+"Texto en voz alta","7.3","Todos",826,"P75",106.4,9.4,1.7
+"Texto en voz alta","7.3","Todos",826,"P90",123.2,8.1,1.5
+"Texto en voz alta","8.1","SIN",172,"P10",47.5,21.1,3.9
+"Texto en voz alta","8.1","SIN",172,"P25",67.4,14.8,2.7
+"Texto en voz alta","8.1","SIN",172,"P50",88.5,11.3,2.1
+"Texto en voz alta","8.1","SIN",172,"P75",105.5,9.5,1.7
+"Texto en voz alta","8.1","SIN",172,"P90",122,8.2,1.5
+"Texto en voz alta","8.1","Todos",537,"P10",48.8,20.5,3.7
+"Texto en voz alta","8.1","Todos",537,"P25",69.6,14.4,2.6
+"Texto en voz alta","8.1","Todos",537,"P50",87.6,11.4,2.1
+"Texto en voz alta","8.1","Todos",537,"P75",108.9,9.2,1.7
+"Texto en voz alta","8.1","Todos",537,"P90",129.9,7.7,1.4
+"Texto en voz alta","8.2","SIN",149,"P10",53.8,18.6,3.4
+"Texto en voz alta","8.2","SIN",149,"P25",75.6,13.2,2.4
+"Texto en voz alta","8.2","SIN",149,"P50",93,10.7,2
+"Texto en voz alta","8.2","SIN",149,"P75",112.8,8.9,1.6
+"Texto en voz alta","8.2","SIN",149,"P90",130.1,7.7,1.4
+"Texto en voz alta","8.2","Todos",1048,"P10",55.4,18.1,3.3
+"Texto en voz alta","8.2","Todos",1048,"P25",74.8,13.4,2.4
+"Texto en voz alta","8.2","Todos",1048,"P50",93.9,10.7,1.9
+"Texto en voz alta","8.2","Todos",1048,"P75",110.7,9,1.7
+"Texto en voz alta","8.2","Todos",1048,"P90",128.1,7.8,1.4
+"Lectura para comprender","6.3","SIN",222,"P10",34.3,29.1,6.9
+"Lectura para comprender","6.3","SIN",222,"P25",47.7,21,5
+"Lectura para comprender","6.3","SIN",222,"P50",68.9,14.5,3.5
+"Lectura para comprender","6.3","SIN",222,"P75",93.2,10.7,2.6
+"Lectura para comprender","6.3","SIN",222,"P90",112.6,8.9,2.1
+"Lectura para comprender","6.3","Todos",1489,"P10",36.4,27.5,6.5
+"Lectura para comprender","6.3","Todos",1489,"P25",51.9,19.3,4.6
+"Lectura para comprender","6.3","Todos",1489,"P50",71.6,14,3.3
+"Lectura para comprender","6.3","Todos",1489,"P75",92.5,10.8,2.6
+"Lectura para comprender","6.3","Todos",1489,"P90",111.5,9,2.1
+"Lectura para comprender","7.1","SIN",259,"P10",41.3,24.2,5.8
+"Lectura para comprender","7.1","SIN",259,"P25",63.4,15.8,3.8
+"Lectura para comprender","7.1","SIN",259,"P50",83.3,12,2.9
+"Lectura para comprender","7.1","SIN",259,"P75",103.1,9.7,2.3
+"Lectura para comprender","7.1","SIN",259,"P90",118.4,8.4,2
+"Lectura para comprender","7.1","Todos",1200,"P10",43.3,23.1,5.5
+"Lectura para comprender","7.1","Todos",1200,"P25",63.9,15.6,3.7
+"Lectura para comprender","7.1","Todos",1200,"P50",84.9,11.8,2.8
+"Lectura para comprender","7.1","Todos",1200,"P75",105.1,9.5,2.3
+"Lectura para comprender","7.1","Todos",1200,"P90",123,8.1,1.9
+"Lectura para comprender","7.2","SIN",443,"P10",51.5,19.4,4.6
+"Lectura para comprender","7.2","SIN",443,"P25",70.4,14.2,3.4
+"Lectura para comprender","7.2","SIN",443,"P50",92.1,10.9,2.6
+"Lectura para comprender","7.2","SIN",443,"P75",111.9,8.9,2.1
+"Lectura para comprender","7.2","SIN",443,"P90",129.9,7.7,1.8
+"Lectura para comprender","7.2","Todos",1469,"P10",56.5,17.7,4.2
+"Lectura para comprender","7.2","Todos",1469,"P25",76.6,13.1,3.1
+"Lectura para comprender","7.2","Todos",1469,"P50",97,10.3,2.5
+"Lectura para comprender","7.2","Todos",1469,"P75",117,8.5,2
+"Lectura para comprender","7.2","Todos",1469,"P90",136,7.4,1.7
+"Lectura para comprender","7.3","SIN",258,"P10",62.5,16,3.8
+"Lectura para comprender","7.3","SIN",258,"P25",82.3,12.2,2.9
+"Lectura para comprender","7.3","SIN",258,"P50",106.7,9.4,2.2
+"Lectura para comprender","7.3","SIN",258,"P75",123.4,8.1,1.9
+"Lectura para comprender","7.3","SIN",258,"P90",137.9,7.3,1.7
+"Lectura para comprender","7.3","Todos",818,"P10",66.3,15.1,3.6
+"Lectura para comprender","7.3","Todos",818,"P25",87.7,11.4,2.7
+"Lectura para comprender","7.3","Todos",818,"P50",107,9.3,2.2
+"Lectura para comprender","7.3","Todos",818,"P75",126.6,7.9,1.9
+"Lectura para comprender","7.3","Todos",818,"P90",142,7,1.7
+"Lectura para comprender","8.1","SIN",171,"P10",70.9,14.1,3.4
+"Lectura para comprender","8.1","SIN",171,"P25",87.7,11.4,2.7
+"Lectura para comprender","8.1","SIN",171,"P50",109.9,9.1,2.2
+"Lectura para comprender","8.1","SIN",171,"P75",129.9,7.7,1.8
+"Lectura para comprender","8.1","SIN",171,"P90",143.6,7,1.7
+"Lectura para comprender","8.1","Todos",536,"P10",70.7,14.1,3.4
+"Lectura para comprender","8.1","Todos",536,"P25",91.1,11,2.6
+"Lectura para comprender","8.1","Todos",536,"P50",110.4,9.1,2.2
+"Lectura para comprender","8.1","Todos",536,"P75",131.8,7.6,1.8
+"Lectura para comprender","8.1","Todos",536,"P90",148.9,6.7,1.6
