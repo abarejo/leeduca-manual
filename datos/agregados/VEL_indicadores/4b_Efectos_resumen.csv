@@ -1,11 +1,11 @@
 "medida","variable","momentos","minimo","mediana","maximo","pct_p_menor_05"
-"Palabras aisladas","ISE del centro (d alto − bajo)",10,0.17,0.35,0.53,90
-"Palabras aisladas","Sexo (d niña − niño)",10,-0.21,-0.1,-0.03,40
-"Palabras aisladas","Edad relativa (d mitad mayor − mitad menor de su cohorte)",10,-0.08,0.09,0.21,50
-"Palabras aisladas","Centro (CCI)",10,0.07,0.12,0.15,
-"Pseudopalabras","ISE del centro (d alto − bajo)",10,0.26,0.37,0.73,100
+"Palabras aisladas","ISE del centro (d alto − bajo)",10,0.17,0.38,0.53,90
+"Palabras aisladas","Sexo (d niña − niño)",10,-0.21,-0.1,-0.04,30
+"Palabras aisladas","Edad relativa (d mitad mayor − mitad menor de su cohorte)",10,-0.08,0.11,0.22,50
+"Palabras aisladas","Centro (CCI)",10,0.07,0.13,0.18,
+"Pseudopalabras","ISE del centro (d alto − bajo)",10,0.26,0.38,0.73,100
 "Pseudopalabras","Sexo (d niña − niño)",10,-0.19,-0.08,0,20
-"Pseudopalabras","Edad relativa (d mitad mayor − mitad menor de su cohorte)",10,-0.07,0.05,0.25,20
+"Pseudopalabras","Edad relativa (d mitad mayor − mitad menor de su cohorte)",10,-0.07,0.06,0.25,10
 "Pseudopalabras","Centro (CCI)",10,0.06,0.1,0.15,
 "Texto en voz alta","ISE del centro (d alto − bajo)",6,0.09,0.36,0.46,83
 "Texto en voz alta","Sexo (d niña − niño)",6,-0.07,-0.04,0.07,0

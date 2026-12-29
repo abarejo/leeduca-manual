@@ -20,6 +20,10 @@ vel_baremo <- function() {
     data.frame(vmed(z[1]), z[2], n0(s$N), n0(s$P10), n0(s$P25), n0(s$P50), n0(s$P75), n0(s$P90), n0(t$N), paste(n0(t$P10), "/", n0(t$P50), "/", n0(t$P90))) }))
   vtab(d, c("Medida", "Momento", "N SIN", "P10", "P25", "P50", "P75", "P90", "N todos", "Todos: P10 / P50 / P90"),
        c("Measure", "Time point", "N", "P10", "P25", "P50", "P75", "P90", "N all", "All: P10 / P50 / P90")) }
+# Las tres listas de 1.º (INC-GEN-54): baremo SIN de cada una
+vel_listas <- function() { L <- leer("VEL", "1c_Listas_de_1o"); L <- L[L$grupo == "SIN", ]
+  vtab(data.frame(vmed(L$medida), as.character(L$lista), L$momento, n0(L$N), n0(L$P10), n0(L$P25), n0(L$P50), n0(L$P75), n0(L$P90)),
+       c("Medida", "Lista", "Momento", "N SIN", "P10", "P25", "P50", "P75", "P90"), c("Measure", "List", "Time point", "N", "P10", "P25", "P50", "P75", "P90")) }
 vel_muestra <- function() { M <- leer("VEL_indicadores", "1b_Muestra_resumen"); en <- ifelse(grepl("^s", M$en_analisis), vt("sí", "yes"), vt("no (desde 2020/21)", "no (from 2020/21)"))
   vtab(data.frame(vmed(M$medida), en, n0(M$aplicaciones), n0(M$ninos), n0(M$SIN), M$cohortes, rg(M$desde |> as.numeric(), M$hasta |> as.numeric(), 1) |> gsub(pattern = ",", replacement = ".")),
        c("Medida", "En los análisis", "Aplicaciones", "Niños", "De ellos, SIN", "Cohortes", "Momentos"), c("Measure", "In the analyses", "Administrations", "Children", "Of whom non-Preleo", "Cohorts", "Time points")) }

@@ -15,16 +15,17 @@ MEDIDA_EN <- c("Palabras aisladas" = "Isolated words", "Pseudopalabras" = "Pseud
 **Status:** pilot task sheet, fully redone on December 23, 2026 with **LEEDUCA database 1.4** (2010–2015 cohorts). The norms for text read aloud change: forms A and B are now on the same scale. The reference is still the non-Preleo group, and the figure for all children is given alongside. Tables are read directly from `datos/agregados/VEL*`. Figure labels are in Spanish. The plain-language section for teachers and families is only in the [Spanish version](VEL.qmd#sec-vel-sencillo).
 :::
 
-**Words correct per minute (WCPM)** is a unit that teachers and families understand, and it can be computed for all reading tasks on the platform. In the non-Preleo group, the median for text read aloud goes from 43 WCPM at the end of Grade 1 to 87 at the end of Grade 2 and 93 in the middle of Grade 3. With isolated words, from 35 to 69 WCPM between the end of Grade 1 and the end of Grade 3.
+**Words correct per minute (WCPM)** is a unit that teachers and families understand, and it can be computed for all reading tasks on the platform. In the non-Preleo group, the median for text read aloud goes from 43 WCPM at the end of Grade 1 to 87 at the end of Grade 2 and 93 in the middle of Grade 3. With isolated words, from 42 to 69 WCPM between the start of Grade 2 and the end of Grade 3, on the same list.
 
-Four warnings before using it:
+Five warnings before using it:
 
+- **The word list changes from Grade 1 to Grade 2.** The Grade 1 list has easier words (*vida, casa, mano*: life, house, hand). A child can only be compared with their own earlier score, or with the norms, if the list is the same (§ 1).
 - **Look at progress over a school year, not a term.** The gain in one term is below measurement error, and for text it also depends on which form was read (§ 3 and § 4 ter).
 - **Data from 2020/21 on.** EDICOLE times from that school year are unreliable: the same child in the same term gets very different results on forms A and B (r = .36–.60, vs. .81–.92 up to 2018/19). They are not analyzed.
 - **Reading for comprehension.** Its forms A and B are not equated: form B yields 4 to 12 WCPM more.
 - **Reading and comprehension.** EDICOLE speed and comprehension are weakly related (ρ = .12–.33).
 
-Everything comes from a single script, `construccion/manual/vel/ficha_velocidad_base14_v1.R` (the group's data repository), which checks that the text norms match those of the database.
+Everything comes from a single script, `construccion/manual/vel/ficha_velocidad_base14_v2.R` (the group's data repository), which checks that the text norms match those of the database.
 
 ## 0. Theoretical framework: from speed to comprehension
 
@@ -51,13 +52,32 @@ The number of words in each text was taken from the activity material in the web
 
 | Measure | Codes | Material | WCPM computation | Time points |
 | --- | --- | --- | --- | --- |
-| Isolated words | 71 (age 5); 73 and 1931 | List of 12 two-syllable words | correct × 60 / time | 5.2–8.3 |
-| Pseudowords | 72; 74 and 1934 | List of 12 two-syllable pseudowords | correct × 60 / time | 5.2–8.3 |
+| Isolated words | 71 up to 6.3; 1931 from 7.1 | 12 two-syllable words | correct × 60 / time | 5.2–8.3 |
+| Pseudowords | 72 up to 6.3; 1934 from 7.1 | 12 two-syllable pseudowords | correct × 60 / time | 5.2–8.3 |
 | Text read aloud (EDICOLE) | A: 2034, 10740, 4099 · B: 2035, 10737, 3979 | A: 68 words in 11 lines · B: 62 in 9 | words × (correct lines / lines) × 60 / time | 6.2–8.2 |
 | Reading for comprehension (EDICOLE) | A: 2044, 10741, 4098 · B: 2045, 10738, 3981 | The same texts; the child presses a key when finished | words × 60 / time | 6.2–8.2 |
 | Continuous text with a 60 s limit | 1090 | 157 words in 60 segments | segments × 157/60 × 60 / time | 5.3, 6.2, 7.3, 8.3 |
 
 For text read aloud, form B WCPM is converted to the form A scale (measure `ppm_eq` in database 1.4, § 3). For reading for comprehension it is not.
+
+**Three lists that must not be mixed.** Three word lists were used in Grade 1, each with its own pseudowords:
+
+| List | Words | How they are shown | When |
+| --- | --- | --- | --- |
+| 71 (pseudowords: 72) | very frequent: *vida, casa, ojos, mano…* | one at a time | final year of preschool and Grade 1 |
+| 73 (pseudowords: 74) | somewhat harder: *playa, nube, ratón, hierba…* | one at a time | Grade 1 only, 2nd and 3rd terms |
+| 1931 (pseudowords: 1934) | the same as list 73 | all twelve at once, as a list | from Grade 2; in some cohorts, already in Grade 1 |
+
+On the same day, the same children read about 7 fewer words per minute on list 73 than on list 71 (and about 5 fewer pseudowords on list 74 than on list 72). Each list therefore has its own norms:
+
+```{r}
+#| echo: false
+vel_listas()
+```
+
+The non-Preleo group for list 1931 at 6.2 comes almost entirely from another cohort (2013), so its difference from list 73 is not only due to how the words are shown.
+
+**Corrected on December 29, 2026.** Until that day this sheet pooled the three lists in Grade 1. The word norms for the end of Grade 1 came out 5 WCPM lower than list 71 warrants (a median of 35 instead of 40). Text read aloud and reading for comprehension do not change.
 
 Comprehension: correct responses to the EDICOLE questions (A: 2041, 10742, 4097; B: 2042, 10739, 3983).
 
@@ -88,13 +108,13 @@ Only groups (measure, time point and cohort) with 20 children or more are counte
 - **"All children" is not another reference population.** It adds up cohorts and schools with and without Preleo, with no adjustment. It shows whether the norms hold with more children; it does not measure the effect of Preleo.
 - **Change of criterion.** The draft discarded texts from 2018/19 on. With the cleaned database, forms A and B read aloud still agree in 2018/19 (r = .81–.92), so that school year is included. In 2019/20 only form A was read: that check is not possible, but the medians (72 WCPM in mid-Grade 2 and 92 in mid-Grade 3) are as expected, so it is included too.
 
-**Data cleaning.** Speeds with an unreliable-time flag in the database and those without a time are discarded: 4,667 administrations of text read aloud, 4,037 of reading for comprehension and 4,300 of the lists (sheet `0_Limpieza`).
+**Data cleaning.** Speeds with an unreliable-time flag in the database and those without a time are discarded: 4,667 administrations of text read aloud, 4,037 of reading for comprehension and 888 of the lists (sheet `0_Limpieza`). Two Grade 1 lists of the 2010 cohort (71 and 72) were discarded until December 29, 2026 because they did not resemble other assessments. In the current database they do (ρ from .73 to .93), so they are back in.
 
 ## 2. Growth and norms in words per minute
 
-Speed grows quickly in Grades 1 and 2 and slows down in Grade 3. Reading a meaningful text is between 1.2 and 1.6 times faster than reading isolated words, and these are always read faster than pseudowords.
+Speed grows quickly in Grades 1 and 2 and slows down in Grade 3. Reading a meaningful text is between 1.1 and 1.6 times faster than reading isolated words, and these are always read faster than pseudowords.
 
-**How to read this figure.** Each panel is a measure. The solid line joins the middle child of the non-Preleo group in each term; the band covers the middle half of that group. The dashed line is the middle child when all children are counted. If the two lines run together, the norms change little when more children are added.
+**How to read this figure.** Each panel is a measure. The solid line joins the middle child of the non-Preleo group in each term; the band covers the middle half of that group. The dashed line is the middle child when all children are counted. If the two lines run together, the norms change little when more children are added. For words and pseudowords the line breaks between Grade 1 and Grade 2 because the list changes: the Grade 2 list is harder, so the step is not a setback.
 
 ![Growth of reading speed in words per minute (database 1.4; labels in Spanish).](../figuras/Ficha_VEL_F1_crecimiento_ppm_R.png){#fig-ficha-vel-f1-crecimiento-ppm-r}
 
@@ -139,7 +159,7 @@ vel_retest()
 ```
 
 - **Reading aloud is more stable than reading for comprehension.** The latter depends on when the child presses the key, and it mixes forms that are not equated.
-- **Why all children are used.** Reliability needs no reference group, provided it comes out similar with and without Preleo. This was checked in the pairs of terms with both conditions: for lists and text read aloud, the r values differ by .10 at most. The exception is reading for comprehension between the end of Grade 1 and the start of Grade 2, where r differs a lot between groups; that value should not be used on its own.
+- **Why all children are used.** Reliability needs no reference group, provided it comes out similar with and without Preleo. This was checked in the pairs of terms with both conditions: for lists and text read aloud, the r values differ by .11 at most. The exception is reading for comprehension between the end of Grade 1 and the start of Grade 2, where r differs a lot between groups; that value should not be used on its own.
 - **There are no anomalous sessions in 2019/20 any more.** The draft warned of impossible times in the 2011 cohort in mid-Grade 3. With the original platform data, their median is 92 WCPM, similar to the 2010 cohort: the error came from the old data matrices, not from the test.
 
 ## 4. Validity
@@ -178,7 +198,7 @@ vel_literatura()
 - **Reading aloud, we agree with the meta-analysis in all three grades.** Comparing means, we are 3 or 4 WCPM below in Grades 1 and 2 and about 8 above in Grade 3. The 20 WCPM advantage in Grade 3 reported in the draft was mostly due to not having equated the two forms.
 - **Three cautions.** Our non-Preleo figure for Grade 3 comes from a single cohort; the text is short (62–68 words) and simple; and our WCPM counts correct lines, not correct words.
 - **Reading for comprehension is not compared.** It is the second reading of the same text (§ 1), and the meta-analysis covers first readings.
-- **The PROLEC-R cut-off flags many more children in the fall than in June.** Its main index divides correct responses by time, as our WCPM does, and marks difficulty below the mean minus 1 SD, with a single cut-off per grade [@cuetos2007prolecr]. For Grade 1 words, 40% of our reference children fall below that cut-off in the first term, 23% in the second and 13% in the third. In Grade 2 the figures are 28%, 21% and 11%, and pseudowords show the same pattern. This does not tell us how many children PROLEC-R misclassifies: the lists are different (40 words of varying length vs. 12 two-syllable words) and the analysis is exploratory. *Corrected on December 29, 2026: the comparison previously used its speed categories, which are based on time alone and do not take errors into account.*
+- **The PROLEC-R cut-off flags many more children in the fall than in June.** Its main index divides correct responses by time, as our WCPM does, and marks difficulty below the mean minus 1 SD, with a single cut-off per grade [@cuetos2007prolecr]. For Grade 1 words, 40% of our reference children fall below that cut-off in the first term, 16% in the second and 8% in the third. In Grade 2 the figures are 27%, 21% and 11%, and pseudowords show the same pattern. This does not tell us how many children PROLEC-R misclassifies: the lists are different (40 words of varying length vs. 12 two-syllable words) and the analysis is exploratory. *Corrected on December 29, 2026: the comparison previously used its speed categories, which are based on time alone and do not take errors into account.*
 - **The original EDICOLE is a silent reading test** administered in groups, according to the material in the test folder. On the platform, the same text is read twice with different instructions (quickly, and for understanding). It remains to be confirmed with the engineer whether the second reading is silent.
 
 The most relevant point for publication: Ripoll et al. (2020) point to the scarcity of speed data referring to a specific term as a major gap, and they find differences between terms in Grades 1 and 2. LEEDUCA has three measurements per school year, with Ns in the hundreds per time point. WCPM norms by term from Grade 1 to Grade 3 fill exactly that gap.
@@ -200,7 +220,7 @@ There are two different questions.
 vel_12meses()
 ```
 
-From Grade 1 to Grade 2, a child gains 34–38 WCPM reading aloud on average; from Grade 2 to Grade 3, 24–26. For the lists, the gain from the end of one grade to the end of the next also halves (for words, from 22 to 12 WCPM). The gain is similar with and without Preleo (4.3 WCPM difference at most).
+From Grade 1 to Grade 2, a child gains 34–38 WCPM reading aloud on average; from Grade 2 to Grade 3, 24–26. For the lists, it can only be computed from Grade 2 to Grade 3, because the words change between Grades 1 and 2: for isolated words, 18 WCPM from the start of Grade 2 and 12 from the end. The gain is similar with and without Preleo (4.3 WCPM difference at most).
 
 **And in one term?** For text read aloud, the mean is about 11 WCPM, but **that figure cannot be used for one child or one session**: it ranges from 2 to 22 depending on the session. The main reason is the form. With the two forms already equated:
 
@@ -233,7 +253,7 @@ An adult reads 183 words per minute aloud, so 1,000 words take 5 and a half minu
 
 What is missing is how many words a child reads per day in class. It can be measured by counting the words in a week's materials in two or three classrooms. And it is an estimate, not a diagnosis: the texts are short and easy; long ones bring fatigue, and comprehension adds time.
 
-**Can a child's progress be seen within one term? Hardly ever.** In text read aloud, children gain about 11 WCPM on average, and about 25 are needed to distinguish it from measurement error at 90%. For isolated words, 7 vs. 15. **Within a school year, sometimes:** from Grade 1 to Grade 2, the mean gain (34–38 WCPM) does exceed the threshold; from Grade 2 to Grade 3 (24–26) it is right at the limit. For the report:
+**Can a child's progress be seen within one term? Hardly ever.** In text read aloud, children gain about 11 WCPM on average, and about 25 are needed to distinguish it from measurement error at 90%. For isolated words, 8 vs. 15. **Within a school year, sometimes:** from Grade 1 to Grade 2, the mean gain (34–38 WCPM) does exceed the threshold; from Grade 2 to Grade 3 (24–26) it is right at the limit. For the report:
 
 - give the trend with three or more measurements, not the difference between two;
 - flag as change only what departs from the expected gain by more than the threshold;
@@ -266,7 +286,7 @@ vel_descriptivos()
 All time points, with P10, P90 and kurtosis, in sheet `2_Descriptivos_SIN`. "% reading 0": no word (or line) correct.
 
 - **Floor effect at age 5.** Between 27% and 41% read no word or pseudoword. P16 equals 0 and cannot be used as a cut-off; the useful cut-off is "reads 0 words" (see validity).
-- **No ceiling effect in speed, but there is one in accuracy.** At the end of Grade 2, 85% read all 12 words correctly, and at the end of Grade 3, 93%. From then on, the list distinguishes children almost only by time. This is the argument for using WCPM rather than correct responses.
+- **No ceiling effect in speed, but there is one in accuracy.** At the end of Grade 2, 84% read all 12 words correctly, and at the end of Grade 3, 93%. From then on, the list distinguishes children almost only by time. This is the argument for using WCPM rather than correct responses.
 - **Clarified: text accuracy did not jump from one time point to another.** The draft reported 0% perfect readings at 6.3 and 62% at 7.1. It was a counting error: form A has 11 lines and form B has 9, and the same maximum was applied to both. Counting each form with its own maximum, between 43% and 71% read all lines correctly at the end of Grade 1, and between 60% and 83% from Grade 2 on (sheet `2b_Lineas_correctas_por_forma`).
 
 ### Score range
@@ -281,7 +301,7 @@ nx <- sum(extremo(DV), na.rm = TRUE)
 
 To show the **spectrum of responses**, two ranges are given for each time point (non-Preleo group, WCPM). The **usual range** goes from the 1st to the 99th percentile: it covers 98% of the children and is barely affected by recording errors. The **observed range** (minimum–maximum) is given after cleaning, but a single value can shift it a lot, so it should be read together with the warning.
 
-In reading speed the range has a reading of its own. **At the bottom** it is 0 WCPM for the lists up to 7.2: there are children who do not yet read any word. **At the top** there is no test ceiling, because WCPM depends on time. The limit is set by articulation rate (the estimated ceiling is about 200 WCPM reading aloud; § 4 ter).
+In reading speed the range has a reading of its own. **At the bottom** it is 0 WCPM for the lists during most of Grades 1 and 2: there are children who do not yet read any word. **At the top** there is no test ceiling, because WCPM depends on time. The limit is set by articulation rate (the estimated ceiling is about 200 WCPM reading aloud; § 4 ter).
 
 ```{r}
 #| label: tbl-vel-rango
@@ -296,7 +316,7 @@ tabla_rango(DV, grupo = "medida")
 fig_rango(DV, grupo = "medida", unidad = "Words correct per minute")
 ```
 
-There are `r nx` time points with an extreme value. The clearest case is isolated words at 6.2: the maximum is 217 WCPM, more than three times P99 (65 WCPM). No 6-year-old reads twelve words like that: it is almost certainly a timing error that the current filter (more than 250 WCPM) lets through. **Proposal:** set plausibility limits by age, for example the time point's P99 plus 3 SD, and check those cases in the raw data before reporting the range as a property of the test (new data issue).
+There are `r nx` time points with an extreme value. The clearest case is in list 1931 at 6.2, which is no longer part of the main norms: a maximum of 217 WCPM, more than three times P99 (65 WCPM). No 6-year-old reads twelve words like that: it is almost certainly a timing error that the current filter (more than 250 WCPM) lets through. **Proposal:** set plausibility limits by age, for example the time point's P99 plus 3 SD, and check those cases in the raw data before reporting the range as a property of the test (new data issue).
 
 The range by cohort also showed very low values in the 2021/22 sessions (948–950). **This has now been clarified:** those codes (10680–10686, 10757 and 10758) are not reading lists aloud but a **group lexical decision task on tablets** ("is this a word?"), which the dictionary had assigned to these tasks by mistake. It has been corrected; see [Validity against an external criterion](../criterio-woodcock.en.qmd). In the full tables, the range for all measures is in sheet `2_Descriptivos_SIN`.
 
@@ -323,7 +343,7 @@ vel_validez()
 Criterion 3a: 2011 and 2012 cohorts (later ones have no label). Criterion 3b: 2010 to 2012 cohorts. The remaining combinations are in sheet `3_Validez_predictiva`.
 
 - **At age 5, speed on the lists predicts later reading difficulty well** (AUC 0.79–0.84). A simple cut-off ("reads no word in the 3rd term of the final year of preschool") identifies 3 out of 4 children with difficulty and wrongly flags 1 in 5 of the others.
-- **At age 6, speed predicts later comprehension very weakly** (AUC 0.57–0.63), and at age 7 hardly at all (0.52–0.58). In this version the criterion includes comprehension in Grade 3, not only up to the end of Grade 2. **Speed is not useful for screening comprehension problems.** The criterion consists of few and not very reliable questions, so this is a lower bound.
+- **At age 6, speed predicts later comprehension very weakly** (AUC 0.58–0.64), and at age 7 hardly at all (0.52–0.58). In this version the criterion includes comprehension in Grade 3, not only up to the end of Grade 2. **Speed is not useful for screening comprehension problems.** The criterion consists of few and not very reliable questions, so this is a lower bound.
 - **Few cases.** Pseudowords at age 5 and words at 5.2 rest on 20–28 cases: their intervals are wide. Continuous text at 5.3 is no longer given, because no labeled non-Preleo children remain to set the cut-off.
 - **For reviewers:** the AUC against the label from age 6 is presented only as agreement with the criterion, never as prediction.
 
@@ -338,9 +358,9 @@ vel_efectos()
 
 SES: ISC group of the school (low 1–3, high 7–10).
 
-- **SES matters.** The difference between high- and low-SES schools is about 0.35 SD for the lists and text read aloud, and it is significant at almost all time points. This makes sense: fluency depends on how much one reads, and that varies with the environment.
+- **SES matters.** The difference between high- and low-SES schools is between 0.35 and 0.40 SD for the lists and text read aloud, and it is significant at almost all time points. This makes sense: fluency depends on how much one reads, and that varies with the environment.
 - **Relative age matters little** and fades over the years.
-- **Sex: a small difference that remains.** Girls are somewhat slower on the lists (median d of −0.08 to −0.10; p < .05 at 6 of 20 time points). The draft suspected the coding. It has been checked: database 1.4 uses the master list, which matches the cohort matrices, and the result is still there. For text read aloud there is no difference (d = −0.04).
+- **Sex: a small difference that remains.** Girls are somewhat slower on the lists (median d of −0.08 to −0.10; p < .05 at 5 of 20 time points). The draft suspected the coding. It has been checked: database 1.4 uses the master list, which matches the cohort matrices, and the result is still there. For text read aloud there is no difference (d = −0.04).
 - **Preleo is not analyzed here.** The schools that use it were not the same to begin with; comparing them without adjustment would be misleading.
 
 ### Differential prediction (criterion 3b)
@@ -353,7 +373,7 @@ vel_diferencial()
 ```
 
 - **Sex:** at the same speed, girls later show poor comprehension more often (p = .002 for text and .004 for words). The coding of sex no longer explains it. It should be checked with another comprehension measure before interpreting it.
-- **SES:** at the same speed, there is more poor comprehension later in low-SES schools (p = .029 for text and .008 for words). It is the same pattern as in letters and RAN.
+- **SES:** at the same speed, there is more poor comprehension later in low-SES schools (p = .029 for text and .010 for words). It is the same pattern as in letters and RAN.
 - **The relation between speed and comprehension does not clearly change between groups** (slope p between .09 and .69).
 
 ### Innovations compared with the classic task sheet (map for reviewers)
