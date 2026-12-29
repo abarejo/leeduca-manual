@@ -162,7 +162,7 @@ WCPM is a good indicator of fluency, but it is no substitute for a measure of co
 
 ## 4 bis. Comparison with the literature
 
-For comparison, all references have been converted to words per minute. There are three: the meta-analysis by Ripoll, Tapia and Aguado (2020) on Spanish-speaking students, the English oral reading fluency (ORF) norms by Hasbrouck and Tindal (2017), and the PROLEC-R speed norms (seconds to read 40 words, converted to WCPM).
+For comparison, all references have been converted to words per minute. There are three: the meta-analysis by Ripoll, Tapia and Aguado (2020) on Spanish-speaking students, the English oral reading fluency (ORF) norms by Hasbrouck and Tindal (2017), and the PROLEC-R main index for word and pseudoword reading (correct responses divided by time), which is compared separately at the end of the list.
 
 **How to read this figure.** The blue line and its bands are our children. The orange squares are the means of the meta-analysis, with a bar covering about two thirds of the children. If the square falls near the line, we agree.
 
@@ -178,7 +178,7 @@ vel_literatura()
 - **Reading aloud, we agree with the meta-analysis in all three grades.** Comparing means, we are 3 or 4 WCPM below in Grades 1 and 2 and about 8 above in Grade 3. The 20 WCPM advantage in Grade 3 reported in the draft was mostly due to not having equated the two forms.
 - **Three cautions.** Our non-Preleo figure for Grade 3 comes from a single cohort; the text is short (62–68 words) and simple; and our WCPM counts correct lines, not correct words.
 - **Reading for comprehension is not compared.** It is the second reading of the same text (§ 1), and the meta-analysis covers first readings.
-- **PROLEC-R fits our lists.** In Grade 2, its "slow" category for words is equivalent to 26–33 WCPM; in our norms for 7.2, P10 is 22 and P25 is 33. For pseudowords, its "slow" is equivalent to 18–22 WCPM, between our P10 (13) and P25 (22). They are different tasks (40 words of varying length vs. 12 two-syllable words).
+- **The PROLEC-R cut-off flags many more children in the fall than in June.** Its main index divides correct responses by time, as our WCPM does, and marks difficulty below the mean minus 1 SD, with a single cut-off per grade [@cuetos2007prolecr]. For Grade 1 words, 40% of our reference children fall below that cut-off in the first term, 23% in the second and 13% in the third. In Grade 2 the figures are 28%, 21% and 11%, and pseudowords show the same pattern. This does not tell us how many children PROLEC-R misclassifies: the lists are different (40 words of varying length vs. 12 two-syllable words) and the analysis is exploratory. *Corrected on December 29, 2026: the comparison previously used its speed categories, which are based on time alone and do not take errors into account.*
 - **The original EDICOLE is a silent reading test** administered in groups, according to the material in the test folder. On the platform, the same text is read twice with different instructions (quickly, and for understanding). It remains to be confirmed with the engineer whether the second reading is silent.
 
 The most relevant point for publication: Ripoll et al. (2020) point to the scarcity of speed data referring to a specific term as a major gap, and they find differences between terms in Grades 1 and 2. LEEDUCA has three measurements per school year, with Ns in the hundreds per time point. WCPM norms by term from Grade 1 to Grade 3 fill exactly that gap.
@@ -401,7 +401,7 @@ Details in study M3 (group's internal workspace).
 - [x] ~~Equate forms A and B~~ (done in database 1.4 for text read aloud). Still to do: reading for comprehension, and reviewing the cases with a single form and the zeros on form B.
 - [ ] Move the norms to age in months and include SES, as in the letters task sheet.
 - [ ] Predictive validity against TECLE in later school years (against comprehension, done: § 4 sexies).
-- [x] ~~Compare with published reading speed values in Spanish~~ (done: section 4 bis). Cuetos et al. (PROLEC-R, original edition) and the additional online references still to be added.
+- [x] ~~Compare with published reading speed values in Spanish~~ (done: section 4 bis). PROLEC-R, from its original manual, since December 29, 2026. The additional online references are still to be added.
 - [ ] Count the words read per day in two or three classrooms (a week's materials), for the time calculator.
 - [ ] Update the classroom report prototype to the database 1.4 norms and review it with teachers and with the engineer.
 - [ ] Consider the experiment with and without a visible timer.

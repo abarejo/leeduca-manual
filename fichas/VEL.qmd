@@ -240,7 +240,7 @@ La ppm es un buen indicador de fluidez, pero no sustituye a una medida de compre
 
 ## 4 bis. Comparación con la literatura
 
-Para comparar, todas las referencias se han pasado a palabras por minuto. Son tres: el metaanálisis de Ripoll, Tapia y Aguado (2020) sobre alumnado hispanohablante, las normas de fluidez oral en inglés de Hasbrouck y Tindal (2017), y los baremos de velocidad de PROLEC-R (segundos para leer 40 palabras, convertidos a ppm).
+Para comparar, todas las referencias se han pasado a palabras por minuto. Son tres: el metaanálisis de Ripoll, Tapia y Aguado (2020) sobre alumnado hispanohablante, las normas de fluidez oral en inglés de Hasbrouck y Tindal (2017), y el índice principal de lectura de palabras y de pseudopalabras de PROLEC-R (aciertos entre tiempo), que se compara aparte, al final de la lista.
 
 **Cómo leer esta gráfica.** La línea azul y sus bandas son nuestros niños. Los cuadrados naranjas son la media del metaanálisis, con una raya que abarca a unos dos tercios de los niños. Si el cuadrado cae cerca de la línea, coincidimos.
 
@@ -256,7 +256,7 @@ vel_literatura()
 - **En voz alta coincidimos con el metaanálisis en los tres cursos.** Comparando medias, vamos 3 o 4 ppm por debajo en 1.º y 2.º y unas 8 por encima en 3.º. La ventaja de 20 ppm en 3.º que daba el borrador se debía, sobre todo, a no haber igualado las dos formas.
 - **Tres cautelas.** Nuestro dato de 3.º del grupo SIN es de una sola cohorte; el texto es corto (62–68 palabras) y sencillo; y nuestra ppm cuenta líneas correctas, no palabras correctas.
 - **La lectura para comprender no se compara.** Es la segunda lectura del mismo texto (§ 1), y el metaanálisis recoge primeras lecturas.
-- **PROLEC-R encaja con nuestras listas.** En 2.º, su categoría «lento» en palabras equivale a 26–33 ppm; en nuestro baremo de 7.2, el P10 es 22 y el P25, 33. En pseudopalabras, su «lento» equivale a 18–22 ppm, entre nuestro P10 (13) y P25 (22). Son tareas distintas (40 palabras de longitud variable frente a 12 bisílabas).
+- **El corte de PROLEC-R señala a muchos más niños en otoño que en junio.** Su índice principal divide los aciertos entre el tiempo, como nuestra ppm, y marca dificultad por debajo de la media menos 1 DT, con un solo corte por curso [@cuetos2007prolecr]. En palabras de 1.º, por debajo de ese corte queda el 40 % de nuestros niños de referencia en el primer trimestre, el 23 % en el segundo y el 13 % en el tercero. En 2.º son el 28, el 21 y el 11 %, y en pseudopalabras el patrón es el mismo. No dice cuántos niños clasifica mal PROLEC-R: las listas son distintas (40 palabras de longitud variable frente a 12 bisílabas) y el análisis es exploratorio. *Corregido el 29/12/2026: antes se comparaba con sus categorías de velocidad, que son solo tiempo y no descuentan los errores.*
 - **El original de EDICOLE es una prueba de lectura silenciosa** y de aplicación colectiva, según el material de la carpeta de pruebas. En la plataforma, el mismo texto se lee dos veces con instrucciones distintas (rápido y para comprender). Queda confirmar con el ingeniero si la segunda lectura es en silencio.
 
 Lo más relevante para publicar: Ripoll et al. (2020) señalan como «gran carencia» la escasez de datos de velocidad referidos a un trimestre concreto, y encuentran diferencias entre trimestres en 1.º y 2.º. LEEDUCA tiene tres mediciones por curso, con N de cientos por momento. Un baremo de ppm por trimestre de 1.º a 3.º cubre exactamente ese hueco.
@@ -478,7 +478,7 @@ Detalle en el estudio M3.
 - [x] ~~Equiparar las formas A y B~~ (hecho en la base 1.4 para el texto en voz alta). Falta la lectura para comprender y revisar los casos con una sola forma y los ceros de la B.
 - [ ] Pasar el baremo a edad en meses e incluir el ISE, como en la ficha de letras.
 - [ ] Validez predictiva frente al TECLE de cursos posteriores (frente a comprensión, hecha: § 4 sexies).
-- [x] ~~Comparar con valores publicados de velocidad lectora en español~~ (hecho: apartado 4 bis). Falta añadir Cuetos et al. (PROLEC-R, edición original) y las referencias que Pedro encontró en línea.
+- [x] ~~Comparar con valores publicados de velocidad lectora en español~~ (hecho: apartado 4 bis). PROLEC-R, con su manual original, desde el 29/12/2026. Faltan las referencias que Pedro encontró en línea.
 - [ ] Contar las palabras que se leen al día en dos o tres aulas (materiales de una semana), para la calculadora de tiempo.
 - [ ] Actualizar el prototipo de informe de aula al baremo de la base 1.4 y revisarlo con docentes y con el ingeniero.
 - [ ] Valorar el experimento con y sin cronómetro visible.
