@@ -961,8 +961,8 @@ Figure&nbsp;13.1: Percentage of children below P16 if norms are by school year. 
 </figcaption>
 </figure>
 </div>
-<div class="cell">
-<div id="tbl-trimestre" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<div class="cell" data-original.code="[&quot;r <- leer(&quot;GEN_trimestre&quot;, &quot;1_Resumen&quot;)&quot;,&quot;r$tarea <- ifelse(r$tarea %in% names(TAREA), TAREA[r$tarea], r$tarea)&quot;,&quot;r$rango_p16_baremo_curso <- sub(&quot; %&quot;, &quot;%&quot;, r$rango_p16_baremo_curso)&quot;,&quot;tabla(r, c(&quot;Task&quot;, &quot;School year (age)&quot;, &quot;% ≤ P16 with norms by school year&quot;, &quot;% reclassified&quot;, &quot;d first–last term&quot;))&quot;]">
+<div id="tbl-trimestre" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="[&quot;r <- leer(&quot;GEN_trimestre&quot;, &quot;1_Resumen&quot;)&quot;,&quot;r$tarea <- ifelse(r$tarea %in% names(TAREA), TAREA[r$tarea], r$tarea)&quot;,&quot;r$rango_p16_baremo_curso <- sub(&quot; %&quot;, &quot;%&quot;, r$rango_p16_baremo_curso)&quot;,&quot;tabla(r, c(&quot;Task&quot;, &quot;School year (age)&quot;, &quot;% ≤ P16 with norms by school year&quot;, &quot;% reclassified&quot;, &quot;d first–last term&quot;))&quot;]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-trimestre-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Table&nbsp;13.1: Summary by task and school year: range of the percentage flagged with norms by school year, children reclassified and progress within the school year (d between the first and the last term).
@@ -1078,7 +1078,8 @@ Table&nbsp;13.1: Summary by task and school year: range of the percentage flagge
 </figure>
 </div>
 </div>
-<p><strong>Result.</strong> With norms by school year, more children than expected are flagged in the first term (up to 22–24% between ages 5 and 7) and fewer in the last (6–9%). Within a school year, children progress between 0.7 and 0.9 SD from ages 5 to 7, and only 0.2–0.4 at age 8.</p>
+<p><strong>Result.</strong> With norms by school year, more children than expected are flagged in the first term (up to 19–27% between ages 5 and 7) and fewer in the last (6–9%). Within a school year, children progress between 0.6 and 0.9 SD from ages 5 to 7, and only 0.3–0.4 at age 8.</p>
+<p><strong>Check with database 1.5 (December 29, 2026).</strong> In Grade 1, the table and figure combine different word lists. With a single list across the three terms (list 71), the problem is larger: norms by school year flag 31% of children in the first term and 7% in the last, and progress within the year is 1 SD. In Grade 2, with list 1931, the figures are 20% and 8%. The proposal does not change. The table and figure will be redone with database 1.5.</p>
 <p><strong>Proposal [D].</strong> Norm by school year and term at least up to age 7. From age 8, norms by school year are acceptable.</p>
 <p>Script: <code>analisis</code> → <code>baremo_trimestre_vs_curso.R</code> (on the project computer). Tables: <code>datos/agregados/GEN_trimestre/</code>.</p>
 

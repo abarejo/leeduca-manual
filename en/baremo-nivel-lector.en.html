@@ -920,6 +920,7 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#what-it-is-for" id="toc-what-it-is-for" class="nav-link active" data-scroll-target="#what-it-is-for">What it is for</a></li>
+  <li><a href="#first-know-which-list-the-child-read" id="toc-first-know-which-list-the-child-read" class="nav-link" data-scroll-target="#first-know-which-list-the-child-read">First, know which list the child read</a></li>
   <li><a href="#reading-level-equivalent" id="toc-reading-level-equivalent" class="nav-link" data-scroll-target="#reading-level-equivalent">Reading-level equivalent</a></li>
   <li><a href="#norms-conditional-on-reading-level" id="toc-norms-conditional-on-reading-level" class="nav-link" data-scroll-target="#norms-conditional-on-reading-level">Norms conditional on reading level</a></li>
   <li><a href="#delay-and-deviance-in-the-data" id="toc-delay-and-deviance-in-the-data" class="nav-link" data-scroll-target="#delay-and-deviance-in-the-data">Delay and deviance in the data</a></li>
@@ -950,63 +951,108 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="callout callout-style-simple callout-warning">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Corrected on December 29, 2026.</strong> The previous version joined the Grade 1 word list and the Grade 2–3 list into a single curve, although they contain different words and are not equally difficult. Each list now has its own table. <strong>Do not use the earlier tables.</strong> One conclusion also changes: with the current data we cannot claim that a “deviance” predicts poorer comprehension than a “delay”.</p>
+</div>
+</div>
+</div>
 <div class="callout callout-style-simple callout-note no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<p><strong>Status:</strong> proposal of October 21, 2026. Script <code>scripts/R/baremo_nivel_lector.R</code>; output <code>baremo_nivel_lector_R_v1.xlsx</code>. It responds to the reading-level comparison in the course’s diagnostic guide (J. L. Luque, Unit 5). <em>Translated from the Spanish version of November 28, 2026. Time points are written as school year and term: Pre-K5 = final year of preschool (age 5), G1–G4 = Grades 1–4, T1–T3 = terms. The figures have labels in Spanish.</em></p>
+<p><strong>Status:</strong> proposal. LEEDUCA database 1.5, cohorts 2010–2015. Script <code>baremo_nivel_lector_v2.R</code>; tables in <code>datos/agregados/NIVEL_LECTOR_1_5/</code>. It responds to the reading-level comparison in the course’s diagnostic guide (J. L. Luque, Unit 5). <em>Time points are written as school year and term: Pre-K5 = final year of preschool (age 5), G1–G3 = Grades 1–3, T1–T3 = terms.</em></p>
 </div>
 </div>
 </div>
 <section id="what-it-is-for" class="level2">
 <h2 class="anchored" data-anchor-id="what-it-is-for">What it is for</h2>
-<p>In a dyslexia assessment, each test is interpreted twice. Against <strong>chronological age</strong>, the child is compared with children of the same age: this documents the difficulty. Against <strong>reading level</strong>, the child is compared with younger children who read at the same level. This distinguishes a <strong>delay</strong> (the child progresses more slowly, but like a younger reader of the same level) from a <strong>deviance</strong> (the child fails even compared with younger readers of the same level). Deviance indicates greater severity.</p>
-<p>This second comparison can almost never be made properly, because it requires norms from younger children measured with the same test. The platform has them: it measures the same tasks in the same children from the final year of preschool to Grade 3, three times per school year. This chapter offers two tools:</p>
+<p>In a dyslexia assessment, each test is interpreted twice. Against <strong>chronological age</strong>, the child is compared with children of the same age: this documents the difficulty. Against <strong>reading level</strong>, the child is compared with children who read at the same level, usually younger ones. This distinguishes a <strong>delay</strong> (the child progresses more slowly, but like a reader of the same level) from a <strong>deviance</strong> (the child fails even compared with readers of the same level).</p>
+<p>The second comparison requires norms from younger children measured with the same test. This chapter offers two tools:</p>
 <ul>
 <li><strong>Reading-level equivalent.</strong> For a given score, the school year and term in which that score is the median.</li>
 <li><strong>Norms conditional on reading level.</strong> The percentiles of one task (for example, pseudowords) among children of any age who have the same level in another task (for example, words).</li>
 </ul>
 <p>All scores are correct responses per minute, with the non-Preleo group as reference.</p>
 </section>
+<section id="first-know-which-list-the-child-read" class="level2">
+<h2 class="anchored" data-anchor-id="first-know-which-list-the-child-read">First, know which list the child read</h2>
+<p>There are two sets of two-syllable lists. <strong>Scores cannot be converted from one to the other.</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Scale</th>
+<th>Words</th>
+<th>Pseudowords</th>
+<th>School years with norms</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Grade 1 lists</td>
+<td>code 71</td>
+<td>code 72</td>
+<td>Final year of preschool and Grade 1</td>
+</tr>
+<tr class="even">
+<td>Grades 1–3 lists</td>
+<td>code 1931</td>
+<td>code 1934</td>
+<td>Mid-Grade 1 to end of Grade 3</td>
+</tr>
+</tbody>
+</table>
+<p>The three-syllable lists (1932 and 1935) have norms in Grades 2 and 3; simple syllables (2263), in the final year of preschool and Grade 1.</p>
+</section>
 <section id="reading-level-equivalent" class="level2">
 <h2 class="anchored" data-anchor-id="reading-level-equivalent">Reading-level equivalent</h2>
 <p>The median at each time point is smoothed so that it does not decrease with age. A score is then translated into the time point whose median matches it.</p>
+<div class="cell" data-original.code="[&quot;d <- A1[A1$prueba %in% c(71, 72, 1931, 1934), ]&quot;,&quot;d$tarea2 <- ifelse(d$prueba %in% c(71, 1931), &quot;Words&quot;, &quot;Pseudowords&quot;); d$lista <- ifelse(d$prueba < 100, &quot;Grade 1 lists (71, 72)&quot;, &quot;Grades 1–3 lists (1931, 1934)&quot;)&quot;,&quot;ggplot(d, aes(t, P50, colour = lista, shape = lista)) + geom_linerange(aes(ymin = P25, ymax = P75), linewidth = 2.4, alpha = .3, position = position_dodge(.08), show.legend = FALSE) +&quot;,&quot;  geom_line(aes(y = P50_alisada), position = position_dodge(.08)) + geom_point(size = 2.4, position = position_dodge(.08)) + facet_wrap(~tarea2) +&quot;,&quot;  scale_colour_manual(values = c(&quot;#E58713&quot;, &quot;#2689B7&quot;)) + scale_x_continuous(limits = c(4.9, 8.75), breaks = 5:8, labels = c(&quot;Pre-K5&quot;, &quot;G1&quot;, &quot;G2&quot;, &quot;G3&quot;)) +&quot;,&quot;  labs(x = &quot;School year (tick = first term)&quot;, y = &quot;Correct per minute&quot;) + tema_grupo(12)&quot;]">
+<div class="cell-output-display">
 <div id="fig-nl-curvas" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-nl-curvas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="figuras/Nivel_lector_F1_curvas.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;14.1: Growth curves of the reading tasks: median by time point and interquartile range (labels in Spanish)."><img src="figuras/Nivel_lector_F1_curvas.png" class="img-fluid figure-img" style="width:100.0%"></a>
+<a href="baremo-nivel-lector.en_files/figure-html/fig-nl-curvas-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;14.1: Median by time point (marker) and interquartile range (bar) for the two-syllable lists. Each color is a different list; the curves are not joined."><img src="baremo-nivel-lector.en_files/figure-html/fig-nl-curvas-1.png" class="img-fluid figure-img" width="844"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nl-curvas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;14.1: Growth curves of the reading tasks: median by time point and interquartile range (labels in Spanish).
+Figure&nbsp;14.1: Median by time point (marker) and interquartile range (bar) for the two-syllable lists. Each color is a different list; the curves are not joined.
 </figcaption>
 </figure>
 </div>
-<div class="cell">
-<div id="tbl-nl-equivalente" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+</div>
+</div>
+<div class="cell" data-original.code="tabla(eq(c(71, 72, 2263)))">
+<div id="tbl-nl-equivalente-1" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="tabla(eq(c(71, 72, 2263)))">
 <figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-equivalente-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;14.1: Reading-level equivalent: school year and term in which each score (correct responses per minute) is the median. Empty: outside the range of the data.
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-equivalente-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;14.1: Reading-level equivalent with the Grade 1 lists (71 and 72) and simple syllables: school year and term in which each score is the median. Empty: outside the range of the data.
 </figcaption>
-<div aria-describedby="tbl-nl-equivalente-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div aria-describedby="tbl-nl-equivalente-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 19%">
-<col style="width: 16%">
-<col style="width: 21%">
-<col style="width: 13%">
+<col style="width: 17%">
+<col style="width: 30%">
+<col style="width: 36%">
+<col style="width: 15%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: right;">Correct per minute</th>
-<th style="text-align: left;">Two-syllable words</th>
-<th style="text-align: left;">Two-syllable pseudowords</th>
-<th style="text-align: left;">Three-syllable words</th>
-<th style="text-align: left;">Three-syllable pseudowords</th>
+<th style="text-align: left;">Two-syllable words (Grade 1 list)</th>
+<th style="text-align: left;">Two-syllable pseudowords (Grade 1 list)</th>
 <th style="text-align: left;">Simple syllables</th>
 </tr>
 </thead>
@@ -1016,101 +1062,166 @@ Table&nbsp;14.1: Reading-level equivalent: school year and term in which each sc
 <td style="text-align: left;">Pre-K5 T2</td>
 <td style="text-align: left;">Pre-K5 T3</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">10</td>
 <td style="text-align: left;">Pre-K5 T3</td>
 <td style="text-align: left;">Pre-K5 T3</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;">Pre-K5 T2</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">15</td>
-<td style="text-align: left;">G1 T1</td>
-<td style="text-align: left;">G1 T1</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">G1 T2</td>
 <td style="text-align: left;">Pre-K5 T3</td>
+<td style="text-align: left;">G1 T1</td>
+<td style="text-align: left;">Pre-K5 T2</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">20</td>
 <td style="text-align: left;">G1 T1</td>
-<td style="text-align: left;">G1 T2</td>
-<td style="text-align: left;">G1 T2</td>
-<td style="text-align: left;">G2 T2</td>
+<td style="text-align: left;">G1 T1</td>
 <td style="text-align: left;">Pre-K5 T3</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">25</td>
-<td style="text-align: left;">G1 T2</td>
-<td style="text-align: left;">G1 T3</td>
-<td style="text-align: left;">G1 T3</td>
-<td style="text-align: left;">G3 T2</td>
 <td style="text-align: left;">G1 T1</td>
+<td style="text-align: left;">G1 T2</td>
+<td style="text-align: left;">Pre-K5 T3</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">30</td>
-<td style="text-align: left;">G1 T3</td>
-<td style="text-align: left;">G2 T2</td>
-<td style="text-align: left;">G2 T1</td>
+<td style="text-align: left;">G1 T2</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">G1 T1</td>
+<td style="text-align: left;">Pre-K5 T3</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">35</td>
-<td style="text-align: left;">G1 T3</td>
-<td style="text-align: left;">G3 T1</td>
-<td style="text-align: left;">G2 T2</td>
+<td style="text-align: left;">G1 T2</td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;">G1 T1</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">40</td>
-<td style="text-align: left;">G2 T1</td>
+<td style="text-align: left;">G1 T3</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">G2 T3</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">G1 T2</td>
+<td style="text-align: left;">G1 T1</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">45</td>
-<td style="text-align: left;">G2 T1</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">G2 T3</td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;">G1 T2</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">50</td>
-<td style="text-align: left;">G2 T2</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">G3 T2</td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;">G1 T2</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">55</td>
-<td style="text-align: left;">G3 T1</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">G3 T3</td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;">G1 T3</td>
 </tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+</div>
+<div class="cell" data-original.code="tabla(eq(c(1931, 1934, 1932, 1935)))">
+<div id="tbl-nl-equivalente-2" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="tabla(eq(c(1931, 1934, 1932, 1935)))">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-equivalente-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;14.2: Reading-level equivalent with the Grades 1–3 lists (1931 and 1934) and the three-syllable lists (1932 and 1935). Empty: outside the range of the data.
+</figcaption>
+<div aria-describedby="tbl-nl-equivalente-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="cell-output-display">
+<table class="do-not-create-environment cell caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 22%">
+<col style="width: 18%">
+<col style="width: 24%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Correct per minute</th>
+<th style="text-align: left;">Two-syllable words</th>
+<th style="text-align: left;">Two-syllable pseudowords</th>
+<th style="text-align: left;">Three-syllable words</th>
+<th style="text-align: left;">Three-syllable pseudowords</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">20</td>
+<td style="text-align: left;">G1 T2</td>
+<td style="text-align: left;">G1 T3</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">G2 T2</td>
+</tr>
 <tr class="even">
-<td style="text-align: right;">60</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: left;">G1 T3</td>
+<td style="text-align: left;">G2 T1</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">G3 T2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">30</td>
+<td style="text-align: left;">G1 T3</td>
+<td style="text-align: left;">G2 T2</td>
+<td style="text-align: left;">G2 T1</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">35</td>
+<td style="text-align: left;">G1 T3</td>
+<td style="text-align: left;">G3 T1</td>
+<td style="text-align: left;">G2 T2</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">40</td>
+<td style="text-align: left;">G2 T1</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">G2 T3</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">45</td>
+<td style="text-align: left;">G2 T1</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">G2 T3</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">50</td>
+<td style="text-align: left;">G2 T2</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">G3 T1</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">55</td>
+<td style="text-align: left;">G2 T3</td>
+<td style="text-align: left;"></td>
 <td style="text-align: left;">G3 T2</td>
 <td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">60</td>
+<td style="text-align: left;">G3 T1</td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: right;">65</td>
 <td style="text-align: left;">G3 T2</td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
@@ -1122,28 +1233,32 @@ Table&nbsp;14.1: Reading-level equivalent: school year and term in which each sc
 </figure>
 </div>
 </div>
-<p><strong>Example.</strong> A Grade 3 child who reads 30 two-syllable words per minute reads like the median of G1 T3. Their reading level on that task is that of a child almost two school years younger.</p>
+<p><strong>Example.</strong> A Grade 3 child who reads 30 words per minute on list 1931 reads like the median of G1 T3. On list 71, the same score is equivalent to G1 T2: this is why it matters which list was read.</p>
 </section>
 <section id="norms-conditional-on-reading-level" class="level2">
 <h2 class="anchored" data-anchor-id="norms-conditional-on-reading-level">Norms conditional on reading level</h2>
-<p>For each level on the reference task, children of any age with that level are grouped, in bands of at least 80, and the percentiles of the other task are computed. A child below P16 on that task, for their reading level, shows a <strong>deviance</strong>. If they are low only relative to their age, they show a <strong>delay</strong>.</p>
+<p>For each level on the reference task, assessments of children of any age with that level are grouped, in bands of at least 80, and the percentiles of the other task are computed. A child at or below P16 on that task, for their reading level, shows a <strong>deviance</strong>. If they are low only relative to their age, they show a <strong>delay</strong>.</p>
+<div class="cell" data-original.code="[&quot;b <- B1[(B1$X == 71 &amp; B1$Y == 72) | (B1$X == 1931 &amp; B1$Y == 1934), ]; b$l <- ifelse(b$X == 71, &quot;Grade 1 lists (71, 72)&quot;, &quot;Grades 1–3 lists (1931, 1934)&quot;)&quot;,&quot;ggplot(b, aes(X_mediana)) + geom_ribbon(aes(ymin = P5, ymax = P25), fill = &quot;#2689B7&quot;, alpha = .2) + geom_line(aes(y = P50, linetype = &quot;Median&quot;, colour = &quot;Median&quot;)) +&quot;,&quot;  geom_line(aes(y = P16, linetype = &quot;P16&quot;, colour = &quot;P16&quot;), linewidth = 1) + facet_wrap(~l) + scale_colour_manual(&quot;&quot;, values = c(Median = &quot;#22223B&quot;, P16 = &quot;#E58713&quot;)) +&quot;,&quot;  scale_linetype_manual(&quot;&quot;, values = c(Median = &quot;solid&quot;, P16 = &quot;longdash&quot;)) + labs(x = &quot;Words (correct per minute): reading level&quot;, y = &quot;Pseudowords (correct per minute)&quot;) + tema_grupo(12)&quot;]">
+<div class="cell-output-display">
 <div id="fig-nl-cond" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-nl-cond-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="figuras/Nivel_lector_F2_condicionado.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;14.2: Pseudowords by reading level in words: P16 (orange), median (black) and P5–P25 band (labels in Spanish)."><img src="figuras/Nivel_lector_F2_condicionado.png" class="img-fluid figure-img" style="width:90.0%"></a>
+<a href="baremo-nivel-lector.en_files/figure-html/fig-nl-cond-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;14.2: Pseudowords by reading level in words, for each set of lists: median (dark line), P16 (orange) and P5–P25 band."><img src="baremo-nivel-lector.en_files/figure-html/fig-nl-cond-1.png" class="img-fluid figure-img" width="844"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nl-cond-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;14.2: Pseudowords by reading level in words: P16 (orange), median (black) and P5–P25 band (labels in Spanish).
+Figure&nbsp;14.2: Pseudowords by reading level in words, for each set of lists: median (dark line), P16 (orange) and P5–P25 band.
 </figcaption>
 </figure>
 </div>
-<div class="cell">
-<div id="tbl-nl-condicionado" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+</div>
+</div>
+<div class="cell" data-original.code="tabla(cond(71, 72, seq(5, 55, 5)), digitos = 1)">
+<div id="tbl-nl-condicionado-1" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="tabla(cond(71, 72, seq(5, 55, 5)), digitos = 1)">
 <figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-condicionado-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;14.2: Two-syllable pseudowords (correct per minute) by reading level in two-syllable words. Values interpolated between bands.
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-condicionado-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;14.3: Grade 1 lists: pseudowords (72) by level in words (71). Correct per minute; values interpolated between bands.
 </figcaption>
-<div aria-describedby="tbl-nl-condicionado-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div aria-describedby="tbl-nl-condicionado-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <thead>
@@ -1160,114 +1275,90 @@ Table&nbsp;14.2: Two-syllable pseudowords (correct per minute) by reading level 
 <tr class="odd">
 <td style="text-align: right;">5</td>
 <td style="text-align: left;">Pre-K5 T2</td>
-<td style="text-align: right;">1.7</td>
-<td style="text-align: right;">2.3</td>
-<td style="text-align: right;">3.2</td>
-<td style="text-align: right;">4.7</td>
+<td style="text-align: right;">1.6</td>
+<td style="text-align: right;">2.4</td>
+<td style="text-align: right;">3.0</td>
+<td style="text-align: right;">4.8</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">10</td>
 <td style="text-align: left;">Pre-K5 T3</td>
-<td style="text-align: right;">5.2</td>
+<td style="text-align: right;">5.5</td>
 <td style="text-align: right;">6.0</td>
-<td style="text-align: right;">6.6</td>
-<td style="text-align: right;">9.1</td>
+<td style="text-align: right;">7.0</td>
+<td style="text-align: right;">9.9</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">15</td>
-<td style="text-align: left;">G1 T1</td>
-<td style="text-align: right;">8.2</td>
-<td style="text-align: right;">9.7</td>
-<td style="text-align: right;">11.0</td>
-<td style="text-align: right;">13.3</td>
+<td style="text-align: left;">Pre-K5 T3</td>
+<td style="text-align: right;">9.6</td>
+<td style="text-align: right;">10.1</td>
+<td style="text-align: right;">11.6</td>
+<td style="text-align: right;">14.5</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">20</td>
 <td style="text-align: left;">G1 T1</td>
-<td style="text-align: right;">11.4</td>
-<td style="text-align: right;">12.9</td>
-<td style="text-align: right;">14.0</td>
-<td style="text-align: right;">16.9</td>
+<td style="text-align: right;">13.1</td>
+<td style="text-align: right;">13.9</td>
+<td style="text-align: right;">14.9</td>
+<td style="text-align: right;">17.9</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">25</td>
-<td style="text-align: left;">G1 T2</td>
-<td style="text-align: right;">14.8</td>
-<td style="text-align: right;">15.9</td>
-<td style="text-align: right;">17.9</td>
-<td style="text-align: right;">20.1</td>
+<td style="text-align: left;">G1 T1</td>
+<td style="text-align: right;">15.2</td>
+<td style="text-align: right;">17.0</td>
+<td style="text-align: right;">18.2</td>
+<td style="text-align: right;">21.4</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">30</td>
-<td style="text-align: left;">G1 T3</td>
-<td style="text-align: right;">16.0</td>
-<td style="text-align: right;">18.2</td>
-<td style="text-align: right;">19.7</td>
-<td style="text-align: right;">23.0</td>
+<td style="text-align: left;">G1 T2</td>
+<td style="text-align: right;">19.1</td>
+<td style="text-align: right;">20.0</td>
+<td style="text-align: right;">20.9</td>
+<td style="text-align: right;">23.6</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">35</td>
-<td style="text-align: left;">G1 T3</td>
-<td style="text-align: right;">19.1</td>
-<td style="text-align: right;">20.4</td>
-<td style="text-align: right;">21.8</td>
-<td style="text-align: right;">24.9</td>
+<td style="text-align: left;">G1 T2</td>
+<td style="text-align: right;">19.7</td>
+<td style="text-align: right;">21.6</td>
+<td style="text-align: right;">23.5</td>
+<td style="text-align: right;">26.7</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">40</td>
-<td style="text-align: left;">G2 T1</td>
-<td style="text-align: right;">21.6</td>
-<td style="text-align: right;">22.3</td>
-<td style="text-align: right;">23.5</td>
-<td style="text-align: right;">27.7</td>
+<td style="text-align: left;">G1 T3</td>
+<td style="text-align: right;">22.4</td>
+<td style="text-align: right;">23.9</td>
+<td style="text-align: right;">25.7</td>
+<td style="text-align: right;">29.5</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">45</td>
-<td style="text-align: left;">G2 T1</td>
-<td style="text-align: right;">23.0</td>
-<td style="text-align: right;">24.9</td>
-<td style="text-align: right;">26.5</td>
-<td style="text-align: right;">30.7</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">23.4</td>
+<td style="text-align: right;">25.0</td>
+<td style="text-align: right;">27.4</td>
+<td style="text-align: right;">31.3</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">50</td>
-<td style="text-align: left;">G2 T2</td>
-<td style="text-align: right;">24.9</td>
-<td style="text-align: right;">26.6</td>
-<td style="text-align: right;">28.6</td>
-<td style="text-align: right;">32.3</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">25.0</td>
+<td style="text-align: right;">27.1</td>
+<td style="text-align: right;">29.6</td>
+<td style="text-align: right;">34.6</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">55</td>
-<td style="text-align: left;">G3 T1</td>
-<td style="text-align: right;">25.8</td>
-<td style="text-align: right;">27.4</td>
-<td style="text-align: right;">29.8</td>
-<td style="text-align: right;">34.6</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">60</td>
-<td style="text-align: left;">G3 T2</td>
-<td style="text-align: right;">26.3</td>
-<td style="text-align: right;">28.6</td>
-<td style="text-align: right;">30.5</td>
-<td style="text-align: right;">35.3</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">65</td>
-<td style="text-align: left;">G3 T2</td>
-<td style="text-align: right;">29.2</td>
-<td style="text-align: right;">31.0</td>
-<td style="text-align: right;">32.8</td>
-<td style="text-align: right;">38.3</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">70</td>
 <td style="text-align: left;"></td>
-<td style="text-align: right;">30.7</td>
-<td style="text-align: right;">33.2</td>
-<td style="text-align: right;">35.3</td>
-<td style="text-align: right;">42.0</td>
+<td style="text-align: right;">29.8</td>
+<td style="text-align: right;">31.0</td>
+<td style="text-align: right;">33.9</td>
+<td style="text-align: right;">38.6</td>
 </tr>
 </tbody>
 </table>
@@ -1276,33 +1367,183 @@ Table&nbsp;14.2: Two-syllable pseudowords (correct per minute) by reading level 
 </figure>
 </div>
 </div>
-<p>The full tables for the three pairs are in <code>datos/agregados/NIVEL_LECTOR/B1_Baremo_por_nivel_lector.csv</code>:</p>
-<ul>
-<li>pseudowords against the level in words, for the phonological route;</li>
-<li>words against the level in pseudowords, for the visual route;</li>
-<li>three-syllable pseudowords against three-syllable words.</li>
-</ul>
+<div class="cell" data-original.code="tabla(cond(1931, 1934, seq(5, 80, 5)), digitos = 1)">
+<div id="tbl-nl-condicionado-2" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="tabla(cond(1931, 1934, seq(5, 80, 5)), digitos = 1)">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-condicionado-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;14.4: Grades 1–3 lists: pseudowords (1934) by level in words (1931). Correct per minute; values interpolated between bands.
+</figcaption>
+<div aria-describedby="tbl-nl-condicionado-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="cell-output-display">
+<table class="do-not-create-environment cell caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Level in words (correct/min)</th>
+<th style="text-align: left;">Equivalent to</th>
+<th style="text-align: right;">P10</th>
+<th style="text-align: right;">P16</th>
+<th style="text-align: right;">P25</th>
+<th style="text-align: right;">P50</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">1.0</td>
+<td style="text-align: right;">1.8</td>
+<td style="text-align: right;">2.7</td>
+<td style="text-align: right;">3.9</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">2.9</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">5.7</td>
+<td style="text-align: right;">8.0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">15</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">6.7</td>
+<td style="text-align: right;">7.5</td>
+<td style="text-align: right;">8.9</td>
+<td style="text-align: right;">11.7</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">20</td>
+<td style="text-align: left;">G1 T2</td>
+<td style="text-align: right;">10.1</td>
+<td style="text-align: right;">11.1</td>
+<td style="text-align: right;">12.6</td>
+<td style="text-align: right;">15.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">25</td>
+<td style="text-align: left;">G1 T3</td>
+<td style="text-align: right;">12.9</td>
+<td style="text-align: right;">14.5</td>
+<td style="text-align: right;">16.4</td>
+<td style="text-align: right;">19.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">30</td>
+<td style="text-align: left;">G1 T3</td>
+<td style="text-align: right;">13.9</td>
+<td style="text-align: right;">16.0</td>
+<td style="text-align: right;">18.0</td>
+<td style="text-align: right;">22.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">35</td>
+<td style="text-align: left;">G1 T3</td>
+<td style="text-align: right;">18.8</td>
+<td style="text-align: right;">19.4</td>
+<td style="text-align: right;">20.8</td>
+<td style="text-align: right;">24.0</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">40</td>
+<td style="text-align: left;">G2 T1</td>
+<td style="text-align: right;">20.9</td>
+<td style="text-align: right;">22.0</td>
+<td style="text-align: right;">22.9</td>
+<td style="text-align: right;">26.6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">45</td>
+<td style="text-align: left;">G2 T1</td>
+<td style="text-align: right;">22.2</td>
+<td style="text-align: right;">23.7</td>
+<td style="text-align: right;">25.2</td>
+<td style="text-align: right;">30.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">50</td>
+<td style="text-align: left;">G2 T2</td>
+<td style="text-align: right;">22.9</td>
+<td style="text-align: right;">24.4</td>
+<td style="text-align: right;">26.6</td>
+<td style="text-align: right;">30.9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">55</td>
+<td style="text-align: left;">G2 T3</td>
+<td style="text-align: right;">24.4</td>
+<td style="text-align: right;">25.3</td>
+<td style="text-align: right;">28.8</td>
+<td style="text-align: right;">33.1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">60</td>
+<td style="text-align: left;">G3 T1</td>
+<td style="text-align: right;">25.0</td>
+<td style="text-align: right;">26.8</td>
+<td style="text-align: right;">29.9</td>
+<td style="text-align: right;">34.1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">65</td>
+<td style="text-align: left;">G3 T2</td>
+<td style="text-align: right;">28.5</td>
+<td style="text-align: right;">29.7</td>
+<td style="text-align: right;">32.2</td>
+<td style="text-align: right;">37.4</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">70</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">30.0</td>
+<td style="text-align: right;">32.5</td>
+<td style="text-align: right;">34.8</td>
+<td style="text-align: right;">41.4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">75</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">33.0</td>
+<td style="text-align: right;">34.9</td>
+<td style="text-align: right;">36.9</td>
+<td style="text-align: right;">43.9</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">80</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">34.7</td>
+<td style="text-align: right;">36.7</td>
+<td style="text-align: right;">38.8</td>
+<td style="text-align: right;">45.6</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+</div>
+<p>The tables for all five pairs (including words by level in pseudowords, for the visual route, and three-syllable lists) are in <code>datos/agregados/NIVEL_LECTOR_1_5/B1_Baremo_por_nivel_lector.csv</code>.</p>
 </section>
 <section id="delay-and-deviance-in-the-data" class="level2">
 <h2 class="anchored" data-anchor-id="delay-and-deviance-in-the-data">Delay and deviance in the data</h2>
-<p>Of the children at or below P16 for their age on pseudowords, most do not have only a delay. Compared with readers of the same level in words, they are also low: 62% at age 6 and 69% at age 8.</p>
-<div class="cell">
-<div id="tbl-nl-tipos" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<p>Of the children who are low for their age on pseudowords, some are also low compared with readers of the same level in words: 61% in Grade 1 (Grade 1 lists), 45% in Grade 2 and 49% in Grade 3.</p>
+<div class="cell" data-original.code="[&quot;T <- C1[, c(&quot;par&quot;, &quot;edad&quot;, &quot;N&quot;, &quot;bajo_edad&quot;, &quot;retraso&quot;, &quot;alteracion&quot;, &quot;pct_alteracion_de_los_bajos&quot;)]; T$par <- unname(PAR[T$par])&quot;,&quot;tabla(T, c(&quot;Comparison&quot;, &quot;Age&quot;, &quot;N&quot;, &quot;≤ P16 for age&quot;, &quot;Delay&quot;, &quot;Deviance&quot;, &quot;% deviance&quot;), digitos = 1)&quot;]">
+<div id="tbl-nl-tipos" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="[&quot;T <- C1[, c(&quot;par&quot;, &quot;edad&quot;, &quot;N&quot;, &quot;bajo_edad&quot;, &quot;retraso&quot;, &quot;alteracion&quot;, &quot;pct_alteracion_de_los_bajos&quot;)]; T$par <- unname(PAR[T$par])&quot;,&quot;tabla(T, c(&quot;Comparison&quot;, &quot;Age&quot;, &quot;N&quot;, &quot;≤ P16 for age&quot;, &quot;Delay&quot;, &quot;Deviance&quot;, &quot;% deviance&quot;), digitos = 1)&quot;]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-tipos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;14.3: Children below P16 for their age, split into delay and deviance, by task pair and age.
+Table&nbsp;14.5: Children at or below P16 for their age, split into delay and deviance. N: assessments; a child can appear in several terms.
 </figcaption>
 <div aria-describedby="tbl-nl-tipos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 64%">
-<col style="width: 2%">
-<col style="width: 4%">
+<col style="width: 50%">
+<col style="width: 3%">
+<col style="width: 5%">
+<col style="width: 13%">
+<col style="width: 5%">
+<col style="width: 8%">
 <col style="width: 10%">
-<col style="width: 4%">
-<col style="width: 6%">
-<col style="width: 7%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1317,85 +1558,94 @@ Table&nbsp;14.3: Children below P16 for their age, split into delay and deviance
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Phonological route (pseudowords) vs.&nbsp;reading level in words</td>
+<td style="text-align: left;">Pseudowords vs.&nbsp;words (Grade 1 list)</td>
 <td style="text-align: right;">6</td>
-<td style="text-align: right;">5,932</td>
-<td style="text-align: right;">951</td>
-<td style="text-align: right;">366</td>
-<td style="text-align: right;">585</td>
-<td style="text-align: right;">61.5</td>
+<td style="text-align: right;">4,085</td>
+<td style="text-align: right;">592</td>
+<td style="text-align: right;">231</td>
+<td style="text-align: right;">361</td>
+<td style="text-align: right;">61.0</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Phonological route (pseudowords) vs.&nbsp;reading level in words</td>
+<td style="text-align: left;">Words vs.&nbsp;pseudowords (Grade 1 list)</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4,085</td>
+<td style="text-align: right;">584</td>
+<td style="text-align: right;">273</td>
+<td style="text-align: right;">311</td>
+<td style="text-align: right;">53.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pseudowords vs.&nbsp;words (Grades 1–3)</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1,187</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">80.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pseudowords vs.&nbsp;words (Grades 1–3)</td>
 <td style="text-align: right;">7</td>
-<td style="text-align: right;">2,979</td>
-<td style="text-align: right;">478</td>
-<td style="text-align: right;">189</td>
+<td style="text-align: right;">2,931</td>
+<td style="text-align: right;">426</td>
+<td style="text-align: right;">233</td>
+<td style="text-align: right;">193</td>
+<td style="text-align: right;">45.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pseudowords vs.&nbsp;words (Grades 1–3)</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1,007</td>
+<td style="text-align: right;">217</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">107</td>
+<td style="text-align: right;">49.3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Words vs.&nbsp;pseudowords (Grades 1–3)</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1,187</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">80.3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Words vs.&nbsp;pseudowords (Grades 1–3)</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">2,931</td>
+<td style="text-align: right;">416</td>
 <td style="text-align: right;">289</td>
-<td style="text-align: right;">60.5</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Phonological route (pseudowords) vs.&nbsp;reading level in words</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">1,129</td>
-<td style="text-align: right;">182</td>
-<td style="text-align: right;">57</td>
-<td style="text-align: right;">125</td>
-<td style="text-align: right;">68.7</td>
+<td style="text-align: right;">127</td>
+<td style="text-align: right;">30.5</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Visual route (words) vs.&nbsp;reading level in pseudowords</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">5,932</td>
-<td style="text-align: right;">951</td>
-<td style="text-align: right;">422</td>
-<td style="text-align: right;">529</td>
-<td style="text-align: right;">55.6</td>
+<td style="text-align: left;">Words vs.&nbsp;pseudowords (Grades 1–3)</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1,007</td>
+<td style="text-align: right;">172</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">25.6</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Visual route (words) vs.&nbsp;reading level in pseudowords</td>
+<td style="text-align: left;">Pseudowords vs.&nbsp;words, three syllables (Grades 2–3)</td>
 <td style="text-align: right;">7</td>
-<td style="text-align: right;">2,979</td>
-<td style="text-align: right;">478</td>
-<td style="text-align: right;">330</td>
-<td style="text-align: right;">148</td>
-<td style="text-align: right;">31.0</td>
+<td style="text-align: right;">4,140</td>
+<td style="text-align: right;">658</td>
+<td style="text-align: right;">326</td>
+<td style="text-align: right;">332</td>
+<td style="text-align: right;">50.5</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Visual route (words) vs.&nbsp;reading level in pseudowords</td>
+<td style="text-align: left;">Pseudowords vs.&nbsp;words, three syllables (Grades 2–3)</td>
 <td style="text-align: right;">8</td>
-<td style="text-align: right;">1,129</td>
-<td style="text-align: right;">182</td>
-<td style="text-align: right;">129</td>
-<td style="text-align: right;">53</td>
-<td style="text-align: right;">29.1</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Phonological route (three-syllable pseudowords) vs.&nbsp;reading level in three-syllable words</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">2,529</td>
-<td style="text-align: right;">405</td>
-<td style="text-align: right;">190</td>
-<td style="text-align: right;">215</td>
-<td style="text-align: right;">53.1</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Phonological route (three-syllable pseudowords) vs.&nbsp;reading level in three-syllable words</td>
-<td style="text-align: right;">7</td>
-<td style="text-align: right;">4,193</td>
-<td style="text-align: right;">672</td>
-<td style="text-align: right;">303</td>
-<td style="text-align: right;">369</td>
-<td style="text-align: right;">54.9</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Phonological route (three-syllable pseudowords) vs.&nbsp;reading level in three-syllable words</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">1,473</td>
-<td style="text-align: right;">236</td>
-<td style="text-align: right;">61</td>
-<td style="text-align: right;">175</td>
-<td style="text-align: right;">74.2</td>
+<td style="text-align: right;">493</td>
+<td style="text-align: right;">119</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">54.6</td>
 </tr>
 </tbody>
 </table>
@@ -1404,21 +1654,23 @@ Table&nbsp;14.3: Children below P16 for their age, split into delay and deviance
 </figure>
 </div>
 </div>
+<p>There are no data for the final year of preschool because P16 is 0 at that age: many children cannot yet read any word. The age-6 row of the Grades 1–3 lists comes from a single term, with a P16 of 2 to 3 words per minute; its split says little.</p>
 <p><strong>Is the distinction useful?</strong> It was checked with a criterion that does not use these tasks: poor reading comprehension (bottom quartile) one or two school years later.</p>
-<div class="cell">
-<div id="tbl-nl-validez" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<div class="cell" data-original.code="[&quot;T <- C2; T$tipo <- factor(T$tipo, c(&quot;dentro de lo esperado para la edad&quot;, &quot;retraso&quot;, &quot;alteración&quot;)); T <- T[order(T$par, T$tipo), ]; rownames(T) <- NULL&quot;,&quot;T$ic <- paste0(num_es(T$IC_inf, 0), &quot;–&quot;, num_es(T$IC_sup, 0)); T$par <- unname(PAR[T$par]); T$tipo <- unname(TIPO[as.character(T$tipo)])&quot;,&quot;tabla(T[, c(&quot;par&quot;, &quot;tipo&quot;, &quot;n&quot;, &quot;pct_baja_comprension_despues&quot;, &quot;ic&quot;)], c(&quot;Comparison&quot;, &quot;Type at ages 6–7&quot;, &quot;n&quot;, &quot;% with poor comprehension later&quot;, &quot;95% CI&quot;), digitos = 0)&quot;]">
+<div id="tbl-nl-validez" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="[&quot;T <- C2; T$tipo <- factor(T$tipo, c(&quot;dentro de lo esperado para la edad&quot;, &quot;retraso&quot;, &quot;alteración&quot;)); T <- T[order(T$par, T$tipo), ]; rownames(T) <- NULL&quot;,&quot;T$ic <- paste0(num_es(T$IC_inf, 0), &quot;–&quot;, num_es(T$IC_sup, 0)); T$par <- unname(PAR[T$par]); T$tipo <- unname(TIPO[as.character(T$tipo)])&quot;,&quot;tabla(T[, c(&quot;par&quot;, &quot;tipo&quot;, &quot;n&quot;, &quot;pct_baja_comprension_despues&quot;, &quot;ic&quot;)], c(&quot;Comparison&quot;, &quot;Type at ages 6–7&quot;, &quot;n&quot;, &quot;% with poor comprehension later&quot;, &quot;95% CI&quot;), digitos = 0)&quot;]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-validez-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;14.4: Percentage of children with poor reading comprehension one or two school years later, by type at ages 6–7.
+Table&nbsp;14.6: Percentage of children with poor reading comprehension one or two school years later, by type at ages 6–7, with 95% confidence interval. One row per child.
 </figcaption>
 <div aria-describedby="tbl-nl-validez-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 55%">
-<col style="width: 20%">
-<col style="width: 3%">
-<col style="width: 19%">
+<col style="width: 39%">
+<col style="width: 25%">
+<col style="width: 4%">
+<col style="width: 24%">
+<col style="width: 5%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1426,62 +1678,114 @@ Table&nbsp;14.4: Percentage of children with poor reading comprehension one or t
 <th style="text-align: left;">Type at ages 6–7</th>
 <th style="text-align: right;">n</th>
 <th style="text-align: right;">% with poor comprehension later</th>
+<th style="text-align: left;">95% CI</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Phonological route (three-syllable pseudowords) vs.&nbsp;reading level in three-syllable words</td>
+<td style="text-align: left;">Words vs.&nbsp;pseudowords (Grades 1–3)</td>
 <td style="text-align: left;">within the expected range for age</td>
-<td style="text-align: right;">1,890</td>
-<td style="text-align: right;">25.6</td>
+<td style="text-align: right;">1,195</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">21–26</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Phonological route (three-syllable pseudowords) vs.&nbsp;reading level in three-syllable words</td>
+<td style="text-align: left;">Words vs.&nbsp;pseudowords (Grades 1–3)</td>
 <td style="text-align: left;">delay</td>
-<td style="text-align: right;">175</td>
-<td style="text-align: right;">36.6</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: left;">29–48</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Phonological route (three-syllable pseudowords) vs.&nbsp;reading level in three-syllable words</td>
+<td style="text-align: left;">Words vs.&nbsp;pseudowords (Grades 1–3)</td>
 <td style="text-align: left;">deviance</td>
-<td style="text-align: right;">315</td>
-<td style="text-align: right;">38.4</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: left;">32–54</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Phonological route (pseudowords) vs.&nbsp;reading level in words</td>
+<td style="text-align: left;">Words vs.&nbsp;pseudowords (Grade 1 list)</td>
 <td style="text-align: left;">within the expected range for age</td>
-<td style="text-align: right;">1,887</td>
-<td style="text-align: right;">24.3</td>
+<td style="text-align: right;">1,281</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">22–26</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Phonological route (pseudowords) vs.&nbsp;reading level in words</td>
+<td style="text-align: left;">Words vs.&nbsp;pseudowords (Grade 1 list)</td>
 <td style="text-align: left;">delay</td>
-<td style="text-align: right;">153</td>
-<td style="text-align: right;">39.2</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: left;">36–60</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Phonological route (pseudowords) vs.&nbsp;reading level in words</td>
+<td style="text-align: left;">Words vs.&nbsp;pseudowords (Grade 1 list)</td>
 <td style="text-align: left;">deviance</td>
-<td style="text-align: right;">410</td>
-<td style="text-align: right;">41.5</td>
+<td style="text-align: right;">127</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: left;">46–63</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Visual route (words) vs.&nbsp;reading level in pseudowords</td>
+<td style="text-align: left;">Pseudowords vs.&nbsp;words (Grades 1–3)</td>
 <td style="text-align: left;">within the expected range for age</td>
-<td style="text-align: right;">1,897</td>
-<td style="text-align: right;">24.8</td>
+<td style="text-align: right;">1,202</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">22–27</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Visual route (words) vs.&nbsp;reading level in pseudowords</td>
+<td style="text-align: left;">Pseudowords vs.&nbsp;words (Grades 1–3)</td>
 <td style="text-align: left;">delay</td>
-<td style="text-align: right;">246</td>
-<td style="text-align: right;">32.5</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: left;">24–44</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Visual route (words) vs.&nbsp;reading level in pseudowords</td>
+<td style="text-align: left;">Pseudowords vs.&nbsp;words (Grades 1–3)</td>
 <td style="text-align: left;">deviance</td>
-<td style="text-align: right;">307</td>
-<td style="text-align: right;">45.3</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: left;">33–54</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pseudowords vs.&nbsp;words (Grade 1 list)</td>
+<td style="text-align: left;">within the expected range for age</td>
+<td style="text-align: right;">1,281</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">21–26</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pseudowords vs.&nbsp;words (Grade 1 list)</td>
+<td style="text-align: left;">delay</td>
+<td style="text-align: right;">57</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: left;">33–58</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pseudowords vs.&nbsp;words (Grade 1 list)</td>
+<td style="text-align: left;">deviance</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: left;">50–66</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pseudowords vs.&nbsp;words, three syllables (Grades 2–3)</td>
+<td style="text-align: left;">within the expected range for age</td>
+<td style="text-align: right;">859</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: left;">25–31</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pseudowords vs.&nbsp;words, three syllables (Grades 2–3)</td>
+<td style="text-align: left;">delay</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: left;">24–45</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pseudowords vs.&nbsp;words, three syllables (Grades 2–3)</td>
+<td style="text-align: left;">deviance</td>
+<td style="text-align: right;">81</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: left;">26–47</td>
 </tr>
 </tbody>
 </table>
@@ -1490,22 +1794,28 @@ Table&nbsp;14.4: Percentage of children with poor reading comprehension one or t
 </figure>
 </div>
 </div>
-<p>The gradient is clear in all three pairs. About 24% of children without difficulty have poor comprehension later, 34 to 39% of those with a delay and 42 to 46% of those with a deviance. This is what the diagnostic guide predicts: deviance indicates greater severity. The difference between delay and deviance is moderate; it serves to grade severity, not as a diagnosis on its own.</p>
+<ul>
+<li><strong>Being low for one’s age is a warning sign on the two-syllable lists.</strong> About 24% of children without difficulty have poor comprehension later, compared with 42–58% of those with a deviance and 33–48% of those with a delay (in this group, the difference is not clear in one of the four pairs).</li>
+<li><strong>Separating delay from deviance is not supported.</strong> Deviance comes out somewhat worse in all five pairs, but the pairs share children and the intervals overlap in every one.</li>
+<li><strong>On the three-syllable lists</strong> not even the difference from children without difficulty is clear.</li>
+</ul>
+<p>The distinction describes how the child fails and helps decide what to work on. With these data it should not be used to grade severity.</p>
 </section>
 <section id="caveats" class="level2">
 <h2 class="anchored" data-anchor-id="caveats">Caveats</h2>
 <ul>
-<li><strong>Time points combine different cohorts.</strong> From age 7 onward, the reference is mainly the 2010 cohort.</li>
-<li><strong>Measurement error.</strong> The score used as reading level also has error. A child who scores low by chance on the reference task is compared with a lower level than their real one. With a single reference task, classification near the cut-off is unstable. It is advisable to confirm a deviance at two time points.</li>
-<li><strong>Cleaning.</strong> The 2021/22 sessions (948–950, to be reviewed) and values above P99 + 3 SD for their time point were excluded. Groups whose median does not fit with that of neighboring time points were also excluded: 4 groups, the two from the 2011 cohort at 8.2. There, the median for three-syllable words is very low (21.5 correct per minute, compared with about 46 at neighboring time points) and that for three-syllable pseudowords is very high (NA, compared with about 22). This is session 905 (2019/20), which already had anomalous times in EDICOLE. In it, code 1932 (three-syllable words) records 23 correct, 13 errors and almost 5 minutes as medians: it cannot be a list of 12 words. Code 1935 (pseudowords), on the other hand, has the profile of a word list. The codes are probably swapped or misassigned in that session (<strong>new data issue</strong>; to be reviewed with the engineer and, meanwhile, session 905 should not be used for these tasks).</li>
-<li><strong>Text speed.</strong> Left out: it mixes versions with different scales. Its norms in words per minute are in the <a href="./fichas/VEL.en.html">reading speed task sheet</a>.</li>
+<li><strong>Time points combine different cohorts.</strong> For the Grades 1–3 lists, from mid-Grade 2 onward the reference is mainly the 2010 cohort. The mid-Grade 1 point comes from other cohorts (2011 and 2013) and the end of Grade 1 is missing: equivalents between 20 and 40 words per minute are a long interpolation.</li>
+<li><strong>Measurement error.</strong> The score used as reading level also has error. A child who scores low by chance on the reference task is compared with a lower level than their real one. It is advisable to confirm a deviance at two time points.</li>
+<li><strong>Short lists.</strong> Each list has 12 words; a few seconds change the score considerably.</li>
+<li><strong>Cleaning.</strong> The flags of database 1.5 are applied, and values above P99 + 3 SD for their test and time point are removed (18 of about 43,000 assessments).</li>
+<li><strong>Text speed.</strong> Its norms in words per minute are in the <a href="./fichas/VEL.en.html">reading speed task sheet</a>.</li>
 </ul>
 </section>
 <section id="how-to-use-it-in-the-dis-esp-summary-chart" class="level2">
 <h2 class="anchored" data-anchor-id="how-to-use-it-in-the-dis-esp-summary-chart">How to use it in the DIS-ESP summary chart</h2>
 <ol type="1">
-<li>In the row “Deviation criterion: reading level”, take as the reading level the child’s score on two-syllable words (or, for the visual route, on pseudowords).</li>
-<li>Look up the P16 for that level in the table for the corresponding pair. If the other task falls below it, it is a deviance (✗); if not, the mechanism works as in readers of the same level (✓).</li>
+<li>In the row “Deviation criterion: reading level”, take as the reading level the child’s score on two-syllable words (or, for the visual route, on pseudowords). The battery uses lists 1931 and 1934, so the second table applies.</li>
+<li>Look up the P16 for that level. If the other task is at or below it, it is a deviance (✗); if not, the mechanism works as in readers of the same level (✓).</li>
 <li>If the declared cut-off is different (for example, P10), use that column.</li>
 </ol>
 

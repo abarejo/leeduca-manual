@@ -957,6 +957,7 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#para-qué-sirve" id="toc-para-qué-sirve" class="nav-link active" data-scroll-target="#para-qué-sirve">Para qué sirve</a></li>
+  <li><a href="#primero-saber-qué-lista-leyó-el-niño" id="toc-primero-saber-qué-lista-leyó-el-niño" class="nav-link" data-scroll-target="#primero-saber-qué-lista-leyó-el-niño">Primero, saber qué lista leyó el niño</a></li>
   <li><a href="#nivel-lector-equivalente" id="toc-nivel-lector-equivalente" class="nav-link" data-scroll-target="#nivel-lector-equivalente">Nivel lector equivalente</a></li>
   <li><a href="#baremo-condicionado-al-nivel-lector" id="toc-baremo-condicionado-al-nivel-lector" class="nav-link" data-scroll-target="#baremo-condicionado-al-nivel-lector">Baremo condicionado al nivel lector</a></li>
   <li><a href="#retraso-y-alteración-en-los-datos" id="toc-retraso-y-alteración-en-los-datos" class="nav-link" data-scroll-target="#retraso-y-alteración-en-los-datos">Retraso y alteración en los datos</a></li>
@@ -987,63 +988,108 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="callout callout-style-simple callout-warning">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-body-container">
+<p><strong>Corregido el 29/12/2026.</strong> La versión anterior unía en una sola curva la lista de palabras de 1.º y la de 2.º y 3.º, que tienen palabras distintas y no son igual de difíciles. Ahora cada lista tiene su tabla. <strong>No usar las tablas anteriores.</strong> También cambia una conclusión: con los datos actuales no se puede afirmar que la «alteración» anuncie peor comprensión que el «retraso».</p>
+</div>
+</div>
+</div>
 <div class="callout callout-style-simple callout-note no-icon">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<p><strong>Estado:</strong> propuesta del 21/10/2026. Guion <code>scripts/R/baremo_nivel_lector.R</code>; salida <code>baremo_nivel_lector_R_v1.xlsx</code>. Responde a la comparación por nivel lector de la guía de diagnóstico de la asignatura (J. L. Luque, Tema 5).</p>
+<p><strong>Estado:</strong> propuesta. Base LEEDUCA 1.5, cohortes 2010–2015. Guion <code>baremo_nivel_lector_v2.R</code>; tablas en <code>datos/agregados/NIVEL_LECTOR_1_5/</code>. Responde a la comparación por nivel lector de la guía de diagnóstico de la asignatura (J. L. Luque, Tema 5).</p>
 </div>
 </div>
 </div>
 <section id="para-qué-sirve" class="level2">
 <h2 class="anchored" data-anchor-id="para-qué-sirve">Para qué sirve</h2>
-<p>En una evaluación de la dislexia, cada prueba se interpreta dos veces. Frente a la <strong>edad cronológica</strong>, el niño se compara con los de su edad: así se documenta la dificultad. Frente al <strong>nivel lector</strong>, se compara con niños más pequeños que leen igual que él. Así se distingue un <strong>retraso</strong> (va más despacio, pero como un lector más joven de su nivel) de una <strong>alteración</strong> (falla incluso frente a lectores más jóvenes del mismo nivel). La alteración indica mayor gravedad.</p>
-<p>Esta segunda comparación casi nunca se puede hacer bien, porque exige baremos de niños más pequeños medidos con la misma prueba. La plataforma los tiene: mide las mismas tareas a los mismos niños de 3.º de Infantil a 3.º de Primaria, tres veces por curso. Este capítulo ofrece dos herramientas:</p>
+<p>En una evaluación de la dislexia, cada prueba se interpreta dos veces. Frente a la <strong>edad cronológica</strong>, el niño se compara con los de su edad: así se documenta la dificultad. Frente al <strong>nivel lector</strong>, se compara con niños que leen igual que él, casi siempre más pequeños. Así se distingue un <strong>retraso</strong> (va más despacio, pero como un lector de su nivel) de una <strong>alteración</strong> (falla incluso frente a lectores de su mismo nivel).</p>
+<p>La segunda comparación exige baremos de niños más pequeños medidos con la misma prueba. Este capítulo ofrece dos herramientas:</p>
 <ul>
 <li><strong>Nivel lector equivalente.</strong> Para una puntuación, el curso y el trimestre en que esa puntuación es la mediana.</li>
 <li><strong>Baremo condicionado al nivel lector.</strong> Los percentiles de una tarea (por ejemplo, pseudopalabras) entre los niños de cualquier edad que tienen el mismo nivel en otra (por ejemplo, palabras).</li>
 </ul>
 <p>Todas las puntuaciones son aciertos por minuto, con el grupo sin Preleo como referencia.</p>
 </section>
+<section id="primero-saber-qué-lista-leyó-el-niño" class="level2">
+<h2 class="anchored" data-anchor-id="primero-saber-qué-lista-leyó-el-niño">Primero, saber qué lista leyó el niño</h2>
+<p>Hay dos juegos de listas de bisílabas. <strong>No se puede pasar de uno a otro.</strong></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Escala</th>
+<th>Palabras</th>
+<th>Pseudopalabras</th>
+<th>Cursos con baremo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Listas de 1.º</td>
+<td>código 71</td>
+<td>código 72</td>
+<td>3.º de Infantil y 1.º</td>
+</tr>
+<tr class="even">
+<td>Listas de 1.º a 3.º</td>
+<td>código 1931</td>
+<td>código 1934</td>
+<td>mitad de 1.º a final de 3.º</td>
+</tr>
+</tbody>
+</table>
+<p>Las trisílabas (1932 y 1935) tienen baremo en 2.º y 3.º; las sílabas simples (2263), en 3.º de Infantil y 1.º.</p>
+</section>
 <section id="nivel-lector-equivalente" class="level2">
 <h2 class="anchored" data-anchor-id="nivel-lector-equivalente">Nivel lector equivalente</h2>
 <p>La mediana de cada momento se alisa para que no baje con la edad. Una puntuación se traduce después en el momento cuya mediana coincide con ella.</p>
+<div class="cell" data-original.code="[&quot;d <- A1[A1$prueba %in% c(71, 72, 1931, 1934), ]&quot;,&quot;d$tarea2 <- ifelse(d$prueba %in% c(71, 1931), &quot;Palabras&quot;, &quot;Pseudopalabras&quot;); d$lista <- ifelse(d$prueba < 100, &quot;Listas de 1.º (71 y 72)&quot;, &quot;Listas de 1.º a 3.º (1931 y 1934)&quot;)&quot;,&quot;ggplot(d, aes(t, P50, colour = lista, shape = lista)) + geom_linerange(aes(ymin = P25, ymax = P75), linewidth = 2.4, alpha = .3, position = position_dodge(.08), show.legend = FALSE) +&quot;,&quot;  geom_line(aes(y = P50_alisada), position = position_dodge(.08)) + geom_point(size = 2.4, position = position_dodge(.08)) + facet_wrap(~tarea2) +&quot;,&quot;  scale_colour_manual(values = c(&quot;#E58713&quot;, &quot;#2689B7&quot;)) + scale_x_continuous(limits = c(4.9, 8.75), breaks = 5:8, labels = c(&quot;3.º Inf.&quot;, &quot;1.º&quot;, &quot;2.º&quot;, &quot;3.º&quot;)) +&quot;,&quot;  labs(x = &quot;Curso (la marca señala el primer trimestre)&quot;, y = &quot;Aciertos por minuto&quot;) + tema_grupo(12)&quot;]">
+<div class="cell-output-display">
 <div id="fig-nl-curvas" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-nl-curvas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="figuras/Nivel_lector_F1_curvas.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figura&nbsp;17.1: Curvas de crecimiento de las tareas de lectura: mediana por momento y rango intercuartílico."><img src="figuras/Nivel_lector_F1_curvas.png" class="img-fluid figure-img" style="width:100.0%"></a>
+<a href="baremo-nivel-lector_files/figure-html/fig-nl-curvas-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figura&nbsp;17.1: Mediana por momento (punto) y rango intercuartílico (barra) de las listas de bisílabas. Cada color es una lista distinta; las curvas no se unen."><img src="baremo-nivel-lector_files/figure-html/fig-nl-curvas-1.png" class="img-fluid figure-img" width="844"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nl-curvas-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;17.1: Curvas de crecimiento de las tareas de lectura: mediana por momento y rango intercuartílico.
+Figura&nbsp;17.1: Mediana por momento (punto) y rango intercuartílico (barra) de las listas de bisílabas. Cada color es una lista distinta; las curvas no se unen.
 </figcaption>
 </figure>
 </div>
-<div class="cell">
-<div id="tbl-nl-equivalente" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+</div>
+</div>
+<div class="cell" data-original.code="tabla(eq(c(71, 72, 2263)))">
+<div id="tbl-nl-equivalente-1" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="tabla(eq(c(71, 72, 2263)))">
 <figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-equivalente-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;17.1: Nivel lector equivalente: curso y trimestre en que cada puntuación (aciertos por minuto) es la mediana. Vacío: fuera del rango de los datos.
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-equivalente-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;17.1: Nivel lector equivalente con las listas de 1.º (71 y 72) y con sílabas simples: curso y trimestre en que cada puntuación es la mediana. Vacío: fuera del rango de los datos.
 </figcaption>
-<div aria-describedby="tbl-nl-equivalente-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div aria-describedby="tbl-nl-equivalente-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 15%">
-<col style="width: 15%">
-<col style="width: 19%">
-<col style="width: 15%">
-<col style="width: 20%">
-<col style="width: 12%">
+<col style="width: 18%">
+<col style="width: 30%">
+<col style="width: 36%">
+<col style="width: 14%">
 </colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: right;">Aciertos por minuto</th>
-<th style="text-align: left;">Palabras bisílabas</th>
-<th style="text-align: left;">Pseudopalabras bisílabas</th>
-<th style="text-align: left;">Palabras trisílabas</th>
-<th style="text-align: left;">Pseudopalabras trisílabas</th>
+<th style="text-align: left;">Palabras bisílabas (lista de 1.º)</th>
+<th style="text-align: left;">Pseudopalabras bisílabas (lista de 1.º)</th>
 <th style="text-align: left;">Sílabas simples</th>
 </tr>
 </thead>
@@ -1053,101 +1099,166 @@ Tabla&nbsp;17.1: Nivel lector equivalente: curso y trimestre en que cada puntuac
 <td style="text-align: left;">3.º Inf. T2</td>
 <td style="text-align: left;">3.º Inf. T3</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">10</td>
 <td style="text-align: left;">3.º Inf. T3</td>
 <td style="text-align: left;">3.º Inf. T3</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;">3.º Inf. T2</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">15</td>
-<td style="text-align: left;">1.º T1</td>
-<td style="text-align: left;">1.º T1</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">1.º T2</td>
 <td style="text-align: left;">3.º Inf. T3</td>
+<td style="text-align: left;">1.º T1</td>
+<td style="text-align: left;">3.º Inf. T2</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">20</td>
 <td style="text-align: left;">1.º T1</td>
-<td style="text-align: left;">1.º T2</td>
-<td style="text-align: left;">1.º T2</td>
-<td style="text-align: left;">2.º T2</td>
+<td style="text-align: left;">1.º T1</td>
 <td style="text-align: left;">3.º Inf. T3</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">25</td>
-<td style="text-align: left;">1.º T2</td>
-<td style="text-align: left;">1.º T3</td>
-<td style="text-align: left;">1.º T3</td>
-<td style="text-align: left;">3.º T2</td>
 <td style="text-align: left;">1.º T1</td>
+<td style="text-align: left;">1.º T2</td>
+<td style="text-align: left;">3.º Inf. T3</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">30</td>
-<td style="text-align: left;">1.º T3</td>
-<td style="text-align: left;">2.º T2</td>
-<td style="text-align: left;">2.º T1</td>
+<td style="text-align: left;">1.º T2</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">1.º T1</td>
+<td style="text-align: left;">3.º Inf. T3</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">35</td>
-<td style="text-align: left;">1.º T3</td>
-<td style="text-align: left;">3.º T1</td>
-<td style="text-align: left;">2.º T2</td>
+<td style="text-align: left;">1.º T2</td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;">1.º T1</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">40</td>
-<td style="text-align: left;">2.º T1</td>
+<td style="text-align: left;">1.º T3</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">2.º T3</td>
-<td style="text-align: left;"></td>
-<td style="text-align: left;">1.º T2</td>
+<td style="text-align: left;">1.º T1</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">45</td>
-<td style="text-align: left;">2.º T1</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">2.º T3</td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;">1.º T2</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">50</td>
-<td style="text-align: left;">2.º T2</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">3.º T2</td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;">1.º T2</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">55</td>
-<td style="text-align: left;">3.º T1</td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;">3.º T3</td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;">1.º T3</td>
 </tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+</div>
+<div class="cell" data-original.code="tabla(eq(c(1931, 1934, 1932, 1935)))">
+<div id="tbl-nl-equivalente-2" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="tabla(eq(c(1931, 1934, 1932, 1935)))">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-equivalente-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;17.2: Nivel lector equivalente con las listas de 1.º a 3.º (1931 y 1934) y con las trisílabas (1932 y 1935). Vacío: fuera del rango de los datos.
+</figcaption>
+<div aria-describedby="tbl-nl-equivalente-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="cell-output-display">
+<table class="do-not-create-environment cell caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 18%">
+<col style="width: 17%">
+<col style="width: 22%">
+<col style="width: 18%">
+<col style="width: 23%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Aciertos por minuto</th>
+<th style="text-align: left;">Palabras bisílabas</th>
+<th style="text-align: left;">Pseudopalabras bisílabas</th>
+<th style="text-align: left;">Palabras trisílabas</th>
+<th style="text-align: left;">Pseudopalabras trisílabas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">20</td>
+<td style="text-align: left;">1.º T2</td>
+<td style="text-align: left;">1.º T3</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">2.º T2</td>
+</tr>
 <tr class="even">
-<td style="text-align: right;">60</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: left;">1.º T3</td>
+<td style="text-align: left;">2.º T1</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">3.º T2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">30</td>
+<td style="text-align: left;">1.º T3</td>
+<td style="text-align: left;">2.º T2</td>
+<td style="text-align: left;">2.º T1</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">35</td>
+<td style="text-align: left;">1.º T3</td>
+<td style="text-align: left;">3.º T1</td>
+<td style="text-align: left;">2.º T2</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">40</td>
+<td style="text-align: left;">2.º T1</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">2.º T3</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">45</td>
+<td style="text-align: left;">2.º T1</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">2.º T3</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">50</td>
+<td style="text-align: left;">2.º T2</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">3.º T1</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">55</td>
+<td style="text-align: left;">2.º T3</td>
+<td style="text-align: left;"></td>
 <td style="text-align: left;">3.º T2</td>
 <td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">60</td>
+<td style="text-align: left;">3.º T1</td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: right;">65</td>
 <td style="text-align: left;">3.º T2</td>
-<td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
@@ -1159,28 +1270,32 @@ Tabla&nbsp;17.1: Nivel lector equivalente: curso y trimestre en que cada puntuac
 </figure>
 </div>
 </div>
-<p><strong>Ejemplo.</strong> Un niño de 3.º de Primaria que lee 30 palabras bisílabas por minuto lee como la mediana de 1.º T3. Su nivel lector en esa tarea es el de un niño de casi dos cursos menos.</p>
+<p><strong>Ejemplo.</strong> Un niño de 3.º de Primaria que lee 30 palabras por minuto en la lista 1931 lee como la mediana de 1.º T3. Con la lista 71, la misma puntuación equivale a 1.º T2: por eso importa saber qué lista leyó.</p>
 </section>
 <section id="baremo-condicionado-al-nivel-lector" class="level2">
 <h2 class="anchored" data-anchor-id="baremo-condicionado-al-nivel-lector">Baremo condicionado al nivel lector</h2>
-<p>Para cada nivel en la tarea de referencia, se agrupa a los niños de cualquier edad con ese nivel, en bandas de al menos 80, y se calculan los percentiles de la otra tarea. Un niño por debajo del P16 de esa tarea, para su nivel lector, tiene una <strong>alteración</strong>. Si solo está bajo frente a su edad, tiene un <strong>retraso</strong>.</p>
+<p>Para cada nivel en la tarea de referencia, se agrupan las evaluaciones de niños de cualquier edad con ese nivel, en bandas de al menos 80, y se calculan los percentiles de la otra tarea. Un niño en el P16 de esa tarea o por debajo, para su nivel lector, tiene una <strong>alteración</strong>. Si solo está bajo frente a su edad, tiene un <strong>retraso</strong>.</p>
+<div class="cell" data-original.code="[&quot;b <- B1[(B1$X == 71 &amp; B1$Y == 72) | (B1$X == 1931 &amp; B1$Y == 1934), ]; b$l <- ifelse(b$X == 71, &quot;Listas de 1.º (71 y 72)&quot;, &quot;Listas de 1.º a 3.º (1931 y 1934)&quot;)&quot;,&quot;ggplot(b, aes(X_mediana)) + geom_ribbon(aes(ymin = P5, ymax = P25), fill = &quot;#2689B7&quot;, alpha = .2) + geom_line(aes(y = P50, linetype = &quot;Mediana&quot;, colour = &quot;Mediana&quot;)) +&quot;,&quot;  geom_line(aes(y = P16, linetype = &quot;P16&quot;, colour = &quot;P16&quot;), linewidth = 1) + facet_wrap(~l) + scale_colour_manual(&quot;&quot;, values = c(Mediana = &quot;#22223B&quot;, P16 = &quot;#E58713&quot;)) +&quot;,&quot;  scale_linetype_manual(&quot;&quot;, values = c(Mediana = &quot;solid&quot;, P16 = &quot;longdash&quot;)) + labs(x = &quot;Palabras (aciertos por minuto): nivel lector&quot;, y = &quot;Pseudopalabras (aciertos por minuto)&quot;) + tema_grupo(12)&quot;]">
+<div class="cell-output-display">
 <div id="fig-nl-cond" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-nl-cond-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<a href="figuras/Nivel_lector_F2_condicionado.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figura&nbsp;17.2: Pseudopalabras según el nivel lector en palabras: P16 (naranja), mediana (negro) y banda P5–P25."><img src="figuras/Nivel_lector_F2_condicionado.png" class="img-fluid figure-img" style="width:90.0%"></a>
+<a href="baremo-nivel-lector_files/figure-html/fig-nl-cond-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figura&nbsp;17.2: Pseudopalabras según el nivel lector en palabras, en cada juego de listas: mediana (línea oscura), P16 (naranja) y banda P5–P25."><img src="baremo-nivel-lector_files/figure-html/fig-nl-cond-1.png" class="img-fluid figure-img" width="844"></a>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-nl-cond-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figura&nbsp;17.2: Pseudopalabras según el nivel lector en palabras: P16 (naranja), mediana (negro) y banda P5–P25.
+Figura&nbsp;17.2: Pseudopalabras según el nivel lector en palabras, en cada juego de listas: mediana (línea oscura), P16 (naranja) y banda P5–P25.
 </figcaption>
 </figure>
 </div>
-<div class="cell">
-<div id="tbl-nl-condicionado" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+</div>
+</div>
+<div class="cell" data-original.code="tabla(cond(71, 72, seq(5, 55, 5)), digitos = 1)">
+<div id="tbl-nl-condicionado-1" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="tabla(cond(71, 72, seq(5, 55, 5)), digitos = 1)">
 <figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-condicionado-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;17.2: Pseudopalabras bisílabas (aciertos por minuto) según el nivel lector en palabras bisílabas. Valores interpolados entre bandas.
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-condicionado-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;17.3: Listas de 1.º: pseudopalabras (72) según el nivel en palabras (71). Aciertos por minuto; valores interpolados entre bandas.
 </figcaption>
-<div aria-describedby="tbl-nl-condicionado-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div aria-describedby="tbl-nl-condicionado-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <thead>
@@ -1197,114 +1312,90 @@ Tabla&nbsp;17.2: Pseudopalabras bisílabas (aciertos por minuto) según el nivel
 <tr class="odd">
 <td style="text-align: right;">5</td>
 <td style="text-align: left;">3.º Inf. T2</td>
-<td style="text-align: right;">1,7</td>
-<td style="text-align: right;">2,3</td>
-<td style="text-align: right;">3,2</td>
-<td style="text-align: right;">4,7</td>
+<td style="text-align: right;">1,6</td>
+<td style="text-align: right;">2,4</td>
+<td style="text-align: right;">3,0</td>
+<td style="text-align: right;">4,8</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">10</td>
 <td style="text-align: left;">3.º Inf. T3</td>
-<td style="text-align: right;">5,2</td>
+<td style="text-align: right;">5,5</td>
 <td style="text-align: right;">6,0</td>
-<td style="text-align: right;">6,6</td>
-<td style="text-align: right;">9,1</td>
+<td style="text-align: right;">7,0</td>
+<td style="text-align: right;">9,9</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">15</td>
-<td style="text-align: left;">1.º T1</td>
-<td style="text-align: right;">8,2</td>
-<td style="text-align: right;">9,7</td>
-<td style="text-align: right;">11,0</td>
-<td style="text-align: right;">13,3</td>
+<td style="text-align: left;">3.º Inf. T3</td>
+<td style="text-align: right;">9,6</td>
+<td style="text-align: right;">10,1</td>
+<td style="text-align: right;">11,6</td>
+<td style="text-align: right;">14,5</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">20</td>
 <td style="text-align: left;">1.º T1</td>
-<td style="text-align: right;">11,4</td>
-<td style="text-align: right;">12,9</td>
-<td style="text-align: right;">14,0</td>
-<td style="text-align: right;">16,9</td>
+<td style="text-align: right;">13,1</td>
+<td style="text-align: right;">13,9</td>
+<td style="text-align: right;">14,9</td>
+<td style="text-align: right;">17,9</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">25</td>
-<td style="text-align: left;">1.º T2</td>
-<td style="text-align: right;">14,8</td>
-<td style="text-align: right;">15,9</td>
-<td style="text-align: right;">17,9</td>
-<td style="text-align: right;">20,1</td>
+<td style="text-align: left;">1.º T1</td>
+<td style="text-align: right;">15,2</td>
+<td style="text-align: right;">17,0</td>
+<td style="text-align: right;">18,2</td>
+<td style="text-align: right;">21,4</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">30</td>
-<td style="text-align: left;">1.º T3</td>
-<td style="text-align: right;">16,0</td>
-<td style="text-align: right;">18,2</td>
-<td style="text-align: right;">19,7</td>
-<td style="text-align: right;">23,0</td>
+<td style="text-align: left;">1.º T2</td>
+<td style="text-align: right;">19,1</td>
+<td style="text-align: right;">20,0</td>
+<td style="text-align: right;">20,9</td>
+<td style="text-align: right;">23,6</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">35</td>
-<td style="text-align: left;">1.º T3</td>
-<td style="text-align: right;">19,1</td>
-<td style="text-align: right;">20,4</td>
-<td style="text-align: right;">21,8</td>
-<td style="text-align: right;">24,9</td>
+<td style="text-align: left;">1.º T2</td>
+<td style="text-align: right;">19,7</td>
+<td style="text-align: right;">21,6</td>
+<td style="text-align: right;">23,5</td>
+<td style="text-align: right;">26,7</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">40</td>
-<td style="text-align: left;">2.º T1</td>
-<td style="text-align: right;">21,6</td>
-<td style="text-align: right;">22,3</td>
-<td style="text-align: right;">23,5</td>
-<td style="text-align: right;">27,7</td>
+<td style="text-align: left;">1.º T3</td>
+<td style="text-align: right;">22,4</td>
+<td style="text-align: right;">23,9</td>
+<td style="text-align: right;">25,7</td>
+<td style="text-align: right;">29,5</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">45</td>
-<td style="text-align: left;">2.º T1</td>
-<td style="text-align: right;">23,0</td>
-<td style="text-align: right;">24,9</td>
-<td style="text-align: right;">26,5</td>
-<td style="text-align: right;">30,7</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">23,4</td>
+<td style="text-align: right;">25,0</td>
+<td style="text-align: right;">27,4</td>
+<td style="text-align: right;">31,3</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">50</td>
-<td style="text-align: left;">2.º T2</td>
-<td style="text-align: right;">24,9</td>
-<td style="text-align: right;">26,6</td>
-<td style="text-align: right;">28,6</td>
-<td style="text-align: right;">32,3</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">25,0</td>
+<td style="text-align: right;">27,1</td>
+<td style="text-align: right;">29,6</td>
+<td style="text-align: right;">34,6</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">55</td>
-<td style="text-align: left;">3.º T1</td>
-<td style="text-align: right;">25,8</td>
-<td style="text-align: right;">27,4</td>
-<td style="text-align: right;">29,8</td>
-<td style="text-align: right;">34,6</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">60</td>
-<td style="text-align: left;">3.º T2</td>
-<td style="text-align: right;">26,3</td>
-<td style="text-align: right;">28,6</td>
-<td style="text-align: right;">30,5</td>
-<td style="text-align: right;">35,3</td>
-</tr>
-<tr class="odd">
-<td style="text-align: right;">65</td>
-<td style="text-align: left;">3.º T2</td>
-<td style="text-align: right;">29,2</td>
-<td style="text-align: right;">31,0</td>
-<td style="text-align: right;">32,8</td>
-<td style="text-align: right;">38,3</td>
-</tr>
-<tr class="even">
-<td style="text-align: right;">70</td>
 <td style="text-align: left;"></td>
-<td style="text-align: right;">30,7</td>
-<td style="text-align: right;">33,2</td>
-<td style="text-align: right;">35,3</td>
-<td style="text-align: right;">42,0</td>
+<td style="text-align: right;">29,8</td>
+<td style="text-align: right;">31,0</td>
+<td style="text-align: right;">33,9</td>
+<td style="text-align: right;">38,6</td>
 </tr>
 </tbody>
 </table>
@@ -1313,33 +1404,183 @@ Tabla&nbsp;17.2: Pseudopalabras bisílabas (aciertos por minuto) según el nivel
 </figure>
 </div>
 </div>
-<p>Las tablas completas de los tres pares están en <code>datos/agregados/NIVEL_LECTOR/B1_Baremo_por_nivel_lector.csv</code>:</p>
-<ul>
-<li>pseudopalabras frente al nivel en palabras, para la ruta fonológica;</li>
-<li>palabras frente al nivel en pseudopalabras, para la ruta visual;</li>
-<li>pseudopalabras trisílabas frente a palabras trisílabas.</li>
-</ul>
+<div class="cell" data-original.code="tabla(cond(1931, 1934, seq(5, 80, 5)), digitos = 1)">
+<div id="tbl-nl-condicionado-2" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="tabla(cond(1931, 1934, seq(5, 80, 5)), digitos = 1)">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-condicionado-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;17.4: Listas de 1.º a 3.º: pseudopalabras (1934) según el nivel en palabras (1931). Aciertos por minuto; valores interpolados entre bandas.
+</figcaption>
+<div aria-describedby="tbl-nl-condicionado-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="cell-output-display">
+<table class="do-not-create-environment cell caption-top table table-sm table-striped small">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Nivel en palabras (aciertos/min)</th>
+<th style="text-align: left;">Equivale a</th>
+<th style="text-align: right;">P10</th>
+<th style="text-align: right;">P16</th>
+<th style="text-align: right;">P25</th>
+<th style="text-align: right;">P50</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">1,0</td>
+<td style="text-align: right;">1,8</td>
+<td style="text-align: right;">2,7</td>
+<td style="text-align: right;">3,9</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">2,9</td>
+<td style="text-align: right;">4,1</td>
+<td style="text-align: right;">5,7</td>
+<td style="text-align: right;">8,0</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">15</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">6,7</td>
+<td style="text-align: right;">7,5</td>
+<td style="text-align: right;">8,9</td>
+<td style="text-align: right;">11,7</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">20</td>
+<td style="text-align: left;">1.º T2</td>
+<td style="text-align: right;">10,1</td>
+<td style="text-align: right;">11,1</td>
+<td style="text-align: right;">12,6</td>
+<td style="text-align: right;">15,6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">25</td>
+<td style="text-align: left;">1.º T3</td>
+<td style="text-align: right;">12,9</td>
+<td style="text-align: right;">14,5</td>
+<td style="text-align: right;">16,4</td>
+<td style="text-align: right;">19,3</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">30</td>
+<td style="text-align: left;">1.º T3</td>
+<td style="text-align: right;">13,9</td>
+<td style="text-align: right;">16,0</td>
+<td style="text-align: right;">18,0</td>
+<td style="text-align: right;">22,3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">35</td>
+<td style="text-align: left;">1.º T3</td>
+<td style="text-align: right;">18,8</td>
+<td style="text-align: right;">19,4</td>
+<td style="text-align: right;">20,8</td>
+<td style="text-align: right;">24,0</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">40</td>
+<td style="text-align: left;">2.º T1</td>
+<td style="text-align: right;">20,9</td>
+<td style="text-align: right;">22,0</td>
+<td style="text-align: right;">22,9</td>
+<td style="text-align: right;">26,6</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">45</td>
+<td style="text-align: left;">2.º T1</td>
+<td style="text-align: right;">22,2</td>
+<td style="text-align: right;">23,7</td>
+<td style="text-align: right;">25,2</td>
+<td style="text-align: right;">30,1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">50</td>
+<td style="text-align: left;">2.º T2</td>
+<td style="text-align: right;">22,9</td>
+<td style="text-align: right;">24,4</td>
+<td style="text-align: right;">26,6</td>
+<td style="text-align: right;">30,9</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">55</td>
+<td style="text-align: left;">2.º T3</td>
+<td style="text-align: right;">24,4</td>
+<td style="text-align: right;">25,3</td>
+<td style="text-align: right;">28,8</td>
+<td style="text-align: right;">33,1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">60</td>
+<td style="text-align: left;">3.º T1</td>
+<td style="text-align: right;">25,0</td>
+<td style="text-align: right;">26,8</td>
+<td style="text-align: right;">29,9</td>
+<td style="text-align: right;">34,1</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">65</td>
+<td style="text-align: left;">3.º T2</td>
+<td style="text-align: right;">28,5</td>
+<td style="text-align: right;">29,7</td>
+<td style="text-align: right;">32,2</td>
+<td style="text-align: right;">37,4</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">70</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">30,0</td>
+<td style="text-align: right;">32,5</td>
+<td style="text-align: right;">34,8</td>
+<td style="text-align: right;">41,4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">75</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">33,0</td>
+<td style="text-align: right;">34,9</td>
+<td style="text-align: right;">36,9</td>
+<td style="text-align: right;">43,9</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">80</td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;">34,7</td>
+<td style="text-align: right;">36,7</td>
+<td style="text-align: right;">38,8</td>
+<td style="text-align: right;">45,6</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</figure>
+</div>
+</div>
+<p>Las tablas de los cinco pares (también palabras según el nivel en pseudopalabras, para la ruta visual, y trisílabas) están en <code>datos/agregados/NIVEL_LECTOR_1_5/B1_Baremo_por_nivel_lector.csv</code>.</p>
 </section>
 <section id="retraso-y-alteración-en-los-datos" class="level2">
 <h2 class="anchored" data-anchor-id="retraso-y-alteración-en-los-datos">Retraso y alteración en los datos</h2>
-<p>De los niños que están en el P16 o por debajo de su edad en pseudopalabras, la mayoría no tiene solo un retraso. Frente a lectores del mismo nivel en palabras, también están bajos: lo están el 62 % a los 6 años y el 69 % a los 8.</p>
-<div class="cell">
-<div id="tbl-nl-tipos" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<p>De los niños bajos para su edad en pseudopalabras, una parte también lo está frente a lectores de su mismo nivel en palabras: el 61 % en 1.º (listas de 1.º), el 45 % en 2.º y el 49 % en 3.º.</p>
+<div class="cell" data-original.code="[&quot;T <- C1[, c(&quot;par&quot;, &quot;edad&quot;, &quot;N&quot;, &quot;bajo_edad&quot;, &quot;retraso&quot;, &quot;alteracion&quot;, &quot;pct_alteracion_de_los_bajos&quot;)]&quot;,&quot;tabla(T, c(&quot;Comparación&quot;, &quot;Edad&quot;, &quot;N&quot;, &quot;≤ P16 por edad&quot;, &quot;Retraso&quot;, &quot;Alteración&quot;, &quot;% alteración&quot;), digitos = 1)&quot;]">
+<div id="tbl-nl-tipos" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="[&quot;T <- C1[, c(&quot;par&quot;, &quot;edad&quot;, &quot;N&quot;, &quot;bajo_edad&quot;, &quot;retraso&quot;, &quot;alteracion&quot;, &quot;pct_alteracion_de_los_bajos&quot;)]&quot;,&quot;tabla(T, c(&quot;Comparación&quot;, &quot;Edad&quot;, &quot;N&quot;, &quot;≤ P16 por edad&quot;, &quot;Retraso&quot;, &quot;Alteración&quot;, &quot;% alteración&quot;), digitos = 1)&quot;]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-tipos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;17.3: Niños por debajo del P16 de su edad, separados en retraso y alteración, por par de tareas y edad.
+Tabla&nbsp;17.5: Niños en el P16 de su edad o por debajo, separados en retraso y alteración. N: evaluaciones; un niño puede aparecer en varios trimestres.
 </figcaption>
 <div aria-describedby="tbl-nl-tipos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 58%">
-<col style="width: 3%">
+<col style="width: 49%">
 <col style="width: 4%">
-<col style="width: 10%">
 <col style="width: 5%">
-<col style="width: 7%">
+<col style="width: 13%">
+<col style="width: 6%">
 <col style="width: 9%">
+<col style="width: 11%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1354,85 +1595,94 @@ Tabla&nbsp;17.3: Niños por debajo del P16 de su edad, separados en retraso y al
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Ruta fonológica (pseudopalabras) frente al nivel en palabras</td>
+<td style="text-align: left;">Pseudopalabras frente a palabras (lista de 1.º)</td>
 <td style="text-align: right;">6</td>
-<td style="text-align: right;">5.932</td>
-<td style="text-align: right;">951</td>
-<td style="text-align: right;">366</td>
-<td style="text-align: right;">585</td>
-<td style="text-align: right;">61,5</td>
+<td style="text-align: right;">4.085</td>
+<td style="text-align: right;">592</td>
+<td style="text-align: right;">231</td>
+<td style="text-align: right;">361</td>
+<td style="text-align: right;">61,0</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Ruta fonológica (pseudopalabras) frente al nivel en palabras</td>
+<td style="text-align: left;">Palabras frente a pseudopalabras (lista de 1.º)</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4.085</td>
+<td style="text-align: right;">584</td>
+<td style="text-align: right;">273</td>
+<td style="text-align: right;">311</td>
+<td style="text-align: right;">53,3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pseudopalabras frente a palabras (1.º a 3.º)</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1.187</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">80,3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pseudopalabras frente a palabras (1.º a 3.º)</td>
 <td style="text-align: right;">7</td>
-<td style="text-align: right;">2.979</td>
-<td style="text-align: right;">478</td>
-<td style="text-align: right;">189</td>
+<td style="text-align: right;">2.931</td>
+<td style="text-align: right;">426</td>
+<td style="text-align: right;">233</td>
+<td style="text-align: right;">193</td>
+<td style="text-align: right;">45,3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pseudopalabras frente a palabras (1.º a 3.º)</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1.007</td>
+<td style="text-align: right;">217</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">107</td>
+<td style="text-align: right;">49,3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Palabras frente a pseudopalabras (1.º a 3.º)</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">1.187</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">27</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">80,3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Palabras frente a pseudopalabras (1.º a 3.º)</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">2.931</td>
+<td style="text-align: right;">416</td>
 <td style="text-align: right;">289</td>
-<td style="text-align: right;">60,5</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Ruta fonológica (pseudopalabras) frente al nivel en palabras</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">1.129</td>
-<td style="text-align: right;">182</td>
-<td style="text-align: right;">57</td>
-<td style="text-align: right;">125</td>
-<td style="text-align: right;">68,7</td>
+<td style="text-align: right;">127</td>
+<td style="text-align: right;">30,5</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Ruta visual (palabras) frente al nivel en pseudopalabras</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">5.932</td>
-<td style="text-align: right;">951</td>
-<td style="text-align: right;">422</td>
-<td style="text-align: right;">529</td>
-<td style="text-align: right;">55,6</td>
+<td style="text-align: left;">Palabras frente a pseudopalabras (1.º a 3.º)</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1.007</td>
+<td style="text-align: right;">172</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">25,6</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Ruta visual (palabras) frente al nivel en pseudopalabras</td>
+<td style="text-align: left;">Pseudopalabras frente a palabras, trisílabas (2.º y 3.º)</td>
 <td style="text-align: right;">7</td>
-<td style="text-align: right;">2.979</td>
-<td style="text-align: right;">478</td>
-<td style="text-align: right;">330</td>
-<td style="text-align: right;">148</td>
-<td style="text-align: right;">31,0</td>
+<td style="text-align: right;">4.140</td>
+<td style="text-align: right;">658</td>
+<td style="text-align: right;">326</td>
+<td style="text-align: right;">332</td>
+<td style="text-align: right;">50,5</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Ruta visual (palabras) frente al nivel en pseudopalabras</td>
+<td style="text-align: left;">Pseudopalabras frente a palabras, trisílabas (2.º y 3.º)</td>
 <td style="text-align: right;">8</td>
-<td style="text-align: right;">1.129</td>
-<td style="text-align: right;">182</td>
-<td style="text-align: right;">129</td>
-<td style="text-align: right;">53</td>
-<td style="text-align: right;">29,1</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Ruta fonológica (pseudopalabras trisílabas) frente al nivel en palabras trisílabas</td>
-<td style="text-align: right;">6</td>
-<td style="text-align: right;">2.529</td>
-<td style="text-align: right;">405</td>
-<td style="text-align: right;">190</td>
-<td style="text-align: right;">215</td>
-<td style="text-align: right;">53,1</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;">Ruta fonológica (pseudopalabras trisílabas) frente al nivel en palabras trisílabas</td>
-<td style="text-align: right;">7</td>
-<td style="text-align: right;">4.193</td>
-<td style="text-align: right;">672</td>
-<td style="text-align: right;">303</td>
-<td style="text-align: right;">369</td>
-<td style="text-align: right;">54,9</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;">Ruta fonológica (pseudopalabras trisílabas) frente al nivel en palabras trisílabas</td>
-<td style="text-align: right;">8</td>
-<td style="text-align: right;">1.473</td>
-<td style="text-align: right;">236</td>
-<td style="text-align: right;">61</td>
-<td style="text-align: right;">175</td>
-<td style="text-align: right;">74,2</td>
+<td style="text-align: right;">493</td>
+<td style="text-align: right;">119</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">54,6</td>
 </tr>
 </tbody>
 </table>
@@ -1441,95 +1691,138 @@ Tabla&nbsp;17.3: Niños por debajo del P16 de su edad, separados en retraso y al
 </figure>
 </div>
 </div>
+<p>No hay datos de 3.º de Infantil porque a esa edad el P16 es 0: muchos niños aún no leen ninguna palabra. En la fila de los 6 años de las listas de 1.º a 3.º solo hay un trimestre, con un P16 de 2 o 3 palabras por minuto; su reparto dice poco.</p>
 <p><strong>¿Sirve la distinción?</strong> Se comprobó con un criterio que no usa estas tareas: la baja comprensión lectora (cuartil inferior) uno o dos cursos después.</p>
-<div class="cell">
-<div id="tbl-nl-validez" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<div class="cell" data-original.code="[&quot;T <- C2; T$tipo <- factor(T$tipo, c(&quot;dentro de lo esperado para la edad&quot;, &quot;retraso&quot;, &quot;alteración&quot;)); T <- T[order(T$par, T$tipo), ]; rownames(T) <- NULL&quot;,&quot;T$ic <- paste0(num_es(T$IC_inf, 0), &quot;–&quot;, num_es(T$IC_sup, 0))&quot;,&quot;tabla(T[, c(&quot;par&quot;, &quot;tipo&quot;, &quot;n&quot;, &quot;pct_baja_comprension_despues&quot;, &quot;ic&quot;)], c(&quot;Comparación&quot;, &quot;Tipo a los 6–7 años&quot;, &quot;n&quot;, &quot;% con baja comprensión después&quot;, &quot;IC 95 %&quot;), digitos = 0)&quot;]">
+<div id="tbl-nl-validez" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="[&quot;T <- C2; T$tipo <- factor(T$tipo, c(&quot;dentro de lo esperado para la edad&quot;, &quot;retraso&quot;, &quot;alteración&quot;)); T <- T[order(T$par, T$tipo), ]; rownames(T) <- NULL&quot;,&quot;T$ic <- paste0(num_es(T$IC_inf, 0), &quot;–&quot;, num_es(T$IC_sup, 0))&quot;,&quot;tabla(T[, c(&quot;par&quot;, &quot;tipo&quot;, &quot;n&quot;, &quot;pct_baja_comprension_despues&quot;, &quot;ic&quot;)], c(&quot;Comparación&quot;, &quot;Tipo a los 6–7 años&quot;, &quot;n&quot;, &quot;% con baja comprensión después&quot;, &quot;IC 95 %&quot;), digitos = 0)&quot;]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nl-validez-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;17.4: Porcentaje de niños con baja comprensión lectora uno o dos cursos después, según el tipo a los 6–7 años.
+Tabla&nbsp;17.6: Porcentaje de niños con baja comprensión lectora uno o dos cursos después, según el tipo a los 6–7 años, con su intervalo de confianza al 95 %. Una fila por niño.
 </figcaption>
 <div aria-describedby="tbl-nl-validez-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <colgroup>
-<col style="width: 1%">
-<col style="width: 52%">
+<col style="width: 41%">
+<col style="width: 25%">
+<col style="width: 4%">
 <col style="width: 22%">
-<col style="width: 3%">
-<col style="width: 19%">
+<col style="width: 5%">
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: left;"></th>
 <th style="text-align: left;">Comparación</th>
 <th style="text-align: left;">Tipo a los 6–7 años</th>
 <th style="text-align: right;">n</th>
 <th style="text-align: right;">% con baja comprensión después</th>
+<th style="text-align: left;">IC 95 %</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">8</td>
-<td style="text-align: left;">Ruta fonológica (pseudopalabras trisílabas) frente al nivel en palabras trisílabas</td>
+<td style="text-align: left;">Palabras frente a pseudopalabras (1.º a 3.º)</td>
 <td style="text-align: left;">dentro de lo esperado para la edad</td>
-<td style="text-align: right;">1.890</td>
-<td style="text-align: right;">25,6</td>
+<td style="text-align: right;">1.195</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">21–26</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">9</td>
-<td style="text-align: left;">Ruta fonológica (pseudopalabras trisílabas) frente al nivel en palabras trisílabas</td>
+<td style="text-align: left;">Palabras frente a pseudopalabras (1.º a 3.º)</td>
 <td style="text-align: left;">retraso</td>
-<td style="text-align: right;">175</td>
-<td style="text-align: right;">36,6</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">38</td>
+<td style="text-align: left;">29–48</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">7</td>
-<td style="text-align: left;">Ruta fonológica (pseudopalabras trisílabas) frente al nivel en palabras trisílabas</td>
+<td style="text-align: left;">Palabras frente a pseudopalabras (1.º a 3.º)</td>
 <td style="text-align: left;">alteración</td>
-<td style="text-align: right;">315</td>
-<td style="text-align: right;">38,4</td>
+<td style="text-align: right;">73</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: left;">32–54</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">2</td>
-<td style="text-align: left;">Ruta fonológica (pseudopalabras) frente al nivel en palabras</td>
+<td style="text-align: left;">Palabras frente a pseudopalabras (lista de 1.º)</td>
 <td style="text-align: left;">dentro de lo esperado para la edad</td>
-<td style="text-align: right;">1.887</td>
-<td style="text-align: right;">24,3</td>
+<td style="text-align: right;">1.281</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">22–26</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">3</td>
-<td style="text-align: left;">Ruta fonológica (pseudopalabras) frente al nivel en palabras</td>
+<td style="text-align: left;">Palabras frente a pseudopalabras (lista de 1.º)</td>
 <td style="text-align: left;">retraso</td>
-<td style="text-align: right;">153</td>
-<td style="text-align: right;">39,2</td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: left;">36–60</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">1</td>
-<td style="text-align: left;">Ruta fonológica (pseudopalabras) frente al nivel en palabras</td>
+<td style="text-align: left;">Palabras frente a pseudopalabras (lista de 1.º)</td>
 <td style="text-align: left;">alteración</td>
-<td style="text-align: right;">410</td>
-<td style="text-align: right;">41,5</td>
+<td style="text-align: right;">127</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: left;">46–63</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">5</td>
-<td style="text-align: left;">Ruta visual (palabras) frente al nivel en pseudopalabras</td>
+<td style="text-align: left;">Pseudopalabras frente a palabras (1.º a 3.º)</td>
 <td style="text-align: left;">dentro de lo esperado para la edad</td>
-<td style="text-align: right;">1.897</td>
-<td style="text-align: right;">24,8</td>
+<td style="text-align: right;">1.202</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">22–27</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">6</td>
-<td style="text-align: left;">Ruta visual (palabras) frente al nivel en pseudopalabras</td>
+<td style="text-align: left;">Pseudopalabras frente a palabras (1.º a 3.º)</td>
 <td style="text-align: left;">retraso</td>
-<td style="text-align: right;">246</td>
-<td style="text-align: right;">32,5</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">33</td>
+<td style="text-align: left;">24–44</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">4</td>
-<td style="text-align: left;">Ruta visual (palabras) frente al nivel en pseudopalabras</td>
+<td style="text-align: left;">Pseudopalabras frente a palabras (1.º a 3.º)</td>
 <td style="text-align: left;">alteración</td>
-<td style="text-align: right;">307</td>
-<td style="text-align: right;">45,3</td>
+<td style="text-align: right;">84</td>
+<td style="text-align: right;">43</td>
+<td style="text-align: left;">33–54</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pseudopalabras frente a palabras (lista de 1.º)</td>
+<td style="text-align: left;">dentro de lo esperado para la edad</td>
+<td style="text-align: right;">1.281</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: left;">21–26</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pseudopalabras frente a palabras (lista de 1.º)</td>
+<td style="text-align: left;">retraso</td>
+<td style="text-align: right;">57</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: left;">33–58</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pseudopalabras frente a palabras (lista de 1.º)</td>
+<td style="text-align: left;">alteración</td>
+<td style="text-align: right;">137</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: left;">50–66</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pseudopalabras frente a palabras, trisílabas (2.º y 3.º)</td>
+<td style="text-align: left;">dentro de lo esperado para la edad</td>
+<td style="text-align: right;">859</td>
+<td style="text-align: right;">28</td>
+<td style="text-align: left;">25–31</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pseudopalabras frente a palabras, trisílabas (2.º y 3.º)</td>
+<td style="text-align: left;">retraso</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: left;">24–45</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Pseudopalabras frente a palabras, trisílabas (2.º y 3.º)</td>
+<td style="text-align: left;">alteración</td>
+<td style="text-align: right;">81</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: left;">26–47</td>
 </tr>
 </tbody>
 </table>
@@ -1538,22 +1831,28 @@ Tabla&nbsp;17.4: Porcentaje de niños con baja comprensión lectora uno o dos cu
 </figure>
 </div>
 </div>
-<p>La gradación es clara en los tres pares. Tienen baja comprensión después alrededor del 24 % de los niños sin dificultad, del 34 al 39 % de los que tienen un retraso y del 42 al 46 % de los que tienen una alteración. Es lo que predice la guía de diagnóstico: la alteración indica mayor gravedad. La diferencia entre retraso y alteración es moderada; sirve para graduar la gravedad, no para un diagnóstico por sí sola.</p>
+<ul>
+<li><strong>Estar bajo para la edad avisa en las bisílabas.</strong> Tiene baja comprensión después alrededor del 24 % de los niños sin dificultad, frente al 42–58 % de los que tienen una alteración y al 33–48 % de los que tienen un retraso (en este grupo, la diferencia no es clara en uno de los cuatro pares).</li>
+<li><strong>Separar retraso y alteración, no está demostrado.</strong> La alteración sale algo peor en los cinco pares, pero los pares comparten niños y los intervalos se solapan en todos.</li>
+<li><strong>En las trisílabas</strong> ni siquiera la diferencia con los niños sin dificultad es clara.</li>
+</ul>
+<p>La distinción describe cómo falla el niño y es útil para orientar qué trabajar. Con estos datos no debe usarse para graduar la gravedad.</p>
 </section>
 <section id="cautelas" class="level2">
 <h2 class="anchored" data-anchor-id="cautelas">Cautelas</h2>
 <ul>
-<li><strong>Los momentos combinan cohortes distintas.</strong> De 7 años en adelante, la referencia es sobre todo la cohorte 2010.</li>
-<li><strong>Error de medida.</strong> La puntuación que sirve de nivel lector también tiene error. Un niño que puntúa bajo por azar en la tarea de referencia queda comparado con un nivel más bajo que el suyo real. Con una sola tarea de referencia, la clasificación cerca del corte es inestable. Conviene confirmar la alteración en dos momentos.</li>
-<li><strong>Limpieza.</strong> Se excluyeron las sesiones de 2021/22 (948–950, pendientes de revisar) y los valores por encima de P99 + 3 DT de su momento. También se excluyeron los grupos cuya mediana no encaja con la de los momentos vecinos: 4 grupos, los dos de la cohorte 2011 a 8.2. Allí la mediana de palabras trisílabas es muy baja (21,5 aciertos por minuto, frente a unos 46 en los momentos vecinos) y la de pseudopalabras trisílabas, muy alta (NA, frente a unos 22). Es la sesión 905 (2019/20), que ya tenía tiempos anómalos en EDICOLE. En ella, el código 1932 (palabras trisílabas) registra 23 aciertos, 13 errores y casi 5 minutos de mediana: no puede ser una lista de 12 palabras. En cambio, el 1935 (pseudopalabras) tiene el perfil de una lista de palabras. Probablemente los códigos están cruzados o mal asignados en esa sesión (<strong>incidencia nueva</strong>; revisar con el ingeniero y, mientras tanto, no usar la sesión 905 para estas tareas).</li>
-<li><strong>Velocidad en texto.</strong> Queda fuera: mezcla versiones con escalas distintas. Su baremo en palabras por minuto está en la <a href="./fichas/VEL.html">ficha de velocidad</a>.</li>
+<li><strong>Los momentos combinan cohortes distintas.</strong> Con las listas de 1.º a 3.º, desde la mitad de 2.º la referencia es sobre todo la cohorte 2010. El punto de mitad de 1.º sale de otras cohortes (2011 y 2013) y falta el final de 1.º: los equivalentes entre 20 y 40 palabras por minuto son una interpolación larga.</li>
+<li><strong>Error de medida.</strong> La puntuación que sirve de nivel lector también tiene error. Un niño que puntúa bajo por azar en la tarea de referencia queda comparado con un nivel más bajo que el suyo real. Conviene confirmar la alteración en dos momentos.</li>
+<li><strong>Listas cortas.</strong> Cada lista tiene 12 palabras; unos segundos cambian bastante la puntuación.</li>
+<li><strong>Limpieza.</strong> Se aplican las marcas de la base 1.5 y se quitan los valores por encima de P99 + 3 DT de su prueba y momento (18 de unas 43.000 evaluaciones).</li>
+<li><strong>Velocidad en texto.</strong> Su baremo en palabras por minuto está en la <a href="./fichas/VEL.html">ficha de velocidad</a>.</li>
 </ul>
 </section>
 <section id="cómo-usarlo-en-el-cuadro-de-síntesis-de-la-dis-esp" class="level2">
 <h2 class="anchored" data-anchor-id="cómo-usarlo-en-el-cuadro-de-síntesis-de-la-dis-esp">Cómo usarlo en el cuadro de síntesis de la DIS-ESP</h2>
 <ol type="1">
-<li>En la fila «Criterio de desviación: nivel lector», tomar como nivel lector la puntuación del niño en palabras bisílabas (o, para la ruta visual, en pseudopalabras).</li>
-<li>Buscar en la tabla del par correspondiente el P16 para ese nivel. Si la otra tarea queda por debajo, es una alteración (✗); si no, el mecanismo funciona como en lectores de su nivel (✓).</li>
+<li>En la fila «Criterio de desviación: nivel lector», tomar como nivel lector la puntuación del niño en palabras bisílabas (o, para la ruta visual, en pseudopalabras). La batería usa las listas 1931 y 1934: corresponde la segunda tabla.</li>
+<li>Buscar el P16 para ese nivel. Si la otra tarea queda en ese valor o por debajo, es una alteración (✗); si no, el mecanismo funciona como en lectores de su nivel (✓).</li>
 <li>Si el corte declarado es otro (por ejemplo, el P10), usar esa columna.</li>
 </ol>
 
