@@ -1100,7 +1100,7 @@ Tabla&nbsp;9.1: Tareas de clase A: familia, edades, muestra y fiabilidad disponi
 <td style="text-align: left;">7–10</td>
 <td style="text-align: right;"></td>
 <td style="text-align: right;">6</td>
-<td style="text-align: right;">1.559</td>
+<td style="text-align: right;">1559</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">.67</td>
 </tr>
@@ -1325,16 +1325,6 @@ Tabla&nbsp;9.1: Tareas de clase A: familia, edades, muestra y fiabilidad disponi
 <td style="text-align: left;">.50</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Supresión de la sílaba «ja»</td>
-<td style="text-align: left;">Precisión</td>
-<td style="text-align: left;">6</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">3</td>
-<td style="text-align: right;">917</td>
-<td style="text-align: left;">.93</td>
-<td style="text-align: left;">—</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;">Supresión de la sílaba final</td>
 <td style="text-align: left;">Precisión</td>
 <td style="text-align: left;">4</td>
@@ -1344,7 +1334,7 @@ Tabla&nbsp;9.1: Tareas de clase A: familia, edades, muestra y fiabilidad disponi
 <td style="text-align: left;">.93</td>
 <td style="text-align: left;">—</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">Supresión de la sílaba inicial</td>
 <td style="text-align: left;">Precisión</td>
 <td style="text-align: left;">4–5</td>
@@ -1353,6 +1343,16 @@ Tabla&nbsp;9.1: Tareas de clase A: familia, edades, muestra y fiabilidad disponi
 <td style="text-align: right;">904</td>
 <td style="text-align: left;">.92</td>
 <td style="text-align: left;">.43</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Supresión de la sílaba «ja»</td>
+<td style="text-align: left;">Precisión</td>
+<td style="text-align: left;">6</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">917</td>
+<td style="text-align: left;">.93</td>
+<td style="text-align: left;">—</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Supresión de sílabas (todas las posiciones)</td>
@@ -1527,7 +1527,7 @@ Figura&nbsp;9.1: Estabilidad mediana entre dos aplicaciones de la misma tarea se
 </section>
 <section id="estructura-de-las-habilidades" class="level2">
 <h2 class="anchored" data-anchor-id="estructura-de-las-habilidades">6.3 Estructura de las habilidades</h2>
-<p><strong>Lo que hay.</strong> Un análisis exploratorio de redes por edad (modelos gráficos gaussianos) muestra cómo se organizan las tareas a los 4, 5, 6 y 7 años y cómo se densifica la red al aprender a leer (ver <a href="./agrupacion.html">Cómo se agrupan las tareas</a>).</p>
+<p><strong>Lo que hay.</strong> Un análisis exploratorio de redes por edad (modelos gráficos gaussianos) muestra cómo se organizan las tareas a cada edad. No permite decir si las habilidades se integran más con la edad, porque las tareas cambian de una edad a otra (ver la corrección en <a href="./agrupacion.html">Cómo se agrupan las tareas</a>).</p>
 <p><strong>Análisis factorial confirmatorio por edad (02/11/2026).</strong> Con <code>cap6_estructura_cfa_v1.R</code> se ajustaron, en cada edad de 4 a 8 años, tres modelos con las tareas de clase A del <strong>seguimiento trimestral</strong> (sin las evaluaciones en papel ni en tabletas): un factor general, los factores esperados del manual con al menos dos indicadores (M2: conciencia fonológica, conocimiento alfabético, exactitud de decodificación y fluidez; comprensión y vocabulario no llegaron a dos indicadores) y el mismo modelo con exactitud y fluidez unidas. Los indicadores son puntuaciones normales dentro de cohorte y sesión, promediadas por niño en el curso (lavaan, MLR con información completa).</p>
 <div class="cell">
 <div id="tbl-cfa" class="cell quarto-float quarto-figure quarto-figure-center anchored">

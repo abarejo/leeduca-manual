@@ -1265,6 +1265,25 @@ Tabla&nbsp;12.1: Resumen del análisis factorial exploratorio por edad.
 <section id="redes-de-tareas" class="level2">
 <h2 class="anchored" data-anchor-id="redes-de-tareas">Redes de tareas</h2>
 <p>El análisis factorial supone que detrás de las tareas hay unas pocas habilidades latentes. El <strong>análisis de redes</strong> parte de otra idea: las habilidades se apoyan unas en otras y forman un sistema. Lo que se estima es la red de <strong>correlaciones parciales</strong> entre tareas, es decir, cuánto se relacionan dos tareas descontando todas las demás. Técnicamente es un <strong>modelo gráfico gaussiano</strong> regularizado (EBICglasso). Las agrupaciones de la red (comunidades) se pueden comparar con los factores, como en el análisis exploratorio de grafos (EGA).</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Corrección del 29/12/2026: la densidad de estas redes no se puede comparar entre edades
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Hasta ahora este apartado decía que «la red se densifica con la edad» y lo leía como una señal de que las habilidades se integran al aprender a leer. <strong>Estos datos no permiten afirmarlo:</strong></p>
+<ul>
+<li><strong>Cada edad tiene tareas, número de niños y varianza explicada distintos</strong>, y la densidad depende de las tres cosas. En una simulación con la misma estructura a todas las edades, la densidad también sube, de 0,20 a los 4 años a 0,56 a los 8, solo por esas diferencias.</li>
+<li><strong>A los 8 años la red está casi sin regularizar</strong> (la penalización elegida es la mínima posible). De ahí salen su densidad de 0,88 y sus 46 aristas negativas.</li>
+<li><strong>A los 6 y a los 8 años hay tareas casi redundantes</strong>, y eso vuelve inestables las correlaciones parciales.</li>
+</ul>
+<p>Además, las redes son de octubre de 2026 y no se han rehecho con la base actual, mientras que los factores sí. Por eso el acuerdo entre ambos (ARI) es orientativo. Las figuras y la tabla se conservan como exploración. La pregunta se contestará con las mismas tareas y los mismos niños en un estudio propio.</p>
+</div>
+</div>
 <div class="cell">
 <div id="tbl-redes" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -1374,15 +1393,14 @@ Tabla&nbsp;12.2: Redes de tareas por edad: aristas, comunidades y acuerdo con lo
 </div>
 </div>
 </div>
-<p><strong>Qué añade la red a los factores:</strong></p>
+<p><strong>Qué añade la red a los factores</strong> (lectura exploratoria):</p>
 <ul>
-<li><strong>Las comunidades coinciden en lo esencial con los factores</strong> (ARI de 0,45 a 0,73). Que dos métodos con supuestos distintos lleguen a agrupaciones parecidas da más confianza en ellas.</li>
-<li><strong>La red se densifica con la edad.</strong> La densidad pasa de 0,19 a los 4 años a 0,88 a los 8: las habilidades se integran a medida que se aprende a leer. Es lo que predice el modelo de mutualismo del desarrollo cognitivo.</li>
+<li><strong>Las comunidades se parecen a los factores, aunque no son iguales</strong> (ARI de 0,45 a 0,73). Hay que repetir la comparación con las redes y los factores calculados sobre los mismos datos.</li>
 <li><strong>La denominación rápida es una comunidad propia a todas las edades.</strong> A los 4 y 5 años se une al resto de la red por la conciencia fonológica y el lenguaje oral. Desde los 6 años se une casi solo a la lectura, y apenas a la conciencia fonológica. Es lo esperable si la denominación rápida se relaciona sobre todo con la fluidez lectora.</li>
 <li><strong>Tareas puente.</strong> Algunas tareas conectan comunidades distintas: a los 5 años, la identificación y la supresión de fonemas; a los 6, el conocimiento de las letras y la supresión de fonemas. Son candidatas naturales para las puntuaciones compuestas y para la intervención.</li>
 <li><strong>Aristas negativas fuertes</strong> (por ejemplo, entre las dos lecturas del mismo texto a los 6 años) indican tareas casi redundantes o medidas que se solapan. Es una señal para revisar, no una relación real.</li>
 </ul>
-<p><strong>Cautelas.</strong> Como el análisis factorial, combina cohortes por pares, así que es exploratorio. Falta comprobar la estabilidad de las aristas (bootstrap) con los datos por niño. Ese análisis y los modelos de red longitudinales (cómo cambia la red de un curso al siguiente) son un estudio metodológico propio: ver la <a href="./agenda.html">Agenda de investigación</a>.</p>
+<p><strong>Cautelas.</strong> Como el análisis factorial, combina cohortes por pares, así que es exploratorio. Falta comprobar la estabilidad de las aristas (bootstrap) con los datos por niño: hasta entonces, ninguna arista suelta debe interpretarse. Ese análisis y los modelos de red longitudinales (cómo cambia la red de un curso al siguiente) son un estudio metodológico propio: ver la <a href="./agenda.html">Agenda de investigación</a>.</p>
 
 
 </section>

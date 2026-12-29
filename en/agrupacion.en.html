@@ -1228,6 +1228,25 @@ Table&nbsp;10.1: Summary of the exploratory factor analysis by age.
 <section id="task-networks" class="level2">
 <h2 class="anchored" data-anchor-id="task-networks">Task networks</h2>
 <p>Factor analysis assumes that behind the tasks there are a few latent skills. <strong>Network analysis</strong> starts from a different idea: skills support one another and form a system. What is estimated is the network of <strong>partial correlations</strong> between tasks, that is, how much two tasks are related after removing all the others. Technically it is a regularized <strong>Gaussian graphical model</strong> (EBICglasso). The network’s groupings (communities) can be compared with the factors, as in exploratory graph analysis (EGA).</p>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Correction of December 29, 2026: the density of these networks cannot be compared across ages
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Until now this section stated that “the network becomes denser with age” and read this as a sign that skills become integrated as children learn to read. <strong>These data do not support that claim:</strong></p>
+<ul>
+<li><strong>Each age has different tasks, numbers of children and explained variance</strong>, and density depends on all three. In a simulation with the same structure at every age, density also rises, from 0.20 at age 4 to 0.56 at age 8, because of those differences alone.</li>
+<li><strong>At age 8 the network is almost unregularized</strong> (the selected penalty is the smallest one available). This explains its density of 0.88 and its 46 negative edges.</li>
+<li><strong>At ages 6 and 8 some tasks are almost redundant</strong>, which makes partial correlations unstable.</li>
+</ul>
+<p>In addition, the networks date from October 2026 and have not been recomputed with the current database, whereas the factors have. The agreement between them (ARI) is therefore only indicative. The figures and the table are kept as an exploration. The question will be addressed with the same tasks and the same children in a dedicated study.</p>
+</div>
+</div>
 <div class="cell">
 <div id="tbl-redes" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -1337,15 +1356,14 @@ Table&nbsp;10.2: Task networks by age: edges, communities and agreement with the
 </div>
 </div>
 </div>
-<p><strong>What the network adds to the factors:</strong></p>
+<p><strong>What the network adds to the factors</strong> (exploratory reading):</p>
 <ul>
-<li><strong>Communities largely coincide with the factors</strong> (ARI from 0.45 to 0.73). That two methods with different assumptions reach similar groupings gives more confidence in them.</li>
-<li><strong>The network becomes denser with age.</strong> Density goes from 0.19 at age 4 to 0.88 at age 8: skills become integrated as children learn to read. This is what the mutualism model of cognitive development predicts.</li>
+<li><strong>Communities resemble the factors, but are not identical</strong> (ARI from 0.45 to 0.73). The comparison must be repeated with networks and factors computed on the same data.</li>
 <li><strong>Rapid naming is a community of its own at all ages.</strong> At ages 4 and 5 it connects to the rest of the network through phonological awareness and oral language. From age 6 it connects almost only to reading, and barely to phonological awareness. This is to be expected if rapid naming is related mainly to reading fluency.</li>
 <li><strong>Bridge tasks.</strong> Some tasks connect different communities: at age 5, phoneme identification and deletion; at age 6, letter knowledge and phoneme deletion. They are natural candidates for composite scores and for intervention.</li>
 <li><strong>Strong negative edges</strong> (for example, between the two readings of the same text at age 6) indicate nearly redundant tasks or overlapping measures. It is a signal for review, not a real relation.</li>
 </ul>
-<p><strong>Caveats.</strong> Like the factor analysis, it combines cohorts pairwise, so it is exploratory. The stability of the edges still needs to be checked (bootstrap) with child-level data. That analysis and longitudinal network models (how the network changes from one school year to the next) are a methodological study in their own right: see the <a href="https://abarejo.github.io/leeduca-manual/agenda.html">Research agenda</a> (<em>in Spanish</em>).</p>
+<p><strong>Caveats.</strong> Like the factor analysis, it combines cohorts pairwise, so it is exploratory. The stability of the edges still needs to be checked (bootstrap) with child-level data; until then, no single edge should be interpreted. That analysis and longitudinal network models (how the network changes from one school year to the next) are a methodological study in their own right: see the <a href="https://abarejo.github.io/leeduca-manual/agenda.html">Research agenda</a> (<em>in Spanish</em>).</p>
 
 
 </section>
