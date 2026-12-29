@@ -20,6 +20,8 @@ tabla(r, c("Tarea", "Curso (edad)", "% ≤ p16 con baremo por curso", "% reclasi
 
 **Resultado.** Con un baremo por curso, en el primer trimestre se marca a más niños de los esperados (hasta un 19–27 % entre los 5 y los 7 años) y en el último a menos (6–9 %). Dentro de un mismo curso, los niños avanzan entre 0,6 y 0,9 DT de los 5 a los 7 años, y solo 0,3–0,4 a los 8.
 
+**Comprobación con la base 1.5 (29/12/2026).** En 1.º, la tabla y la figura juntan listas de palabras distintas. Con una sola lista en los tres trimestres (la 71), el problema es mayor: un baremo por curso marca al 31 % de los niños en el primer trimestre y al 7 % en el último, y el avance dentro del curso es de 1 DT. En 2.º, con la lista 1931, son el 20 % y el 8 %. La propuesta no cambia. La tabla y la figura se reharán con la base 1.5.
+
 **Propuesta [D].** Baremar por curso y trimestre al menos hasta los 7 años. A partir de los 8 años un baremo por curso es aceptable.
 
 Script: `analisis` → `baremo_trimestre_vs_curso.R` (en el PC del proyecto). Tablas: `datos/agregados/GEN_trimestre/`.
