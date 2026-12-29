@@ -80,7 +80,7 @@ La misma lógica fija el lenguaje del informe según la edad:
 
 ## Cuánto anticipan los precursores
 
-Con los precursores de 5 años (conciencia fonológica, letras y denominación rápida) se predice la dificultad persistente con un área bajo la curva de .83, validada dejando cada cohorte fuera (base 1.4, cohortes 2010–2012). A los 4 años es de .67, y con los dos cursos juntos, .82. Pesan sobre todo las letras y la conciencia fonológica; la denominación rápida aporta poco a los 5 años.
+Con los precursores de 5 años (conciencia fonológica, letras y denominación rápida) se predice la dificultad persistente con un área bajo la curva de .83, validada dejando cada cohorte fuera (base 1.6, cohortes 2010–2012). A los 4 años es de .72, y con los dos cursos juntos, .83. Pesan sobre todo las letras y la conciencia fonológica; la denominación rápida aporta poco a los 5 años.
 
 A los 4 años los precursores sirven para **vigilar**, no para **cribar**. A los 5 años ya permiten priorizar apoyos, siempre como riesgo y no como diagnóstico. Los detalles están en las fichas de cada tarea y en el artículo de predicción en preparación.
 
@@ -143,7 +143,7 @@ La plataforma y este manual recogen esa lógica: evaluación universal y repetid
 
 ### Dónde encaja la plataforma
 
-- **Precisión comparable.** El modelo de 5 años (AUC .82, validado dejando cada cohorte fuera) está en el rango de los cribados publicados en español.
+- **Precisión comparable.** El modelo de 5 años (AUC .83, validado dejando cada cohorte fuera) está en el rango de los cribados publicados en español.
 - **El seguimiento ya está hecho.** Tres evaluaciones por curso equivalen a la segunda fase o al seguimiento del progreso que la literatura recomienda. Ningún cribado publicado en español tiene ese seguimiento a esta escala.
 - **Un procedimiento en dos puertas.** El esquema y su justificación están en [El embudo de dos puertas](avances.qmd#sec-embudo).
 - **Estudio propuesto.** Simular con los datos de la plataforma un cribado en dos fases: una primera con letras y conciencia fonológica, y una segunda con la tarea menos correlacionada (por ejemplo, el RAN o la evolución entre trimestres). Calcular la sensibilidad y la especificidad frente a la dificultad persistente y frente a Woodcock-Muñoz.
