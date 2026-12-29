@@ -13,18 +13,19 @@ source(file.path(raiz_libro(), "R", "vel_tablas.R"))
 **Estado:** ficha piloto, rehecha entera el 23/12/2026 con la **base LEEDUCA 1.4** (cohortes 2010–2015). Cambian los baremos del texto en voz alta: las formas A y B están ahora en la misma escala. La referencia sigue siendo el grupo SIN Preleo y al lado se da el dato de todos los niños. Las tablas se leen directamente de `datos/agregados/VEL*`.
 :::
 
-**Palabras correctas por minuto (ppm)** es una unidad que entienden maestros y familias, y se puede calcular para todas las tareas de lectura de la plataforma. En el grupo SIN, la mediana del texto en voz alta pasa de 43 ppm al final de 1.º a 87 al final de 2.º y 93 a mitad de 3.º. Con palabras aisladas, de 35 a 69 ppm entre el final de 1.º y el de 3.º.
+**Palabras correctas por minuto (ppm)** es una unidad que entienden maestros y familias, y se puede calcular para todas las tareas de lectura de la plataforma. En el grupo SIN, la mediana del texto en voz alta pasa de 43 ppm al final de 1.º a 87 al final de 2.º y 93 a mitad de 3.º. Con palabras aisladas, de 42 a 69 ppm entre el principio de 2.º y el final de 3.º, con la misma lista.
 
 **¿Eres docente o familia?** Empieza por [La velocidad lectora, explicada en sencillo](#sec-vel-sencillo).
 
-Cuatro advertencias antes de usarlo:
+Cinco advertencias antes de usarlo:
 
+- **La lista de palabras cambia de 1.º a 2.º.** La de 1.º tiene palabras más fáciles (*vida, casa, mano*). Un niño solo se puede comparar consigo mismo, o con el baremo, si la lista es la misma (§ 1).
 - **El progreso se mira en un curso, no en un trimestre.** La ganancia de un trimestre queda por debajo del error de medida, y en el texto depende además de qué forma se leyó (§ 3 y § 4 ter).
 - **Datos desde 2020/21.** Los tiempos de EDICOLE desde ese curso son poco fiables: el mismo niño, el mismo trimestre, da resultados muy distintos en las formas A y B (r = .36–.60, frente a .81–.92 hasta 2018/19). No se analizan.
 - **Lectura para comprender.** Sus formas A y B no están equiparadas: la B da entre 4 y 12 ppm más.
 - **Lectura y comprensión.** La velocidad y la comprensión de EDICOLE se relacionan poco (ρ = .12–.33).
 
-Todo sale de un solo script, `construccion/manual/vel/ficha_velocidad_base14_v1.R` (repositorio de datos del grupo), que comprueba que los baremos del texto coinciden con los de la base.
+Todo sale de un solo script, `construccion/manual/vel/ficha_velocidad_base14_v2.R` (repositorio de datos del grupo), que comprueba que los baremos del texto coinciden con los de la base.
 
 ## 0. Marco teórico: de la velocidad a la comprensión
 
@@ -51,13 +52,32 @@ El número de palabras de cada texto se ha tomado del material de la actividad e
 
 | Medida | Códigos | Material | Cálculo de ppm | Momentos |
 | --- | --- | --- | --- | --- |
-| Palabras aisladas | 71 (5 años); 73 y 1931 | Lista de 12 bisílabas | aciertos × 60 / tiempo | 5.2–8.3 |
-| Pseudopalabras | 72; 74 y 1934 | Lista de 12 bisílabas | aciertos × 60 / tiempo | 5.2–8.3 |
+| Palabras aisladas | 71 hasta 6.3; 1931 desde 7.1 | 12 bisílabas | aciertos × 60 / tiempo | 5.2–8.3 |
+| Pseudopalabras | 72 hasta 6.3; 1934 desde 7.1 | 12 bisílabas | aciertos × 60 / tiempo | 5.2–8.3 |
 | Texto en voz alta (EDICOLE) | A: 2034, 10740, 4099 · B: 2035, 10737, 3979 | A: 68 palabras en 11 líneas · B: 62 en 9 | palabras × (líneas correctas / líneas) × 60 / tiempo | 6.2–8.2 |
 | Lectura para comprender (EDICOLE) | A: 2044, 10741, 4098 · B: 2045, 10738, 3981 | Los mismos textos; el niño pulsa al terminar | palabras × 60 / tiempo | 6.2–8.2 |
 | Texto continuo con límite de 60 s | 1090 | 157 palabras en 60 segmentos | segmentos × 157/60 × 60 / tiempo | 5.3, 6.2, 7.3, 8.3 |
 
 En el texto en voz alta, la ppm de la forma B se pasa a la escala de la A (medida `ppm_eq` de la base 1.4, § 3). En la lectura para comprender, no.
+
+**Tres listas que no se mezclan.** En 1.º se usaron tres listas de palabras, cada una con sus pseudopalabras:
+
+| Lista | Palabras | Cómo se presentan | Cuándo |
+| --- | --- | --- | --- |
+| 71 (pseudopalabras: 72) | muy frecuentes: *vida, casa, ojos, mano…* | de una en una | 3.º de Infantil y 1.º |
+| 73 (pseudopalabras: 74) | algo más difíciles: *playa, nube, ratón, hierba…* | de una en una | solo en 1.º, 2.º y 3.er trimestre |
+| 1931 (pseudopalabras: 1934) | las mismas que la 73 | las doce a la vez, en lista | desde 2.º; en algunas cohortes, ya en 1.º |
+
+Los mismos niños, el mismo día, leen unas 7 palabras menos por minuto en la 73 que en la 71 (y unas 5 pseudopalabras menos en la 74 que en la 72). Por eso cada una tiene su baremo:
+
+```{r}
+#| echo: false
+vel_listas()
+```
+
+El grupo SIN de la 1931 a 6.2 es casi todo de otra cohorte (2013), así que su diferencia con la 73 no se debe solo a la forma de presentarla.
+
+**Corrección del 29/12/2026.** Hasta ese día la ficha juntaba las tres listas en 1.º. El baremo de palabras de final de 1.º salía 5 ppm más bajo de lo que corresponde a la lista 71 (mediana de 35 en lugar de 40). El texto en voz alta y la lectura para comprender no cambian.
 
 Comprensión: aciertos en las preguntas de EDICOLE (A: 2041, 10742, 4097; B: 2042, 10739, 3983).
 
@@ -88,13 +108,13 @@ Solo cuentan los grupos (medida, momento y cohorte) con 20 niños o más. La tab
 - **«Todos los niños» no es otra población de referencia.** Suma cohortes y colegios con y sin Preleo sin ajustar por nada. Sirve para ver si el baremo se sostiene con más niños, no para medir el efecto de Preleo.
 - **Cambio de criterio.** El borrador descartaba los textos desde 2018/19. Con la base depurada, en voz alta las formas A y B siguen de acuerdo en 2018/19 (r = .81–.92), así que ese curso entra. En 2019/20 solo se leyó la forma A: no se puede hacer esa comprobación, pero las medianas (72 ppm a mitad de 2.º y 92 a mitad de 3.º) son las esperables, y también entra.
 
-**Depuración.** Se descartan las velocidades con una marca de tiempo no fiable en la base y las que no tienen tiempo: 4.667 aplicaciones de texto en voz alta, 4.037 de lectura para comprender y 4.300 de listas (hoja `0_Limpieza`).
+**Depuración.** Se descartan las velocidades con una marca de tiempo no fiable en la base y las que no tienen tiempo: 4.667 aplicaciones de texto en voz alta, 4.037 de lectura para comprender y 888 de listas (hoja `0_Limpieza`). Dos listas de 1.º de la cohorte 2010 (71 y 72) estuvieron descartadas hasta el 29/12/2026 por no parecerse a otras evaluaciones. En la base actual sí se parecen (ρ de .73 a .93), y vuelven a entrar.
 
 ## 2. Crecimiento y baremo en palabras por minuto
 
-La velocidad crece deprisa en 1.º y 2.º y se frena en 3.º. Leer un texto con sentido es entre 1,2 y 1,6 veces más rápido que leer palabras sueltas, y estas se leen siempre más deprisa que las pseudopalabras.
+La velocidad crece deprisa en 1.º y 2.º y se frena en 3.º. Leer un texto con sentido es entre 1,1 y 1,6 veces más rápido que leer palabras sueltas, y estas se leen siempre más deprisa que las pseudopalabras.
 
-**Cómo leer esta gráfica.** Cada panel es una medida. La línea continua une al niño de en medio del grupo SIN en cada trimestre; la banda recoge a la mitad central de ese grupo. La línea discontinua es el niño de en medio cuando se cuentan todos. Si las dos líneas van juntas, el baremo cambia poco al añadir más niños.
+**Cómo leer esta gráfica.** Cada panel es una medida. La línea continua une al niño de en medio del grupo SIN en cada trimestre; la banda recoge a la mitad central de ese grupo. La línea discontinua es el niño de en medio cuando se cuentan todos. Si las dos líneas van juntas, el baremo cambia poco al añadir más niños. En palabras y pseudopalabras la línea se corta entre 1.º y 2.º porque cambia la lista: la de 2.º es más difícil, así que el escalón no es un retroceso.
 
 ![Crecimiento de la velocidad lectora en palabras por minuto (base 1.4).](../figuras/Ficha_VEL_F1_crecimiento_ppm_R.png){#fig-ficha-vel-f1-crecimiento-ppm-r}
 
@@ -217,7 +237,7 @@ vel_retest()
 ```
 
 - **La lectura en voz alta es más estable que la lectura para comprender.** Esta depende de cuándo pulsa el niño y mezcla formas sin equiparar.
-- **Por qué se usan todos los niños.** La fiabilidad no necesita grupo de referencia, siempre que salga parecida con y sin Preleo. Se comprobó en los pares de trimestres con las dos condiciones: en listas y texto en voz alta, las r difieren en .10 como mucho. La excepción es la lectura para comprender entre el final de 1.º y el principio de 2.º, donde r cambia mucho de un grupo a otro; ese dato no se debe usar solo.
+- **Por qué se usan todos los niños.** La fiabilidad no necesita grupo de referencia, siempre que salga parecida con y sin Preleo. Se comprobó en los pares de trimestres con las dos condiciones: en listas y texto en voz alta, las r difieren en .11 como mucho. La excepción es la lectura para comprender entre el final de 1.º y el principio de 2.º, donde r cambia mucho de un grupo a otro; ese dato no se debe usar solo.
 - **Ya no hay sesiones anómalas en 2019/20.** El borrador avisaba de tiempos imposibles en la cohorte 2011 a mitad de 3.º. Con los datos originales de la plataforma, su mediana es de 92 ppm, parecida a la de la cohorte 2010: el fallo venía de las matrices antiguas, no de la prueba.
 
 ## 4. Validez
@@ -256,7 +276,7 @@ vel_literatura()
 - **En voz alta coincidimos con el metaanálisis en los tres cursos.** Comparando medias, vamos 3 o 4 ppm por debajo en 1.º y 2.º y unas 8 por encima en 3.º. La ventaja de 20 ppm en 3.º que daba el borrador se debía, sobre todo, a no haber igualado las dos formas.
 - **Tres cautelas.** Nuestro dato de 3.º del grupo SIN es de una sola cohorte; el texto es corto (62–68 palabras) y sencillo; y nuestra ppm cuenta líneas correctas, no palabras correctas.
 - **La lectura para comprender no se compara.** Es la segunda lectura del mismo texto (§ 1), y el metaanálisis recoge primeras lecturas.
-- **El corte de PROLEC-R señala a muchos más niños en otoño que en junio.** Su índice principal divide los aciertos entre el tiempo, como nuestra ppm, y marca dificultad por debajo de la media menos 1 DT, con un solo corte por curso [@cuetos2007prolecr]. En palabras de 1.º, por debajo de ese corte queda el 40 % de nuestros niños de referencia en el primer trimestre, el 23 % en el segundo y el 13 % en el tercero. En 2.º son el 28, el 21 y el 11 %, y en pseudopalabras el patrón es el mismo. No dice cuántos niños clasifica mal PROLEC-R: las listas son distintas (40 palabras de longitud variable frente a 12 bisílabas) y el análisis es exploratorio. *Corregido el 29/12/2026: antes se comparaba con sus categorías de velocidad, que son solo tiempo y no descuentan los errores.*
+- **El corte de PROLEC-R señala a muchos más niños en otoño que en junio.** Su índice principal divide los aciertos entre el tiempo, como nuestra ppm, y marca dificultad por debajo de la media menos 1 DT, con un solo corte por curso [@cuetos2007prolecr]. En palabras de 1.º, por debajo de ese corte queda el 40 % de nuestros niños de referencia en el primer trimestre, el 16 % en el segundo y el 8 % en el tercero. En 2.º son el 27, el 21 y el 11 %, y en pseudopalabras el patrón es el mismo. No dice cuántos niños clasifica mal PROLEC-R: las listas son distintas (40 palabras de longitud variable frente a 12 bisílabas) y el análisis es exploratorio. *Corregido el 29/12/2026: antes se comparaba con sus categorías de velocidad, que son solo tiempo y no descuentan los errores.*
 - **El original de EDICOLE es una prueba de lectura silenciosa** y de aplicación colectiva, según el material de la carpeta de pruebas. En la plataforma, el mismo texto se lee dos veces con instrucciones distintas (rápido y para comprender). Queda confirmar con el ingeniero si la segunda lectura es en silencio.
 
 Lo más relevante para publicar: Ripoll et al. (2020) señalan como «gran carencia» la escasez de datos de velocidad referidos a un trimestre concreto, y encuentran diferencias entre trimestres en 1.º y 2.º. LEEDUCA tiene tres mediciones por curso, con N de cientos por momento. Un baremo de ppm por trimestre de 1.º a 3.º cubre exactamente ese hueco.
@@ -278,7 +298,7 @@ Hay dos preguntas distintas.
 vel_12meses()
 ```
 
-De 1.º a 2.º, un niño gana de media 34–38 ppm en voz alta; de 2.º a 3.º, 24–26. En listas, la ganancia del final de un curso al final del siguiente también cae a la mitad (en palabras, de 22 a 12 ppm). La ganancia es parecida con y sin Preleo (4,3 ppm de diferencia como mucho).
+De 1.º a 2.º, un niño gana de media 34–38 ppm en voz alta; de 2.º a 3.º, 24–26. En listas solo se puede calcular de 2.º a 3.º, porque de 1.º a 2.º cambian las palabras: en palabras aisladas, 18 ppm desde el principio de 2.º y 12 desde el final. La ganancia es parecida con y sin Preleo (4,3 ppm de diferencia como mucho).
 
 **¿Y en un trimestre?** En texto en voz alta, la media es de unas 11 ppm, pero **esa cifra no se puede usar para un niño ni para una sesión**: va de 2 a 22 según la sesión. La razón principal es la forma. Con las dos formas ya equiparadas:
 
@@ -311,7 +331,7 @@ El adulto lee 183 palabras por minuto en voz alta, así que tarda 5 minutos y me
 
 Falta saber cuántas palabras lee un niño al día en clase. Se puede medir contando las de los materiales de una semana en dos o tres aulas. Y es una estimación, no un diagnóstico: los textos son cortos y fáciles; en los largos aparece la fatiga, y comprender añade tiempo.
 
-**¿Se ve el progreso de un niño en un trimestre? Casi nunca.** En texto en voz alta gana unas 11 ppm de media y hacen falta unas 25 para distinguirlo del error de medida al 90 %. En palabras aisladas, 7 frente a 15. **En un curso, a veces:** de 1.º a 2.º, la ganancia media (34–38 ppm) sí supera el umbral; de 2.º a 3.º (24–26) queda justo en el límite. Para el informe:
+**¿Se ve el progreso de un niño en un trimestre? Casi nunca.** En texto en voz alta gana unas 11 ppm de media y hacen falta unas 25 para distinguirlo del error de medida al 90 %. En palabras aisladas, 8 frente a 15. **En un curso, a veces:** de 1.º a 2.º, la ganancia media (34–38 ppm) sí supera el umbral; de 2.º a 3.º (24–26) queda justo en el límite. Para el informe:
 
 - dar la tendencia con tres o más mediciones, no la diferencia entre dos;
 - marcar como cambio solo lo que se aleja de la ganancia esperada más que el umbral;
@@ -344,7 +364,7 @@ vel_descriptivos()
 Todos los momentos, con P10, P90 y curtosis, en la hoja `2_Descriptivos_SIN`. «% lee 0»: ninguna palabra (o línea) bien.
 
 - **Efecto suelo a los 5 años.** Entre un 27 y un 41 % no lee ninguna palabra o pseudopalabra. El P16 vale 0 y no se puede usar como corte; el corte útil es «lee 0 palabras» (ver validez).
-- **Sin efecto techo en la velocidad, pero sí en la exactitud.** Al final de 2.º, el 85 % lee bien las 12 palabras, y al final de 3.º, el 93 %. A partir de ahí, la lista distingue a los niños casi solo por el tiempo. Es el argumento para usar ppm y no aciertos.
+- **Sin efecto techo en la velocidad, pero sí en la exactitud.** Al final de 2.º, el 84 % lee bien las 12 palabras, y al final de 3.º, el 93 %. A partir de ahí, la lista distingue a los niños casi solo por el tiempo. Es el argumento para usar ppm y no aciertos.
 - **Aclarado: la exactitud del texto no saltaba de un momento a otro.** El borrador daba un 0 % de lecturas perfectas a 6.3 y un 62 % a 7.1. Era un error de recuento: la forma A tiene 11 líneas y la B, 9, y se aplicaba el mismo tope a las dos. Contando cada forma con su tope, leen bien todas las líneas entre el 43 y el 71 % al final de 1.º, y entre el 60 y el 83 % desde 2.º (hoja `2b_Lineas_correctas_por_forma`).
 
 ### Rango de puntuaciones
@@ -358,7 +378,7 @@ nx <- sum(extremo(DV), na.rm = TRUE)
 
 Para ver el **espectro de respuestas** se dan dos rangos por momento (grupo SIN, ppm). El **rango habitual** va del percentil 1 al 99: recoge al 98 % de los niños y casi no le afectan los errores de registro. El **rango observado** (mínimo–máximo) se da tras la limpieza, pero un solo valor lo puede mover mucho, así que conviene leerlo junto al aviso.
 
-En la velocidad lectora el rango tiene una lectura propia. **Por abajo** es 0 ppm en las listas hasta 7.2: hay niños que aún no leen ninguna palabra. **Por arriba** no hay techo de la prueba, porque la ppm depende del tiempo. El límite lo pone la velocidad de articulación (el techo estimado es de unas 200 ppm en voz alta; § 4 ter).
+En la velocidad lectora el rango tiene una lectura propia. **Por abajo** es 0 ppm en las listas durante casi todo 1.º y 2.º: hay niños que aún no leen ninguna palabra. **Por arriba** no hay techo de la prueba, porque la ppm depende del tiempo. El límite lo pone la velocidad de articulación (el techo estimado es de unas 200 ppm en voz alta; § 4 ter).
 
 ```{r}
 #| label: tbl-vel-rango
@@ -373,7 +393,7 @@ tabla_rango(DV, grupo = "medida")
 fig_rango(DV, grupo = "medida", unidad = "Palabras correctas por minuto")
 ```
 
-Hay `r nx` momentos con un valor extremo. El caso más claro es el de palabras aisladas a 6.2: el máximo es de 217 ppm, más del triple del P99 (65 ppm). Ningún niño de 6 años lee así doce palabras: es casi seguro un error de tiempo que el filtro actual (más de 250 ppm) deja pasar. **Propuesta:** fijar límites de plausibilidad por edad, por ejemplo el P99 del momento más 3 DT, y revisar esos casos en los brutos antes de dar el rango como dato de la prueba (incidencia nueva).
+Hay `r nx` momentos con un valor extremo. El caso más claro está en la lista 1931 a 6.2, que ya no entra en el baremo principal: un máximo de 217 ppm, más del triple del P99 (65 ppm). Ningún niño de 6 años lee así doce palabras: es casi seguro un error de tiempo que el filtro actual (más de 250 ppm) deja pasar. **Propuesta:** fijar límites de plausibilidad por edad, por ejemplo el P99 del momento más 3 DT, y revisar esos casos en los brutos antes de dar el rango como dato de la prueba (incidencia nueva).
 
 El rango por cohorte mostró además valores muy bajos en las sesiones de 2021/22 (948–950). **Ya está aclarado:** esos códigos (10680–10686, 10757 y 10758) no son la lectura en voz alta de listas, sino una **decisión léxica colectiva en tableta** («¿esto es una palabra?»), que el diccionario tenía asignada por error a estas tareas. Se ha corregido; ver [Validez frente a un criterio externo](../criterio-woodcock.qmd). En las tablas completas, el rango de todas las medidas está en la hoja `2_Descriptivos_SIN`.
 
@@ -400,7 +420,7 @@ vel_validez()
 Criterio 3a: cohortes 2011 y 2012 (las posteriores no tienen etiqueta). Criterio 3b: cohortes 2010 a 2012. El resto de combinaciones, en la hoja `3_Validez_predictiva`.
 
 - **A los 5 años, la velocidad en listas anticipa bien la dificultad lectora posterior** (AUC 0,79–0,84). Un corte sencillo («no lee ninguna palabra en el 3.er trimestre de 3.º de infantil») detecta a 3 de cada 4 niños con dificultad y señala por error a 1 de cada 5 de los demás.
-- **A los 6 años, la velocidad anticipa muy poco la comprensión posterior** (AUC 0,57–0,63), y a los 7, casi nada (0,52–0,58). Es menos de lo que daba el borrador (0,60–0,68), que solo miraba la comprensión hasta el final de 2.º; ahora entra también 3.º. **La velocidad no sirve para cribar problemas de comprensión.** El criterio son pocas preguntas y poco fiables, así que es un límite inferior.
+- **A los 6 años, la velocidad anticipa muy poco la comprensión posterior** (AUC 0,58–0,64), y a los 7, casi nada (0,52–0,58). Es menos de lo que daba el borrador (0,60–0,68), que solo miraba la comprensión hasta el final de 2.º; ahora entra también 3.º. **La velocidad no sirve para cribar problemas de comprensión.** El criterio son pocas preguntas y poco fiables, así que es un límite inferior.
 - **Pocos casos.** Las pseudopalabras a los 5 años y las palabras de 5.2 se apoyan en 20–28 casos: sus intervalos son anchos. El texto continuo de 5.3 ya no se da, porque no quedan niños SIN con etiqueta para fijar el corte.
 - **Para revisores:** el AUC frente a la etiqueta a partir de 6 años se presenta solo como acuerdo con el criterio, nunca como predicción.
 
@@ -415,9 +435,9 @@ vel_efectos()
 
 ISE: grupo ISC del centro (bajo 1–3, alto 7–10).
 
-- **El ISE pesa.** La diferencia entre centros de ISE alto y bajo es de unas 0,35 DT en listas y texto en voz alta, y es significativa en casi todos los momentos. Tiene sentido: la fluidez depende de cuánto se lee, y eso varía con el entorno.
+- **El ISE pesa.** La diferencia entre centros de ISE alto y bajo es de entre 0,35 y 0,40 DT en listas y texto en voz alta, y es significativa en casi todos los momentos. Tiene sentido: la fluidez depende de cuánto se lee, y eso varía con el entorno.
 - **La edad relativa pesa poco** y se diluye con los años.
-- **Sexo: diferencia pequeña que se mantiene.** Las niñas salen algo más lentas en las listas (d mediana de −0,08 a −0,10; p < .05 en 6 de 20 momentos). El borrador sospechaba de la codificación. Se revisó: la base 1.4 usa la lista maestra, que coincide con las matrices de las cohortes, y el resultado sigue ahí. En texto en voz alta no hay diferencia (d = −0,04).
+- **Sexo: diferencia pequeña que se mantiene.** Las niñas salen algo más lentas en las listas (d mediana de −0,08 a −0,10; p < .05 en 5 de 20 momentos). El borrador sospechaba de la codificación. Se revisó: la base 1.4 usa la lista maestra, que coincide con las matrices de las cohortes, y el resultado sigue ahí. En texto en voz alta no hay diferencia (d = −0,04).
 - **Preleo no se analiza aquí.** Los colegios que lo aplican no eran iguales de partida; compararlos sin ajustar confundiría.
 
 ### Predicción diferencial (criterio 3b)
@@ -430,7 +450,7 @@ vel_diferencial()
 ```
 
 - **Sexo:** con la misma velocidad, las niñas tienen después baja comprensión más a menudo (p = .002 en texto y .004 en palabras). Ya no se explica por la codificación del sexo. Conviene comprobarlo con otra medida de comprensión antes de interpretarlo.
-- **ISE:** con la misma velocidad, en los centros de ISE bajo hay más baja comprensión posterior (p = .029 en texto y .008 en palabras). Es el mismo patrón que en letras y RAN.
+- **ISE:** con la misma velocidad, en los centros de ISE bajo hay más baja comprensión posterior (p = .029 en texto y .010 en palabras). Es el mismo patrón que en letras y RAN.
 - **La relación entre velocidad y comprensión no cambia de forma clara entre grupos** (p de la pendiente entre .09 y .69).
 
 ### Innovaciones frente a la ficha clásica (mapa para revisores)

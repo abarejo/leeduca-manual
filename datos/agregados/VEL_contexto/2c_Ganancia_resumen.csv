@@ -1,8 +1,8 @@
 "medida","tramo","ganancia_media","minimo","maximo","pares","n_ninos"
-"Palabras aisladas","durante el curso",5.7,2.8,8.6,10,5372
-"Palabras aisladas","verano",8.4,5.7,10.8,6,2495
-"Pseudopalabras","durante el curso",3.5,0.1,6.3,9,4888
-"Pseudopalabras","verano",3.6,0.4,7.4,5,1900
+"Palabras aisladas","durante el curso",7.3,3.8,12.3,9,4736
+"Palabras aisladas","verano",8.4,5.7,10.2,4,1732
+"Pseudopalabras","durante el curso",5,3,9.3,8,4256
+"Pseudopalabras","verano",4.7,2.8,7.4,3,1118
 "Texto en voz alta","verano",15.8,9.8,22.2,3,1512
 "Texto en voz alta","durante el curso",7.5,2,13.9,5,2935
 "Lectura para comprender","verano",11.9,10.2,14.2,3,1489
