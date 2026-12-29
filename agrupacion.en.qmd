@@ -121,6 +121,18 @@ tabla(RS[, c("edad", "tareas", "n_mediana_por_par", "factores", "varianza_explic
 
 Factor analysis assumes that behind the tasks there are a few latent skills. **Network analysis** starts from a different idea: skills support one another and form a system. What is estimated is the network of **partial correlations** between tasks, that is, how much two tasks are related after removing all the others. Technically it is a regularized **Gaussian graphical model** (EBICglasso). The network's groupings (communities) can be compared with the factors, as in exploratory graph analysis (EGA).
 
+::: {.callout-warning}
+## Correction of December 29, 2026: the density of these networks cannot be compared across ages
+
+Until now this section stated that "the network becomes denser with age" and read this as a sign that skills become integrated as children learn to read. **These data do not support that claim:**
+
+- **Each age has different tasks, numbers of children and explained variance**, and density depends on all three. In a simulation with the same structure at every age, density also rises, from 0.20 at age 4 to 0.56 at age 8, because of those differences alone.
+- **At age 8 the network is almost unregularized** (the selected penalty is the smallest one available). This explains its density of `r num_es(RR$densidad[RR$edad == 8], 2)` and its `r RR$aristas_negativas[RR$edad == 8]` negative edges.
+- **At ages 6 and 8 some tasks are almost redundant**, which makes partial correlations unstable.
+
+In addition, the networks date from October 2026 and have not been recomputed with the current database, whereas the factors have. The agreement between them (ARI) is therefore only indicative. The figures and the table are kept as an exploration. The question will be addressed with the same tasks and the same children in a dedicated study.
+:::
+
 ```{r}
 #| label: tbl-redes
 #| tbl-cap: "Task networks by age: edges, communities and agreement with the factors (adjusted Rand index)."
@@ -152,12 +164,11 @@ tabla(RR[, c("edad", "tareas", "aristas", "densidad", "aristas_negativas", "comu
 
 :::
 
-**What the network adds to the factors:**
+**What the network adds to the factors** (exploratory reading):
 
-- **Communities largely coincide with the factors** (ARI from `r num_es(min(RR$ARI_con_factores), 2)` to `r num_es(max(RR$ARI_con_factores), 2)`). That two methods with different assumptions reach similar groupings gives more confidence in them.
-- **The network becomes denser with age.** Density goes from `r num_es(RR$densidad[RR$edad == 4], 2)` at age 4 to `r num_es(RR$densidad[RR$edad == 8], 2)` at age 8: skills become integrated as children learn to read. This is what the mutualism model of cognitive development predicts.
+- **Communities resemble the factors, but are not identical** (ARI from `r num_es(min(RR$ARI_con_factores), 2)` to `r num_es(max(RR$ARI_con_factores), 2)`). The comparison must be repeated with networks and factors computed on the same data.
 - **Rapid naming is a community of its own at all ages.** At ages 4 and 5 it connects to the rest of the network through phonological awareness and oral language. From age 6 it connects almost only to reading, and barely to phonological awareness. This is to be expected if rapid naming is related mainly to reading fluency.
 - **Bridge tasks.** Some tasks connect different communities: at age 5, phoneme identification and deletion; at age 6, letter knowledge and phoneme deletion. They are natural candidates for composite scores and for intervention.
 - **Strong negative edges** (for example, between the two readings of the same text at age 6) indicate nearly redundant tasks or overlapping measures. It is a signal for review, not a real relation.
 
-**Caveats.** Like the factor analysis, it combines cohorts pairwise, so it is exploratory. The stability of the edges still needs to be checked (bootstrap) with child-level data. That analysis and longitudinal network models (how the network changes from one school year to the next) are a methodological study in their own right: see the [Research agenda](https://abarejo.github.io/leeduca-manual/agenda.html) (*in Spanish*).
+**Caveats.** Like the factor analysis, it combines cohorts pairwise, so it is exploratory. The stability of the edges still needs to be checked (bootstrap) with child-level data; until then, no single edge should be interpreted. That analysis and longitudinal network models (how the network changes from one school year to the next) are a methodological study in their own right: see the [Research agenda](https://abarejo.github.io/leeduca-manual/agenda.html) (*in Spanish*).
