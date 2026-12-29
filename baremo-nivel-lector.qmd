@@ -3,107 +3,155 @@
 ```{r}
 #| include: false
 source(file.path(dirname(knitr::current_input(dir = TRUE)), "R", "libro.R"))
-A1 <- leer("NIVEL_LECTOR", "A1_Medianas_por_momento"); A2 <- leer("NIVEL_LECTOR", "A2_Nivel_lector_equivalente")
-B1 <- leer("NIVEL_LECTOR", "B1_Baremo_por_nivel_lector"); C1 <- leer("NIVEL_LECTOR", "C1_Retraso_y_alteracion")
-C2 <- leer("NIVEL_LECTOR", "C2_Comprension_posterior"); AN <- leer("NIVEL_LECTOR", "0b_Grupos_anomalos")
+A1 <- leer("NIVEL_LECTOR_1_5", "A1_Medianas_por_momento"); A2 <- leer("NIVEL_LECTOR_1_5", "A2_Nivel_lector_equivalente")
+B1 <- leer("NIVEL_LECTOR_1_5", "B1_Baremo_por_nivel_lector"); C1 <- leer("NIVEL_LECTOR_1_5", "C1_Retraso_y_alteracion")
+C2 <- leer("NIVEL_LECTOR_1_5", "C2_Comprension_posterior")
 CUR <- c(`5` = "3.º Inf.", `6` = "1.º", `7` = "2.º", `8` = "3.º", `9` = "4.º")
 etq <- function(t) { t <- as.numeric(t); ifelse(!is.finite(t), "", { e <- floor(t + 1e-6); tr <- round((t - e) * 3) + 1
   e2 <- ifelse(tr > 3, e + 1, e); tr2 <- ifelse(tr > 3, 1, tr); paste0(CUR[as.character(e2)], " T", tr2) }) }
-pc <- function(par) C1[C1$par == par, ]
-p1 <- unique(B1$par)[1]
+eq <- function(p) { W <- A2[A2$prueba %in% p, ]; X <- data.frame(p = sort(unique(W$puntuacion)))
+  for (k in p) { w <- W[W$prueba == k, ]; X[[w$tarea[1]]] <- etq(w$momento_equivalente[match(X$p, w$puntuacion)]) }
+  names(X)[1] <- "Aciertos por minuto"; X }
+cond <- function(x, y, xs) { b <- B1[B1$X == x & B1$Y == y, ]; a <- A2[A2$prueba == x, ]
+  it <- function(col) round(approx(b$X_mediana, b[[col]], xout = xs, rule = 1)$y, 1)
+  data.frame(`Nivel en palabras (aciertos/min)` = xs, `Equivale a` = etq(approx(a$puntuacion, a$momento_equivalente, xout = xs)$y),
+             P10 = it("P10"), P16 = it("P16"), P25 = it("P25"), P50 = it("P50"), check.names = FALSE) }
+ale <- function(x, y, e) C1$pct_alteracion_de_los_bajos[C1$par == B1$par[B1$X == x & B1$Y == y][1] & C1$edad == e]
 ```
 
+::: {.callout-warning appearance="simple"}
+**Corregido el 29/12/2026.** La versión anterior unía en una sola curva la lista de palabras de 1.º y la de 2.º y 3.º, que tienen palabras distintas y no son igual de difíciles. Ahora cada lista tiene su tabla. **No usar las tablas anteriores.** También cambia una conclusión: con los datos actuales no se puede afirmar que la «alteración» anuncie peor comprensión que el «retraso».
+:::
+
 ::: {.callout-note appearance="minimal"}
-**Estado:** propuesta del 21/10/2026. Guion `scripts/R/baremo_nivel_lector.R`; salida `baremo_nivel_lector_R_v1.xlsx`. Responde a la comparación por nivel lector de la guía de diagnóstico de la asignatura (J. L. Luque, Tema 5).
+**Estado:** propuesta. Base LEEDUCA 1.5, cohortes 2010–2015. Guion `baremo_nivel_lector_v2.R`; tablas en `datos/agregados/NIVEL_LECTOR_1_5/`. Responde a la comparación por nivel lector de la guía de diagnóstico de la asignatura (J. L. Luque, Tema 5).
 :::
 
 ## Para qué sirve
 
-En una evaluación de la dislexia, cada prueba se interpreta dos veces. Frente a la **edad cronológica**, el niño se compara con los de su edad: así se documenta la dificultad. Frente al **nivel lector**, se compara con niños más pequeños que leen igual que él. Así se distingue un **retraso** (va más despacio, pero como un lector más joven de su nivel) de una **alteración** (falla incluso frente a lectores más jóvenes del mismo nivel). La alteración indica mayor gravedad.
+En una evaluación de la dislexia, cada prueba se interpreta dos veces. Frente a la **edad cronológica**, el niño se compara con los de su edad: así se documenta la dificultad. Frente al **nivel lector**, se compara con niños que leen igual que él, casi siempre más pequeños. Así se distingue un **retraso** (va más despacio, pero como un lector de su nivel) de una **alteración** (falla incluso frente a lectores de su mismo nivel).
 
-Esta segunda comparación casi nunca se puede hacer bien, porque exige baremos de niños más pequeños medidos con la misma prueba. La plataforma los tiene: mide las mismas tareas a los mismos niños de 3.º de Infantil a 3.º de Primaria, tres veces por curso. Este capítulo ofrece dos herramientas:
+La segunda comparación exige baremos de niños más pequeños medidos con la misma prueba. Este capítulo ofrece dos herramientas:
 
 - **Nivel lector equivalente.** Para una puntuación, el curso y el trimestre en que esa puntuación es la mediana.
 - **Baremo condicionado al nivel lector.** Los percentiles de una tarea (por ejemplo, pseudopalabras) entre los niños de cualquier edad que tienen el mismo nivel en otra (por ejemplo, palabras).
 
 Todas las puntuaciones son aciertos por minuto, con el grupo sin Preleo como referencia.
 
+## Primero, saber qué lista leyó el niño
+
+Hay dos juegos de listas de bisílabas. **No se puede pasar de uno a otro.**
+
+| Escala | Palabras | Pseudopalabras | Cursos con baremo |
+|---|---|---|---|
+| Listas de 1.º | código 71 | código 72 | 3.º de Infantil y 1.º |
+| Listas de 1.º a 3.º | código 1931 | código 1934 | mitad de 1.º a final de 3.º |
+
+Las trisílabas (1932 y 1935) tienen baremo en 2.º y 3.º; las sílabas simples (2263), en 3.º de Infantil y 1.º.
+
 ## Nivel lector equivalente
 
 La mediana de cada momento se alisa para que no baje con la edad. Una puntuación se traduce después en el momento cuya mediana coincide con ella.
 
-![Curvas de crecimiento de las tareas de lectura: mediana por momento y rango intercuartílico.](figuras/Nivel_lector_F1_curvas.png){#fig-nl-curvas width=100%}
-
 ```{r}
-#| label: tbl-nl-equivalente
-#| tbl-cap: "Nivel lector equivalente: curso y trimestre en que cada puntuación (aciertos por minuto) es la mediana. Vacío: fuera del rango de los datos."
-W <- reshape(A2[, c("tarea", "puntuacion", "momento_equivalente")], idvar = "puntuacion", timevar = "tarea", direction = "wide")
-names(W) <- sub("^momento_equivalente\\.", "", names(W)); W <- W[order(W$puntuacion), ]
-for (j in 2:ncol(W)) W[[j]] <- etq(W[[j]])
-names(W)[1] <- "Aciertos por minuto"
-tabla(W)
+#| label: fig-nl-curvas
+#| echo: false
+#| warning: false
+#| fig-width: 8.8
+#| fig-height: 4.8
+#| fig-cap: "Mediana por momento (punto) y rango intercuartílico (barra) de las listas de bisílabas. Cada color es una lista distinta; las curvas no se unen."
+d <- A1[A1$prueba %in% c(71, 72, 1931, 1934), ]
+d$tarea2 <- ifelse(d$prueba %in% c(71, 1931), "Palabras", "Pseudopalabras"); d$lista <- ifelse(d$prueba < 100, "Listas de 1.º (71 y 72)", "Listas de 1.º a 3.º (1931 y 1934)")
+ggplot(d, aes(t, P50, colour = lista, shape = lista)) + geom_linerange(aes(ymin = P25, ymax = P75), linewidth = 2.4, alpha = .3, position = position_dodge(.08), show.legend = FALSE) +
+  geom_line(aes(y = P50_alisada), position = position_dodge(.08)) + geom_point(size = 2.4, position = position_dodge(.08)) + facet_wrap(~tarea2) +
+  scale_colour_manual(values = c("#E58713", "#2689B7")) + scale_x_continuous(limits = c(4.9, 8.75), breaks = 5:8, labels = c("3.º Inf.", "1.º", "2.º", "3.º")) +
+  labs(x = "Curso (la marca señala el primer trimestre)", y = "Aciertos por minuto") + tema_grupo(12)
 ```
 
-**Ejemplo.** Un niño de 3.º de Primaria que lee 30 palabras bisílabas por minuto lee como la mediana de `r etq(A2$momento_equivalente[A2$tarea_canonica == "LEC_PAL_2sil" & A2$puntuacion == 30])`. Su nivel lector en esa tarea es el de un niño de casi dos cursos menos.
+```{r}
+#| label: tbl-nl-equivalente-1
+#| tbl-cap: "Nivel lector equivalente con las listas de 1.º (71 y 72) y con sílabas simples: curso y trimestre en que cada puntuación es la mediana. Vacío: fuera del rango de los datos."
+tabla(eq(c(71, 72, 2263)))
+```
+
+```{r}
+#| label: tbl-nl-equivalente-2
+#| tbl-cap: "Nivel lector equivalente con las listas de 1.º a 3.º (1931 y 1934) y con las trisílabas (1932 y 1935). Vacío: fuera del rango de los datos."
+tabla(eq(c(1931, 1934, 1932, 1935)))
+```
+
+**Ejemplo.** Un niño de 3.º de Primaria que lee 30 palabras por minuto en la lista 1931 lee como la mediana de `r etq(A2$momento_equivalente[A2$prueba == 1931 & A2$puntuacion == 30])`. Con la lista 71, la misma puntuación equivale a `r etq(A2$momento_equivalente[A2$prueba == 71 & A2$puntuacion == 30])`: por eso importa saber qué lista leyó.
 
 ## Baremo condicionado al nivel lector
 
-Para cada nivel en la tarea de referencia, se agrupa a los niños de cualquier edad con ese nivel, en bandas de al menos 80, y se calculan los percentiles de la otra tarea. Un niño por debajo del P16 de esa tarea, para su nivel lector, tiene una **alteración**. Si solo está bajo frente a su edad, tiene un **retraso**.
-
-![Pseudopalabras según el nivel lector en palabras: P16 (naranja), mediana (negro) y banda P5–P25.](figuras/Nivel_lector_F2_condicionado.png){#fig-nl-cond width=90%}
+Para cada nivel en la tarea de referencia, se agrupan las evaluaciones de niños de cualquier edad con ese nivel, en bandas de al menos 80, y se calculan los percentiles de la otra tarea. Un niño en el P16 de esa tarea o por debajo, para su nivel lector, tiene una **alteración**. Si solo está bajo frente a su edad, tiene un **retraso**.
 
 ```{r}
-#| label: tbl-nl-condicionado
-#| tbl-cap: "Pseudopalabras bisílabas (aciertos por minuto) según el nivel lector en palabras bisílabas. Valores interpolados entre bandas."
-b <- B1[B1$par == p1, ]; xs <- seq(5, 70, 5)
-it <- function(col) round(approx(b$X_mediana, b[[col]], xout = xs, rule = 2)$y, 1)
-T <- data.frame(`Nivel en palabras (aciertos/min)` = xs, `Equivale a` = etq(approx(A2$puntuacion[A2$tarea_canonica == "LEC_PAL_2sil"], A2$momento_equivalente[A2$tarea_canonica == "LEC_PAL_2sil"], xout = xs)$y),
-                P10 = it("P10"), P16 = it("P16"), P25 = it("P25"), P50 = it("P50"), check.names = FALSE)
-tabla(T, digitos = 1)
+#| label: fig-nl-cond
+#| echo: false
+#| warning: false
+#| fig-width: 8.8
+#| fig-height: 4.4
+#| fig-cap: "Pseudopalabras según el nivel lector en palabras, en cada juego de listas: mediana (línea oscura), P16 (naranja) y banda P5–P25."
+b <- B1[(B1$X == 71 & B1$Y == 72) | (B1$X == 1931 & B1$Y == 1934), ]; b$l <- ifelse(b$X == 71, "Listas de 1.º (71 y 72)", "Listas de 1.º a 3.º (1931 y 1934)")
+ggplot(b, aes(X_mediana)) + geom_ribbon(aes(ymin = P5, ymax = P25), fill = "#2689B7", alpha = .2) + geom_line(aes(y = P50, linetype = "Mediana", colour = "Mediana")) +
+  geom_line(aes(y = P16, linetype = "P16", colour = "P16"), linewidth = 1) + facet_wrap(~l) + scale_colour_manual("", values = c(Mediana = "#22223B", P16 = "#E58713")) +
+  scale_linetype_manual("", values = c(Mediana = "solid", P16 = "longdash")) + labs(x = "Palabras (aciertos por minuto): nivel lector", y = "Pseudopalabras (aciertos por minuto)") + tema_grupo(12)
 ```
 
-Las tablas completas de los tres pares están en `datos/agregados/NIVEL_LECTOR/B1_Baremo_por_nivel_lector.csv`:
+```{r}
+#| label: tbl-nl-condicionado-1
+#| tbl-cap: "Listas de 1.º: pseudopalabras (72) según el nivel en palabras (71). Aciertos por minuto; valores interpolados entre bandas."
+tabla(cond(71, 72, seq(5, 55, 5)), digitos = 1)
+```
 
-- pseudopalabras frente al nivel en palabras, para la ruta fonológica;
-- palabras frente al nivel en pseudopalabras, para la ruta visual;
-- pseudopalabras trisílabas frente a palabras trisílabas.
+```{r}
+#| label: tbl-nl-condicionado-2
+#| tbl-cap: "Listas de 1.º a 3.º: pseudopalabras (1934) según el nivel en palabras (1931). Aciertos por minuto; valores interpolados entre bandas."
+tabla(cond(1931, 1934, seq(5, 80, 5)), digitos = 1)
+```
+
+Las tablas de los cinco pares (también palabras según el nivel en pseudopalabras, para la ruta visual, y trisílabas) están en `datos/agregados/NIVEL_LECTOR_1_5/B1_Baremo_por_nivel_lector.csv`.
 
 ## Retraso y alteración en los datos
 
-```{r}
-#| include: false
-f <- pc(p1)
-```
-
-De los niños que están en el P16 o por debajo de su edad en pseudopalabras, la mayoría no tiene solo un retraso. Frente a lectores del mismo nivel en palabras, también están bajos: lo están el `r num_es(f$pct_alteracion_de_los_bajos[f$edad == 6], 0)` % a los 6 años y el `r num_es(f$pct_alteracion_de_los_bajos[f$edad == 8], 0)` % a los 8.
+De los niños bajos para su edad en pseudopalabras, una parte también lo está frente a lectores de su mismo nivel en palabras: el `r num_es(ale(71, 72, 6), 0)` % en 1.º (listas de 1.º), el `r num_es(ale(1931, 1934, 7), 0)` % en 2.º y el `r num_es(ale(1931, 1934, 8), 0)` % en 3.º.
 
 ```{r}
 #| label: tbl-nl-tipos
-#| tbl-cap: "Niños por debajo del P16 de su edad, separados en retraso y alteración, por par de tareas y edad."
+#| tbl-cap: "Niños en el P16 de su edad o por debajo, separados en retraso y alteración. N: evaluaciones; un niño puede aparecer en varios trimestres."
 T <- C1[, c("par", "edad", "N", "bajo_edad", "retraso", "alteracion", "pct_alteracion_de_los_bajos")]
 tabla(T, c("Comparación", "Edad", "N", "≤ P16 por edad", "Retraso", "Alteración", "% alteración"), digitos = 1)
 ```
+
+No hay datos de 3.º de Infantil porque a esa edad el P16 es 0: muchos niños aún no leen ninguna palabra. En la fila de los 6 años de las listas de 1.º a 3.º solo hay un trimestre, con un P16 de 2 o 3 palabras por minuto; su reparto dice poco.
 
 **¿Sirve la distinción?** Se comprobó con un criterio que no usa estas tareas: la baja comprensión lectora (cuartil inferior) uno o dos cursos después.
 
 ```{r}
 #| label: tbl-nl-validez
-#| tbl-cap: "Porcentaje de niños con baja comprensión lectora uno o dos cursos después, según el tipo a los 6–7 años."
-T <- C2; T$tipo <- factor(T$tipo, c("dentro de lo esperado para la edad", "retraso", "alteración")); T <- T[order(T$par, T$tipo), ]
-tabla(T, c("Comparación", "Tipo a los 6–7 años", "n", "% con baja comprensión después"), digitos = 1)
+#| tbl-cap: "Porcentaje de niños con baja comprensión lectora uno o dos cursos después, según el tipo a los 6–7 años, con su intervalo de confianza al 95 %. Una fila por niño."
+T <- C2; T$tipo <- factor(T$tipo, c("dentro de lo esperado para la edad", "retraso", "alteración")); T <- T[order(T$par, T$tipo), ]; rownames(T) <- NULL
+T$ic <- paste0(num_es(T$IC_inf, 0), "–", num_es(T$IC_sup, 0))
+tabla(T[, c("par", "tipo", "n", "pct_baja_comprension_despues", "ic")], c("Comparación", "Tipo a los 6–7 años", "n", "% con baja comprensión después", "IC 95 %"), digitos = 0)
 ```
 
-La gradación es clara en los tres pares. Tienen baja comprensión después alrededor del 24 % de los niños sin dificultad, del 34 al 39 % de los que tienen un retraso y del 42 al 46 % de los que tienen una alteración. Es lo que predice la guía de diagnóstico: la alteración indica mayor gravedad. La diferencia entre retraso y alteración es moderada; sirve para graduar la gravedad, no para un diagnóstico por sí sola.
+- **Estar bajo para la edad avisa en las bisílabas.** Tiene baja comprensión después alrededor del 24 % de los niños sin dificultad, frente al 42–58 % de los que tienen una alteración y al 33–48 % de los que tienen un retraso (en este grupo, la diferencia no es clara en uno de los cuatro pares).
+- **Separar retraso y alteración, no está demostrado.** La alteración sale algo peor en los cinco pares, pero los pares comparten niños y los intervalos se solapan en todos.
+- **En las trisílabas** ni siquiera la diferencia con los niños sin dificultad es clara.
+
+La distinción describe cómo falla el niño y es útil para orientar qué trabajar. Con estos datos no debe usarse para graduar la gravedad.
 
 ## Cautelas
 
-- **Los momentos combinan cohortes distintas.** De 7 años en adelante, la referencia es sobre todo la cohorte 2010.
-- **Error de medida.** La puntuación que sirve de nivel lector también tiene error. Un niño que puntúa bajo por azar en la tarea de referencia queda comparado con un nivel más bajo que el suyo real. Con una sola tarea de referencia, la clasificación cerca del corte es inestable. Conviene confirmar la alteración en dos momentos.
-- **Limpieza.** Se excluyeron las sesiones de 2021/22 (948–950, pendientes de revisar) y los valores por encima de P99 + 3 DT de su momento. También se excluyeron los grupos cuya mediana no encaja con la de los momentos vecinos: `r nrow(AN)` grupos, los dos de la cohorte 2011 a 8.2. Allí la mediana de palabras trisílabas es muy baja (`r num_es(AN$Md[AN$tarea_canonica == "LEC_PAL_3sil"][1], 1)` aciertos por minuto, frente a unos 46 en los momentos vecinos) y la de pseudopalabras trisílabas, muy alta (`r num_es(AN$Md[AN$tarea_canonica == "LEC_PSEUDO_3sil"][1], 1)`, frente a unos 22). Es la sesión 905 (2019/20), que ya tenía tiempos anómalos en EDICOLE. En ella, el código 1932 (palabras trisílabas) registra 23 aciertos, 13 errores y casi 5 minutos de mediana: no puede ser una lista de 12 palabras. En cambio, el 1935 (pseudopalabras) tiene el perfil de una lista de palabras. Probablemente los códigos están cruzados o mal asignados en esa sesión (**incidencia nueva**; revisar con el ingeniero y, mientras tanto, no usar la sesión 905 para estas tareas).
-- **Velocidad en texto.** Queda fuera: mezcla versiones con escalas distintas. Su baremo en palabras por minuto está en la [ficha de velocidad](fichas/VEL.qmd).
+- **Los momentos combinan cohortes distintas.** Con las listas de 1.º a 3.º, desde la mitad de 2.º la referencia es sobre todo la cohorte 2010. El punto de mitad de 1.º sale de otras cohortes (2011 y 2013) y falta el final de 1.º: los equivalentes entre 20 y 40 palabras por minuto son una interpolación larga.
+- **Error de medida.** La puntuación que sirve de nivel lector también tiene error. Un niño que puntúa bajo por azar en la tarea de referencia queda comparado con un nivel más bajo que el suyo real. Conviene confirmar la alteración en dos momentos.
+- **Listas cortas.** Cada lista tiene 12 palabras; unos segundos cambian bastante la puntuación.
+- **Limpieza.** Se aplican las marcas de la base 1.5 y se quitan los valores por encima de P99 + 3 DT de su prueba y momento (18 de unas 43.000 evaluaciones).
+- **Velocidad en texto.** Su baremo en palabras por minuto está en la [ficha de velocidad](fichas/VEL.qmd).
 
 ## Cómo usarlo en el cuadro de síntesis de la DIS-ESP
 
-1. En la fila «Criterio de desviación: nivel lector», tomar como nivel lector la puntuación del niño en palabras bisílabas (o, para la ruta visual, en pseudopalabras).
-2. Buscar en la tabla del par correspondiente el P16 para ese nivel. Si la otra tarea queda por debajo, es una alteración (✗); si no, el mecanismo funciona como en lectores de su nivel (✓).
+1. En la fila «Criterio de desviación: nivel lector», tomar como nivel lector la puntuación del niño en palabras bisílabas (o, para la ruta visual, en pseudopalabras). La batería usa las listas 1931 y 1934: corresponde la segunda tabla.
+2. Buscar el P16 para ese nivel. Si la otra tarea queda en ese valor o por debajo, es una alteración (✗); si no, el mecanismo funciona como en lectores de su nivel (✓).
 3. Si el corte declarado es otro (por ejemplo, el P10), usar esa columna.

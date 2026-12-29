@@ -27,7 +27,9 @@ r$rango_p16_baremo_curso <- sub(" %", "%", r$rango_p16_baremo_curso)
 tabla(r, c("Task", "School year (age)", "% ≤ P16 with norms by school year", "% reclassified", "d first–last term"))
 ```
 
-**Result.** With norms by school year, more children than expected are flagged in the first term (up to 22–24% between ages 5 and 7) and fewer in the last (6–9%). Within a school year, children progress between 0.7 and 0.9 SD from ages 5 to 7, and only 0.2–0.4 at age 8.
+**Result.** With norms by school year, more children than expected are flagged in the first term (up to 19–27% between ages 5 and 7) and fewer in the last (6–9%). Within a school year, children progress between 0.6 and 0.9 SD from ages 5 to 7, and only 0.3–0.4 at age 8.
+
+**Check with database 1.5 (December 29, 2026).** In Grade 1, the table and figure combine different word lists. With a single list across the three terms (list 71), the problem is larger: norms by school year flag 31% of children in the first term and 7% in the last, and progress within the year is 1 SD. In Grade 2, with list 1931, the figures are 20% and 8%. The proposal does not change. The table and figure will be redone with database 1.5.
 
 **Proposal [D].** Norm by school year and term at least up to age 7. From age 8, norms by school year are acceptable.
 
