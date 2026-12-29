@@ -121,6 +121,18 @@ tabla(RS[, c("edad", "tareas", "n_mediana_por_par", "factores", "varianza_explic
 
 El análisis factorial supone que detrás de las tareas hay unas pocas habilidades latentes. El **análisis de redes** parte de otra idea: las habilidades se apoyan unas en otras y forman un sistema. Lo que se estima es la red de **correlaciones parciales** entre tareas, es decir, cuánto se relacionan dos tareas descontando todas las demás. Técnicamente es un **modelo gráfico gaussiano** regularizado (EBICglasso). Las agrupaciones de la red (comunidades) se pueden comparar con los factores, como en el análisis exploratorio de grafos (EGA).
 
+::: {.callout-warning}
+## Corrección del 29/12/2026: la densidad de estas redes no se puede comparar entre edades
+
+Hasta ahora este apartado decía que «la red se densifica con la edad» y lo leía como una señal de que las habilidades se integran al aprender a leer. **Estos datos no permiten afirmarlo:**
+
+- **Cada edad tiene tareas, número de niños y varianza explicada distintos**, y la densidad depende de las tres cosas. En una simulación con la misma estructura a todas las edades, la densidad también sube, de 0,20 a los 4 años a 0,56 a los 8, solo por esas diferencias.
+- **A los 8 años la red está casi sin regularizar** (la penalización elegida es la mínima posible). De ahí salen su densidad de `r num_es(RR$densidad[RR$edad == 8], 2)` y sus `r RR$aristas_negativas[RR$edad == 8]` aristas negativas.
+- **A los 6 y a los 8 años hay tareas casi redundantes**, y eso vuelve inestables las correlaciones parciales.
+
+Además, las redes son de octubre de 2026 y no se han rehecho con la base actual, mientras que los factores sí. Por eso el acuerdo entre ambos (ARI) es orientativo. Las figuras y la tabla se conservan como exploración. La pregunta se contestará con las mismas tareas y los mismos niños en un estudio propio.
+:::
+
 ```{r}
 #| label: tbl-redes
 #| tbl-cap: "Redes de tareas por edad: aristas, comunidades y acuerdo con los factores (índice de Rand ajustado)."
@@ -152,12 +164,11 @@ tabla(RR[, c("edad", "tareas", "aristas", "densidad", "aristas_negativas", "comu
 
 :::
 
-**Qué añade la red a los factores:**
+**Qué añade la red a los factores** (lectura exploratoria):
 
-- **Las comunidades coinciden en lo esencial con los factores** (ARI de `r num_es(min(RR$ARI_con_factores), 2)` a `r num_es(max(RR$ARI_con_factores), 2)`). Que dos métodos con supuestos distintos lleguen a agrupaciones parecidas da más confianza en ellas.
-- **La red se densifica con la edad.** La densidad pasa de `r num_es(RR$densidad[RR$edad == 4], 2)` a los 4 años a `r num_es(RR$densidad[RR$edad == 8], 2)` a los 8: las habilidades se integran a medida que se aprende a leer. Es lo que predice el modelo de mutualismo del desarrollo cognitivo.
+- **Las comunidades se parecen a los factores, aunque no son iguales** (ARI de `r num_es(min(RR$ARI_con_factores), 2)` a `r num_es(max(RR$ARI_con_factores), 2)`). Hay que repetir la comparación con las redes y los factores calculados sobre los mismos datos.
 - **La denominación rápida es una comunidad propia a todas las edades.** A los 4 y 5 años se une al resto de la red por la conciencia fonológica y el lenguaje oral. Desde los 6 años se une casi solo a la lectura, y apenas a la conciencia fonológica. Es lo esperable si la denominación rápida se relaciona sobre todo con la fluidez lectora.
 - **Tareas puente.** Algunas tareas conectan comunidades distintas: a los 5 años, la identificación y la supresión de fonemas; a los 6, el conocimiento de las letras y la supresión de fonemas. Son candidatas naturales para las puntuaciones compuestas y para la intervención.
 - **Aristas negativas fuertes** (por ejemplo, entre las dos lecturas del mismo texto a los 6 años) indican tareas casi redundantes o medidas que se solapan. Es una señal para revisar, no una relación real.
 
-**Cautelas.** Como el análisis factorial, combina cohortes por pares, así que es exploratorio. Falta comprobar la estabilidad de las aristas (bootstrap) con los datos por niño. Ese análisis y los modelos de red longitudinales (cómo cambia la red de un curso al siguiente) son un estudio metodológico propio: ver la [Agenda de investigación](agenda.qmd).
+**Cautelas.** Como el análisis factorial, combina cohortes por pares, así que es exploratorio. Falta comprobar la estabilidad de las aristas (bootstrap) con los datos por niño: hasta entonces, ninguna arista suelta debe interpretarse. Ese análisis y los modelos de red longitudinales (cómo cambia la red de un curso al siguiente) son un estudio metodológico propio: ver la [Agenda de investigación](agenda.qmd).
