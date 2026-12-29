@@ -1049,8 +1049,8 @@ div.csl-indent {
 </tbody>
 </table>
 <p>DL-A and DL-B together make up <strong>persistent difficulty</strong>: the criterion against which the predictive validity of the tasks is studied. DL-A versus TE makes up the <strong>certainty sample</strong>, with the clearest cases at both extremes. It is used to check whether a task discriminates well when there is no doubt about the classification.</p>
-<div class="cell">
-<div id="tbl-niveles" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<div class="cell" data-original.code="[&quot;E <- leer(&quot;RIESGO&quot;, &quot;etiquetas_por_cohorte&quot;)&quot;,&quot;E$cohorte[E$cohorte == &quot;TODAS&quot;] <- &quot;All&quot;&quot;,&quot;tabla(E[, c(&quot;cohorte&quot;, &quot;evaluables&quot;, &quot;%DL-A&quot;, &quot;%DL-B&quot;, &quot;%TR&quot;, &quot;%INT&quot;, &quot;%TE&quot;)],&quot;,&quot;      c(&quot;Cohort&quot;, &quot;Children with a label&quot;, &quot;DL-A&quot;, &quot;DL-B&quot;, &quot;TR&quot;, &quot;INT&quot;, &quot;TE&quot;), digitos = 1)&quot;]">
+<div id="tbl-niveles" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="[&quot;E <- leer(&quot;RIESGO&quot;, &quot;etiquetas_por_cohorte&quot;)&quot;,&quot;E$cohorte[E$cohorte == &quot;TODAS&quot;] <- &quot;All&quot;&quot;,&quot;tabla(E[, c(&quot;cohorte&quot;, &quot;evaluables&quot;, &quot;%DL-A&quot;, &quot;%DL-B&quot;, &quot;%TR&quot;, &quot;%INT&quot;, &quot;%TE&quot;)],&quot;,&quot;      c(&quot;Cohort&quot;, &quot;Children with a label&quot;, &quot;DL-A&quot;, &quot;DL-B&quot;, &quot;TR&quot;, &quot;INT&quot;, &quot;TE&quot;), digitos = 1)&quot;]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-niveles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Table&nbsp;12.1: Certainty levels by cohort (% of children with a label).
@@ -1127,8 +1127,8 @@ Table&nbsp;12.1: Certainty levels by cohort (% of children with a label).
 <section id="why-more-than-one-school-year-is-needed" class="level2">
 <h2 class="anchored" data-anchor-id="why-more-than-one-school-year-is-needed">Why more than one school year is needed</h2>
 <p>A child who reads poorly in one school year is quite likely to keep reading poorly the next, but not all do. The lower the score and the closer the two school years, the more stable it is.</p>
-<div class="cell">
-<div id="tbl-estabilidad" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<div class="cell" data-original.code="[&quot;S <- leer(&quot;RIESGO&quot;, &quot;estabilidad_todas&quot;)&quot;,&quot;S <- S[S$hasta == as.character(as.numeric(S$desde) + 1) | (S$desde == &quot;6&quot; &amp; S$hasta == &quot;8&quot;), ]; rownames(S) <- NULL&quot;,&quot;tabla(S[, c(&quot;desde&quot;, &quot;hasta&quot;, &quot;criterio_desde&quot;, &quot;n_bajos&quot;, &quot;pct_sigue_p25&quot;, &quot;pct_p25_resto&quot;)],&quot;,&quot;      c(&quot;From (age)&quot;, &quot;To (age)&quot;, &quot;Initial cut-off&quot;, &quot;n&quot;, &quot;% remaining ≤ P25&quot;, &quot;% of the rest ≤ P25&quot;), digitos = 1)&quot;]">
+<div id="tbl-estabilidad" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="[&quot;S <- leer(&quot;RIESGO&quot;, &quot;estabilidad_todas&quot;)&quot;,&quot;S <- S[S$hasta == as.character(as.numeric(S$desde) + 1) | (S$desde == &quot;6&quot; &amp; S$hasta == &quot;8&quot;), ]; rownames(S) <- NULL&quot;,&quot;tabla(S[, c(&quot;desde&quot;, &quot;hasta&quot;, &quot;criterio_desde&quot;, &quot;n_bajos&quot;, &quot;pct_sigue_p25&quot;, &quot;pct_p25_resto&quot;)],&quot;,&quot;      c(&quot;From (age)&quot;, &quot;To (age)&quot;, &quot;Initial cut-off&quot;, &quot;n&quot;, &quot;% remaining ≤ P25&quot;, &quot;% of the rest ≤ P25&quot;), digitos = 1)&quot;]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-estabilidad-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Table&nbsp;12.2: Of the children below a cut-off in one school year, % who remain ≤ P25 in a later school year, compared with the rest (all cohorts).
@@ -1302,7 +1302,7 @@ Table&nbsp;12.2: Of the children below a cut-off in one school year, % who remai
 </section>
 <section id="how-well-the-precursors-predict" class="level2">
 <h2 class="anchored" data-anchor-id="how-well-the-precursors-predict">How well the precursors predict</h2>
-<p>With the precursors at age 5 (phonological awareness, letters and rapid naming), persistent difficulty is predicted with an area under the curve of .83, validated by leaving each cohort out (database 1.4, cohorts 2010–2012). At age 4 it is .67, and with both school years together, .82. Letters and phonological awareness carry most of the weight; rapid naming adds little at age 5.</p>
+<p>With the precursors at age 5 (phonological awareness, letters and rapid naming), persistent difficulty is predicted with an area under the curve of .83, validated by leaving each cohort out (database 1.6, cohorts 2010–2012). At age 4 it is .71, and with both school years together, .83. Letters and phonological awareness carry most of the weight; rapid naming adds little at age 5.</p>
 <p>At age 4 the precursors are useful for <strong>monitoring</strong>, not for <strong>screening</strong>. At age 5 they already allow support to be prioritized, always as risk and not as a diagnosis. Details are in each task sheet and in a prediction article in preparation.</p>
 </section>
 <section id="sec-cribado" class="level2">
@@ -1421,7 +1421,7 @@ Table&nbsp;12.2: Of the children below a cut-off in one school year, % who remai
 <section id="where-the-platform-fits" class="level3">
 <h3 class="anchored" data-anchor-id="where-the-platform-fits">Where the platform fits</h3>
 <ul>
-<li><strong>Comparable accuracy.</strong> The age-5 model (AUC .82, validated by leaving each cohort out) is within the range of published screeners in Spanish.</li>
+<li><strong>Comparable accuracy.</strong> The age-5 model (AUC .83, validated by leaving each cohort out) is within the range of published screeners in Spanish.</li>
 <li><strong>Monitoring is already built in.</strong> Three assessments per school year are equivalent to the second stage or the progress monitoring recommended in the literature. No published screener in Spanish has that monitoring at this scale.</li>
 <li><strong>A two-gate procedure.</strong> The scheme and its rationale are in <a href="https://abarejo.github.io/leeduca-manual/avances.html#sec-embudo">The two-gate funnel</a> (<em>in Spanish</em>).</li>
 <li><strong>Proposed study.</strong> Use the platform data to simulate two-stage screening: a first stage with letters and phonological awareness, and a second with the least correlated task (for example, RAN or change between terms). Compute sensitivity and specificity against persistent difficulty and against Woodcock-Muñoz.</li>
