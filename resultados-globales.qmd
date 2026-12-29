@@ -112,7 +112,7 @@ Lo que se ve:
 
 ## 6.3 Estructura de las habilidades
 
-**Lo que hay.** Un análisis exploratorio de redes por edad (modelos gráficos gaussianos) muestra cómo se organizan las tareas a los 4, 5, 6 y 7 años y cómo se densifica la red al aprender a leer (ver [Cómo se agrupan las tareas](agrupacion.qmd)).
+**Lo que hay.** Un análisis exploratorio de redes por edad (modelos gráficos gaussianos) muestra cómo se organizan las tareas a cada edad. No permite decir si las habilidades se integran más con la edad, porque las tareas cambian de una edad a otra (ver la corrección en [Cómo se agrupan las tareas](agrupacion.qmd)).
 
 **Análisis factorial confirmatorio por edad (02/11/2026).** Con `cap6_estructura_cfa_v1.R` se ajustaron, en cada edad de 4 a 8 años, tres modelos con las tareas de clase A del **seguimiento trimestral** (sin las evaluaciones en papel ni en tabletas): un factor general, los factores esperados del manual con al menos dos indicadores (M2: conciencia fonológica, conocimiento alfabético, exactitud de decodificación y fluidez; comprensión y vocabulario no llegaron a dos indicadores) y el mismo modelo con exactitud y fluidez unidas. Los indicadores son puntuaciones normales dentro de cohorte y sesión, promediadas por niño en el curso (lavaan, MLR con información completa).
 
