@@ -80,7 +80,7 @@ The same logic sets the language of the report according to age:
 
 ## How well the precursors predict
 
-With the precursors at age 5 (phonological awareness, letters and rapid naming), persistent difficulty is predicted with an area under the curve of .83, validated by leaving each cohort out (database 1.4, cohorts 2010–2012). At age 4 it is .67, and with both school years together, .82. Letters and phonological awareness carry most of the weight; rapid naming adds little at age 5.
+With the precursors at age 5 (phonological awareness, letters and rapid naming), persistent difficulty is predicted with an area under the curve of .83, validated by leaving each cohort out (database 1.6, cohorts 2010–2012). At age 4 it is .71, and with both school years together, .83. Letters and phonological awareness carry most of the weight; rapid naming adds little at age 5.
 
 At age 4 the precursors are useful for **monitoring**, not for **screening**. At age 5 they already allow support to be prioritized, always as risk and not as a diagnosis. Details are in each task sheet and in a prediction article in preparation.
 
@@ -143,7 +143,7 @@ The platform and this manual follow that logic: universal and repeated assessmen
 
 ### Where the platform fits
 
-- **Comparable accuracy.** The age-5 model (AUC .82, validated by leaving each cohort out) is within the range of published screeners in Spanish.
+- **Comparable accuracy.** The age-5 model (AUC .83, validated by leaving each cohort out) is within the range of published screeners in Spanish.
 - **Monitoring is already built in.** Three assessments per school year are equivalent to the second stage or the progress monitoring recommended in the literature. No published screener in Spanish has that monitoring at this scale.
 - **A two-gate procedure.** The scheme and its rationale are in [The two-gate funnel](https://abarejo.github.io/leeduca-manual/avances.html#sec-embudo) (*in Spanish*).
 - **Proposed study.** Use the platform data to simulate two-stage screening: a first stage with letters and phonological awareness, and a second with the least correlated task (for example, RAN or change between terms). Compute sensitivity and specificity against persistent difficulty and against Woodcock-Muñoz.
