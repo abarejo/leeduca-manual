@@ -986,6 +986,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Fichas automáticas</strong>: generadas con el mismo guion para 98 tareas: las 32 de <strong>clase A</strong> y 66 de <strong>clase B o C</strong> del catálogo (<a href="../../limites.html#sec-clases">reglas</a>). Las cifras salen de los datos; les falta el marco teórico y la revisión del equipo. Las de clase B y C llevan un aviso: documentan la tarea, pero sus cifras son descriptivas.</li>
 </ul>
 <p>Las fichas que tienen captura muestran cómo se ve la tarea en la plataforma. Las pruebas comerciales (TECLE, EDICOLE, Woodcock-Muñoz, PROLEC, Raven) no tienen ficha automática ni capturas.</p>
+<div class="cell" data-original.code="[&quot;DGR <- list(`Lectura` = &quot;LECTURA&quot;, `Procesamiento fonológico` = c(&quot;HFON&quot;, &quot;RAN&quot;), `Cognición numérica` = &quot;MATE&quot;,&quot;,&quot;            `Lenguaje oral` = &quot;L_ORAL&quot;, `Atención, funciones ejecutivas y visoatención` = c(&quot;F_EJEC&quot;, &quot;HVIS&quot;))&quot;,&quot;PIL <- list(`Lectura` = c(&quot;[Conocimiento de letras](../LET.qmd)&quot;, &quot;[Velocidad lectora en palabras por minuto](../VEL.qmd)&quot;, &quot;[TECLE](../TECLE.qmd)&quot;),&quot;,&quot;            `Procesamiento fonológico` = c(&quot;[Denominación rápida (RAN)](../RAN.qmd)&quot;, &quot;[Contar sílabas (523)](../CF523.qmd)&quot;),&quot;,&quot;            `Cognición numérica` = &quot;[Cognición numérica: inventario y validez](../../cognicion-numerica.qmd)&quot;)&quot;,&quot;cat(':::: {.fichas-dir}\n')&quot;,&quot;for (g in names(DGR)) {&quot;,&quot;  au <- A[A$dominio %in% DGR[[g]], ]; au <- au[order(au$tarea), ]&quot;,&quot;  cat('::: {.fichas-grupo}\n### ', g, '\n\n', sep = &quot;&quot;)&quot;,&quot;  if (!is.null(PIL[[g]])) cat(paste0(&quot;- ★ &quot;, PIL[[g]], &quot;\n&quot;), sep = &quot;&quot;)&quot;,&quot;  au <- au[order(au$clase, au$tarea), ]&quot;,&quot;  cat(paste0(&quot;- [&quot;, au$tarea, &quot;](&quot;, au$tarea_canonica, &quot;.qmd) <span class='fd-meta'>&quot;, au$edades, &quot; años&quot;, ifelse(au$clase == &quot;A&quot;, &quot;&quot;, paste0(&quot; · clase &quot;, au$clase)), &quot;</span>\n&quot;), sep = &quot;&quot;)&quot;,&quot;  cat(':::\n\n')&quot;,&quot;}&quot;,&quot;cat('::::\n')&quot;]">
 <div class="fichas-dir">
 <section id="lectura" class="level3 fichas-grupo">
 <h3 class="anchored" data-anchor-id="lectura">Lectura</h3>
@@ -1117,11 +1118,12 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </section>
 </div>
+</div>
 <section id="las-fichas-automáticas-de-un-vistazo" class="level2">
 <h2 class="anchored" data-anchor-id="las-fichas-automáticas-de-un-vistazo">Las fichas automáticas de un vistazo</h2>
 <p>Cada ficha automática tiene la misma estructura: descripción, muestra y descriptivos con el <strong>rango de puntuaciones</strong>, fiabilidad (estabilidad entre momentos y α de 2021), validez (concurrente, frente a la dificultad lectora persistente y frente a la baja comprensión posterior), baremo provisional del grupo sin Preleo, variables que la afectan y párrafo para publicaciones. La <strong>familia</strong> indica el tipo de puntuación (<a href="../../agrupacion.html">Cómo se agrupan las tareas</a>). Las de clase A se generaron el 21/10/2026 con <code>scripts/R/ficha_generica.R --tarea todas_A</code>, y las de clase B y C el 28/10/2026.</p>
-<div class="cell">
-<div id="tbl-fichas-auto" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<div class="cell" data-original.code="[&quot;FN <- c(A = &quot;A · Precisión&quot;, B = &quot;B · Denominación rápida&quot;, G = &quot;G · Comprensión&quot;, C = &quot;C · Fluidez&quot;, D = &quot;D · Eficiencia&quot;, E = &quot;E · Decisión&quot;, F = &quot;F · Memoria&quot;)&quot;,&quot;T <- data.frame(Clase = R$clase, Familia = FN[R$familia], Tarea = R$tarea, Edades = R$edades, Aplicaciones = R$N, Cohortes = R$cohortes,&quot;,&quot;                `ρ` = R$rho, `α 2021` = R$alfa, `AUC dificultad` = R$auc_et, `AUC comprensión` = R$auc_bc, Avisos = R$avisos, check.names = FALSE)&quot;,&quot;tabla(T)&quot;]">
+<div id="tbl-fichas-auto" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="[&quot;FN <- c(A = &quot;A · Precisión&quot;, B = &quot;B · Denominación rápida&quot;, G = &quot;G · Comprensión&quot;, C = &quot;C · Fluidez&quot;, D = &quot;D · Eficiencia&quot;, E = &quot;E · Decisión&quot;, F = &quot;F · Memoria&quot;)&quot;,&quot;T <- data.frame(Clase = R$clase, Familia = FN[R$familia], Tarea = R$tarea, Edades = R$edades, Aplicaciones = R$N, Cohortes = R$cohortes,&quot;,&quot;                `ρ` = R$rho, `α 2021` = R$alfa, `AUC dificultad` = R$auc_et, `AUC comprensión` = R$auc_bc, Avisos = R$avisos, check.names = FALSE)&quot;,&quot;tabla(T)&quot;]">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-fichas-auto-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Tabla&nbsp;19.1: Las fichas automáticas de un vistazo, por clase. ρ: mediana de la estabilidad entre momentos. AUC: el máximo frente a la dificultad lectora persistente y frente a la baja comprensión uno o dos cursos después.
@@ -1397,9 +1399,9 @@ Tabla&nbsp;19.1: Las fichas automáticas de un vistazo, por clase. ρ: mediana d
 <td style="text-align: left;">C · Fluidez</td>
 <td style="text-align: left;"><a href="../../fichas/auto/LEC_LETRAS.html">Conocimiento de letras</a></td>
 <td style="text-align: right;">4, 5, 6</td>
-<td style="text-align: right;">12.150</td>
+<td style="text-align: right;">11.630</td>
 <td style="text-align: right;">9</td>
-<td style="text-align: right;">0,69</td>
+<td style="text-align: right;">0,70</td>
 <td style="text-align: right;">0,97</td>
 <td style="text-align: right;">0,83</td>
 <td style="text-align: right;">0,66</td>

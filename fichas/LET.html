@@ -1065,8 +1065,9 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 <section id="cómo-está-programada-en-la-plataforma" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="cómo-está-programada-en-la-plataforma">Cómo está programada en la plataforma</h3>
+<div class="cell" data-original.code="[&quot;plataforma_tabla(codigos = c(535, 67))&quot;,&quot;plataforma_capturas(c(535, 67), pre = &quot;../&quot;)&quot;]">
 <p>La plataforma es la referencia: lo que reproduce la actividad es lo que se mide. Configuración leída de la propia actividad el 22/10/2026 (sin modificarla).</p>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 3%">
 <col style="width: 11%">
@@ -1146,6 +1147,7 @@ ul.task-list li input[type="checkbox"] {
 <p><a href="../figuras/plataforma/67.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="67 · Letras"><img src="../figuras/plataforma/67.jpg" class="img-fluid figure-img" alt="Captura de la actividad 67"></a></p>
 <figcaption>67 · Letras</figcaption>
 </figure>
+</div>
 </div>
 </div>
 </div>
@@ -1267,7 +1269,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
-<p>Las tablas completas tienen además unas pocas aplicaciones fuera de su momento (menos de 25 niños) y 519 de la cohorte 2010 con el código 67 en la sesión 638 (8.1), que no se analizan aquí: sus valores (unos 11 aciertos en 28 s a los 8 años) no parecen de esta tarea y están en revisión (INC-GEN-39).</p>
+<p>Las tablas completas tienen además unas pocas aplicaciones fuera de su momento (menos de 25 niños) y 519 de la cohorte 2010 con el código 67 en la sesión 638 (8.1). Estas últimas <strong>no son letras</strong>: son una lista de 12 pseudopalabras guardada con ese código (comprobado el 30/12/2026 con el material de cada aplicación; INC-GEN-39). No se analizan aquí, y su baremo se ha retirado de la ficha automática. <strong>No hay baremo de letras a los 8 años.</strong></p>
 <p>El momento 5.1 de la forma 535 no tiene niños SIN, así que se queda sin baremo.</p>
 </section>
 <section id="descriptivos-grupo-sin" class="level2">
@@ -1526,8 +1528,8 @@ ul.task-list li input[type="checkbox"] {
 <section id="validez" class="level2">
 <h2 class="anchored" data-anchor-id="validez">5. Validez</h2>
 <p><strong>Predictiva.</strong> A partir de los 5 años, las letras predicen la dificultad lectora persistente con un AUC de .79 a .83 (.75 con la forma de mayúsculas a 5.2). A los 4 años predicen menos: .69–.73. La etiqueta de dificultad se calcula solo con lectura de palabras, pseudopalabras y fluidez, sin letras, así que la relación no es circular. En 6.1 se usa la etiqueta de los cursos ≥ 7 años.</p>
-<div class="cell">
-<div id="tbl-let-predictiva" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<div class="cell" data-original.code="tabla(leer(&quot;LET&quot;, &quot;4b_Validez_predictiva&quot;))">
+<div id="tbl-let-predictiva" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="tabla(leer(&quot;LET&quot;, &quot;4b_Validez_predictiva&quot;))">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-let-predictiva-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Tabla&nbsp;23.1: Validez predictiva de las letras (casos = DL-A + DL-B; en 6.1, solo cursos ≥ 7).
@@ -1951,8 +1953,8 @@ Tabla&nbsp;23.1: Validez predictiva de las letras (casos = DL-A + DL-B; en 6.1, 
 </table>
 <p>Valores en letras correctas por minuto.</p>
 <p><strong>¿Hace falta un baremo distinto por ISE, Preleo o sexo?</strong> Se compara el porcentaje de cada grupo que queda por debajo de p16 con el baremo general. Si el baremo fuera justo para el grupo, ese porcentaje rondaría el 16 %.</p>
-<div class="cell">
-<div id="tbl-let-reclasificacion" class="cell quarto-float quarto-figure quarto-figure-center anchored">
+<div class="cell" data-original.code="tabla(leer(&quot;LET&quot;, &quot;6d_Reclasificacion_resumen&quot;))">
+<div id="tbl-let-reclasificacion" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-original.code="tabla(leer(&quot;LET&quot;, &quot;6d_Reclasificacion_resumen&quot;))">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-let-reclasificacion-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Tabla&nbsp;23.2: Porcentaje de cada grupo por debajo de p16 con el baremo general SIN.
@@ -2291,11 +2293,12 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <section id="tablas-completas" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="tablas-completas">Tablas completas</h2>
 <p>Todas las tablas agregadas de esta ficha, tal como salen de los scripts de análisis. Pulsa en cada una para desplegarla.</p>
+<div class="cell" data-original.code="[&quot;tablas_completas(&quot;LET&quot;)&quot;,&quot;tablas_completas(&quot;LET_rigor&quot;)&quot;]">
 <details>
 <summary>
 0 Limpieza <code>datos/agregados/LET/0_Limpieza.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <thead>
 <tr class="header">
 <th style="text-align: right;">cohorte</th>
@@ -2348,7 +2351,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 1 Muestra <code>datos/agregados/LET/1_Muestra.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 6%">
 <col style="width: 19%">
@@ -2623,7 +2626,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 2 Descriptivos SIN <code>datos/agregados/LET/2_Descriptivos_SIN.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 3%">
 <col style="width: 11%">
@@ -2826,7 +2829,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 2b Descriptivos total <code>datos/agregados/LET/2b_Descriptivos_total.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 3%">
 <col style="width: 11%">
@@ -3045,7 +3048,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 3 Test retest <code>datos/agregados/LET/3_Test_retest.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 8%">
 <col style="width: 20%">
@@ -3212,7 +3215,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 4a Validez concurrente <code>datos/agregados/LET/4a_Validez_concurrente.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 5%">
 <col style="width: 18%">
@@ -3475,7 +3478,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 4b Validez predictiva <code>datos/agregados/LET/4b_Validez_predictiva.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 2%">
 <col style="width: 8%">
@@ -3695,7 +3698,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 5 Baremo SIN <code>datos/agregados/LET/5_Baremo_SIN.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 4%">
 <col style="width: 13%">
@@ -3882,7 +3885,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 6a Efectos variables <code>datos/agregados/LET/6a_Efectos_variables.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 44%">
 <col style="width: 2%">
@@ -4504,7 +4507,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 6b Modelo conjunto <code>datos/agregados/LET/6b_Modelo_conjunto.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 30%">
 <col style="width: 4%">
@@ -4613,7 +4616,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 6c Reclasificacion p16 <code>datos/agregados/LET/6c_Reclasificacion_p16.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 26%">
 <col style="width: 12%">
@@ -5526,7 +5529,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 6d Reclasificacion resumen <code>datos/agregados/LET/6d_Reclasificacion_resumen.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 35%">
 <col style="width: 16%">
@@ -5625,7 +5628,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 7 Baremo continuo <code>datos/agregados/LET/7_Baremo_continuo.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <thead>
 <tr class="header">
 <th style="text-align: left;">forma</th>
@@ -6131,7 +6134,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 7b Baremo edad meses <code>datos/agregados/LET/7b_Baremo_edad_meses.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 11%">
 <col style="width: 3%">
@@ -6241,7 +6244,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 1 BlandAltman RCI <code>datos/agregados/LET_rigor/1_BlandAltman_RCI.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 3%">
 <col style="width: 6%">
@@ -6482,7 +6485,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 2 IC percentiles <code>datos/agregados/LET_rigor/2_IC_percentiles.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <thead>
 <tr class="header">
 <th style="text-align: left;">forma</th>
@@ -7043,7 +7046,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 <summary>
 3 Prediccion diferencial <code>datos/agregados/LET_rigor/3_Prediccion_diferencial.csv</code>
 </summary>
-<table class="caption-top table">
+<table class="caption-top table table-sm table-striped small">
 <colgroup>
 <col style="width: 11%">
 <col style="width: 9%">
@@ -7148,6 +7151,7 @@ Baremo continuo y efecto suelo (estudio M3, 03/11/2026)
 </tbody>
 </table>
 </details>
+</div>
 
 
 </section>
