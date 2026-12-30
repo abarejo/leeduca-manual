@@ -97,6 +97,8 @@ tabla(RS[, c("edad", "tareas", "n_mediana_por_par", "factores", "varianza_explic
 
 ![](figuras/Estructura_bateria_8_anios.png)
 
+*Correction, December 30, 2026: the task labeled “Conocimiento de letras” (letter knowledge) in this figure is a list of 12 pseudowords stored under the letter code. This is why it loads with the pseudowords. The loadings do not change.*
+
 :::
 
 **What it shows:**

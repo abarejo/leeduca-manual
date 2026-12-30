@@ -97,6 +97,8 @@ tabla(RS[, c("edad", "tareas", "n_mediana_por_par", "factores", "varianza_explic
 
 ![](figuras/Estructura_bateria_8_anios.png)
 
+*Corrección del 30/12/2026: lo que la figura llama «Conocimiento de letras» es una lista de 12 pseudopalabras guardada con el código de letras. Por eso se agrupa con las pseudopalabras. Las cargas no cambian.*
+
 :::
 
 **Qué se ve:**

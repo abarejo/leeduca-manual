@@ -96,7 +96,7 @@
 "LEC_LECT_COMPRENSIVA","predictiva","7.3",309,36,0.592,0.799,0.725,0.863,"Lectura comprensiva (segunda lectura)","LECTURA","C","A",7
 "LEC_PAL_3sil","predictiva","8.3",286,38,0.562,0.785,0.69,0.866,"Lectura de palabras trisílabas","LECTURA","C","A",8
 "LEC_VEL_TEXTO","predictiva","7.3",868,101,0.583,0.783,0.734,0.834,"Velocidad lectora en texto","LECTURA","C","A",7
-"LEC_LETRAS","predictiva","8.1",271,38,0.557,0.783,0.718,0.85,"Conocimiento de letras","LECTURA","C","A",8
+"LEC_PSEUDO_LISTA_67","predictiva","8.1",271,38,0.557,0.783,0.718,0.85,"Lista de 12 pseudopalabras (código 67, 8.1)","LECTURA","C","A",8
 "LEC_VEL_TEXTO","predictiva","8.2",950,101,0.549,0.782,0.734,0.826,"Velocidad lectora en texto","LECTURA","C","A",8
 "LEC_PSEUDO_2sil","predictiva","7.3",310,36,0.531,0.779,0.713,0.856,"Lectura de pseudopalabras bisílabas","LECTURA","C","A",7
 "LEC_PSEUDO_3sil","predictiva","8.3",286,38,0.489,0.779,0.698,0.841,"Lectura de pseudopalabras trisílabas","LECTURA","C","A",8
