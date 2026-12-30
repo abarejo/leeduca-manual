@@ -60,7 +60,7 @@ nA_fam <- table(factor(A$familia, levels = names(FAM)))
 What the table shows:
 
 - **Accuracy and reading fluency tasks predominate.** Of the `r nrow(A)` tasks, `r nA_fam[["A"]]` are accuracy tasks and `r nA_fam[["C"]]` oral reading fluency tasks. Rapid naming, which is key in the risk model, does not yet reach class A in any of its forms: it does not lack quality, it lacks the data to check it (it has no α, and the same form is rarely repeated with the same children).
-- **One class A task needs revision before use:** inhibition has a very high α, but its measure is on hold until the way it is scored is reviewed. Classes are computed with automatic rules, and the group can correct them.
+- **Eight tasks move to class C because their score is not valid as it stands:** inhibition, sustained attention, the two recall and interference tasks, the two syllable identification tasks and two memory tasks with CVC syllables. On these, the platform counts something other than correct responses, or has a wrong key ([audit](limites.en.qmd#sec-auditoria-items)). The α of .98 for inhibition came from that score.
 - **Available reliability is uneven.** Several class A tasks rely only on stability or only on the 2021 α. Computing ω from the item responses of the new platform will complete the column (see [Psychometric method](metodo-psicometrico.en.qmd)).
 
 ## 6.2 Longitudinal stability

@@ -60,7 +60,7 @@ nA_fam <- table(factor(A$familia, levels = names(FAM)))
 Lo que se ve:
 
 - **Predominan las tareas de precisión y de fluidez lectora.** De las `r nrow(A)` tareas, `r nA_fam[["A"]]` son de precisión y `r nA_fam[["C"]]` de fluidez lectora oral. La denominación rápida, clave en el modelo de riesgo, todavía no llega a clase A en ninguna de sus formas: no le falta calidad, le faltan datos para comprobarla (no tiene α y pocas veces se repite la misma forma a los mismos niños).
-- **Una tarea de clase A necesita revisión antes de usarse:** la inhibición tiene un α muy alto pero su medida está pospuesta hasta revisar cómo se puntúa. Las clases se calculan con reglas automáticas, y el grupo puede corregirlas.
+- **Ocho tareas pasan a clase C porque su puntuación no vale tal cual:** inhibición, atención sostenida, las dos de recuerdo e interferencia, las dos de identificación de sílabas y dos de memoria con sílabas CVC. La plataforma cuenta en ellas otra cosa que respuestas correctas, o tiene mal la clave ([auditoría](limites.qmd#sec-auditoria-items)). El α de .98 de la inhibición salía de esa puntuación.
 - **La fiabilidad disponible es desigual.** Varias tareas de clase A se apoyan solo en la estabilidad o solo en el α de 2021. El cálculo de ω con las respuestas por ítem de la plataforma nueva completará la columna (ver [Método psicométrico](metodo-psicometrico.qmd)).
 
 ## 6.2 Estabilidad longitudinal

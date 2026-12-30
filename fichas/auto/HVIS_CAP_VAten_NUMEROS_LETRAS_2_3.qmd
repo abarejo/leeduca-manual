@@ -1,5 +1,5 @@
 ---
-title: "Amplitud visoatencional: números y letras"
+title: "Amplitud visoatencional: letras, números y símbolos"
 subtitle: "Ficha automática · HVIS_CAP_VAten_NUMEROS_LETRAS_2_3 · clase C"
 ---
 

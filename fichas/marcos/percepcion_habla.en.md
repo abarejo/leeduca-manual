@@ -9,6 +9,6 @@ The **categorical perception** tasks (Serniclaes battery) use synthetic syllable
 
 **What our data show.**
 
-- **Categorical perception.** Discrimination does not predict persistent difficulty (AUC .39–.53) and identification barely does (.51–.63). This is to be expected if the total of correct responses is scored: the identification slope and between- and within-category discrimination should be computed from the item-by-item responses.
+- **Categorical perception.** Discrimination does not predict persistent difficulty (AUC .39–.53) and identification barely does (.51–.63). This is to be expected with the platform score: in identification it counts how often the child says /ba/, not correct responses, and in discrimination it also requires telling apart pairs from the same category. The identification slope and between- and within-category discrimination should be computed from the item-by-item responses.
 - **Minimal pairs.** Low stability (ρ = .07–.39) and AUC from .45 to .69, better from age 5. Against Woodcock-Muñoz, .63–.66 at ages 6–7.
 - **Phonological fluency.** A single session at age 5 (793 children, almost all from Preleo schools): AUC of .68 against persistent difficulty and of .59–.62 against low comprehension. It is related to phonological awareness, letters and reading (ρ = .41–.43).

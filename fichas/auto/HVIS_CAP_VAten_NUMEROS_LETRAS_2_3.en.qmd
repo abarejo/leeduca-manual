@@ -1,5 +1,5 @@
 ---
-title: "Visual attention span: digits and letters"
+title: "Visual attention span: letters, digits and symbols"
 subtitle: "Automatically generated task sheet · HVIS_CAP_VAten_NUMEROS_LETRAS_2_3"
 ---
 

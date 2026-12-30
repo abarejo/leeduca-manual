@@ -1,5 +1,5 @@
 ---
-title: "Nonsymbolic magnitude comparison"
+title: "Nonsymbolic quantity matching"
 subtitle: "Automatically generated task sheet · MATE_SEN_NUM_MAGNITUDES_NO_SIMB"
 ---
 

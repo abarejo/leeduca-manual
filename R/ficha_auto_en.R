@@ -55,7 +55,7 @@ ficha_auto_en <- function(TAREA) {
   desc <- if (!is.na(ct$descripcion_en) && nzchar(ct$descripcion_en)) ct$descripcion_en else if (!is.na(ct$descripcion)) paste0(ct$descripcion, " *(Spanish)*") else "—"
   fmt <- if (!is.na(ct$formato_en) && nzchar(ct$formato_en)) ct$formato_en else ifelse(is.na(ct$formato), "—", ct$formato)
   out("| | |\n|---|---|\n| Codes | ", ct$codigos, " |\n| Battery | ", ifelse(is.na(ct$bateria) | ct$bateria == "", "—", sub(" y ", " and ", ct$bateria)), " |\n| Format | ", fmt,
-      " |\n| Items | ", items_txt, " |\n| Task family | ", FAM_NOM_EN[[fam]], " |\n| Score | ", tr(FI$puntuacion, PUNT_EN), " |\n| Instructions (platform) | ", desc, " |", pant)
+      " |\n| Items | ", items_txt, " |\n| Task family | ", FAM_NOM_EN[[fam]], " |\n| Score | ", tr(FI$puntuacion, PUNT_EN), " |\n| Procedure (read from the platform) | ", desc, " |", pant)
   # ---- platform configuration ----
   cods <- strsplit(as.character(ct$codigos), " ")[[1]]
   tiene_pl <- nrow(plataforma_actividades()) && any(plataforma_actividades()$tarea_canonica == TAREA)
@@ -162,10 +162,12 @@ ficha_auto_en <- function(TAREA) {
   # ---- for publications ----
   out("## For publications")
   extra_en <- paste0(if (nrow(ES)) paste0(" Stability across time points was ρ = ", rango(ES$rho), ".") else "", if (nrow(BC)) paste0(" Against later poor reading comprehension, AUC = ", rango(BC$AUC), ".") else "")
+  if (no_valida(TAREA)) extra_en <- ""
   out(ct$texto_en, extra_en)
   # ---- pending ----
   out("## Pending issues")
   if (!is.na(ct$aviso) && ct$aviso != "") avisos <- c(avisos, paste0(ct$aviso, " *(Spanish)*"))
+  if (txt0(ct$aviso_en) != "—") avisos <- c(ct$aviso_en, avisos)
   if ("nota_puntuacion" %in% names(ct) && !is.na(ct$nota_puntuacion) && ct$nota_puntuacion != "") avisos <- c(avisos, paste0(ct$nota_puntuacion, " *(Spanish)*"))
   if ("correccion" %in% names(ct) && !is.na(ct$correccion) && ct$correccion != "") avisos <- c(avisos, paste0("**Dictionary correction.** ", ct$correccion, " *(Spanish)*"))
   if (circ) avisos <- c(avisos, "The persistent difficulty label uses this task: validity against it is circular.")

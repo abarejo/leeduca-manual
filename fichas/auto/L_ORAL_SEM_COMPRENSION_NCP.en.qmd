@@ -1,5 +1,5 @@
 ---
-title: "Listening comprehension (uncued)"
+title: "Listening comprehension (without prior knowledge)"
 subtitle: "Automatically generated task sheet · L_ORAL_SEM_COMPRENSION_NCP"
 ---
 

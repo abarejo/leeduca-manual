@@ -1,5 +1,5 @@
 ---
-title: "Morfología de número (pseudopalabras)"
+title: "Morfología verbal de persona y número (pseudopalabras)"
 subtitle: "Ficha automática · L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PSEUDOPAL · clase C"
 ---
 

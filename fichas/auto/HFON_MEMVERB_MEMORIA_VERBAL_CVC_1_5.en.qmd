@@ -1,5 +1,5 @@
 ---
-title: "Verbal short-term memory (1<U+2013>5 CVC syllables)"
+title: "Verbal short-term memory (1–5 CVC syllables)"
 subtitle: "Automatically generated task sheet · HFON_MEMVERB_MEMORIA_VERBAL_CVC_1_5"
 ---
 

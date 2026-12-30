@@ -45,6 +45,10 @@ criterio_ext <- function(ficha, TAREA, col = "AUC") {
   V <- V[V$tarea_canonica == TAREA, ]; if (nrow(V)) V$auc <- V[[col]]; V }
 rango <- function(v, f = r2) { v <- v[is.finite(v)]; if (!length(v)) return("—"); if (length(v) == 1 || diff(range(v)) < .005) f(v[1]) else paste0(f(min(v)), "–", f(max(v))) }
 
+txt0 <- function(x) if (is.null(x) || !length(x) || is.na(x) || !nzchar(x)) "—" else x
+# 30/12/2026: tareas cuya puntuación de la plataforma no son respuestas correctas: sin fiabilidad ni validez en el texto para publicar
+no_valida <- function(TAREA) { f <- file.path(raiz_libro(), "datos", "auditoria", "auditoria_plataforma.csv"); if (!file.exists(f)) return(FALSE)
+  A <- utils::read.csv(f, encoding = "UTF-8", stringsAsFactors = FALSE); any(A$tarea_canonica == TAREA & A$tipo == "puntuacion_no_valida") }
 ficha_auto <- function(TAREA) {
   rl <- raiz_libro(); dir <- file.path(rl, "datos", "agregados", paste0("AUTO_", TAREA))
   C <- utils::read.csv(file.path(rl, "datos", "agregados", "CATALOGO", "Catalogo.csv"), encoding = "UTF-8", check.names = FALSE, stringsAsFactors = FALSE)
@@ -87,7 +91,7 @@ ficha_auto <- function(TAREA) {
   cods0 <- strsplit(as.character(ct$codigos), " ")[[1]]
   pant <- if (any(file.exists(file.path(rl, "figuras", "plataforma", paste0(cods0, ".jpg"))))) "" else if (!is.na(ct$formato) && ct$formato %in% names(PANT)) sprintf('\n\n![Ejemplo del formato de pantalla (captura de 2018; no es necesariamente un ítem de esta tarea).](../../figuras/pantallas/%s){width=45%%}', PANT[[ct$formato]]) else ""
   out("| | |\n|---|---|\n| Códigos | ", ct$codigos, " |\n| Batería | ", ifelse(is.na(ct$bateria) | ct$bateria == "", "—", ct$bateria), " |\n| Formato | ", ifelse(is.na(ct$formato), "—", ct$formato),
-      " |\n| Ítems | ", items_txt, " |\n| Familia de ficha | ", FAM_NOM[[fam]], " |\n| Puntuación | ", FI$puntuacion, " |\n| Consigna (plataforma) | ", ifelse(is.na(ct$descripcion), "—", ct$descripcion), " |", pant)
+      " |\n| Ítems | ", items_txt, " |\n| Familia de ficha | ", FAM_NOM[[fam]], " |\n| Puntuación | ", FI$puntuacion, " |\n| Límite de tiempo | ", txt0(ct$limite), " |\n| Respuesta al azar | ", txt0(ct$azar), " |\n| Procedimiento (leído de la plataforma) | ", ifelse(is.na(ct$descripcion), "—", ct$descripcion), " |", pant)
   # ---- configuración en la plataforma ----
   cods <- strsplit(as.character(ct$codigos), " ")[[1]]
   tiene_pl <- nrow(plataforma_actividades()) && any(plataforma_actividades()$tarea_canonica == TAREA)
@@ -196,11 +200,13 @@ ficha_auto <- function(TAREA) {
   out("## Para publicaciones")
   extra_es <- paste0(if (nrow(ES)) paste0(" La estabilidad entre momentos fue ρ = ", rango(ES$rho), ".") else "", if (nrow(BC)) paste0(" Frente a la baja comprensión posterior, AUC = ", rango(BC$AUC), ".") else "")
   extra_en <- paste0(if (nrow(ES)) paste0(" Stability across time points was ρ = ", rango(ES$rho), ".") else "", if (nrow(BC)) paste0(" Against later poor reading comprehension, AUC = ", rango(BC$AUC), ".") else "")
+  if (no_valida(TAREA)) extra_es <- extra_en <- ""
   out("**Español.** ", ct$texto_es, extra_es)
   out("**English.** ", ct$texto_en, extra_en)
   # ---- pendientes ----
   out("## Pendientes e incidencias")
   if (!is.na(ct$aviso) && ct$aviso != "") avisos <- c(avisos, ct$aviso)
+  if (txt0(ct$aviso_es) != "—") avisos <- c(ct$aviso_es, avisos)
   if ("nota_puntuacion" %in% names(ct) && !is.na(ct$nota_puntuacion) && ct$nota_puntuacion != "") avisos <- c(avisos, ct$nota_puntuacion)
   if ("correccion" %in% names(ct) && !is.na(ct$correccion) && ct$correccion != "") avisos <- c(avisos, paste0("**Corrección del diccionario.** ", ct$correccion))
   if (circ) avisos <- c(avisos, "La etiqueta de dificultad persistente usa esta tarea: la validez frente a ella es circular.")
