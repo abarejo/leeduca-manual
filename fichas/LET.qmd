@@ -94,7 +94,7 @@ El ISE es el grupo ISC del centro (1–10) que da la base 1.0; el sexo y la fech
 | May. y min. (67) | 5.3 | 1.401 | 2011, 2013 | 332 | 1.066 |
 | May. y min. (67) | 6.1 | 2.129 | 2010, 2011, 2013 | 676 | 1.450 |
 
-Las tablas completas tienen además unas pocas aplicaciones fuera de su momento (menos de 25 niños) y 519 de la cohorte 2010 con el código 67 en la sesión 638 (8.1), que no se analizan aquí: sus valores (unos 11 aciertos en 28 s a los 8 años) no parecen de esta tarea y están en revisión (INC-GEN-39).
+Las tablas completas tienen además unas pocas aplicaciones fuera de su momento (menos de 25 niños) y 519 de la cohorte 2010 con el código 67 en la sesión 638 (8.1). Estas últimas **no son letras**: son una lista de 12 pseudopalabras guardada con ese código (comprobado el 30/12/2026 con el material de cada aplicación; INC-GEN-39). No se analizan aquí, y su baremo se ha retirado de la ficha automática. **No hay baremo de letras a los 8 años.**
 
 El momento 5.1 de la forma 535 no tiene niños SIN, así que se queda sin baremo.
 

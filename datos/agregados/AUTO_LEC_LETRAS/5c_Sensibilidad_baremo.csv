@@ -66,8 +66,3 @@ forma,mom,referencia,variante,N,P10,P25,P50
 67,6.1,todos,todos (CON + SIN + sin dato),2345,11.2,20.9,31.7
 67,6.2,todos (sin SIN suficiente),muestra a del control de calidad (sin DEC-013),107,12.3,20.2,29.3
 67,6.2,todos (sin SIN suficiente),muestra a y todos los niños (sin DEC-011 ni DEC-013),115,12.3,20.2,29.3
-67,8.1,SIN Preleo,muestra a del control de calidad (sin DEC-013),165,15.2,19.1,25
-67,8.1,SIN Preleo,muestra a y todos los niños (sin DEC-011 ni DEC-013),165,15.2,19.1,25
-67,8.1,SIN Preleo,principal,165,15.2,19.1,25
-67,8.1,SIN Preleo,sin la regla del 50 % (DEC-011),165,15.2,19.1,25
-67,8.1,todos,todos (CON + SIN + sin dato),522,13.9,18.2,23.9

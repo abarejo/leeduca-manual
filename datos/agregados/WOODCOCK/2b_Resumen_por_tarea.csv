@@ -29,7 +29,7 @@
 "LEC_SILABAS_MEDIA","Lectura de sílabas de complejidad media","LECTURA","C",1,0.672,0.672,"6.3",0.396
 "RAN_OBJETOS_REPETIDOS_LARGOS","Denominación rápida de objetos repetidos (largos)","HFON","C",3,0.67,0.689,"8.1",0.365
 "RAN_OBJETOS_VARIADOS_LARGOS","Denominación rápida de objetos variados (largos)","HFON","C",3,0.665,0.742,"8.2",0.312
-"LEC_LETRAS","Conocimiento de letras","LECTURA","A",7,0.663,0.783,"8.1",0.361
+"LEC_LETRAS","Conocimiento de letras","LECTURA","A",6,0.661,0.691,"6.1",0.330
 "MATE_ARITMETIC_SUMA_1_DIGITO","Sumas de un dígito","MATE","B",2,0.654,0.724,"6.2",0.322
 "HFON_MEMVERB_MEMORIA_VERBAL_CORTO_PLAZO_COMPLETA","Memoria verbal a corto plazo (completa)","HFON","C",2,0.651,0.677,"8.2",0.295
 "L_ORAL_FON_FLUIDEZ_SEMANTICA","Fluidez semántica","L_ORAL","C",1,0.651,0.651,"4.3",0.164

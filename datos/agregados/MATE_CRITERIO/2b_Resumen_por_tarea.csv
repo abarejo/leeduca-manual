@@ -22,7 +22,7 @@
 "LEC_PAL_1sil","Lectura de palabras monosílabas","LECTURA","A",1,0.598,0.598,"6.1",0.545,0.601
 "LEC_TECLE","TECLE (eficiencia lectora)","LECTURA","B",2,0.597,0.608,"7.1",0.547,0.748
 "CF_CONTAR_SILABAS","Contar sílabas","HFON","A",1,0.597,0.597,"5.1",0.534,0.591
-"LEC_LETRAS","Conocimiento de letras","LECTURA","A",3,0.593,0.654,"6.1",0.591,0.632
+"LEC_LETRAS","Conocimiento de letras","LECTURA","A",2,0.624,0.654,"6.1",0.614,0.604
 "LEC_PSEUDO_4sil","Lectura de pseudopalabras cuatrisílabas","LECTURA","A",3,0.593,0.605,"8.1",0.607,0.705
 "LEC_VEL_TEXTO","Velocidad lectora en texto","LECTURA","A",8,0.591,0.653,"7.3",0.565,0.753
 "MATE_ARITM_SUMA_RESTA_2_DIGITOS","Sumas y restas de dos dígitos","MATE","B",1,0.59,0.59,"7.3",0.546,0.631

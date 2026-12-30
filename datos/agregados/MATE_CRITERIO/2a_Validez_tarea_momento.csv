@@ -61,7 +61,7 @@
 "LEC_PSEUDO_2sil","6.3",140,36,0.181,0.572,0.458,0.692,0.562,0.722,"Lectura de pseudopalabras bisílabas","LECTURA","C","A",6,-0.15
 "LEC_PAL_3sil","8.1",155,38,0.21,0.571,0.476,0.659,0.59,0.752,"Lectura de palabras trisílabas","LECTURA","C","A",8,-0.181
 "LEC_PSEUDO_2sil","6.1",160,37,0.18,0.569,0.466,0.678,0.557,0.594,"Lectura de pseudopalabras bisílabas","LECTURA","C","A",6,-0.024
-"LEC_LETRAS","8.1",89,24,0.124,0.566,0.429,0.679,0.588,0.723,"Conocimiento de letras","LECTURA","C","A",8,-0.157
+"LEC_PSEUDO_LISTA_67","8.1",89,24,0.124,0.566,0.429,0.679,0.588,0.723,"Lista de 12 pseudopalabras (código 67, 8.1)","LECTURA","C","A",8,-0.157
 "LEC_PSEUDO_4sil","7.2",154,37,0.145,0.565,0.467,0.663,0.634,0.808,"Lectura de pseudopalabras cuatrisílabas","LECTURA","C","A",7,-0.243
 "LEC_VEL_TEXTO","7.2",154,37,0.18,0.563,0.459,0.674,0.571,0.811,"Velocidad lectora en texto","LECTURA","C","A",7,-0.248
 "LEC_LECT_COMPRENSIVA","7.1",139,27,0.248,0.56,0.434,0.679,0.559,0.724,"Lectura comprensiva (segunda lectura)","LECTURA","C","A",7,-0.165
