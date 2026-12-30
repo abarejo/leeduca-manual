@@ -67,7 +67,7 @@ for (d in names(DOM)) {
         if (!is.na(r$aviso) && r$aviso != "") sprintf('<p class="cat-aviso">⚠ %s.</p>', esc(r$aviso)) else "",
         '<table class="cat-tab">',
         fila("Constructo", esc(r$constructo)), fila("Familia de ficha", sprintf('<a href="agrupacion.html#sec-familias">%s</a>', esc(FAM[[r$familia]]))), fila("Batería", esc(r$bateria)), fila("Formato", esc(r$formato)),
-        fila("Consigna (plataforma)", esc(r$descripcion)), fila("Ítems", esc(r$n_items)), fila("Tiempo máximo", if (is.na(r$duracion_s)) NA else paste(r$duracion_s, "s")),
+        fila("Procedimiento", esc(r$descripcion)), fila("Ítems", esc(r$n_items)), fila("Límite de tiempo", esc(r$limite)), fila("Al azar", esc(r$azar)), fila("Aviso", esc(r$aviso_es)),
         fila("Medidas registradas", esc(r$medidas)), fila("Medida principal", esc(r$medida_principal)),
         fila("Calidad (semáforo)", sprintf('fiabilidad: <b class="sem-%s">%s</b> · muestra: <b class="sem-%s">%s</b> · continuidad: <b class="sem-%s">%s</b> → <a href="limites.html#sec-clases">clase %s</a>',
           gsub("á", "a", gsub(" ", "", r$sem_fiabilidad)), r$sem_fiabilidad, gsub("á", "a", r$sem_muestra), r$sem_muestra, gsub("á", "a", r$sem_continuidad), r$sem_continuidad, r$clase)), fila("Psicometría", psico), fila("Sesiones", ses_txt), '</table>', pant,

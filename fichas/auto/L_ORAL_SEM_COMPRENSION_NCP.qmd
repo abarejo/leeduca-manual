@@ -1,5 +1,5 @@
 ---
-title: "Comprensión oral (sin pistas)"
+title: "Comprensión oral (sin conocimiento previo)"
 subtitle: "Ficha automática · L_ORAL_SEM_COMPRENSION_NCP · clase C"
 ---
 

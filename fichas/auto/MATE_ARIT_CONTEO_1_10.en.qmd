@@ -1,5 +1,5 @@
 ---
-title: "Counting 1<U+2013>10"
+title: "Counting 1–10"
 subtitle: "Automatically generated task sheet · MATE_ARIT_CONTEO_1_10"
 ---
 

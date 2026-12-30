@@ -81,7 +81,7 @@ Entre paréntesis, el código de la tarea y su duración mediana en la plataform
 
 **Sale de la evaluación ordinaria** (puede seguir en estudios concretos):
 
-- **Inhibición y atención sostenida.** La medida no es válida tal como está programada.
+- **Inhibición y atención sostenida.** La puntuación que da la plataforma no vale: cuenta clics izquierdos, no aciertos. Se puede recalcular con las respuestas ítem a ítem antes de decidir.
 - **Las variantes de RAN de objetos, sílabas y láminas**, salvo RAN números. Si se quiere un RAN no alfanumérico, uno solo y puntuado por tiempo.
 - **La doble forma de letras en un mismo curso.** Una forma por curso.
 - **Contar sílabas desde los 5 años** (techo) y **la rima en todos los trimestres** (basta una vez al año).

@@ -45,12 +45,14 @@ También los análisis de este libro tienen límites, y conviene decirlos antes 
 
 El 04/12/2026 se compararon las tareas de conciencia fonológica y de vocabulario del catálogo con su ficha en la plataforma (consigna, lista de ítems y respuestas guardadas), que es la fuente de verdad de lo que se aplicó. De 22 códigos, 9 coinciden y 13 tienen alguna discrepancia o duda. El hallazgo principal es sistemático: **en varias tareas, los ítems de práctica o de entrenamiento se guardan como respuestas y entran en la puntuación de aciertos.** Lo delata la puntuación máxima observada, que supera el número de ítems de prueba justo en el número de ítems de práctica (por ejemplo, 11 sobre 10 en la supresión de la sílaba final y 24 sobre 20 en la identificación del fonema inicial). Además, algunas tareas cambiaron de ítems con el mismo código, y dos códigos agrupados como formas de una tarea son en realidad tareas distintas o un ítem de ensayo suelto.
 
-Consecuencias para este manual: las α de 2021, los descriptivos y los baremos de esas tareas son **provisionales** hasta recalcularlos sin los ítems de práctica y por versión. Cada ficha afectada lo avisa al principio.
+El 30/12/2026 se revisó el resto del catálogo: la consigna de cada código, su material, el límite de tiempo configurado y el código que puntúa. En **ocho tareas la puntuación no son respuestas correctas**. En las que el niño responde con los dos botones del ratón (inhibición, atención sostenida, recuerdo e interferencia), la plataforma suma todos los clics izquierdos; en la identificación de sílabas, cuenta cuántas veces dice /ba/; y en dos de memoria con sílabas CVC, la clave está mal escrita. También se corrigieron nombres que engañaban (las «díadas fonológicas» son diadococinesia oral; las series AB y B del Raven estaban cambiadas) y la descripción de todas las fichas.
+
+Consecuencias para este manual: las α de 2021, los descriptivos y los baremos de esas tareas son **provisionales** hasta recalcularlos sin los ítems de práctica, por versión y con la puntuación correcta. Cada ficha afectada lo avisa al principio.
 
 ```{r}
 #| echo: false
 #| label: tbl-auditoria-items
-#| tbl-cap: "Tareas con discrepancias entre el catálogo y la ficha de la plataforma (auditoría del 04/12/2026)."
+#| tbl-cap: "Tareas con discrepancias entre el catálogo y la ficha de la plataforma (auditoría del 04/12 y del 30/12/2026)."
 A <- utils::read.csv(file.path(raiz_libro(), "datos", "auditoria", "auditoria_plataforma.csv"), encoding = "UTF-8", stringsAsFactors = FALSE)
 tn <- setNames(C$tarea, C$tarea_canonica)
 knitr::kable(data.frame(Tarea = ifelse(is.na(tn[A$tarea_canonica]), A$tarea_canonica, tn[A$tarea_canonica]), "Códigos" = A$codigos, "Qué pasa y qué hay que hacer" = A$texto_es, check.names = FALSE), row.names = FALSE)

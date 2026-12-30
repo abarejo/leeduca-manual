@@ -1,5 +1,5 @@
 ---
-title: "Number morphology (pseudowords)"
+title: "Verb person and number morphology (pseudowords)"
 subtitle: "Automatically generated task sheet · L_ORAL_MF_STX_MORFOLOGIA_NUMERO_PSEUDOPAL"
 ---
 

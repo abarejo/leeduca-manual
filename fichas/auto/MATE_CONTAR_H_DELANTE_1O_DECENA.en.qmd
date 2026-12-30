@@ -1,5 +1,5 @@
 ---
-title: "Counting forwards (1<U+2013>10)"
+title: "Counting forwards (1–10)"
 subtitle: "Automatically generated task sheet · MATE_CONTAR_H_DELANTE_1O_DECENA"
 ---
 

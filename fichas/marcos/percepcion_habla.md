@@ -9,6 +9,6 @@ Las tareas de **percepción categórica** (batería de Serniclaes) usan sílabas
 
 **Lo que muestran nuestros datos.**
 
-- **Percepción categórica.** La discriminación no predice la dificultad persistente (AUC .39–.53) y la identificación apenas (.51–.63). Es lo esperable si se puntúa el total de aciertos: habría que calcular la pendiente de identificación y la discriminación entre e intra categorías a partir de las respuestas ítem a ítem.
+- **Percepción categórica.** La discriminación no predice la dificultad persistente (AUC .39–.53) y la identificación apenas (.51–.63). Es lo esperable con la puntuación de la plataforma: en la identificación cuenta cuántas veces dice /ba/, no los aciertos, y en la discriminación pide distinguir también pares de la misma categoría. Habría que calcular la pendiente de identificación y la discriminación entre e intra categorías a partir de las respuestas ítem a ítem.
 - **Pares mínimos.** Estabilidad baja (ρ = .07–.39) y AUC de .45 a .69, mejor a partir de los 5 años. Frente a Woodcock-Muñoz, .63–.66 a los 6–7 años.
 - **Fluidez fonológica.** Una sola sesión a los 5 años (793 niños, casi todos de colegios con Preleo): AUC de .68 frente a la dificultad persistente y de .59–.62 frente a la baja comprensión. Se relaciona con la conciencia fonológica, las letras y la lectura (ρ = .41–.43).

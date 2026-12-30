@@ -190,8 +190,8 @@ auditoria_tarea <- function(TAREA, idioma = c("es", "en")) {
   f <- file.path(raiz_libro(), "datos", "auditoria", "auditoria_plataforma.csv"); if (!file.exists(f)) return("")
   A <- utils::read.csv(f, encoding = "UTF-8", stringsAsFactors = FALSE); A <- A[A$tarea_canonica == TAREA, ]
   if (!nrow(A)) return("")
-  tit <- if (idioma == "es") "**Auditoría frente a la plataforma (04/12/2026).** Hasta que se recalculen, las cifras de esta ficha que dependen del número de ítems (α, descriptivos, baremo) son provisionales:"
-         else "**Audit against the platform (04/12/2026).** Until they are recomputed, the figures in this card that depend on the number of items (α, descriptives, norms) are provisional:"
+  tit <- if (idioma == "es") "**Auditoría frente a la plataforma (diciembre de 2026).** Hasta que se recalculen, las cifras de esta ficha que dependen de la puntuación o del número de ítems (α, descriptivos, baremo, validez) son provisionales:"
+         else "**Audit against the platform (December 2026).** Until they are recomputed, the figures in this card that depend on the score or the number of items (α, descriptives, norms, validity) are provisional:"
   txt <- if (idioma == "es") A$texto_es else A$texto_en
   paste0('::: {.callout-important appearance="simple"}\n', tit, "\n\n", paste0("- ", txt, collapse = "\n"), "\n:::")
 }

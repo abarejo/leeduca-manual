@@ -86,7 +86,7 @@ for (d in names(DOM)) {
         if (!is.na(r$aviso) && r$aviso != "") sprintf('<p class="cat-aviso">⚠ %s.</p>', esc(aviso_en(r$aviso))) else "",
         '<table class="cat-tab">',
         fila("Construct", es_tag(esc(r$constructo))), fila("Task family", sprintf('<a href="%sagrupacion.html#sec-familias">%s</a>', URL_ES, esc(FAM[[r$familia]]))), fila("Battery", esc(sub(" y ", " and ", r$bateria))), fila("Format", fmt),
-        fila("Instructions (platform)", desc), fila("Items", esc(r$n_items)), fila("Maximum time", if (is.na(r$duracion_s)) NA else paste(r$duracion_s, "s")),
+        fila("Procedure", desc), fila("Items", esc(r$n_items)), fila("Time limit (Spanish)", esc(r$limite)), fila("Caution", esc(r$aviso_en)),
         fila("Measures recorded", esc(med_en(r$medidas))), fila("Main measure", esc(med_en(r$medida_principal))),
         fila("Quality (traffic light)", sprintf('reliability: <b class="sem-%s">%s</b> · sample: <b class="sem-%s">%s</b> · continuity: <b class="sem-%s">%s</b> → <a href="limites.en.html#sec-clases">class %s</a>',
           gsub("á", "a", gsub(" ", "", r$sem_fiabilidad)), SEM[[r$sem_fiabilidad]], gsub("á", "a", r$sem_muestra), SEM[[r$sem_muestra]], gsub("á", "a", r$sem_continuidad), SEM[[r$sem_continuidad]], r$clase)), fila("Psychometrics", psico), fila("Sessions", ses_txt), '</table>', pant,
